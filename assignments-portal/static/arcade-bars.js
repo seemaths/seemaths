@@ -64,10 +64,13 @@ export function createLevelPreview(getAssignment){
   let selection,topButton,share=50;
 
   function resize(value){
+    const bounds=topButton?.getBoundingClientRect();
+    const keepVisible=bounds && bounds.top>=0 && bounds.bottom<=dashboard.clientHeight+1;
     share=Math.max(20,Math.min(80,Math.round(value)));
     document.body.style.setProperty('--dashboard-share',share+'%');
     divider.setAttribute('aria-valuenow',String(share));
     divider.setAttribute('aria-valuetext',share+' percent dashboard');
+    if(keepVisible)topButton.scrollIntoView({block:'nearest'});
   }
   divider.onpointerdown=e=>{
     if(e.button!==0)return;
@@ -112,6 +115,7 @@ export function createLevelPreview(getAssignment){
     }
     selection={stage:Number(stage),level:Number(level),studentId:student};
     sync();
+    topButton.scrollIntoView({block:'nearest'});
     const code=getAssignment().recipe.stages[stage];
     frame.title=code.title+' · Level '+level;
     frame.src='/assets/level-preview.html?'+new URLSearchParams({quode:code.quode,level});
