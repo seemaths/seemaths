@@ -1,6 +1,6 @@
 import {applyPlayerTheme} from './player-theme.js';
 import { prepareStudent, watchProgress } from './student-session.js?v=17';
-import { downloadActivity } from './offline-downloads.js?v=5';
+import { downloadActivity } from './offline-downloads.js?v=6';
 
 // Apply the See Maths header to every render, including restored attempts.
 function installStandardHeading() {
