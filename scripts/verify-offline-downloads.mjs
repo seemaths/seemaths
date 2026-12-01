@@ -97,15 +97,16 @@ try {
     });
     assert.equal(offline.count,99);assert.equal(offline.online,false);assert.deepEqual(offline.warnings,[]);
     // Later Help Me imports must be in storage too, without having opened them.
-    const help=await page.evaluate(async()=>{
-      const response=await fetch('/geometry-prism_surface_area/web/offline-assets.json');
-      const files=await response.json();
-      for(const asset of files.filter(file=>/teaching\.(?:js|css)$/.test(file))) {
-        const result=await fetch(asset);if(!result.ok)throw Error('Offline Help Me file missing');
+    const helpFiles = registry.quodes.find(q => q.id === 'geometry-prism_surface_area')
+      .runtimeAssets.filter(file => /teaching\.(?:js|css)$/.test(file));
+    assert.equal(helpFiles.length, 2);
+    await page.evaluate(async files => {
+      for (const asset of files) {
+        const response = await fetch(asset);
+        if (!response.ok) throw Error('Offline Help Me file missing: ' + asset);
       }
-      return true;
-    });
-    assert.ok(help);assert.equal(generationRequests.length,0);assert.deepEqual(errors,[]);
+    }, helpFiles);
+    assert.equal(generationRequests.length,0);assert.deepEqual(errors,[]);
     results.push({viewport:mobile?'phone':'desktop',firstQuestionBeforeDownload:true,quodes:12,interruptedBarRemainedVisible:true,resumedAfterReconnect:true,barHiddenWhenReady:true,question99OpenedOffline:true,questionTypesOpenedOffline:representatives.length,offlineGenerated:offline.count,helpAssetsAvailable:true,generationNetworkRequests:0,errors});
     console.log(results.at(-1));await context.close();
   }
