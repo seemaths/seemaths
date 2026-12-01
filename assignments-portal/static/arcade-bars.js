@@ -59,9 +59,36 @@ export function createLevelPreview(getAssignment){
     <div class="preview-caption"><h2 id="preview-title"></h2><p class="preview-detail"></p></div>
     <div class="preview-levels"></div>
     <button class="preview-close" type="button" aria-label="Close question preview" title="Close question preview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button>
-  </header><iframe title="Question preview"></iframe>`;
-  const levels=pane.querySelector('.preview-levels'),frame=pane.querySelector('iframe');
-  let selection,topButton,share=50;
+  </header><div class="loading" role="progressbar" aria-label="Loading question"><span></span></div>`;
+  const levels=pane.querySelector('.preview-levels'),loader=pane.querySelector('.loading');
+  let selection,topButton,frame,motion,closing=false,share=50;
+
+  function stopMotion(){
+    motion?.cancel();
+    motion=null;
+  }
+  function slide(start,end,done){
+    stopMotion();
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches){done();return;}
+    const animation=document.body.animate([{gridTemplateRows:start},{gridTemplateRows:end}],
+      {duration:240,easing:'cubic-bezier(.22,.75,.25,1)',fill:'both'});
+    motion=animation;
+    animation.finished.then(()=>{
+      if(motion!==animation)return;
+      stopMotion();done();
+    },()=>{});
+  }
+  function collapsedRows(){
+    return document.body.clientHeight+'px '+divider.offsetHeight+'px 0px';
+  }
+  function revealFrame(){
+    loader.hidden=true;
+    frame.removeAttribute('aria-hidden');
+  }
+  window.addEventListener('message',event=>{
+    if(frame && event.origin===location.origin && event.source===frame.contentWindow &&
+       event.data?.type==='teacher-preview-ready')revealFrame();
+  });
 
   function resize(value){
     const bounds=topButton?.getBoundingClientRect();
@@ -74,7 +101,8 @@ export function createLevelPreview(getAssignment){
   }
   divider.onpointerdown=e=>{
     if(e.button!==0)return;
-    divider.setPointerCapture(e.pointerId);
+    if(closing)return;
+    stopMotion();divider.setPointerCapture(e.pointerId);
     document.body.classList.add('resizing-preview');
   };
   divider.onpointermove=e=>{
@@ -83,7 +111,7 @@ export function createLevelPreview(getAssignment){
   divider.onlostpointercapture=()=>document.body.classList.remove('resizing-preview');
   divider.onkeydown=e=>{
     const values={ArrowUp:share-5,ArrowDown:share+5,Home:20,End:80};
-    if(Object.hasOwn(values,e.key)){e.preventDefault();resize(values[e.key]);}
+    if(!closing && Object.hasOwn(values,e.key)){e.preventDefault();stopMotion();resize(values[e.key]);}
   };
 
   function sync(){
@@ -106,29 +134,52 @@ export function createLevelPreview(getAssignment){
   }
   function open(button){
     const {stage,level,student}=button.dataset;
-    if(!selection){
+    const entering=!selection || closing;
+    let start;
+    if(closing){
+      start=getComputedStyle(document.body).gridTemplateRows;
+      stopMotion();closing=false;pane.inert=false;
+    }else if(!selection){
       const scroll=window.scrollY;
       document.body.append(divider,pane);
       document.body.classList.add('with-level-preview');
       resize(50);dashboard.scrollTop=scroll;
-      button.scrollIntoView({block:'nearest'});
+      start=collapsedRows();
     }
     selection={stage:Number(stage),level:Number(level),studentId:student};
     sync();
     topButton.scrollIntoView({block:'nearest'});
     const code=getAssignment().recipe.stages[stage];
+    loader.hidden=false;
+    loader.setAttribute('aria-label','Loading '+code.title+', level '+level);
+    frame?.remove();
+    const next=document.createElement('iframe');
+    frame=next;
+    frame.setAttribute('aria-hidden','true');
     frame.title=code.title+' · Level '+level;
     frame.src='/assets/level-preview.html?'+new URLSearchParams({quode:code.quode,level});
+    frame.onload=()=>{
+      if(frame===next && !next.contentDocument?.querySelector('#preview'))revealFrame();
+    };
+    pane.append(frame);
+    if(entering)slide(start,getComputedStyle(document.body).gridTemplateRows,()=>{
+      topButton?.scrollIntoView({block:'nearest'});
+    });
   }
   function close(){
-    const scroll=dashboard.scrollTop;
-    topButton?.removeAttribute('aria-current');
-    selection=null;
-    pane.remove();divider.remove();
-    document.body.classList.remove('with-level-preview','resizing-preview');
-    document.body.style.removeProperty('--dashboard-share');
-    window.scrollTo(0,scroll);
-    topButton?.focus({preventScroll:true});
+    if(!selection || closing)return;
+    closing=true;pane.inert=true;
+    slide(getComputedStyle(document.body).gridTemplateRows,collapsedRows(),()=>{
+      const scroll=dashboard.scrollTop;
+      topButton?.removeAttribute('aria-current');
+      selection=null;closing=false;pane.inert=false;
+      frame?.remove();frame=null;
+      pane.remove();divider.remove();
+      document.body.classList.remove('with-level-preview','resizing-preview');
+      document.body.style.removeProperty('--dashboard-share');
+      window.scrollTo(0,scroll);
+      topButton?.focus({preventScroll:true});
+    });
   }
   levels.onclick=e=>{const button=e.target.closest('.level-segment');if(button)open(button);};
   pane.querySelector('.preview-close').onclick=close;
