@@ -160,7 +160,7 @@ body.builder-started .builder > :not(#activity-form),
 body.builder-started > :not(.builder,.math-margins,.skip-link){filter:grayscale(1)}
 body.builder-started .masthead{opacity:.4}
 body.builder-started .builder-stepper li:not([aria-current],.is-complete),
-#activity-form[data-step=design] #finish-step,
+.actions button:disabled,
 .player-setting label:has(input:not(:checked)),
 .duration-presets button[aria-pressed=false]{filter:grayscale(1)}
 #activity-form[data-step=mode] .activity-controls{display:contents}
@@ -169,7 +169,7 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 #activity-form[data-step=mode] #mode-step{grid-area:4/1}
 #activity-form[data-step=mode] .close-activity-panel{grid-area:3/1;position:static;justify-self:end;margin-bottom:6px}
 .modes:has([aria-pressed=true]) .chip[aria-pressed=false]{filter:grayscale(1);opacity:.35}
-.modes:has([aria-pressed=true]) .chip[aria-pressed=false]:is(:hover,:focus-visible){opacity:.6}
+.modes:has([aria-pressed=true]) .chip[aria-pressed=false]:enabled:is(:hover,:focus-visible){opacity:.6}
 #activity-form.is-locked button[aria-pressed=true],
 #activity-form.is-locked :is(input[type=range],input[type=number]):disabled{opacity:1}
 #activity-form.is-locked .topic-tile:hover .topic-symbol,#activity-form.is-locked .chip:hover{transform:none;box-shadow:none}

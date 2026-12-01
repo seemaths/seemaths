@@ -77,10 +77,19 @@ try {
       assert.deepEqual(await widths(),initialWidths);
       assert.equal(await gray(chosen),false);
       assert.equal(await chosen.getAttribute('aria-pressed'),'true');
-      for(const inactive of await page.locator('[data-mode][aria-pressed=false]').all())assert.equal(await gray(inactive),true);
+      const alternatives=page.locator('[data-mode][aria-pressed=false]');
+      assert.equal(await alternatives.count(),3);
+      for(const inactive of await alternatives.all()){
+        assert.equal(await gray(inactive),true);
+        assert.equal(await inactive.isDisabled(),true);
+      }
       if(type==='exam'){
         await page.locator('[data-minutes="15"]').click();
         assert.equal(await gray(page.locator('[data-minutes="15"]')),false);
+      }
+      if(type!=='practice'){
+        await close.click();await topic.click();await geometry.click();
+        assert.equal(await page.locator('[data-mode]:enabled').count(),4);
       }
     }
     console.log('Exercise type widths before and after all four selections',initialWidths);
@@ -88,7 +97,10 @@ try {
     await verifySelection();
     await actions.scrollIntoViewIfNeeded();
     if(viewport.width===390)assert.ok(await actions.evaluate(node=>node.getBoundingClientRect().bottom+scrollY>innerHeight));
-    assert.equal(await gray(actions),true);
+    for(const button of await actions.locator('button').all()){
+      assert.equal(await gray(button),false);
+      assert.equal(await button.isEnabled(),true);
+    }
     assert.equal(await gray(page.locator('#player-setting')),false);
     assert.equal(await gray(page.locator('#order-setting')),false);
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
@@ -140,7 +152,11 @@ try {
     assert.equal(await page.locator('#duration-setting').isVisible(),true);
     assert.equal(await gray(brand),true);
     await close.click();
-    console.log('Verified focus, reset and second selection',viewport);
+    await topic.click();await mode.click();
+    await page.locator('#count-range').fill('2');
+    await page.locator('#open-activity').click();
+    await page.locator('.paper-question:not([hidden]) .paper-prompt').first().waitFor();
+    console.log('Verified focus, reset, second selection and playable Self Study',viewport);
     await context.close();
   }
 }finally{await browser.close();}
