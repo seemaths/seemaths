@@ -9,6 +9,14 @@ const gray=locator=>locator.evaluate(node=>{
   }
   return false;
 });
+const symbolAppearance=tile=>tile.locator('.topic-symbol').evaluate(symbol=>{
+  const filters=[];
+  for(let node=symbol;node;node=node.parentElement){
+    const {filter,opacity}=getComputedStyle(node);
+    if(filter!=='none' || opacity!=='1')filters.push({filter,opacity});
+  }
+  return {color:getComputedStyle(symbol).backgroundColor,filters};
+});
 try {
   for(const viewport of [{width:1280,height:650},{width:390,height:640}]){
     const context=await browser.newContext({viewport,reducedMotion:'reduce'});
@@ -17,6 +25,13 @@ try {
     const form=page.locator('#activity-form'), close=page.getByRole('button',{name:'Reset exercise builder'});
     const topic=page.locator('[data-topic=algebra]'), mode=page.locator('[data-mode=practice]');
     const brand=page.locator('.brand'), actions=page.locator('#finish-step');
+    const geometry=page.locator('[data-topic=geometry]'), other=page.locator('[data-topic=number]');
+    const originalTopic=await symbolAppearance(topic),originalGeometry=await symbolAppearance(geometry);
+    const verifySelection=async()=>{
+      assert.deepEqual(await symbolAppearance(topic),originalTopic);
+      assert.deepEqual(await symbolAppearance(geometry),originalGeometry);
+      assert.equal(await gray(other),true);
+    };
     await page.evaluate(async()=>{
       sessionStorage.setItem('focus-proof-preference','saved');
       const open=indexedDB.open('seemaths-attempts',1);
@@ -33,12 +48,16 @@ try {
     assert.equal(await gray(brand),false);
     await topic.click();
     assert.equal(await gray(brand),true);
-    assert.equal(await gray(topic),true);
+    assert.deepEqual(await symbolAppearance(topic),originalTopic);
+    assert.equal(await gray(geometry),true);
     assert.equal(await gray(mode),false);
     await close.click();
     assert.equal(await gray(brand),false);
     await topic.click();
+    await geometry.click();
+    await verifySelection();
     await mode.click();
+    await verifySelection();
     await actions.scrollIntoViewIfNeeded();
     if(viewport.width===390)assert.ok(await actions.evaluate(node=>node.getBoundingClientRect().bottom+scrollY>innerHeight));
     assert.equal(await gray(actions),true);
@@ -48,6 +67,7 @@ try {
     await page.locator('[name=player][value=arcade]').check();
     await page.locator('[name=questionOrder][value=any]').check();
     assert.equal(await gray(actions),false);
+    await verifySelection();
     if(viewport.width===1280){
       const created=page.waitForResponse(r=>r.request().method()==='POST' && r.url().endsWith('/api/assignments'));
       await page.locator('#copy-link').click();
@@ -55,6 +75,7 @@ try {
       const exercise=await response.json();
       assert.equal(exercise.recipe.questionOrder,'any');
       await page.locator('.exercise-share.is-ready').waitFor();
+      await verifySelection();
       assert.equal(await gray(page.locator('#order-setting')),true);
       assert.equal(await gray(page.locator('#exercise-share-url')),false);
       await close.click();
@@ -67,6 +88,8 @@ try {
     assert.equal(await page.locator('#mode-step,#settings-step,#finish-step').evaluateAll(nodes=>nodes.every(n=>n.hidden)),true);
     assert.equal(await gray(brand),false);
     assert.equal(await gray(topic),false);
+    assert.equal(await gray(other),false);
+    assert.deepEqual(await symbolAppearance(geometry),originalGeometry);
     assert.equal(await page.locator('[name=player]:checked').inputValue(),'standard');
     assert.equal(await page.locator('[name=questionOrder]:checked').inputValue(),'sequential');
     assert.equal(await page.evaluate(()=>sessionStorage.getItem('focus-proof-preference')),'saved');

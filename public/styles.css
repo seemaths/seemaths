@@ -51,9 +51,10 @@ button:disabled{opacity:.45;cursor:default}
 @media(max-width:540px){.actions{align-items:center}.actions .primary-button,.actions .copy-button{flex:0 0 auto;width:min(100%,240px)}}
 
 /* Keep unselected topics available with a pale, softened grayscale appearance. */
-.topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false] .topic-symbol{filter:grayscale(1) blur(.4px);opacity:.32}
+.topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false]{filter:grayscale(1)}
+.topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false] .topic-symbol{filter:blur(.4px);opacity:.32}
 .topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false] .topic-name{color:#9297a2}
-.topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false]:is(:hover,:focus-visible) .topic-symbol{opacity:.55;filter:grayscale(1)}
+.topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false]:is(:hover,:focus-visible) .topic-symbol{opacity:.55;filter:none}
 
 /* Horizontal progress below the topic buttons. */
 .topic-step{margin-bottom:0}
@@ -157,8 +158,7 @@ body.builder-started .builder > :not(#activity-form),
 body.builder-started > :not(.builder,.math-margins,.skip-link){filter:grayscale(1)}
 body.builder-started .masthead{opacity:.4}
 body.builder-started .builder-stepper li:not([aria-current]),
-#activity-form[data-step=mode] .topic-step,
-#activity-form:is([data-step=design],[data-step=actions],[data-step=shared]) :is(.topic-step,#mode-step),
+#activity-form:is([data-step=design],[data-step=actions],[data-step=shared]) #mode-step,
 #activity-form[data-step=design] #finish-step,
 #activity-form[data-step=actions] #settings-step:not(:focus-within){filter:grayscale(1)}
 #activity-form[data-step=mode] .activity-controls{display:contents}
@@ -168,9 +168,8 @@ body.builder-started .builder-stepper li:not([aria-current]),
 #activity-form[data-step=mode] .close-activity-panel{grid-area:3/2;position:static;align-self:start}
 .modes:has([aria-pressed=true]) .chip[aria-pressed=false]{filter:grayscale(1);opacity:.35}
 .modes:has([aria-pressed=true]) .chip[aria-pressed=false]:is(:hover,:focus-visible){opacity:.6}
-#activity-form.is-locked .topics,#activity-form.is-locked .modes,#activity-form.is-locked .settings-grid,#activity-form.is-locked .player-setting,#activity-form.is-locked #duration-setting{filter:grayscale(1);opacity:.4}
-#activity-form.is-locked .topics .topic-symbol,#activity-form.is-locked .topics .topic-name,#activity-form.is-locked .modes .chip,#activity-form.is-locked input:disabled,#activity-form.is-locked button:disabled{opacity:1}
-#activity-form.is-locked .topics .topic-symbol{filter:none}
+#activity-form.is-locked .modes,#activity-form.is-locked .settings-grid,#activity-form.is-locked .player-setting,#activity-form.is-locked #duration-setting{filter:grayscale(1);opacity:.4}
+#activity-form.is-locked .modes .chip,#activity-form.is-locked input:disabled,#activity-form.is-locked button:disabled{opacity:1}
 #activity-form.is-locked .topic-tile:hover .topic-symbol,#activity-form.is-locked .chip:hover{transform:none;box-shadow:none}
 @media(prefers-reduced-motion:reduce){.math-margins,.masthead .brand,.masthead .player-links,.masthead .assignments-link{transition:none}}
 
