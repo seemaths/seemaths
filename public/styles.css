@@ -152,8 +152,20 @@ body{position:relative;min-height:100svh}
 /* Focus attention on the builder once a topic has been selected. */
 .math-margins{opacity:1;transition:opacity 1.4s ease}
 body.builder-started .math-margins{opacity:0}
-.masthead .brand,.masthead .player-links,.masthead .assignments-link{transition:filter .4s ease,opacity .4s ease}
-body.builder-started .masthead .brand,body.builder-started .masthead .player-links,body.builder-started .masthead .assignments-link{filter:grayscale(1);opacity:.4}
+body.builder-started{background:#f8f8f8}
+body.builder-started .builder > :not(#activity-form),
+body.builder-started > :not(.builder,.math-margins,.skip-link){filter:grayscale(1)}
+body.builder-started .masthead{opacity:.4}
+body.builder-started .builder-stepper li:not([aria-current]),
+#activity-form[data-step=mode] .topic-step,
+#activity-form:is([data-step=design],[data-step=actions],[data-step=shared]) :is(.topic-step,#mode-step),
+#activity-form[data-step=design] #finish-step,
+#activity-form[data-step=actions] #settings-step:not(:focus-within){filter:grayscale(1)}
+#activity-form[data-step=mode] .activity-controls{display:contents}
+#activity-form[data-step=mode]{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:8px}
+#activity-form[data-step=mode] :is(.topic-step,.builder-stepper){grid-column:1/-1}
+#activity-form[data-step=mode] #mode-step{grid-area:3/1}
+#activity-form[data-step=mode] .close-activity-panel{grid-area:3/2;position:static;align-self:start}
 .modes:has([aria-pressed=true]) .chip[aria-pressed=false]{filter:grayscale(1);opacity:.35}
 .modes:has([aria-pressed=true]) .chip[aria-pressed=false]:is(:hover,:focus-visible){opacity:.6}
 #activity-form.is-locked .topics,#activity-form.is-locked .modes,#activity-form.is-locked .settings-grid,#activity-form.is-locked .player-setting,#activity-form.is-locked #duration-setting{filter:grayscale(1);opacity:.4}
