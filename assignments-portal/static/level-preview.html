@@ -16,7 +16,15 @@
     #preview .paper-question-body{min-height:0}
     #preview>p{font:16px system-ui;margin:18px}
   </style>
-  <script type="module" src="/assets/level-preview.js"></script>
+  <script type="module">
+    try {
+      await import('/assets/level-preview.js');
+    } catch {
+      document.querySelector('#preview').textContent='Could not load this question. Select the level to try again.';
+    } finally {
+      parent.postMessage({type:'teacher-preview-ready'},location.origin);
+    }
+  </script>
 </head>
-<body><main id="preview" aria-label="Practice question"><p role="status">Loading question…</p></main></body>
+<body><main id="preview" aria-label="Practice question"></main></body>
 </html>
