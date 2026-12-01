@@ -73,3 +73,33 @@ test('switching stages preserves unfinished attempts across saves',()=>{
   assert.deepEqual(state.exercises.slice(0,2).map(e=>e.stats.attempted),[1,1]);
   assert.equal(state.coins,0);
 });
+
+test('offline level checkpoints survive a new uploader and retry once per cleared level', async()=>{
+  const {readFile}=await import('node:fs/promises');
+  const vm=await import('node:vm');
+  const source=await readFile(new URL('../../public/assignment-arcade/checkpoints.js',import.meta.url),'utf8');
+  const events=new Map(),requests=[];
+  const storage=Object.create(null);
+  Object.defineProperties(storage,{
+    getItem:{value:key=>storage[key]??null},
+    setItem:{value:(key,value)=>{storage[key]=value;}},
+  });
+  const navigator={onLine:false};
+  const sandbox=vm.createContext({localStorage:storage,window:{addEventListener:(name,fn)=>events.set(name,fn)},
+    navigator,AbortSignal,console,setTimeout,clearTimeout,
+    fetch:async(url,request)=>{requests.push(JSON.parse(request.body));return {ok:true,status:200};}});
+  const factory=vm.runInContext(source.replace('export function','function')+'\nlevelUploader',sandbox);
+  const student={assignmentId:'assessment',id:'student',key:'test',sharedAttemptId:'attempt',expiresAt:Infinity};
+  const start=()=>factory(student,()=> 'game',()=>{throw Error('Unexpected expiry');});
+  const upload=start();
+  const checkpoint={index:2,level:3,helped:true,seconds:62,activeSeconds:75,bonus:false};
+  upload({active:{question:'local only'},checkpoints:{'2-3':checkpoint}});
+  assert.equal(requests.length,0);
+  const restored=start();
+  navigator.onLine=true;
+  events.get('online')();
+  await new Promise(resolve=>setImmediate(resolve));
+  restored({checkpoints:{'2-3':checkpoint}});
+  assert.equal(requests.length,1);
+  assert.deepEqual(requests[0],{...checkpoint,attemptId:'attempt'});
+});
