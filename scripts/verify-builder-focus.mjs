@@ -26,6 +26,16 @@ try {
     const topic=page.locator('[data-topic=algebra]'), mode=page.locator('[data-mode=practice]');
     const brand=page.locator('.brand'), actions=page.locator('#finish-step');
     const geometry=page.locator('[data-topic=geometry]'), other=page.locator('[data-topic=number]');
+    const step=idx=>page.locator(`[data-builder-step="${idx}"]`);
+    const completed=async idx=>{
+      const green=await step(idx).evaluate(node=>getComputedStyle(node).getPropertyValue('--stepper-green').trim());
+      assert.match(green,/^#[0-9a-f]{6}$/i);
+      const rgb='rgb('+green.slice(1).match(/../g).map(v=>parseInt(v,16)).join(', ')+')';
+      assert.equal(await gray(step(idx)),false);
+      assert.equal(await step(idx).evaluate(node=>getComputedStyle(node).color),rgb);
+      assert.equal(await step(idx).locator('.stepper-icon').evaluate(node=>getComputedStyle(node).backgroundColor),rgb);
+      if(idx<3)assert.equal(await step(idx+1).evaluate(node=>getComputedStyle(node,'::before').backgroundColor),rgb);
+    };
     const originalTopic=await symbolAppearance(topic),originalGeometry=await symbolAppearance(geometry);
     const verifySelection=async()=>{
       assert.deepEqual(await symbolAppearance(topic),originalTopic);
@@ -51,12 +61,30 @@ try {
     assert.deepEqual(await symbolAppearance(topic),originalTopic);
     assert.equal(await gray(geometry),true);
     assert.equal(await gray(mode),false);
+    await completed(0);
     await close.click();
     assert.equal(await gray(brand),false);
     await topic.click();
     await geometry.click();
     await verifySelection();
-    await mode.click();
+    const typeButtons=page.locator('[data-mode]');
+    const widths=()=>typeButtons.evaluateAll(buttons=>buttons.map(b=>b.getBoundingClientRect().width));
+    const initialWidths=await widths();
+    assert.ok(Math.max(...initialWidths)-Math.min(...initialWidths)<1);
+    for(const type of ['exam','workbook','solutions','practice']){
+      const chosen=page.locator(`[data-mode="${type}"]`);
+      await chosen.click();
+      assert.deepEqual(await widths(),initialWidths);
+      assert.equal(await gray(chosen),false);
+      assert.equal(await chosen.getAttribute('aria-pressed'),'true');
+      for(const inactive of await page.locator('[data-mode][aria-pressed=false]').all())assert.equal(await gray(inactive),true);
+      if(type==='exam'){
+        await page.locator('[data-minutes="15"]').click();
+        assert.equal(await gray(page.locator('[data-minutes="15"]')),false);
+      }
+    }
+    console.log('Exercise type widths before and after all four selections',initialWidths);
+    await completed(0);await completed(1);
     await verifySelection();
     await actions.scrollIntoViewIfNeeded();
     if(viewport.width===390)assert.ok(await actions.evaluate(node=>node.getBoundingClientRect().bottom+scrollY>innerHeight));
@@ -76,13 +104,21 @@ try {
       assert.equal(exercise.recipe.questionOrder,'any');
       await page.locator('.exercise-share.is-ready').waitFor();
       await verifySelection();
-      assert.equal(await gray(page.locator('#order-setting')),true);
+      for(let i=0;i<4;i++)await completed(i);
+      for(const field of ['player','questionOrder']){
+        assert.equal(await gray(page.locator(`[name="${field}"]:checked + span`)),false);
+        assert.equal(await gray(page.locator(`[name="${field}"]:not(:checked) + span`)),true);
+        assert.equal(await page.locator(`[name="${field}"]:checked`).evaluate(node=>getComputedStyle(node).opacity),'0');
+      }
+      assert.equal(await gray(mode),false);
+      assert.equal(await gray(page.locator('#count-range')),false);
       assert.equal(await gray(page.locator('#exercise-share-url')),false);
       await close.click();
       assert.equal(await page.evaluate(id=>JSON.parse(localStorage.getItem('seemaths.assignments.managed.v1')).some(a=>a.id===id),exercise.id),true);
       console.log('Created and retained exercise',exercise.reference);
     }else await close.click();
     assert.equal(await form.getAttribute('data-step'),'topic');
+    assert.equal(await page.locator('.builder-stepper .is-complete').count(),0);
     assert.equal(await page.locator('[aria-current=step]').innerText(),'1\nChoose a topic');
     assert.equal(await page.locator('[aria-pressed=true][data-topic],[aria-pressed=true][data-mode]').count(),0);
     assert.equal(await page.locator('#mode-step,#settings-step,#finish-step').evaluateAll(nodes=>nodes.every(n=>n.hidden)),true);
