@@ -5,17 +5,16 @@ export function downloadActivity({readRecipe, planActivity}) {
   const panel = document.createElement('aside');
   panel.className = 'seemaths-downloads';
   panel.hidden = true;
-  const row = document.createElement('div');
-  const label = document.createElement('span');
-  label.textContent = 'Downloading questions…';
-  label.setAttribute('role', 'status');
-  label.setAttribute('aria-live', 'polite');
-  const retry = document.createElement('button');
-  retry.type = 'button'; retry.textContent = 'Retry'; retry.hidden = true;
   const bar = document.createElement('progress');
   bar.setAttribute('aria-label', 'Question downloads');
-  row.append(label, retry); panel.append(row, bar);
+  bar.value = 0;
+  const fraction = document.createElement('span');
+  fraction.setAttribute('aria-hidden', 'true');
+  const retry = document.createElement('button');
+  retry.type = 'button'; retry.textContent = 'Retry'; retry.hidden = true;
+  panel.append(bar, fraction, retry);
   document.body.append(panel);
+  let showElapsed = false;
   let total = 0, finished = new Set(), running = false, complete = false, stopped = false;
   let ids, roots, observedFooter, resize, show, started = false, generation = 0, workerUpgrades = 0;
   const state = document.documentElement.dataset;
@@ -30,10 +29,11 @@ export function downloadActivity({readRecipe, planActivity}) {
     }
   }
   function update(failed = false) {
-    const count = `${finished.size}/${total}`;
-    label.textContent = !navigator.onLine ? `Connect to finish · ${count}`
-      : failed ? `Download paused · ${count}` : `Downloading ${count}`;
+    fraction.textContent = `${finished.size}/${total}`;
+    const status = !navigator.onLine ? ', offline' : failed ? ', paused' : '';
+    bar.setAttribute('aria-valuetext', `${finished.size} of ${total}${status}`);
     bar.max = Math.max(1, total); bar.value = finished.size;
+    if (showElapsed && (total || failed)) panel.hidden = false;
     retry.hidden = !failed || !navigator.onLine;
     panel.dataset.completed = String(finished.size); panel.dataset.total = String(total);
     position();
@@ -84,7 +84,7 @@ export function downloadActivity({readRecipe, planActivity}) {
   async function upgradeWorker() {
     const registration = await offlineRegistration();
     const previous = navigator.serviceWorker.controller;
-    state.activityOffline = 'updating'; label.textContent = 'Updating downloads…';
+    state.activityOffline = 'updating'; bar.setAttribute('aria-valuetext', 'Updating downloads');
     return new Promise((resolve, reject) => {
       let settled = false, installing;
       const activate = () => registration.waiting?.postMessage({type:'activate-offline-update'});
@@ -180,7 +180,8 @@ export function downloadActivity({readRecipe, planActivity}) {
   const changedWorker = () => {
     generation++; finished.clear(); complete = false;
     if (started && !stopped) {
-      state.activityOffline = 'downloading'; panel.hidden = false; update(); run();
+      showElapsed = true;
+      state.activityOffline = 'downloading'; update(); run();
     }
   };
   retry.onclick = () => {workerUpgrades = 0; run();};
@@ -196,7 +197,11 @@ export function downloadActivity({readRecipe, planActivity}) {
   function start() {
     if (!document.querySelector('#app .paper-question')) return false;
     started = true;
-    show = setTimeout(() => { if (!complete && !stopped) { panel.hidden = false; position(); } }, 350);
+    show = setTimeout(() => {
+      if (complete || stopped) return;
+      showElapsed = true;
+      update(state.activityOffline === 'paused' || state.activityOffline === 'offline');
+    }, 350);
     // Let the first question paint before starting any extra downloads.
     requestAnimationFrame(() => requestAnimationFrame(run));
     return true;

@@ -54,8 +54,8 @@ export async function buildQuodes(output) {
     }
     await exportRoute('/play/','play/index.html');
     let shell=await readFile(path.join(output,'play/index.html'),'utf8');
-    shell=shell.replace('/runtime/seemaths-player.js','/student-player.js?v=19')
-      .replace('</head>','<link rel="stylesheet" href="/student-session.css?v=13"><link rel="stylesheet" href="/seemaths-brand.css?v=1"></head>');
+    shell=shell.replace('/runtime/seemaths-player.js','/student-player.js?v=20')
+      .replace('</head>','<link rel="stylesheet" href="/student-session.css?v=14"><link rel="stylesheet" href="/seemaths-brand.css?v=1"></head>');
     await write('play/index.html',shell);
     execFileSync('patch',['--batch','-p1','-d',output],{input:await readFile(new URL('./assignment-order.patch',import.meta.url))});
     let player = await readFile(path.join(output,'runtime/seemaths-player.js'),'utf8');

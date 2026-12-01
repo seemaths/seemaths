@@ -30,7 +30,9 @@ try {
     // This Quode is later in the user's blueprint, beyond the first window.
     // Fail its download to verify that first paint is independent of readiness.
     let blocked=true, intercepted=0;
-    await context.route('**/geometry-prism_surface_area/web/generator.mjs',route=>{
+    const registry = await (await context.request.get(origin + '/browser-registry.json')).json();
+    const generator = registry.assets['/geometry-prism_surface_area/web/generator.mjs'];
+    await context.route('**/_offline/' + generator.hash,route=>{
       if(blocked){intercepted++;return route.abort('failed');}
       return route.continue();
     });
@@ -46,14 +48,17 @@ try {
     assert.ok(Math.abs(progress.footer.top-progress.box.bottom-12)<2,'Bar must sit 12px above question strip');
     assert.ok(progress.box.right<= (mobile?390:1280)-16,'Bar must leave a right-hand gap');
     await page.screenshot({path:path.join(output,mobile?'phone-progress.png':'desktop-progress.png'),fullPage:true});
-    assert.equal(await panel.locator('.seemaths-download-min').innerText(),'0');
-    assert.equal(await panel.locator('.seemaths-download-max').innerText(),'12');
-    assert.deepEqual((await panel.innerText()).trim().split(/\s+/),['0','12']);
+    const fraction = panel.locator('span');
+    assert.equal(await fraction.innerText(), `${progress.done}/12`);
+    const track = await panel.getByRole('progressbar', {name:'Question downloads'}).boundingBox();
+    const countBox = await fraction.boundingBox();
+    assert.ok(countBox.x >= track.x + track.width && countBox.x - track.x - track.width < 10);
+    assert.ok(Math.abs(countBox.y + countBox.height/2 - track.y - track.height/2) < 1);
     assert.equal(await panel.evaluate(n=>getComputedStyle(n).boxShadow),'none');
     // Going offline must keep the numeric progress indicator visible.
     await context.setOffline(true);
     await page.waitForFunction(()=>document.querySelector('.seemaths-downloads progress').getAttribute('aria-valuetext').includes(', offline'));
-    assert.deepEqual((await panel.innerText()).trim().split(/\s+/),['0','12']);
+    assert.equal((await panel.innerText()).trim(), `${progress.done}/12`);
     assert.equal(await panel.isVisible(),true);
     blocked=false;await context.setOffline(false);
     await page.waitForFunction(()=>document.documentElement.dataset.activityOffline==='ready',null,{timeout:60000});
