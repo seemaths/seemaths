@@ -40,7 +40,7 @@ export function previewLevel(button,recipe,student){
 export function watchLevels(id,update,refresh){
   let socket,retry,delay=1000;
   function connect(){
-    if(document.hidden || !navigator.onLine || socket)return;
+    if(!navigator.onLine || socket)return;
     socket=new WebSocket((location.protocol==='https:'?'wss://':'ws://')+location.host+'/api/assignments/'+id+'/live');
     socket.onmessage=e=>update(JSON.parse(e.data));
     socket.onopen=()=>{delay=1000;refresh();};

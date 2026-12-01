@@ -298,7 +298,7 @@ async function dashboard(id) {
     document.querySelector("#dashboard-error").textContent = "";
   }
   async function refresh() {
-    if (busy || document.hidden) return;
+    if (busy || (document.hidden && !arcade)) return;
     busy = true;
     const button = document.querySelector("#refresh"); button.disabled = true;
     try {
