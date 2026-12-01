@@ -212,3 +212,16 @@ the topic and an icon-only manual refresh. Expired or deleted assignment links
 stop before importing either player; a saved unexpired session can still reopen
 offline. `npm run verify:dashboard` checks the desktop/phone layout, copy, refresh,
 CSV export and expiry gates without writing production student records.
+
+The creator saves a question order for Practice and Exam. Sequential opens the
+next Standard practice question after a correct answer, or the next exam question
+after an answer is selected. Any order lets pupils revisit assigned questions.
+In Arcade, Sequential opens one stage and level at a time. Any order makes each
+unfinished assigned level selectable and saves its question and streak separately.
+Both use five independent correct answers per level and require every assigned
+level before the Final showdown. Existing recipes keep their original navigation.
+Workbook and Solutions are freely readable.
+
+With the local assignment API and Worker running, set `PROOF_ORIGIN` to the
+Worker URL and run `node scripts/verify-question-order.mjs` to create and open
+exercises in all three interactive modes. This check creates six exercises.

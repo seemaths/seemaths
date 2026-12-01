@@ -59,6 +59,7 @@ export async function buildQuodes(output) {
     shell=shell.replace('/runtime/seemaths-player.js','/student-player.js?v=19')
       .replace('</head>','<link rel="stylesheet" href="/student-session.css?v=13"><link rel="stylesheet" href="/seemaths-brand.css?v=1"></head>');
     await write('play/index.html',shell);
+    execFileSync('patch',['--batch','-p1','-d',output],{input:await readFile(new URL('./assignment-order.patch',import.meta.url))});
     let player = await readFile(path.join(output,'runtime/seemaths-player.js'),'utf8');
     player = player.replace('readRecipe(search = location.search)', 'readRecipe(search = globalThis.seemathsExerciseSearch || location.search)')
       .replace('new URLSearchParams(location.search), id=', 'new URLSearchParams(globalThis.seemathsExerciseSearch || location.search), id=')

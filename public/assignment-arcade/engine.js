@@ -2,14 +2,26 @@ export const levelCount = state => state.levelCount || 5;
 export const levelNumber = (state, index) => state.levelNumbers?.[index] ?? index+1;
 export const uid = () => globalThis.crypto.randomUUID();
 const stats = () => ({attempted:0, correct:0, wrong:0, helped:0});
+export const levelDone = (exercise,level) => exercise.levels ? exercise.levels[level].done : level < exercise.cleared;
+export const firstOpenLevel = exercise => exercise.levels ? exercise.levels.findIndex(level=>!level.done) : exercise.cleared;
+export function canPlay(state,type,level) {
+  const exercise=state.exercises[type];
+  return !!exercise && Number.isInteger(level) && level>=0 && level<levelCount(state) &&
+    !levelDone(exercise,level) && (state.questionOrder!=='sequential' || type===stageIndex(state) || exercise.previouslyOpen) &&
+    (state.questionOrder==='any' || level===firstOpenLevel(exercise));
+}
+function levelProgress(state,active) {
+  const exercise=state.exercises[active.type];
+  return exercise.levels?.[active.level] ?? exercise;
+}
 function recordRun(state,active,value) {
   if (!Number.isInteger(value) || value < 1 || value > 5) return;
-  const progress=active.bonus ? state.bonus : state.exercises[active.type];
+  const progress=active.bonus ? state.bonus : levelProgress(state,active);
   (progress.streakRuns ||= []).push(value);
 }
-function currentRuns(state,active,completed=false) {
-  const history=[...(active.bonus ? state.bonus : state.exercises[active.type]).streakRuns || []];
-  if (active.bonus) return history;
+export function currentRuns(state,active,completed=false) {
+  const history=[...(active.bonus ? state.bonus : levelProgress(state,active)).streakRuns || []];
+  if (active.bonus || state.exercises[active.type].levels) return history;
   const boundary=(completed ? history.slice(0,-1) : history).lastIndexOf(5);
   return history.slice(boundary+1);
 }
@@ -49,18 +61,19 @@ export function rewardSettings(state){
 }
 export function rewardRange(state,type,level,bonus=false){const settings=rewardSettings(state);return bonus?settings.bonus:settings.standard[type];}
 export function freshState(campaign) {
-  return {schema:1,campaign:campaign.id,attemptId:uid(),createdAt:Date.now(),levelCount:campaign.levels.length,levelNumbers:campaign.levelNumbers,coins:0,rewards:[],events:[],seen:[],active:null,
+  return {schema:1,campaign:campaign.id,questionOrder:campaign.questionOrder,attemptId:uid(),createdAt:Date.now(),levelCount:campaign.levels.length,levelNumbers:campaign.levelNumbers,coins:0,rewards:[],events:[],seen:[],active:null,
     rewardSettings:{defaultsVersion:2,standard:campaign.exercises.map(()=>({min:5,max:10})),bonus:{min:10,max:20}},
-    exercises:campaign.exercises.map(x=>({id:x.id,cleared:0,streak:0,streakRuns:[],counts:campaign.levels.map(()=>0),stats:stats()})),
+    exercises:campaign.exercises.map(x=>({id:x.id,...(campaign.questionOrder==='any' ? {levels:campaign.levels.map(()=>({done:false,streak:0,streakRuns:[]}))} : {}),cleared:0,streak:0,streakRuns:[],counts:campaign.levels.map(()=>0),stats:stats()})),
     bonus:{done:false,streaks:campaign.exercises.map(()=>0),streakRuns:[],correct:0,stats:stats()}};
 }
 export function stageIndex(state) { return state.exercises.findIndex(x=>x.cleared<levelCount(state)); }
 // Earlier saves keep their in-flight question in active until the first switch.
-export function selectStage(state,type){
+export function selectStage(state,type,level=firstOpenLevel(state.exercises[type])){
+  if(!canPlay(state,type,level))throw Error('This level is locked or complete.');
   const active=state.active;
-  if(active && !active.resolved && active.type===type)return;
-  if(active && !active.resolved && !active.bonus)state.exercises[active.type].pausedQuestion=active;
-  const exercise=state.exercises[type];
+  if(active && !active.resolved && active.type===type && active.level===level)return;
+  if(active && !active.resolved && !active.bonus)levelProgress(state,active).pausedQuestion=active;
+  const exercise=levelProgress(state,{type,level});
   state.active=exercise.pausedQuestion ?? null;
   delete exercise.pausedQuestion;
 }
@@ -76,38 +89,40 @@ export function event(state,type,payload={}) {
   const entry={id:uid(),type,at:new Date().toISOString(),campaign:state.campaign,...(state.managedRewards?{managed:true,profileScope:state.managedRewardScope,runId:state.managedResetId||'initial'}:{}),...payload};
   state.events.push(entry); return entry;
 }
-export function present(state,type,question,fingerprint) {
+export function present(state,type,question,fingerprint,level=firstOpenLevel(state.exercises[type])) {
   const bonus=stageIndex(state)<0;
-  state.active={id:uid(),type,level:bonus?levelCount(state)-1:state.exercises[type].cleared,bonus,question,first:null,help:false,resolved:false};
+  if(!bonus && !canPlay(state,type,level))throw Error('This level is locked or complete.');
+  state.active={id:uid(),type,level:bonus?levelCount(state)-1:level,bonus,question,first:null,help:false,resolved:false};
   state.lastType=type;state.seen.push(fingerprint);
   state.exercises[type].stats.attempted++;
   if(bonus)state.bonus.stats.attempted++;
   return event(state,'question-presented',{questionId:state.active.id,module:state.exercises[type].id,level:levelNumber(state,state.active.level),bonus,streakRuns:currentRuns(state,state.active),currentStreak:currentReportStreak(state)});
 }
 export function currentReportStreak(state, active=state.active) {
-  return active.bonus ? Math.max(0,...state.bonus.streaks.filter(value=>value<5)) : state.exercises[active.type].streak;
+  return active.bonus ? Math.max(0,...state.bonus.streaks.filter(value=>value<5)) : levelProgress(state,active).streak;
 }
 export function help(state) {
   const a=state.active;if(!a||a.resolved||a.help)return null;
   a.help=true;state.exercises[a.type].stats.helped++;
-  recordRun(state,a,a.bonus ? state.bonus.streaks[a.type] : state.exercises[a.type].streak);
+  recordRun(state,a,a.bonus ? state.bonus.streaks[a.type] : levelProgress(state,a).streak);
   if(a.bonus){state.bonus.stats.helped++;state.bonus.streaks[a.type]=0;}
-  else state.exercises[a.type].streak=0;
+  else levelProgress(state,a).streak=0;
   return event(state,'help-entered',{questionId:a.id,module:state.exercises[a.type].id,level:levelNumber(state,a.level),bonus:a.bonus,helped:true,streakRuns:currentRuns(state,a),currentStreak:currentReportStreak(state,a)});
 }
 export function answer(state,correct,value) {
   const a=state.active;if(!a||a.resolved)return null;
   const exercise=state.exercises[a.type],independent=a.first===null&&!a.help;
+  const progress=levelProgress(state,a);
   if(a.first===null)a.first=correct;
   if(independent){
     exercise.stats[correct?'correct':'wrong']++;
     if(a.bonus)state.bonus.stats[correct?'correct':'wrong']++;
     if(correct){
       if(a.bonus){state.bonus.correct++;state.bonus.streaks[a.type]++;}
-      else {exercise.streak++;exercise.counts[a.level]++;}
+      else {progress.streak++;exercise.counts[a.level]++;}
     }else {
-      recordRun(state,a,a.bonus ? state.bonus.streaks[a.type] : exercise.streak);
-      if(a.bonus)state.bonus.streaks[a.type]=0;else exercise.streak=0;
+      recordRun(state,a,a.bonus ? state.bonus.streaks[a.type] : progress.streak);
+      if(a.bonus)state.bonus.streaks[a.type]=0;else progress.streak=0;
     }
   }
   if(correct)a.resolved=true;
@@ -118,9 +133,10 @@ export function answer(state,correct,value) {
       state.bonus.done=true;result.cleared=true;
       const range=rewardRange(state,a.type,a.level,true);
       result.reward=Math.min(range.max,Math.round(range.min*state.bonus.correct/(5*state.exercises.length)));
-    }else if(!a.bonus&&exercise.streak===5){
+    }else if(!a.bonus&&progress.streak===5){
       recordRun(state,a,5);
-      exercise.cleared++;exercise.streak=0;result.cleared=true;
+      if(exercise.levels)progress.done=true;
+      exercise.cleared++;progress.streak=0;result.cleared=true;
       const range=rewardRange(state,a.type,a.level);
       result.reward=Math.min(range.max,Math.round(range.min*exercise.counts[a.level]/5));
     }
@@ -146,6 +162,25 @@ export function validateState(state,campaign) {
   if(!state||state.schema!==1||state.campaign!==campaign.id||state.levelCount!==campaign.levels.length||state.exercises?.length!==campaign.exercises.length||!Array.isArray(state.events)||!Array.isArray(state.rewards)||!Array.isArray(state.seen)||!state.bonus)throw Error('This save is not compatible with this campaign. Your saved data has been preserved.');
   restoreStreakHistory(state);
   campaign.exercises.forEach((x,i)=>{const e=state.exercises[i];if(e.id!==x.id||!Number.isInteger(e.cleared)||e.cleared<0||e.cleared>campaign.levels.length||!Number.isInteger(e.streak)||e.streak<0||e.streak>4||e.counts?.length!==campaign.levels.length)throw Error('The saved progress is invalid. Your data has been preserved.');});
+  // An older installed player may already have worked on a newly created exercise.
+  if (!state.questionOrder && campaign.questionOrder) {
+    state.questionOrder=campaign.questionOrder;
+    for (const exercise of state.exercises) {
+      if (state.questionOrder==='sequential') {
+        exercise.previouslyOpen=exercise.stats.attempted>0;
+        continue;
+      }
+      let runs=[...exercise.streakRuns];
+      exercise.levels=campaign.levels.map((_,level)=>{
+        const done=level<exercise.cleared;
+        const length=done ? runs.indexOf(5)+1 : level===exercise.cleared ? runs.length : 0;
+        const progress={done,streak:level===exercise.cleared?exercise.streak:0,streakRuns:runs.splice(0,length)};
+        if(exercise.pausedQuestion?.level===level)progress.pausedQuestion=exercise.pausedQuestion;
+        return progress;
+      });
+      delete exercise.pausedQuestion;
+    }
+  }
   if(state.rewardSettings){
     const settings=state.rewardSettings,valid=r=>r&&Number.isInteger(r.min)&&Number.isInteger(r.max)&&r.min>=1&&r.max>=r.min&&r.max<=9999;
     if(settings.standard?.length!==campaign.exercises.length||!settings.standard.every(range=>Array.isArray(range)?range.length===5&&range.every(valid):valid(range))||!valid(settings.bonus))throw Error('The saved coin settings are invalid. Your data has been preserved.');

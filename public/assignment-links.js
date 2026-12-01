@@ -11,6 +11,7 @@ export function studentAssignmentURL(assignment, origin = location.origin) {
     return url.href;
   }
   const parameters=new URLSearchParams({topic:recipe.topic,mode:recipe.mode,count:String(recipe.count),levelMin:String(recipe.levelMin),levelMax:String(recipe.levelMax)});
+  if(recipe.questionOrder) parameters.set('questionOrder',recipe.questionOrder);
   if(recipe.blueprint) parameters.set('blueprint',recipe.blueprint);
   parameters.set('player',recipe.player || 'standard');
   if(recipe.mode==='exam') parameters.set('minutes',String(recipe.minutes));

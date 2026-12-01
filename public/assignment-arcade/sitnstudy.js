@@ -1,6 +1,6 @@
 // A late-attach bridge lets the separately shipped injection own wallet access.
 // Standalone Arcade never uses this bridge or changes its parent settings.
-import {freshState,currentReportStreak,levelNumber} from './engine.js';
+import {freshState,currentRuns,currentReportStreak,levelNumber} from './engine.js';
 
 export function resetManagedState(state,campaign,resetId){
   const done=new Set(state.snsDeliveredIds||[]),next=freshState(campaign);
@@ -30,9 +30,7 @@ export function createSitNStudyIntegration({getState,campaign,save,onStatus,onRe
         const active=state.active;
         if(active&&!active.resolved){
           const exercise=campaign.exercises[active.type];
-          const progress=active.bonus?state.bonus:state.exercises[active.type];
-          const history=progress.streakRuns||[];
-          const streakRuns=active.bonus?history:history.slice(history.lastIndexOf(5)+1);
+          const streakRuns=currentRuns(state,active);
           const currentStreak=currentReportStreak(state,active);
           await adapter.emit({id:`${active.id}:resume`,type:'question-presented',
             campaign:state.campaign,module:exercise.id,level:levelNumber(state,active.level),

@@ -347,3 +347,17 @@ def test_arcade_level_checkpoints_are_scoped_and_idempotent(portal):
     later = client.put(path, json={**body, 'index': 1, 'activeSeconds': 50, 'helped': False}, headers=auth).json()
     assert later['activeSeconds'] == 60
     assert {a['index']: a['levels']['2']['helped'] for a in later['answers']} == {1: False, 2: True}
+
+
+def test_any_order_last_difficulty_does_not_finish_stage_early(portal):
+    client, _, _ = portal
+    item = assignment(client, player='arcade', questionOrder='any', count=1, levelMin=2, levelMax=4,
+                      stages=[{'quode': 'geometry-solid_views_2', 'title': 'Solid views'}])
+    assert client.get(f"/api/assignments/{item['reference']}").json()['recipe']['questionOrder'] == 'any'
+    learner, auth = student(client, item)
+    path = f"/api/assignments/{item['id']}/students/{learner['id']}/level"
+    body = dict(index=1, seconds=12, activeSeconds=12, helped=False, bonus=False, attemptId=str(uuid4()))
+    for level in (4, 2, 3):
+        row = client.put(path, json={**body, 'level': level}, headers=auth).json()['answers'][0]
+        assert bool(row['correct']) == (level == 3)
+    assert set(row['levels']) == {'2', '3', '4'}
