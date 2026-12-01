@@ -26,8 +26,6 @@ export async function buildQuodes(output) {
     await cp(path.join(players,'psat-player/psat_player/web'),path.join(output,'runtime'),{recursive:true});
     await cp(path.join(players,'quode-player/quode_player/web'),path.join(output,'runtime'),{recursive:true});
     await cp(path.join(players,'quode-player/quode_player/web/arcade'),path.join(output,'arcade-player'),{recursive:true});
-    const preview=await readFile(path.join(output,'runtime/home-preview.html'),'utf8');
-    await write('assets/level-preview.html',preview.replace('/runtime/home-preview.js','/assets/level-preview.js'));
     for(const name of ['mathspace','naplan','psat']) {
       const source=path.join(players,`${name}-player/${name}_player/web`);
       await cp(source,path.join(output,`${name}-player/assets`),{recursive:true});
