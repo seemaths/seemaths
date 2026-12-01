@@ -7,7 +7,7 @@ const difficulty=['low','medium','verbose','high','challenge'][Number(params.get
 try {
   const response=await fetchExercise('/api/quodes/'+encodeURIComponent(params.get('quode'))+'/exercises',{
     method:'POST',headers:{'Content-Type':'application/json'},
-    body:JSON.stringify({options:{'--count':1,'--difficulty':difficulty}}),
+    body:JSON.stringify({options:{'--count':1,'--seed':String(crypto.getRandomValues(new Uint32Array(1))[0]),'--difficulty':difficulty}}),
   });
   const {questions}=await response.json();
   if(!response.ok || !questions?.length)throw Error('Could not generate the question.');

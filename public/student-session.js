@@ -132,7 +132,7 @@ export async function prepareStudent() {
   }
 }
 let unavailableExercise = false;
-function endUnavailableExercise(session, status) {
+export function endUnavailableExercise(session, status) {
   if (unavailableExercise) return;
   unavailableExercise = true;
   session.pending = null;

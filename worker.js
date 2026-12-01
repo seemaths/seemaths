@@ -190,7 +190,7 @@ export class ArcadeUpdates {
     this.ctx.acceptWebSocket(server);
     return new Response(null,{status:101,webSocket:client});
   }
-  webSocketClose(socket,code){socket.close(code);}
+  webSocketClose(socket){socket.close();}
 }
 export default {
   async fetch(request, env, ctx) {

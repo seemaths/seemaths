@@ -10,12 +10,12 @@ export function stageBars(recipe,student,escape){
     for(let level=recipe.levelMin;level<=recipe.levelMax;level++){
       const record=answer?.levels?.[level];
       // A legacy independent stage clear proves every level was independent.
-      const independent=record ? !record.helped : answer?.correct===true && !answer.helped;
+      const independent=record ? !record.helped : !records.length && answer?.correct===true && !answer.helped;
       const status=independent?'Independent':record?'Used Help Me':answer?.correct?'Cleared · help history unavailable':'No level record';
       const label=escape(`Stage ${i+1}, ${stage.title}, level ${level}. ${status}. ${duration(record?.seconds)}`);
       buttons.push(`<button type="button" class="level-segment ${independent?'independent':record?'assisted':''}" data-stage="${i}" data-level="${level}" data-student="${student.id}" title="${label}" aria-label="${label}"></button>`);
     }
-    const incomplete=answer?.correct && records.length<recipe.levelMax-recipe.levelMin+1;
+    const incomplete=answer && (!records.length || (answer.correct && records.length<recipe.levelMax-recipe.levelMin+1));
     const minutes=incomplete || records.some(r=>r.seconds==null)?'–':Math.floor(records.reduce((sum,r)=>sum+r.seconds,0)/60);
     return `<span class="stage-bar" role="group" aria-label="Stage ${i+1}"><span class="level-buttons">${buttons.join('')}</span><span class="stage-minutes" title="Minutes in recorded levels">${minutes}</span></span>`;
   }).join('');
@@ -46,7 +46,7 @@ export function watchLevels(id,update,refresh){
     socket.onopen=()=>{delay=1000;refresh();};
     socket.onclose=()=>{socket=null;clearTimeout(retry);retry=setTimeout(connect,delay);delay=Math.min(delay*2,60000);};
   }
-  document.addEventListener('visibilitychange',()=>document.hidden?socket?.close():connect());
+  document.addEventListener('visibilitychange',connect);
   window.addEventListener('online',connect);window.addEventListener('pageshow',connect);
   window.addEventListener('pagehide',()=>{clearTimeout(retry);socket?.close();});connect();
 }

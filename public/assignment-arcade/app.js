@@ -45,8 +45,7 @@ function timeQuestion(a){
   const key=a.bonus?'bonus':a.level;
   exercise.timing ||= {};
   // Prior local questions have no measured duration. Keep that level unknown.
-  const previous=state.events.filter(e=>e.type==='question-presented' && e.module===exercise.id && e.level===campaign.levelNumbers[a.level] && e.bonus===a.bonus);
-  exercise.timing[key] ||= {ms:0,known:!state.legacyQuestionIds?.some(id=>previous.some(e=>e.questionId===id)),helped:false};
+  exercise.timing[key] ||= {ms:0,known:!exercise.unmeasuredLevels?.includes(key),helped:false};
   a.timing=exercise.timing[key];timedQuestion=a;updateClock();
 }
 function recordClear(a){
@@ -54,7 +53,7 @@ function recordClear(a){
   const presented=new Set(state.events.filter(e=>e.type==='question-presented' && e.module===state.exercises[a.type].id && e.level===campaign.levelNumbers[a.level] && !e.bonus).map(e=>e.questionId));
   const helped=a.timing.helped || state.events.some(e=>e.type==='help-entered' && presented.has(e.questionId));
   const index=a.type+1,level=campaign.levelNumbers[a.level];
-  (state.checkpoints ||= {})[a.bonus?'bonus':index+'-'+level]={index,level,bonus:a.bonus,helped,seconds:a.timing.known?Math.floor(a.timing.ms/1000):null,activeSeconds:Math.min(604800,Math.floor(state.activeMillis/1000))};
+  (state.checkpoints ||= {})[a.bonus?'bonus':index+'-'+level]={index,level,bonus:a.bonus,helped,seconds:a.timing.known?Math.min(604800,Math.floor(a.timing.ms/1000)):null,activeSeconds:Math.min(604800,Math.floor(state.activeMillis/1000))};
 }
 async function persist(deliver=true){
   accrueTime();
@@ -266,7 +265,14 @@ try{
   if(!managedBySitNStudy && host){
     if(state.activeMillis===undefined){
       state.activeMillis=(host.initialSeconds || 0)*1000;
-      if(loaded)state.legacyQuestionIds=state.events.filter(e=>e.type==='question-presented').map(e=>e.questionId);
+      if(loaded){
+        for(const exercise of state.exercises){
+          const level=campaign.levelNumbers[exercise.cleared];
+          if(state.events.some(e=>e.type==='question-presented' && e.module===exercise.id && e.level===level && !e.bonus)){
+            exercise.unmeasuredLevels=[exercise.cleared];
+          }
+        }
+      }
     }
     const suspend=()=>{accrueTime();tick=undefined;if(timedQuestion)void persist();};
     window.addEventListener('blur',suspend);

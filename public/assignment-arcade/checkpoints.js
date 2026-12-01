@@ -1,30 +1,50 @@
-// Checkpoints live in the same local save as the game. Acknowledgements are
-// separate so an older in-flight save cannot resurrect or discard an upload.
-export function levelUploader(student, storageKey) {
-  let latest, running=false, retry, delay=1000;
-  async function flush() {
-    if(running || !latest || !navigator.onLine)return;
+// Each cleared level has its own durable outbox entry. Two tabs completing
+// different stages offline cannot overwrite one another's pending uploads.
+export function levelUploader(student, storageKey, endExercise) {
+  const prefix=storageKey()+':level:';
+  const queued=new Set(), seen=new Set();
+  let running=false, retry, stopped=false, delay=1000;
+  function restore(){
+    for(const key of Object.keys(localStorage)){
+      if(!key.startsWith(prefix))continue;
+      seen.add(key);
+      if(localStorage.getItem(key)!=='saved')queued.add(key);
+    }
+  }
+  async function flush(){
+    if(stopped || running || retry || !navigator.onLine)return;
     running=true;
     try {
-      const ackKey=storageKey()+':ack';
-      const acknowledged=new Set(JSON.parse(localStorage.getItem(ackKey)||'[]'));
-      for(const [id,record] of Object.entries(latest.checkpoints||{})){
-        if(acknowledged.has(id))continue;
-        const response=await fetch(`/api/assignments/${student.assignmentId}/students/${student.id}/level`,{
-          method:'PUT',headers:{'Content-Type':'application/json',Authorization:'Bearer '+student.key},
-          body:JSON.stringify({...record,attemptId:student.sharedAttemptId || latest.attemptId}),
-          signal:AbortSignal.timeout(15000),
-        });
-        if(!response.ok)throw Error('Level upload returned '+response.status);
-        acknowledged.add(id);localStorage.setItem(ackKey,JSON.stringify([...acknowledged]));
+      for(const key of queued){
+        const body=localStorage.getItem(key);
+        if(body && body!=='saved'){
+          const response=await fetch(`/api/assignments/${student.assignmentId}/students/${student.id}/level`,{
+            method:'PUT',headers:{'Content-Type':'application/json',Authorization:'Bearer '+student.key},
+            body,signal:AbortSignal.timeout(15000),
+          });
+          if([404,410].includes(response.status)){stopped=true;endExercise(response.status);return;}
+          if(!response.ok)throw Error('Level upload returned '+response.status);
+          localStorage.setItem(key,'saved');
+        }
+        queued.delete(key);
       }
       delay=1000;
-      if(Object.keys(latest.checkpoints||{}).some(id=>!acknowledged.has(id)))queueMicrotask(flush);
     }catch(error){
       console.warn('Saved Arcade level locally.',error.message);
-      clearTimeout(retry);retry=setTimeout(flush,delay);delay=Math.min(60000,delay*2);
+      retry=setTimeout(()=>{retry=null;void flush();},delay);delay=Math.min(60000,delay*2);
     }finally{running=false;}
   }
-  window.addEventListener('online',flush);
-  return state=>{latest=state;void flush();};
+  restore();
+  window.addEventListener('online',()=>{clearTimeout(retry);retry=null;restore();void flush();});
+  return state=>{
+    if(!stopped && Date.now()/1000>=student.expiresAt){stopped=true;endExercise(410);return;}
+    for(const [id,record] of Object.entries(state.checkpoints||{})){
+      const key=prefix+id;
+      if(seen.has(key))continue;
+      const body=JSON.stringify({...record,attemptId:student.sharedAttemptId || state.attemptId});
+      if(!localStorage.getItem(key))localStorage.setItem(key,body);
+      seen.add(key);queued.add(key);
+    }
+    if(queued.size)void flush();
+  };
 }

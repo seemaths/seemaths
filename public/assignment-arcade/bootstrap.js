@@ -2,7 +2,7 @@ import {prefetchQuodes,arcadeAssetRoots} from '/offline-downloads.js';
 import {campaignFromRecipe, progressAttempt} from './campaign.js';
 import {levelUploader} from './checkpoints.js';
 import {putAttempt} from '/runtime/seemaths-attempts.js';
-import {watchProgress} from '/student-session.js?v=17';
+import {watchProgress,endUnavailableExercise} from '/student-session.js?v=18';
 
 function stylesheet(href) {
   return new Promise((resolve,reject)=>{
@@ -24,7 +24,7 @@ export async function startArcade(student) {
     root.id='game';root.removeAttribute('aria-label');
     document.title='Arcade · See Maths';
     globalThis.quodeArcadeCampaign=campaign;
-    const upload=levelUploader(student,storageKey);
+    const upload=levelUploader(student,storageKey,status=>endUnavailableExercise(student,status));
     globalThis.quodeArcadeHost={
       initialSeconds:student.activeSeconds || 0,
       async load(){return JSON.parse(localStorage.getItem(storageKey()) || 'null');},
