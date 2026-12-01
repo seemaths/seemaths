@@ -1,5 +1,6 @@
 import {prefetchQuodes,arcadeAssetRoots} from '/offline-downloads.js';
 import {campaignFromRecipe, progressAttempt} from './campaign.js';
+import {levelUploader} from './checkpoints.js';
 import {putAttempt} from '/runtime/seemaths-attempts.js';
 import {watchProgress} from '/student-session.js?v=16';
 
@@ -23,16 +24,19 @@ export async function startArcade(student) {
     root.id='game';root.removeAttribute('aria-label');
     document.title='Arcade · See Maths';
     globalThis.quodeArcadeCampaign=campaign;
+    const upload=levelUploader(student,storageKey);
     globalThis.quodeArcadeHost={
+      initialSeconds:student.activeSeconds || 0,
       async load(){return JSON.parse(localStorage.getItem(storageKey()) || 'null');},
       async save(state){
         if(student.sharedAttemptId) state.attemptId=student.sharedAttemptId;
         localStorage.setItem(storageKey(),JSON.stringify(state));
         if (!globalThis.seemathsExerciseSearch) {const url=new URL(location.href);url.searchParams.set('attempt',state.attemptId);history.replaceState(null,'',url);}
+        if(!globalThis.quodeArcadeManagedScope){upload(state);return;}
         await putAttempt(progressAttempt(state,student.recipe));
       },
     };
-    watchProgress(student);
+    if(!document.dispatchEvent(new Event('quode-managed-host-check',{cancelable:true})))watchProgress(student);
     await import('./app.js');
     globalThis.quodeArcadeDownloads=prefetchQuodes(campaign.exercises.map(exercise=>exercise.quode||exercise.id),[location.href,'/assignment-arcade/bootstrap.js','/assignment-arcade/app.js',...await arcadeAssetRoots(),...performance.getEntriesByType('resource').map(entry=>entry.name)]).then(()=>true).catch(error=>{console.warn('Arcade downloads paused; reconnect to retry.',error);return false;});
   } catch(error) {

@@ -30,7 +30,7 @@ function mathspaceRootPath(pathname) {
   })[pathname] || pathname;
 }
 
-async function handleRequest(request, env) {
+async function handleRequest(request, env, ctx) {
     const incoming = new URL(request.url);
     const publicPath = incoming.pathname;
     if (LEGACY_HOSTS.has(incoming.hostname)) {
@@ -58,9 +58,20 @@ async function handleRequest(request, env) {
       || /^\/(?:manage|a)(?:\/|$)/.test(incoming.pathname)
       || incoming.pathname === '/assignments' || incoming.pathname === '/api/config'
       || incoming.pathname.startsWith('/assets/');
+    const stream=/^\/api\/assignments\/([0-9a-f-]{36})\/live$/.exec(publicPath);
+    if(stream && env.ARCADE_UPDATES){
+      if(request.headers.get('Upgrade')?.toLowerCase()!=='websocket')return new Response(null,{status:426});
+      return env.ARCADE_UPDATES.getByName(stream[1]).fetch(request);
+    }
     if (env.ASSIGNMENTS_ORIGIN && portalPath) {
       const target = new URL(incoming.pathname + incoming.search, env.ASSIGNMENTS_ORIGIN);
       const response = await fetch(new Request(target, request), {redirect:'manual'});
+      const level=/^\/api\/assignments\/([0-9a-f-]{36})\/students\/[0-9a-f-]{36}\/level$/.exec(publicPath);
+      if(level && request.method==='PUT' && response.ok && env.ARCADE_UPDATES){
+        const body=await response.text();
+        ctx.waitUntil(env.ARCADE_UPDATES.getByName(level[1]).fetch('https://internal/update',{method:'POST',body}));
+        return Response.json({saved:true},{headers:{'Cache-Control':'no-store'}});
+      }
       const headers = new Headers(response.headers);
       headers.set('Cache-Control', 'no-store');
       return new Response(response.body, {status:response.status, headers});
@@ -163,9 +174,28 @@ async function handleRequest(request, env) {
     return new Response(body, {status: response.status, statusText: response.statusText, headers: responseHeaders});
 }
 
+// Each assignment has its own hibernating, storage-free notification channel.
+export class ArcadeUpdates {
+  constructor(ctx){this.ctx=ctx;}
+  async fetch(request){
+    if(request.method==='POST' && new URL(request.url).hostname==='internal'){
+      const message=await request.text();
+      for(const socket of this.ctx.getWebSockets()){
+        try{socket.send(message);}catch{socket.close();}
+      }
+      return new Response(null,{status:204});
+    }
+    if(request.method!=='GET' || request.headers.get('Upgrade')?.toLowerCase()!=='websocket')return new Response(null,{status:405});
+    const [client,server]=Object.values(new WebSocketPair());
+    this.ctx.acceptWebSocket(server);
+    return new Response(null,{status:101,webSocket:client});
+  }
+  webSocketClose(socket,code){socket.close(code);}
+}
 export default {
-  async fetch(request, env) {
-    const response = await handleRequest(request, env);
+  async fetch(request, env, ctx) {
+    const response = await handleRequest(request, env, ctx);
+    if(response.status===101)return response;
     const result = new Response(response.body, response);
     // Direct static-asset responses bypass this code and do not carry this header.
     result.headers.set('X-SeeMaths-Routing', 'worker');
