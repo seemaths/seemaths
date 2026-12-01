@@ -1,0 +1,87 @@
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright';
+
+const browser=await chromium.launch({executablePath:process.env.PROOF_CHROMIUM});
+const origin=process.env.PROOF_ORIGIN || 'http://127.0.0.1:8793';
+const gray=locator=>locator.evaluate(node=>{
+  for(let element=node;element;element=element.parentElement){
+    if(getComputedStyle(element).filter.includes('grayscale(1)'))return true;
+  }
+  return false;
+});
+try {
+  for(const viewport of [{width:1280,height:650},{width:390,height:640}]){
+    const context=await browser.newContext({viewport,reducedMotion:'reduce'});
+    const page=await context.newPage();
+    await page.goto(origin);
+    const form=page.locator('#activity-form'), close=page.getByRole('button',{name:'Reset exercise builder'});
+    const topic=page.locator('[data-topic=algebra]'), mode=page.locator('[data-mode=practice]');
+    const brand=page.locator('.brand'), actions=page.locator('#finish-step');
+    await page.evaluate(async()=>{
+      sessionStorage.setItem('focus-proof-preference','saved');
+      const open=indexedDB.open('seemaths-attempts',1);
+      open.onupgradeneeded=()=>open.result.createObjectStore('attempts',{keyPath:'id'});
+      await new Promise((resolve,reject)=>{
+        open.onerror=()=>reject(open.error);
+        open.onsuccess=()=>{
+          const db=open.result,tx=db.transaction('attempts','readwrite');
+          tx.objectStore('attempts').put({id:'focus-proof-saved-attempt'});
+          tx.oncomplete=()=>{db.close();resolve();};
+        };
+      });
+    });
+    assert.equal(await gray(brand),false);
+    await topic.click();
+    assert.equal(await gray(brand),true);
+    assert.equal(await gray(topic),true);
+    assert.equal(await gray(mode),false);
+    await close.click();
+    assert.equal(await gray(brand),false);
+    await topic.click();
+    await mode.click();
+    await actions.scrollIntoViewIfNeeded();
+    if(viewport.width===390)assert.ok(await actions.evaluate(node=>node.getBoundingClientRect().bottom+scrollY>innerHeight));
+    assert.equal(await gray(actions),true);
+    assert.equal(await gray(page.locator('#player-setting')),false);
+    assert.equal(await gray(page.locator('#order-setting')),false);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    await page.locator('[name=player][value=arcade]').check();
+    await page.locator('[name=questionOrder][value=any]').check();
+    assert.equal(await gray(actions),false);
+    if(viewport.width===1280){
+      const created=page.waitForResponse(r=>r.request().method()==='POST' && r.url().endsWith('/api/assignments'));
+      await page.locator('#copy-link').click();
+      const response=await created;assert.equal(response.status(),201);
+      const exercise=await response.json();
+      assert.equal(exercise.recipe.questionOrder,'any');
+      await page.locator('.exercise-share.is-ready').waitFor();
+      assert.equal(await gray(page.locator('#order-setting')),true);
+      assert.equal(await gray(page.locator('#exercise-share-url')),false);
+      await close.click();
+      assert.equal(await page.evaluate(id=>JSON.parse(localStorage.getItem('seemaths.assignments.managed.v1')).some(a=>a.id===id),exercise.id),true);
+      console.log('Created and retained exercise',exercise.reference);
+    }else await close.click();
+    assert.equal(await form.getAttribute('data-step'),'topic');
+    assert.equal(await page.locator('[aria-current=step]').innerText(),'1\nChoose a topic');
+    assert.equal(await page.locator('[aria-pressed=true][data-topic],[aria-pressed=true][data-mode]').count(),0);
+    assert.equal(await page.locator('#mode-step,#settings-step,#finish-step').evaluateAll(nodes=>nodes.every(n=>n.hidden)),true);
+    assert.equal(await gray(brand),false);
+    assert.equal(await gray(topic),false);
+    assert.equal(await page.locator('[name=player]:checked').inputValue(),'standard');
+    assert.equal(await page.locator('[name=questionOrder]:checked').inputValue(),'sequential');
+    assert.equal(await page.evaluate(()=>sessionStorage.getItem('focus-proof-preference')),'saved');
+    assert.ok(await page.evaluate(()=>new Promise(resolve=>{
+      const open=indexedDB.open('seemaths-attempts',1);
+      open.onsuccess=()=>{
+        const db=open.result,request=db.transaction('attempts').objectStore('attempts').get('focus-proof-saved-attempt');
+        request.onsuccess=()=>{db.close();resolve(Boolean(request.result));};
+      };
+    })));
+    await page.locator('[data-topic=geometry]').click();await page.locator('[data-mode=exam]').click();
+    assert.equal(await page.locator('#duration-setting').isVisible(),true);
+    assert.equal(await gray(brand),true);
+    await close.click();
+    console.log('Verified focus, reset and second selection',viewport);
+    await context.close();
+  }
+}finally{await browser.close();}
