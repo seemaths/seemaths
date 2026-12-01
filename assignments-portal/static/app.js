@@ -50,8 +50,9 @@ const ago = (timestamp) => {
       : `${Math.floor(seconds / 3600)} hr ago`;
 };
 const studentNumber = (number) => String(number).padStart(2, "0");
+const questionCount = recipe => `${recipe.count} ${recipe.count === 1 ? 'question' : 'questions'}`;
 const recipeSummary = (recipe) =>
-  `${recipe.count} ${recipe.player === 'arcade' ? 'stages · Arcade' : `questions · ${recipe.mode === "exam" ? "Exam" : "Practice"}`} · Levels ${recipe.levelMin}–${recipe.levelMax}`;
+  `${questionCount(recipe)} · ${recipe.player === 'arcade' ? 'Arcade' : recipe.mode === "exam" ? "Exam" : "Practice"} · Levels ${recipe.levelMin}–${recipe.levelMax}`;
 const privateURL = (id, key) =>
   `${location.origin}/manage/${id}#key=${encodeURIComponent(key)}`;
 const studentURL = (id) => `${location.origin}/a/${id}`;
@@ -197,7 +198,7 @@ function errorPage(error) {
 }
 function listItem(item) {
   const createdAt=item.createdAt ?? item.expiresAt-(config.lifetimeDays || 7)*86400;
-  return `<article class="assignment-item"><a class="assignment-number reference" href="/manage/${item.id}" aria-label="View exercise ${ref(item.reference)}">${ref(item.reference)}</a><div class="assignment-topic"><span class="student-count" role="img" aria-label="${item.studentCount ?? 0} student IDs created" title="${item.studentCount ?? 0} student IDs created">${item.studentCount ?? 0}</span><h3 title="${escape(topicLabel(item.recipe.topic))}"><a href="/manage/${item.id}">${escape(topicLabel(item.recipe.topic))}</a></h3></div><span>${item.recipe.count} ${item.recipe.player==='arcade' ? 'stages' : item.recipe.count === 1 ? 'question' : 'questions'}</span><span class="assignment-dates">${assignmentDateLabel(createdAt,item.expiresAt)}</span><button class="get-assignment-link" type="button" data-assignment-id="${item.id}" aria-label="Copy link for exercise ${ref(item.reference)}"><span>Copy link</span><span class="link-copy-icon" aria-hidden="true"><svg class="link-copy-symbol" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h4"/></svg><svg class="link-copied-tick" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span><span class="link-copy-status visually-hidden" role="status" aria-live="polite"></span></button></article>`;
+  return `<article class="assignment-item"><a class="assignment-number reference" href="/manage/${item.id}" aria-label="View exercise ${ref(item.reference)}">${ref(item.reference)}</a><div class="assignment-topic"><span class="student-count" role="img" aria-label="${item.studentCount ?? 0} student IDs created" title="${item.studentCount ?? 0} student IDs created">${item.studentCount ?? 0}</span><h3 title="${escape(topicLabel(item.recipe.topic))}"><a href="/manage/${item.id}">${escape(topicLabel(item.recipe.topic))}</a></h3></div><span>${questionCount(item.recipe)}</span><span class="assignment-dates">${assignmentDateLabel(createdAt,item.expiresAt)}</span><button class="get-assignment-link" type="button" data-assignment-id="${item.id}" aria-label="Copy link for exercise ${ref(item.reference)}"><span>Copy link</span><span class="link-copy-icon" aria-hidden="true"><svg class="link-copy-symbol" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h4"/></svg><svg class="link-copied-tick" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span><span class="link-copy-status visually-hidden" role="status" aria-live="polite"></span></button></article>`;
 }
 function searchTerm(value) {
   let term=value.trim();
@@ -276,10 +277,10 @@ async function dashboard(id) {
   else if(key)
     toast("Browser storage is unavailable. Save your private management link.");
   history.replaceState(null,"",location.pathname);
-  root.innerHTML = `<div class="dashboard-heading"><p class="assignment-reference-tag" aria-label="Exercise ${ref(assignment.reference)}">${ref(assignment.reference)}</p><div class="dashboard-topic"><h1>${escape(topicLabel(assignment.recipe.topic))}</h1><button class="secondary" id="copy-student">Copy link</button></div><div class="heading-meta"><span>${assignment.recipe.count} ${assignment.recipe.player === 'arcade' ? 'stages' : 'questions'}</span><span>${assignment.recipe.mode === "exam" ? "Exam" : "Practice"}</span><span>Levels ${assignment.recipe.levelMin}–${assignment.recipe.levelMax}</span><span>Expires ${expiryDate(assignment.expiresAt)}</span><button class="quiet refresh-progress" id="refresh" aria-label="Refresh progress" title="Refresh progress">${reloadIcon}</button></div></div>
-  <section class="panel students-panel" aria-label="Student progress"><div id="students"></div></section>
-  <div class="dashboard-footer"><div class="actions"><button class="secondary" id="export-results">Download results</button><button class="danger" id="delete-assignment">Delete</button></div></div><p class="error-text" id="dashboard-error" role="alert"></p>`;
   const arcade=assignment.recipe.player==="arcade";
+  root.innerHTML = `<div class="dashboard-heading"><p class="assignment-reference-tag" aria-label="Exercise ${ref(assignment.reference)}">${ref(assignment.reference)}</p><div class="dashboard-topic"><h1>${escape(topicLabel(assignment.recipe.topic))}</h1><button class="secondary" id="copy-student">Copy link</button></div><div class="heading-meta"><span>${questionCount(assignment.recipe)}</span><span>${assignment.recipe.mode === "exam" ? "Exam" : "Practice"}</span><span>Levels ${assignment.recipe.levelMin}–${assignment.recipe.levelMax}</span><span>Expires ${expiryDate(assignment.expiresAt)}</span><button class="quiet refresh-progress" id="refresh" aria-label="Refresh progress" title="Refresh progress">${reloadIcon}</button>${arcade?legend:''}</div></div>
+  <section class="panel students-panel${arcade?' arcade-progress':''}" aria-label="Student progress"><div id="students"></div></section>
+  <div class="dashboard-footer"><div class="actions"><button class="secondary" id="export-results">Download results</button><button class="danger" id="delete-assignment">Delete</button></div></div><p class="error-text" id="dashboard-error" role="alert"></p>`;
   let latest = assignment,
     busy = false;
   function render(data) {
@@ -293,7 +294,7 @@ async function dashboard(id) {
             const {state,label}=assignmentProgressDot(data.recipe.player,answer);
             return `<span class="progress-dot ${state}" role="img" aria-label="Question ${index+1}: ${label}" title="Question ${index+1}: ${label}"></span>`;
           }).join('')}</div><span class="student-time" aria-label="Time spent">${escape(duration)}</span></div>`;
-        }).join('')}</div>${arcade?legend:''}`
+        }).join('')}</div>`
       : `<div class="empty"><div class="empty-mark" aria-hidden="true">÷</div><h3>No students have started yet.</h3><p>${data.closed ? "This exercise is closed to new students." : "Share the student link. Progress will appear here as students work."}</p></div>`;
     document.querySelector("#dashboard-error").textContent = "";
   }
