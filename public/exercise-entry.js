@@ -1,7 +1,8 @@
 import {createLoadingProgress} from '/runtime/loading-progress.js';
 const root = document.querySelector('#app');
 const exerciseBase = document.documentElement.dataset.exerciseBase || '/';
-const arcade = document.documentElement.dataset.exercisePlayer === 'arcade' || location.hostname === 'arcade.seemaths.org' || new URLSearchParams(location.search).get('player') === 'arcade';
+const desktopArcade = document.documentElement.dataset.exercisePlayer === 'arcade';
+const arcade = desktopArcade || location.hostname === 'arcade.seemaths.org' || new URLSearchParams(location.search).get('player') === 'arcade';
 const pinPath = location.pathname.startsWith(exerciseBase) ? location.pathname.slice(exerciseBase.length) : '';
 const pin = /^([0-9]{4})\/?$/.exec(pinPath)?.[1];
 document.title = arcade ? 'Arcade · See Maths' : 'See Maths';
@@ -72,7 +73,12 @@ function entry(message = '') {
       }
       const target = new URL(exerciseBase + code, location.origin);
       if (!location.hostname.endsWith('.seemaths.org')) target.searchParams.set('player', arcade ? 'arcade' : 'standard');
-      location.assign(target);
+      if (desktopArcade) {
+        history.replaceState(null, '', target);
+        await openExercise(code, response);
+      } else {
+        location.assign(target);
+      }
     } catch {
       error.textContent = 'Connect to the internet and try again.';
     } finally {
@@ -85,11 +91,11 @@ function entry(message = '') {
   inputs[0].focus();
 }
 
-async function openExercise() {
+async function openExercise(pin, validatedResponse) {
   root.className = 'questionnaire paper-loading'; root.replaceChildren(createLoadingProgress('Loading exercise'));
   root.setAttribute('aria-busy', 'true');
   try {
-    const response = await fetch(`/api/assignments/${pin}`, {cache:'no-store', signal:AbortSignal.timeout(12000)});
+    const response = validatedResponse || await fetch(`/api/assignments/${pin}`, {cache:'no-store', signal:AbortSignal.timeout(12000)});
     const exercise = await response.json();
     if (!response.ok) throw new Error([404,410].includes(response.status) ? 'Exercise Not Found' : 'Could not open this exercise. Please try again.');
     const expected = exercise.recipe.player === 'arcade' ? 'arcade.seemaths.org' : 'player.seemaths.org';
@@ -107,4 +113,15 @@ async function openExercise() {
     entry(error.name === 'TimeoutError' || error instanceof TypeError ? 'Connect to the internet and try again.' : error.message);
   } finally {root.removeAttribute('aria-busy');}
 }
-if (pin) await openExercise(); else entry();
+if (desktopArcade) {
+  // A restored exercise URL is navigation history, not a PIN entered this session.
+  history.replaceState(null, '', exerciseBase);
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) location.replace(exerciseBase);
+  });
+  entry();
+} else if (pin) {
+  await openExercise(pin);
+} else {
+  entry();
+}
