@@ -22,6 +22,15 @@ export function freshState(campaign) {
     bonus:{done:false,streaks:campaign.exercises.map(()=>0),correct:0,stats:stats()}};
 }
 export function stageIndex(state) { return state.exercises.findIndex(x=>x.cleared<levelCount(state)); }
+// Earlier saves keep their in-flight question in active until the first switch.
+export function selectStage(state,type){
+  const active=state.active;
+  if(active && !active.resolved && active.type===type)return;
+  if(active && !active.resolved && !active.bonus)state.exercises[active.type].pausedQuestion=active;
+  const exercise=state.exercises[type];
+  state.active=exercise.pausedQuestion ?? null;
+  delete exercise.pausedQuestion;
+}
 export function chooseType(state) {
   const stage=stageIndex(state);
   if(stage>=0)return stage;

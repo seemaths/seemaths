@@ -29,7 +29,7 @@ try{
   assert((await page.locator('.level-glove').first().getAttribute('src')).includes('cammy-'));
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   await page.screenshot({path:`/tmp/quode-arcade-review/assignment-characters-${viewport.width}.png`,fullPage:true});
-  await page.getByRole('button',{name:'Enter stage',exact:true}).click();await page.locator('.paper-question').waitFor({timeout:30000});
+  await page.getByRole('button',{name:'Enter Power Shift',exact:true}).click();await page.locator('.paper-question').waitFor({timeout:30000});
   assert((await page.locator('.streak-portrait').first().getAttribute('src')).includes('cammy-'));
   assert.equal(await page.locator('.fighter-gif').count(),0);
   await page.getByRole('button',{name:/^Help me$/i}).click();await page.locator('.paper-teaching').waitFor({timeout:15000});

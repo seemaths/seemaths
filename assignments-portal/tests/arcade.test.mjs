@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {campaignFromRecipe, progressAttempt} from '../../public/assignment-arcade/campaign.js';
-import {freshState, stageIndex, chooseType, present, answer, help, validateState} from '../../public/assignment-arcade/engine.js';
+import {freshState, stageIndex, selectStage, chooseType, present, answer, help, validateState} from '../../public/assignment-arcade/engine.js';
 
 const recipe = (count,min,max) => ({player:'arcade',mode:'practice',count,levelMin:min,levelMax:max,
   stages:Array.from({length:count},()=>({quode:'number-decimal_order',title:'Decimal order'}))});
@@ -49,4 +49,27 @@ test('visual variations with the same wording remain distinct, and finite banks 
     const item=await queue.take(0,0);fingerprints.add(item.fingerprint);state.seen.push(item.fingerprint);
   }
   assert.equal(fingerprints.size,3);
+});
+
+test('switching stages preserves unfinished attempts across saves',()=>{
+  const campaign=campaignFromRecipe(recipe(2,2,3),'stage-choice');
+  let state=freshState(campaign);
+  present(state,1,{answer:'3'},'second');
+  const secondId=state.active.id;
+  answer(state,false,'2');
+  selectStage(state,0);
+  assert.equal(state.active,null);
+  present(state,0,{answer:'4'},'first');
+  const firstId=state.active.id;
+  help(state);
+  state=validateState(JSON.parse(JSON.stringify(state)),campaign);
+  selectStage(state,1);
+  assert.equal(state.active.id,secondId);
+  assert.equal(answer(state,true,'3').independent,false);
+  selectStage(state,0);
+  assert.equal(state.active.id,firstId);
+  assert.equal(state.active.help,true);
+  assert.equal(answer(state,true,'4').independent,false);
+  assert.deepEqual(state.exercises.slice(0,2).map(e=>e.stats.attempted),[1,1]);
+  assert.equal(state.coins,0);
 });
