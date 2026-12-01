@@ -59,7 +59,7 @@ function installBadge(session) {
   window.addEventListener('pagehide', () => observer.disconnect(), {once:true});
 }
 function recipeFromURL() {
-  return {topic:parameters.get('topic') || 'random', mode:parameters.get('mode') || 'practice', player:parameters.get('player') || 'standard', count:Number(parameters.get('count') || 10),levelMin:Number(parameters.get('levelMin') || 1),levelMax:Number(parameters.get('levelMax') || 5),minutes:Number(parameters.get('minutes') || 30), ...(parameters.has('blueprint') ? {blueprint:parameters.get('blueprint')} : {})};
+  return {...(parameters.has('questionOrder') ? {questionOrder:parameters.get('questionOrder')} : {}),topic:parameters.get('topic') || 'random', mode:parameters.get('mode') || 'practice', player:parameters.get('player') || 'standard', count:Number(parameters.get('count') || 10),levelMin:Number(parameters.get('levelMin') || 1),levelMax:Number(parameters.get('levelMax') || 5),minutes:Number(parameters.get('minutes') || 30), ...(parameters.has('blueprint') ? {blueprint:parameters.get('blueprint')} : {})};
 }
 export async function prepareStudent() {
   const reporting = ['practice','exam'].includes(parameters.get('mode') || 'practice');
@@ -198,7 +198,7 @@ export function watchProgress(session) {
       const destination=/^Go to question ([0-9]+)$/i.exec(label);
       if (!destination || Number(destination[1])-1!==index) {
         const answer=lastAttempt?.state?.answers?.[index];
-        if (!answer?.correct) detail.skipped=true;
+        if (!session.recipe?.questionOrder && !answer?.correct) detail.skipped=true;
       }
     }
     accrue();save(session);

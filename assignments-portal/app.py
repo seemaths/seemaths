@@ -41,6 +41,7 @@ class Recipe(StrictModel):
     minutes: int = Field(default=30, ge=1, le=180, strict=True)
     blueprint: Optional[str] = Field(default=None, pattern=r'^[a-zA-Z0-9_-]{1,100}$')
     player: Literal['standard', 'arcade'] = 'standard'
+    questionOrder: Optional[Literal['sequential', 'any']] = None
     stages: Optional[list[ArcadeStage]] = Field(default=None, min_length=1, max_length=99)
 
     @model_validator(mode='after')
@@ -268,6 +269,8 @@ def create_app(database_url=None, now=None, rate_secret=None):
 
     @app.post('/api/assignments', status_code=201)
     def create(recipe: Recipe, request: Request):
+        if recipe.questionOrder is None:
+            recipe.questionOrder = 'sequential'
         return create_record(recipe, request)
 
     @app.post('/api/assignments/resolve')
@@ -275,6 +278,8 @@ def create_app(database_url=None, now=None, rate_secret=None):
         # Legacy /play recipe links have no assignment UUID. One recipe/blueprint
         # resolves to one server-allocated assignment, never a teacher credential.
         canonical = recipe.model_dump()
+        if recipe.questionOrder is None:
+            canonical.pop('questionOrder')
         if recipe.player == 'standard':
             canonical.pop('player')
             canonical.pop('stages')
@@ -422,7 +427,7 @@ def create_app(database_url=None, now=None, rate_secret=None):
                 if not body.bonus:
                     levels[key] = dict(seconds=body.seconds, helped=body.helped)
                     stage['helped'] |= body.helped
-                    if body.level == recipe['levelMax']:
+                    if all(str(level) in levels for level in range(recipe['levelMin'], recipe['levelMax'] + 1)):
                         stage['correct'] = True
                 tx.execute('UPDATE participants SET answers=?,revision=revision+1,updated_at=?,attempt_id=?,'
                            'active_seconds=?,completed_at=? WHERE id=?',

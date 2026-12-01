@@ -30,7 +30,7 @@ try{
   assert.equal(await p.locator('.student-number').innerText(),'01');
   await p.screenshot({path:path.join(output,mobile?'phone.png':'desktop.png'),fullPage:true});
   if(!mobile)await p.locator('#app').screenshot({path:path.join(output,'dashboard.png')});
-  await p.getByRole('button',{name:'Copy link',exact:true}).click();const copied=new URL(await p.evaluate(()=>window.__copiedLink));assert.equal(copied.pathname,'/play');assert.equal(copied.searchParams.get('assignment'),id);assert.equal(copied.hash,'');assert.ok(!copied.href.includes('fixture-management-key'));
+  await p.getByRole('button',{name:'Copy link',exact:true}).click();const copied=new URL(await p.evaluate(()=>window.__copiedLink));assert.equal(copied.pathname,'/'+assignment.reference);assert.equal(copied.hash,'');assert.ok(!copied.href.includes('fixture-management-key'));
   const before=reads;assignment.students[0].activeSeconds=240;
   await p.getByRole('button',{name:'Refresh progress',exact:true}).click();await p.waitForFunction(()=>document.querySelector('.student-time')?.textContent==='4 mins');assert.equal(reads,before+1);
   const downloaded=p.waitForEvent('download');await p.getByRole('button',{name:'Download results',exact:true}).click();const file=await downloaded;assert.match(file.suggestedFilename(),/results\.csv$/);await file.saveAs(path.join(output,mobile?'phone-results.csv':'desktop-results.csv'));
@@ -42,7 +42,7 @@ try{
   await ctx.addInitScript(({id})=>localStorage.setItem('seemaths.assignments.student.v1.'+id,JSON.stringify({id:'saved-child',number:1,key:'saved-key',expiresAt:Date.now()/1000+3600})),{id});
   await ctx.route('**/api/assignments/**',route=>route.fulfill({status,json:{detail:'This assignment has expired.'}}));
   await p.goto(origin+`/play/?mode=practice&player=${player}&assignment=${id}`);
-  await p.getByRole('heading',{name:status===410?'Assignment expired':'Assignment unavailable',exact:true}).waitFor();
+  await p.getByRole('heading',{name:status===410?'Exercise expired':'Exercise unavailable',exact:true}).waitFor();
   assert.equal(await p.locator('.paper-question').count(),0);assert.equal(generators.length,0);
   if(status===410&&player==='standard')await p.screenshot({path:path.join(output,'expired.png'),fullPage:true});
   results.push({player,status,blockedBeforePlayerLoaded:true,cachedSessionDidNotBypassExpiry:true});await ctx.close();
@@ -51,7 +51,7 @@ try{
   const ctx=await b.newContext(),p=await ctx.newPage();
   await ctx.route('**/api/assignments/**',route=>route.fulfill({status,json:{detail:'Assignment not found or expired.'}}));
   await p.goto(origin+`/a/${id}`);
-  await p.getByRole('heading',{name:status===410?'Assignment expired':'Assignment unavailable',exact:true}).waitFor();
+  await p.getByRole('heading',{name:status===410?'Exercise expired':'Exercise unavailable',exact:true}).waitFor();
   assert.equal(new URL(p.url()).pathname,`/a/${id}`);
   assert.equal(await p.locator('.paper-question').count(),0);
   results.push({shortLink:true,status,expiryMessageWithoutOpeningPlayer:true});await ctx.close();

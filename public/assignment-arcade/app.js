@@ -1,6 +1,6 @@
 import {createSitNStudyIntegration,resetManagedState} from './sitnstudy.js';
 import {createCharacterPicker} from '/arcade-player/character-picker.js';
-import {freshState,stageIndex,selectStage,chooseType,present,help,answer,event,localStore,validateState,rewardSettings} from './engine.js';
+import {freshState,canPlay,firstOpenLevel,levelDone,currentRuns,currentReportStreak,stageIndex,selectStage,chooseType,present,help,answer,event,localStore,validateState,rewardSettings} from './engine.js';
 import {mountQuestionnaire} from '/runtime/questionnaire.js';
 import {generateExercise} from './campaign.js';
 import {createArcadeAudio} from '/arcade-player/audio.js';
@@ -40,7 +40,7 @@ function stopClock(){
   accrueTime();tick=undefined;timedQuestion=null;
 }
 function timeQuestion(a){
-  if(managedBySitNStudy || !host)return;
+  if(!host || (managedBySitNStudy && !campaign.questionOrder))return;
   const exercise=state.exercises[a.type];
   const key=a.bonus?'bonus':a.level;
   exercise.timing ||= {};
@@ -105,13 +105,29 @@ function showMap(){runGeneration++;busy=false;screen='map';audio.setCharacter(se
   campaign.exercises.forEach((x,i)=>{const e=state.exercises[i],complete=e.cleared===campaign.levels.length,card=el('article',complete?'stage complete':'stage');card.style.setProperty('--accent',x.color);
     const rune=animationImage(pose(i),'stage-fighter');rune.setAttribute('aria-hidden','true');card.title=x.skill;
     card.append(rune,el('h2','',x.name));const earned=rewardBadge(x.id);if(earned)card.append(earned);
-    const path=el('div','level-path');for(let j=0;j<campaign.levels.length;j++){const dot=el('span',j<e.cleared?'cleared':'');dot.append(glove());dot.setAttribute('aria-label',`Level ${campaign.levelNumbers[j]}${j<e.cleared?' cleared':''}`);path.append(dot);}card.append(path);
-    if(!complete){
+    const path=el('div','level-path');
+    for(let level=0;level<campaign.levels.length;level++){
+      const number=campaign.levelNumbers[level],done=levelDone(e,level);
+      if(state.questionOrder){
+        const choice=btn(String(number),()=>play(i,level),'level-choice');
+        choice.disabled=!canPlay(state,i,level);
+        choice.classList.toggle('cleared',done);
+        choice.setAttribute('aria-label',`Level ${number}${done?' cleared':choice.disabled?' locked':''}`);
+        path.append(choice);
+      }else{
+        const dot=el('span',done?'cleared':'');dot.append(glove());
+        dot.setAttribute('aria-label',`Level ${number}${done?' cleared':''}`);path.append(dot);
+      }
+    }
+    card.append(path);
+    if(!complete && canPlay(state,i,firstOpenLevel(e))){
       const resume=e.stats.attempted>0;
       const start=btn('▶',()=>play(i),'button primary stage-play');
       start.setAttribute('aria-label',(resume?'Continue ':'Enter ')+x.name);card.append(start);
     }else{
-      const mark=el('span','stage-state','✓');mark.setAttribute('aria-label','Stage complete');card.append(mark);
+      const mark=el('span','stage-state',complete?'✓':'🔒');
+      mark.setAttribute('aria-label',complete?'Stage complete':'Stage locked');card.append(mark);
+      card.classList.toggle('locked',!complete);
     }
     journey.append(card);
   });
@@ -136,23 +152,29 @@ function warmQuestions(){
   }
   const type=state.active.type;
   const stage=state.exercises[type].cleared<campaign.levels.length?type:firstOpen;
-  const level=state.exercises[stage].cleared;
+  const level=stage===type && !levelDone(state.exercises[stage],state.active.level)?state.active.level:firstOpenLevel(state.exercises[stage]);
   questions.warm(stage,level);
   if(level+1<campaign.levels.length)questions.warm(stage,level+1);
   else{
     const next=state.exercises.findIndex((exercise,i)=>i!==stage&&exercise.cleared<campaign.levels.length);
-    if(next>=0)questions.warm(next,state.exercises[next].cleared);
+    if(next>=0)questions.warm(next,firstOpenLevel(state.exercises[next]));
   }
 }
-async function play(stage){
+async function play(stage,requestedLevel){
   if(managedBySitNStudy&&!managedIntegration?.isReady()){message('Set assignment coin ranges in the Parent Portal to play.',true);return;}
   if(busy||state.bonus.done)return;busy=true;screen='play';
   const generation=runGeneration;
   try{
-    if(stage!==undefined)selectStage(state,stage);
+    if(stage!==undefined){
+      const exercise=state.exercises[stage];
+      requestedLevel ??= state.active?.type===stage && !state.active.resolved ? state.active.level :
+        (exercise.lastLevel!=null && canPlay(state,stage,exercise.lastLevel) ? exercise.lastLevel : firstOpenLevel(exercise));
+      selectStage(state,stage,requestedLevel);
+      exercise.lastLevel=requestedLevel;
+    }
     if(state.active?.resolved)state.active=null;
     if(!state.active){
-      const type=stage??chooseType(state),level=stageIndex(state)<0?campaign.levels.length-1:state.exercises[type].cleared;
+      const type=stage??chooseType(state),level=stageIndex(state)<0?campaign.levels.length-1:requestedLevel??firstOpenLevel(state.exercises[type]);
       if(!questions.available(type,level)){const main=shell();const loader=el('div','loading-spinner');loader.setAttribute('role','progressbar');loader.setAttribute('aria-label','Loading question');main.append(loader);}
       const result=await questions.take(type,level);
       if(generation!==runGeneration)return;
@@ -164,15 +186,19 @@ async function play(stage){
       }
       const exercise=state.exercises[type];
       if(!state.events.some(e=>e.type==='exercise-started'&&e.module===(stageIndex(state)<0?'bonus':exercise.id)))event(state,'exercise-started',{module:stageIndex(state)<0?'bonus':exercise.id});
-      present(state,type,result.question,result.fingerprint);
+      present(state,type,result.question,result.fingerprint,level);
+    }else if(state.managedRewards){
+      const a=state.active;
+      event(state,'question-presented',{questionId:a.id,module:state.exercises[a.type].id,level:campaign.levelNumbers[a.level],
+        bonus:a.bonus,helped:a.help,streakRuns:currentRuns(state,a),currentStreak:currentReportStreak(state,a)});
     }
     await persist();
     if(generation!==runGeneration)return;
     renderPlay();warmQuestions();
-  }catch(error){if(generation!==runGeneration)return;const main=shell();main.append(el('h1','','The arena is taking a breather'),el('p','',error.message),btn('Try again',()=>play(stage)));}finally{if(generation===runGeneration)busy=false;}
+  }catch(error){if(generation!==runGeneration)return;const main=shell();main.append(el('h1','','The arena is taking a breather'),el('p','',error.message),btn('Try again',()=>play(stage,requestedLevel)));}finally{if(generation===runGeneration)busy=false;}
 }
 function renderHUD(container){
-  container.replaceChildren();const a=state.active,count=a.bonus?state.bonus.streaks[a.type]:a.resolved&&state.exercises[a.type].cleared>a.level?5:state.exercises[a.type].streak;
+  container.replaceChildren();const a=state.active,count=a.bonus?state.bonus.streaks[a.type]:levelDone(state.exercises[a.type],a.level)?5:currentReportStreak(state,a);
   container.setAttribute('role','img');container.setAttribute('aria-label',`Streak: ${count} of 5`);
   for(let i=0;i<5;i++){const figure=el('span',`streak-figure ${i<count?'filled':'shadow'}`);figure.append(frozenPose(pose(a.type)));container.append(figure);}
 }
@@ -193,7 +219,7 @@ function renderPlay(){
       const finish=fighterCelebration('streak',{duration:2400});
       if(!await finish.finished||!questionHost.isConnected)return;
       state.active=null;await persist();if(!questionHost.isConnected)return;busy=false;showMap();
-    }else{state.active=null;await persist();if(!questionHost.isConnected)return;busy=false;await play(a.bonus?undefined:a.type);}
+    }else{state.active=null;await persist();if(!questionHost.isConnected)return;busy=false;await play(a.bonus?undefined:a.type,a.level);}
   };
   questionHost.addEventListener('click',event=>{
     const button=event.target.closest('button[data-teaching-launch]');
@@ -218,7 +244,7 @@ function renderPlay(){
 function parents(){screen='parent';const main=shell();main.append(el('p','eyebrow','PARENT VIEW'),el('h1','','The whole journey'),el('p','subhead',`${state.coins} coins earned · ${state.rewards.length} levels rewarded`));
   const wrap=el('div','report-wrap'),table=el('table','report');const head=el('tr');['Exercise','Fresh questions','Independent correct','Independent wrong','Using help','Accuracy','Current level','Cleared','Streak'].forEach(t=>head.append(el('th','',t)));const thead=el('thead');thead.append(head);table.append(thead);const tbody=el('tbody');
   function reportRow(name,s,current,cleared,streak){const tr=el('tr'),den=s.correct+s.wrong;[name,s.attempted,s.correct,s.wrong,s.helped,den?`${Math.round(s.correct/den*100)}%`:'—',current,cleared,streak].forEach((t,i)=>tr.append(el(i?'td':'th','',String(t))));tbody.append(tr);}
-  state.exercises.forEach((e,i)=>reportRow(campaign.exercises[i].skill,e.stats,e.cleared===campaign.levels.length?'Complete':campaign.levelNumbers[e.cleared],`${e.cleared}/${campaign.levels.length}`,`${e.streak}/5`));reportRow('Bonus showdown',state.bonus.stats,state.bonus.done?'Complete':`${campaign.levelNumbers.at(-1)} only`,state.bonus.done?'Complete':`${state.bonus.streaks.filter(n=>n===5).length}/${campaign.exercises.length} types`,state.bonus.streaks.map(n=>`${n}/5`).join(' · '));table.append(tbody);wrap.append(table);main.append(wrap);
+  state.exercises.forEach((e,i)=>reportRow(campaign.exercises[i].skill,e.stats,e.cleared===campaign.levels.length?'Complete':campaign.levelNumbers[e.lastLevel!=null && canPlay(state,i,e.lastLevel)?e.lastLevel:firstOpenLevel(e)],`${e.cleared}/${campaign.levels.length}`,e.levels?e.levels.map(l=>l.done?"✓":l.streak+"/5").join(" · "):`${e.streak}/5`));reportRow('Bonus showdown',state.bonus.stats,state.bonus.done?'Complete':`${campaign.levelNumbers.at(-1)} only`,state.bonus.done?'Complete':`${state.bonus.streaks.filter(n=>n===5).length}/${campaign.exercises.length} types`,state.bonus.streaks.map(n=>`${n}/5`).join(' · '));table.append(tbody);wrap.append(table);main.append(wrap);
   main.append(rewardEditor());
   feedback=el('p','feedback');feedback.setAttribute('role','status');main.append(feedback);
 }
@@ -262,7 +288,7 @@ try{
   }
   store=host||localStore(`quode-arcade:${campaign.id}`);
   const loaded=await store.load();state=loaded?validateState(loaded,campaign):freshState(campaign);
-  if(!managedBySitNStudy && host){
+  if(host && (!managedBySitNStudy || campaign.questionOrder)){
     if(state.activeMillis===undefined){
       state.activeMillis=(host.initialSeconds || 0)*1000;
       if(loaded){
@@ -289,6 +315,7 @@ try{
       status.textContent=error;status.hidden=ready&&!error;
     },onReset:async resetId=>{
       state=resetManagedState(state,campaign,resetId);
+      state.activeMillis=(host?.initialSeconds || 0)*1000;
       questions=createQuestionQueue({getState:()=>state,campaign,fetchBatch,save:persist});
       showMap();if(!await persist(false))throw Error('Could not save assignment progress.');
     }});

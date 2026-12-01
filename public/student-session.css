@@ -55,3 +55,6 @@ body:has(.seemaths-opening) .seemaths-activity-bar{display:none!important}
 .exercise-ended-overlay p{font-size:18px;line-height:1.5;margin:0;color:#526176;font-variant-numeric:tabular-nums}
 
 .exercise-ended-overlay:focus{outline:0}
+
+.seemaths-locked-question .paper-question-body{visibility:hidden}
+.seemaths-locked-question .paper-band::after{content:"Locked";font-weight:600}

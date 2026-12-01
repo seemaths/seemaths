@@ -24,7 +24,7 @@ export async function startArcade(student) {
     root.id='game';root.removeAttribute('aria-label');
     document.title='Arcade · See Maths';
     globalThis.quodeArcadeCampaign=campaign;
-    const upload=levelUploader(student,storageKey,status=>endUnavailableExercise(student,status));
+    let upload;
     globalThis.quodeArcadeHost={
       initialSeconds:student.activeSeconds || 0,
       async load(){return JSON.parse(localStorage.getItem(storageKey()) || 'null');},
@@ -32,7 +32,11 @@ export async function startArcade(student) {
         if(student.sharedAttemptId) state.attemptId=student.sharedAttemptId;
         localStorage.setItem(storageKey(),JSON.stringify(state));
         if (!globalThis.seemathsExerciseSearch) {const url=new URL(location.href);url.searchParams.set('attempt',state.attemptId);history.replaceState(null,'',url);}
-        if(!globalThis.quodeArcadeManagedScope){upload(state);return;}
+        if(!globalThis.quodeArcadeManagedScope || campaign.questionOrder){
+          upload ??= levelUploader(student,storageKey,status=>endUnavailableExercise(student,status));
+          upload(state);
+        }
+        if(!globalThis.quodeArcadeManagedScope)return;
         await putAttempt(progressAttempt(state,student.recipe));
       },
     };
