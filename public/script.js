@@ -65,7 +65,7 @@
     form.classList.toggle('is-locked', locked);
     $('open-activity').disabled = locked || !topic || !mode;
     form.querySelectorAll('[data-topic], [data-mode], .settings-grid input, #player-setting input, #order-setting input, #duration-setting input, [data-minutes]').forEach(control => {
-      control.disabled = locked;
+      control.disabled = locked || Boolean(mode && control.dataset.mode && control.dataset.mode !== mode);
     });
   }
 
@@ -140,12 +140,12 @@
   let blueprint = [...random].map(n => n.toString(36)).join('-');
   function freshHome() {
     cancelAnimationFrame(scrollFrame);
-    setSetupLocked(false);
     document.body.classList.remove('builder-started');
     form.reset();
     $('question-count').value = '20';
     topic = null;
     mode = null;
+    setSetupLocked(false);
     designComplete = false; actionComplete = false;
     updateStepper();
     selectedTopics.clear();
@@ -286,6 +286,7 @@
     if (mode !== button.dataset.mode) designComplete = false;
     actionComplete = false;
     mode = button.dataset.mode;
+    setSetupLocked(false);
     document.querySelectorAll('[data-mode]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
     reveal('settings-step'); reveal('finish-step'); update(); followSelection(button, document.querySelector('.question-setting'));
   }));
