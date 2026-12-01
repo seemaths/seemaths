@@ -1108,7 +1108,23 @@ button.level-segment:focus-visible{outline:2px solid #102a54;outline-offset:-3px
 .level-legend{margin-left:auto;flex-wrap:wrap;gap:5px 10px;font-size:.8rem;color:var(--muted)}
 .level-legend i{width:12px;height:12px;border:1px solid #102a54;border-radius:2px}
 @media(max-width:900px){.heading-meta .level-legend{flex-basis:100%;margin:3px 0 0}}
-dialog.level-dialog{width:min(820px,95vw);max-height:92vh;padding:18px}
-.level-dialog h2,.level-dialog p{margin:0 0 6px}
-.level-dialog>button{float:right}
-.level-dialog iframe{width:100%;height:min(65vh,650px);border:0}
+#dashboard-scroll{display:contents}
+body.with-level-preview{display:grid;height:100vh;height:100dvh;overflow:hidden;grid-template-rows:calc(var(--dashboard-share,50%) - 7px) 14px minmax(0,1fr)}
+.with-level-preview #dashboard-scroll{display:block;min-height:0;overflow:auto;overscroll-behavior:contain}
+.preview-divider{position:relative;touch-action:none;cursor:row-resize;background:#e5ebf1;border-block:1px solid #ccd5df}
+.preview-divider::after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:42px;height:4px;border-radius:4px;background:#708197}
+.preview-divider:focus-visible{outline:2px solid #087e78;outline-offset:-2px}
+#teacher-preview{min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr);background:white}
+.preview-toolbar{display:flex;align-items:center;gap:16px;padding:8px clamp(12px,2vw,32px);border-bottom:1px solid var(--line)}
+.preview-caption{min-width:0}
+.preview-caption h2{margin:0;font-size:1rem;line-height:1.25}
+.preview-detail{margin:2px 0 0;color:var(--muted);font-size:.8rem}
+.preview-levels{display:flex}
+.preview-close{margin-left:auto;flex:none;width:36px;height:34px;display:grid;place-items:center;border:1px solid #c4d0de;border-radius:9px;background:#f5f8fb;color:#102a54}
+.preview-close:hover{background:#e8eef5}
+.preview-close svg{width:18px;height:18px}
+#teacher-preview iframe{width:100%;height:100%;min-height:0;border:0}
+.resizing-preview iframe{pointer-events:none}
+.resizing-preview{user-select:none}
+.stage-bar button[aria-current=true]{box-shadow:inset 0 0 0 2px white,inset 0 0 0 3px #102a54}
+@media(max-width:520px){.preview-toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px}.preview-caption h2{font-size:.9rem}.preview-detail{font-size:.72rem}}

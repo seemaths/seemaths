@@ -26,22 +26,6 @@ export function stageBars(recipe,student,escape){
   }).join('');
 }
 
-export function previewLevel(button,recipe,student){
-  const stage=Number(button.dataset.stage),level=Number(button.dataset.level),code=recipe.stages[stage];
-  const dialog=document.createElement('dialog');
-  dialog.className='level-dialog';
-  const title=document.createElement('h2');title.id='level-heading';title.textContent=code.title;
-  dialog.setAttribute('aria-labelledby',title.id);
-  const detail=document.createElement('p');
-  const record=student.answers.find(a=>a.index===stage+1)?.levels?.[level];
-  detail.textContent=`Stage ${stage+1} · Level ${level} · ${duration(record?.seconds)}`;
-  const close=document.createElement('button');close.textContent='Close';close.onclick=()=>dialog.close();
-  const frame=document.createElement('iframe');frame.title=code.title+' level '+level;
-  frame.src='/assets/level-preview.html?'+new URLSearchParams({quode:code.quode,level});
-  dialog.append(close,title,detail,frame);document.body.append(dialog);
-  dialog.addEventListener('close',()=>dialog.remove(),{once:true});dialog.showModal();
-}
-
 export function watchLevels(id,update,refresh){
   let socket,retry,delay=1000;
   function connect(){
@@ -54,4 +38,95 @@ export function watchLevels(id,update,refresh){
   document.addEventListener('visibilitychange',connect);
   window.addEventListener('online',connect);window.addEventListener('pageshow',connect);
   window.addEventListener('pagehide',()=>{clearTimeout(retry);socket?.close();});connect();
+}
+
+export function createLevelPreview(getAssignment){
+  const dashboard=document.querySelector('#dashboard-scroll');
+  const divider=document.createElement('div');
+  divider.className='preview-divider';
+  divider.tabIndex=0;
+  divider.setAttribute('role','separator');
+  divider.setAttribute('aria-label','Resize dashboard and question preview');
+  divider.setAttribute('aria-orientation','horizontal');
+  divider.setAttribute('aria-controls','dashboard-scroll teacher-preview');
+  divider.setAttribute('aria-valuemin','20');
+  divider.setAttribute('aria-valuemax','80');
+
+  const pane=document.createElement('section');
+  pane.id='teacher-preview';
+  pane.setAttribute('aria-labelledby','preview-title');
+  pane.innerHTML=`<header class="preview-toolbar">
+    <div class="preview-caption"><h2 id="preview-title"></h2><p class="preview-detail"></p></div>
+    <div class="preview-levels"></div>
+    <button class="preview-close" type="button" aria-label="Close question preview" title="Close question preview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 6 12 12m0-12L6 18"/></svg></button>
+  </header><iframe title="Question preview"></iframe>`;
+  const levels=pane.querySelector('.preview-levels'),frame=pane.querySelector('iframe');
+  let selection,topButton,share=50;
+
+  function resize(value){
+    share=Math.max(20,Math.min(80,Math.round(value)));
+    document.body.style.setProperty('--dashboard-share',share+'%');
+    divider.setAttribute('aria-valuenow',String(share));
+    divider.setAttribute('aria-valuetext',share+' percent dashboard');
+  }
+  divider.onpointerdown=e=>{
+    if(e.button!==0)return;
+    divider.setPointerCapture(e.pointerId);
+    document.body.classList.add('resizing-preview');
+  };
+  divider.onpointermove=e=>{
+    if(divider.hasPointerCapture(e.pointerId))resize(100*e.clientY/document.body.clientHeight);
+  };
+  divider.onlostpointercapture=()=>document.body.classList.remove('resizing-preview');
+  divider.onkeydown=e=>{
+    const values={ArrowUp:share-5,ArrowDown:share+5,Home:20,End:80};
+    if(Object.hasOwn(values,e.key)){e.preventDefault();resize(values[e.key]);}
+  };
+
+  function sync(){
+    if(!selection)return;
+    const {stage,level,studentId}=selection;
+    const selector=`button[data-stage="${stage}"][data-level="${level}"][data-student="${CSS.escape(studentId)}"]`;
+    topButton?.removeAttribute('aria-current');
+    topButton=dashboard.querySelector(selector);
+    if(!topButton){close();return;}
+    topButton.setAttribute('aria-current','true');
+    const mirror=topButton.closest('.stage-bar').cloneNode(true);
+    const focusedLevel=levels.contains(document.activeElement) && document.activeElement.dataset.level;
+    levels.replaceChildren(mirror);
+    if(focusedLevel)levels.querySelector(`[data-level="${focusedLevel}"]`)?.focus({preventScroll:true});
+    const {recipe,students}=getAssignment();
+    const student=students.find(s=>s.id===studentId),code=recipe.stages[stage];
+    const record=student.answers.find(a=>a.index===stage+1)?.levels?.[level];
+    pane.querySelector('h2').textContent=code.title;
+    pane.querySelector('.preview-detail').textContent=`Student ${String(student.number).padStart(2,'0')} · Question ${stage+1} · Level ${level} · ${duration(record?.seconds)}`;
+  }
+  function open(button){
+    const {stage,level,student}=button.dataset;
+    if(!selection){
+      const scroll=window.scrollY;
+      document.body.append(divider,pane);
+      document.body.classList.add('with-level-preview');
+      resize(50);dashboard.scrollTop=scroll;
+      button.scrollIntoView({block:'nearest'});
+    }
+    selection={stage:Number(stage),level:Number(level),studentId:student};
+    sync();
+    const code=getAssignment().recipe.stages[stage];
+    frame.title=code.title+' · Level '+level;
+    frame.src='/assets/level-preview.html?'+new URLSearchParams({quode:code.quode,level});
+  }
+  function close(){
+    const scroll=dashboard.scrollTop;
+    topButton?.removeAttribute('aria-current');
+    selection=null;
+    pane.remove();divider.remove();
+    document.body.classList.remove('with-level-preview','resizing-preview');
+    document.body.style.removeProperty('--dashboard-share');
+    window.scrollTo(0,scroll);
+    topButton?.focus({preventScroll:true});
+  }
+  levels.onclick=e=>{const button=e.target.closest('.level-segment');if(button)open(button);};
+  pane.querySelector('.preview-close').onclick=close;
+  return {open,sync};
 }

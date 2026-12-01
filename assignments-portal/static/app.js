@@ -1,4 +1,4 @@
-import {stageBars,legend,previewLevel,watchLevels} from './arcade-bars.js';
+import {stageBars,legend,createLevelPreview,watchLevels} from './arcade-bars.js';
 import {assignmentDateLabel,assignmentProgressDot} from '/assignment-display.js?v=3';
 import {studentAssignmentURL} from '/assignment-links.js?v=2';
 import '/assignment-library.js?v=2';
@@ -283,6 +283,7 @@ async function dashboard(id) {
   <div class="dashboard-footer"><div class="actions"><button class="secondary" id="export-results">Download results</button><button class="danger" id="delete-assignment">Delete</button></div></div><p class="error-text" id="dashboard-error" role="alert"></p>`;
   let latest = assignment,
     busy = false;
+  const preview=arcade ? createLevelPreview(()=>latest) : null;
   function render(data) {
     latest = data;
     document.querySelector("#students").innerHTML = data.students.length
@@ -296,6 +297,7 @@ async function dashboard(id) {
           }).join('')}</div><span class="student-time" aria-label="Time spent">${escape(duration)}</span></div>`;
         }).join('')}</div>`
       : `<div class="empty"><div class="empty-mark" aria-hidden="true">÷</div><h3>No students have started yet.</h3><p>${data.closed ? "This exercise is closed to new students." : "Share the student link. Progress will appear here as students work."}</p></div>`;
+    preview?.sync();
     document.querySelector("#dashboard-error").textContent = "";
   }
   async function refresh() {
@@ -328,7 +330,7 @@ async function dashboard(id) {
   if(arcade){
     document.querySelector('#students').onclick=e=>{
       const button=e.target.closest('.level-segment');
-      if(button)previewLevel(button,latest.recipe,latest.students.find(s=>s.id===button.dataset.student));
+      if(button)preview.open(button);
     };
     watchLevels(id,student=>{
       const old=latest.students.find(s=>s.id===student.id);
