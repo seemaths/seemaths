@@ -81,6 +81,16 @@ class Progress(StrictModel):
     activeSeconds: int = Field(default=0, ge=0, le=604800, strict=True)
 
 
+class LevelCheckpoint(StrictModel):
+    index: int = Field(ge=1, le=99, strict=True)
+    level: int = Field(ge=1, le=5, strict=True)
+    seconds: Optional[int] = Field(ge=0, le=604800, strict=True)
+    activeSeconds: int = Field(ge=0, le=604800, strict=True)
+    helped: bool = Field(strict=True)
+    bonus: bool = Field(strict=True)
+    attemptId: UUID
+
+
 class Closing(StrictModel):
     closed: bool
 
@@ -380,7 +390,7 @@ def create_app(database_url=None, now=None, rate_secret=None):
                 answer=incoming.model_dump()
                 old=outcomes.get(answer['index'],{})
                 correct=True if old.get('correct') is True or answer['correct'] is True else False if old.get('correct') is False or answer['correct'] is False else None
-                outcomes[answer['index']]={'index':answer['index'],'correct':correct,'checks':max(old.get('checks',0),answer['checks']),'helped':bool(old.get('helped') or answer['helped']),'skipped':False if correct is True else bool(old.get('skipped') or answer['skipped'])}
+                outcomes[answer['index']]={**old,'index':answer['index'],'correct':correct,'checks':max(old.get('checks',0),answer['checks']),'helped':bool(old.get('helped') or answer['helped']),'skipped':False if correct is True else bool(old.get('skipped') or answer['skipped'])}
             answers=[outcomes[index] for index in sorted(outcomes)]
             # A conditional UPDATE also protects against simultaneous requests on PostgreSQL.
             tx.execute('UPDATE participants SET answers=?,revision=?,updated_at=?,completed_at=?,attempt_id=?,active_seconds=CASE WHEN active_seconds>? THEN active_seconds ELSE ? END '
@@ -388,6 +398,37 @@ def create_app(database_url=None, now=None, rate_secret=None):
                        (json.dumps(answers, separators=(',', ':')), body.revision,
                         current_time(), current_time() if body.completed else None,
                         str(body.attemptId) if body.attemptId else student['attempt_id'], body.activeSeconds, body.activeSeconds, student['id'], body.revision))
+            return participant(tx.execute('SELECT * FROM participants WHERE id=?', (student['id'],)).fetchone())
+
+    @app.put('/api/assignments/{assignment_id}/students/{participant_id}/level')
+    def checkpoint(assignment_id: UUID, participant_id: UUID, body: LevelCheckpoint, request: Request):
+        with db.connect() as tx:
+            row, student = get_student(tx, assignment_id, participant_id, request, lock=True)
+            rate(tx, 'level:'+student['id'], 120, 60)
+            recipe = json.loads(row['recipe'])
+            if (recipe.get('player') != 'arcade' or body.index > recipe['count']
+                    or not recipe['levelMin'] <= body.level <= recipe['levelMax']):
+                raise HTTPException(422, 'Unknown Arcade stage or level.')
+            if student['attempt_id'] and student['attempt_id'] != str(body.attemptId):
+                raise HTTPException(409, 'Continue the original Arcade attempt.')
+            answers = json.loads(student['answers'])
+            stage = next((a for a in answers if a['index'] == body.index), None)
+            if stage is None:
+                stage = dict(index=body.index, correct=None, checks=0, skipped=False, helped=False)
+                answers.append(stage)
+            levels = stage.setdefault('levels', {})
+            key = str(body.level)
+            if (body.bonus and not student['completed_at']) or (not body.bonus and key not in levels):
+                if not body.bonus:
+                    levels[key] = dict(seconds=body.seconds, helped=body.helped)
+                    stage['helped'] |= body.helped
+                    if body.level == recipe['levelMax']:
+                        stage['correct'] = True
+                tx.execute('UPDATE participants SET answers=?,revision=revision+1,updated_at=?,attempt_id=?,'
+                           'active_seconds=?,completed_at=? WHERE id=?',
+                           (json.dumps(answers, separators=(',', ':')), current_time(), str(body.attemptId),
+                            max(student['active_seconds'],body.activeSeconds),
+                            current_time() if body.bonus else student['completed_at'], student['id']))
             return participant(tx.execute('SELECT * FROM participants WHERE id=?', (student['id'],)).fetchone())
 
     @app.get('/api/assignments/{assignment_id}/manage')

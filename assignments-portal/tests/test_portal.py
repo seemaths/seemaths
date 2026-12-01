@@ -131,6 +131,7 @@ def test_close_does_not_interrupt_existing_students_delete_cascades(portal):
     with db.connect() as tx:
         assert tx.execute('SELECT COUNT(*) AS n FROM participants').fetchone()['n'] == 0
     assert client.get(path).status_code == 404
+    assert client.put(path+f"/students/{learner['id']}", json={'revision': 2, 'answers': []}, headers=auth).status_code == 404
 
 
 def test_expiry_hides_blocks_writes_then_cleanup_deletes(portal):
@@ -330,3 +331,19 @@ def test_pin_lookup_preserves_leading_zeroes(portal):
     with database.connect() as tx:
         tx.execute('UPDATE assignments SET reference=? WHERE id=?', ('0012', item['id']))
     assert client.get('/api/assignments/0012').json()['id'] == item['id']
+
+
+def test_arcade_level_checkpoints_are_scoped_and_idempotent(portal):
+    client, _, _ = portal
+    stage = {'quode': 'geometry-solid_views_2', 'title': 'Solid views'}
+    item = assignment(client, player='arcade', count=2, levelMin=2, levelMax=3, stages=[stage, stage])
+    learner, auth = student(client, item)
+    path = f"/api/assignments/{item['id']}/students/{learner['id']}/level"
+    body = dict(index=2, level=2, seconds=40, activeSeconds=60, helped=True, bonus=False, attemptId=str(uuid4()))
+    assert client.put(path, json=body).status_code == 403
+    assert client.put(path, json={**body, 'level': 1}, headers=auth).status_code == 422
+    saved = client.put(path, json=body, headers=auth).json()
+    assert client.put(path, json=body, headers=auth).json() == saved
+    later = client.put(path, json={**body, 'index': 1, 'activeSeconds': 50, 'helped': False}, headers=auth).json()
+    assert later['activeSeconds'] == 60
+    assert {a['index']: a['levels']['2']['helped'] for a in later['answers']} == {1: False, 2: True}

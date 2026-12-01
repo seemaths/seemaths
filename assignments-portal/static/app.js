@@ -1,3 +1,4 @@
+import {stageBars,legend,previewLevel,watchLevels} from './arcade-bars.js';
 import {assignmentDateLabel,assignmentProgressDot} from '/assignment-display.js?v=3';
 import {studentAssignmentURL} from '/assignment-links.js?v=2';
 import '/assignment-library.js?v=2';
@@ -278,6 +279,7 @@ async function dashboard(id) {
   root.innerHTML = `<div class="dashboard-heading"><p class="assignment-reference-tag" aria-label="Exercise ${ref(assignment.reference)}">${ref(assignment.reference)}</p><div class="dashboard-topic"><h1>${escape(topicLabel(assignment.recipe.topic))}</h1><button class="secondary" id="copy-student">Copy link</button></div><div class="heading-meta"><span>${assignment.recipe.count} ${assignment.recipe.player === 'arcade' ? 'stages' : 'questions'}</span><span>${assignment.recipe.mode === "exam" ? "Exam" : "Practice"}</span><span>Levels ${assignment.recipe.levelMin}–${assignment.recipe.levelMax}</span><span>Expires ${expiryDate(assignment.expiresAt)}</span><button class="quiet refresh-progress" id="refresh" aria-label="Refresh progress" title="Refresh progress">${reloadIcon}</button></div></div>
   <section class="panel students-panel" aria-label="Student progress"><div id="students"></div></section>
   <div class="dashboard-footer"><div class="actions"><button class="secondary" id="export-results">Download results</button><button class="danger" id="delete-assignment">Delete</button></div></div><p class="error-text" id="dashboard-error" role="alert"></p>`;
+  const arcade=assignment.recipe.player==="arcade";
   let latest = assignment,
     busy = false;
   function render(data) {
@@ -285,13 +287,13 @@ async function dashboard(id) {
     document.querySelector("#students").innerHTML = data.students.length
       ? `<div class="student-progress-list">${data.students.map(s => {
           const minutes = Math.floor((s.activeSeconds || 0) / 60);
-          const duration = minutes ? `${minutes} ${minutes === 1 ? 'min' : 'mins'}` : s.activeSeconds ? '<1 min' : '0 mins';
-          return `<div class="student-progress-row"><span class="student-number">${studentNumber(s.number)}</span><div class="student-progress-dots" aria-label="Question progress">${Array.from({length:data.recipe.count},(_,index) => {
+          const duration = minutes>=60 ? Math.floor(minutes/60)+':'+String(minutes%60).padStart(2,'0') : minutes ? `${minutes} ${minutes === 1 ? 'min' : 'mins'}` : s.activeSeconds ? '<1 min' : '0 mins';
+          return `<div class="student-progress-row"><span class="student-number">${studentNumber(s.number)}</span><div class="student-progress-dots" aria-label="${arcade?'Stage':'Question'} progress">${arcade?stageBars(data.recipe,s,escape):Array.from({length:data.recipe.count},(_,index) => {
             const answer=s.answers.find(a=>a.index===index+1);
             const {state,label}=assignmentProgressDot(data.recipe.player,answer);
             return `<span class="progress-dot ${state}" role="img" aria-label="Question ${index+1}: ${label}" title="Question ${index+1}: ${label}"></span>`;
           }).join('')}</div><span class="student-time" aria-label="Time spent">${escape(duration)}</span></div>`;
-        }).join('')}</div>`
+        }).join('')}</div>${arcade?legend:''}`
       : `<div class="empty"><div class="empty-mark" aria-hidden="true">÷</div><h3>No students have started yet.</h3><p>${data.closed ? "This exercise is closed to new students." : "Share the student link. Progress will appear here as students work."}</p></div>`;
     document.querySelector("#dashboard-error").textContent = "";
   }
@@ -300,7 +302,16 @@ async function dashboard(id) {
     busy = true;
     const button = document.querySelector("#refresh"); button.disabled = true;
     try {
-      render(await api(progressPath, { key }));
+      const next=await api(progressPath, { key });
+      if(arcade){
+        for(const student of latest.students){
+          const index=next.students.findIndex(s=>s.id===student.id);
+          if(index<0)next.students.push(student);
+          else if(next.students[index].revision<student.revision)next.students[index]=student;
+        }
+        next.students.sort((a,b)=>a.number-b.number);
+      }
+      render(next);
     } catch (e) {
       if ([404, 410, 403].includes(e.status)) {
         errorPage(e);
@@ -313,6 +324,17 @@ async function dashboard(id) {
     }
   }
   render(assignment);
+  if(arcade){
+    document.querySelector('#students').onclick=e=>{
+      const button=e.target.closest('.level-segment');
+      if(button)previewLevel(button,latest.recipe,latest.students.find(s=>s.id===button.dataset.student));
+    };
+    watchLevels(id,student=>{
+      const old=latest.students.find(s=>s.id===student.id);
+      if(old && old.revision>=student.revision)return;
+      render({...latest,students:[...latest.students.filter(s=>s.id!==student.id),student].sort((a,b)=>a.number-b.number)});
+    },refresh);
+  }
   if(!key) document.querySelector("#delete-assignment").hidden=true;
 
   document.querySelector("#refresh").onclick = refresh;
@@ -346,7 +368,7 @@ async function dashboard(id) {
     if (
       !(await confirmAction(
         "Delete this exercise?",
-        "This permanently deletes the exercise and every student’s stored progress. Student links will stop working.",
+        "This permanently deletes the exercise and every student’s stored progress, including work in progress. Active students return to PIN entry 10 seconds after their next progress update discovers the deletion.",
       ))
     )
       return;

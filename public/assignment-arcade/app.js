@@ -24,7 +24,39 @@ document.addEventListener('click',e=>{const button=e.target.closest('button');if
 // A host must install this adapter before importing app.js. There is no implicit iframe detection.
 const host=globalThis.quodeArcadeHost;
 const managedBySitNStudy = !document.dispatchEvent(new Event('quode-managed-host-check', {cancelable:true}));
+let timedQuestion, tick;
+function accrueTime(){
+  if(tick===undefined)return;
+  const now=performance.now(),elapsed=Math.max(0,now-tick);
+  state.activeMillis+=elapsed;
+  timedQuestion.timing.ms+=elapsed;
+  tick=now;
+}
+function updateClock(){
+  accrueTime();
+  tick=timedQuestion && !timedQuestion.resolved && !document.hidden && document.hasFocus() ? performance.now() : undefined;
+}
+function stopClock(){
+  accrueTime();tick=undefined;timedQuestion=null;
+}
+function timeQuestion(a){
+  if(managedBySitNStudy || !host)return;
+  const exercise=state.exercises[a.type];
+  const key=a.bonus?'bonus':a.level;
+  exercise.timing ||= {};
+  // Prior local questions have no measured duration. Keep that level unknown.
+  exercise.timing[key] ||= {ms:0,known:!exercise.unmeasuredLevels?.includes(key),helped:false};
+  a.timing=exercise.timing[key];timedQuestion=a;updateClock();
+}
+function recordClear(a){
+  if(!a.timing)return;
+  const presented=new Set(state.events.filter(e=>e.type==='question-presented' && e.module===state.exercises[a.type].id && e.level===campaign.levelNumbers[a.level] && !e.bonus).map(e=>e.questionId));
+  const helped=a.timing.helped || state.events.some(e=>e.type==='help-entered' && presented.has(e.questionId));
+  const index=a.type+1,level=campaign.levelNumbers[a.level];
+  (state.checkpoints ||= {})[a.bonus?'bonus':index+'-'+level]={index,level,bonus:a.bonus,helped,seconds:a.timing.known?Math.min(604800,Math.floor(a.timing.ms/1000)):null,activeSeconds:Math.min(604800,Math.floor(state.activeMillis/1000))};
+}
 async function persist(deliver=true){
+  accrueTime();
   const snapshot=structuredClone(state);saved=false;status();
   const job=saveChain.catch(()=>{}).then(async()=>{
     await store.save(snapshot);saved=true;status();
@@ -35,6 +67,7 @@ async function persist(deliver=true){
 function status(){const n=document.querySelector('#save-error');if(n)n.hidden=saved;}
 function message(text,error=false){if(feedback){feedback.textContent=text;feedback.className=error?'feedback error':'feedback';}}
 function shell(){
+  stopClock();
   closeActiveHelp=null;
   clearFighterAnimation();
   clearAnswerFeedback();
@@ -146,6 +179,7 @@ function renderHUD(container){
 function renderPlay(){
   preloadCelebrations();audio.setScene('piano');root.dataset.music=audio.scene;
   const main=shell(),a=state.active,x=campaign.exercises[a.type],hud=root.querySelector('.streak-hud');
+  timeQuestion(a);
   main.classList.add('play-main');main.append(el('h1','sr-only',x.name));
   const questionHost=el('section','arcade-question');main.append(questionHost);
   let lastChecked=Boolean(a.answerState?.answers?.[0]?.checked);
@@ -163,7 +197,7 @@ function renderPlay(){
   };
   questionHost.addEventListener('click',event=>{
     const button=event.target.closest('button[data-teaching-launch]');
-    if(button&&!button.disabled&&!a.resolved){help(state);renderHUD(hud);persist();}
+    if(button&&!button.disabled&&!a.resolved){if(a.timing)a.timing.helped=true;help(state);renderHUD(hud);persist();}
   },true);
   renderer=mountQuestionnaire(questionHost,{
     title:x.name,questions:[a.question],layoutControls:true,search:'?mode=learn&layout=single',manageURL:false,
@@ -174,7 +208,7 @@ function renderPlay(){
       const checked=Boolean(snapshot.answers[0]?.checked),freshCheck=checked&&!lastChecked;
       lastChecked=checked;
       let result;
-      if(freshCheck){result=answer(state,Boolean(snapshot.answers[0].correct),snapshot.answers[0].value);renderHUD(hud);}
+      if(freshCheck){accrueTime();result=answer(state,Boolean(snapshot.answers[0].correct),snapshot.answers[0].value);if(result?.correct)stopClock();if(result?.cleared)recordClear(a);renderHUD(hud);}
       persist().then(ok=>{if(ok&&result)finish(result);});
     },
   });
@@ -228,6 +262,25 @@ try{
   }
   store=host||localStore(`quode-arcade:${campaign.id}`);
   const loaded=await store.load();state=loaded?validateState(loaded,campaign):freshState(campaign);
+  if(!managedBySitNStudy && host){
+    if(state.activeMillis===undefined){
+      state.activeMillis=(host.initialSeconds || 0)*1000;
+      if(loaded){
+        for(const exercise of state.exercises){
+          const level=campaign.levelNumbers[exercise.cleared];
+          if(state.events.some(e=>e.type==='question-presented' && e.module===exercise.id && e.level===level && !e.bonus)){
+            exercise.unmeasuredLevels=[exercise.cleared];
+          }
+        }
+      }
+    }
+    const suspend=()=>{accrueTime();tick=undefined;if(timedQuestion)void persist();};
+    window.addEventListener('blur',suspend);
+    window.addEventListener('pagehide',suspend);
+    window.addEventListener('focus',updateClock);
+    document.addEventListener('visibilitychange',()=>document.hidden?suspend():updateClock());
+    setInterval(()=>{if(tick!==undefined)void persist(false);},15000);
+  }
   if(managedBySitNStudy){
     state.managedRewards=false;
     managedIntegration=createSitNStudyIntegration({getState:()=>state,campaign,save:persist,onStatus:({ready,error})=>{

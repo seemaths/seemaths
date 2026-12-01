@@ -41,6 +41,8 @@
     }
   ],
   "main": "worker.js",
+  "durable_objects": {"bindings":[{"name":"ARCADE_UPDATES","class_name":"ArcadeUpdates"}]},
+  "migrations": [{"tag":"arcade-updates-v1","new_sqlite_classes":["ArcadeUpdates"]}],
   "vars": {
     "STATIC_QUODES": "true",
     "BACKEND_ORIGIN": "https://psat.seemaths.org",
