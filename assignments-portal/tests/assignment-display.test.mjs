@@ -25,3 +25,15 @@ test('Arcade stage checks do not imply repeated attempts at one question',()=>{
   assert.deepEqual(assignmentProgressDot('arcade',{correct:true,checks:10,helped:true}),{state:'helped',label:'Stage cleared with Help Me'});
   assert.deepEqual(assignmentProgressDot('standard',{correct:true,checks:2}),{state:'helped',label:'Correct after retry'});
 });
+
+test('Arcade bars retain original stage positions and distinguish missing times from zero',async()=>{
+  const {stageBars}=await import('../static/arcade-bars.js');
+  const recipe={levelMin:2,levelMax:3,stages:Array.from({length:5},(_,i)=>({title:'Question '+i}))};
+  const render=answers=>stageBars(recipe,{id:'student',answers},String);
+  assert.equal(render([]),'');
+  const html=render([{index:2,checks:1},{index:3,levels:{2:{seconds:0,helped:false}}},
+    {index:4,levels:{2:{seconds:15,helped:true}}},{index:5,correct:null,checks:0}]);
+  assert.deepEqual([...html.matchAll(/data-stage="(\d+)"/g)].map(m=>Number(m[1])),[1,1,3,3]);
+  assert.match(html,/Minutes in recorded levels">–</);
+  assert.match(html,/Minutes in recorded levels">1</);
+});

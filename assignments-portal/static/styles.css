@@ -1104,8 +1104,10 @@ button.level-segment:focus-visible{outline:2px solid #102a54;outline-offset:-3px
 .stage-bar .assisted,.level-legend .assisted{background:#ffb300}
 .stage-minutes{align-self:center;min-width:23px;padding-inline:2px;text-align:center;color:white;font:700 11px/1 system-ui;font-variant-numeric:tabular-nums}
 .level-legend,.level-legend span{display:flex;align-items:center;gap:6px}
-.level-legend{flex-wrap:wrap;gap:8px 16px;padding:4px 24px 16px;font-size:.8rem;color:var(--muted)}
+.arcade-progress .student-progress-row{padding-block:14px}
+.level-legend{margin-left:auto;flex-wrap:wrap;gap:5px 10px;font-size:.8rem;color:var(--muted)}
 .level-legend i{width:12px;height:12px;border:1px solid #102a54;border-radius:2px}
+@media(max-width:900px){.heading-meta .level-legend{flex-basis:100%;margin:3px 0 0}}
 dialog.level-dialog{width:min(820px,95vw);max-height:92vh;padding:18px}
 .level-dialog h2,.level-dialog p{margin:0 0 6px}
 .level-dialog>button{float:right}

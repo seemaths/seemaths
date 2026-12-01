@@ -6,6 +6,13 @@ export function stageBars(recipe,student,escape){
   return recipe.stages.map((stage,i)=>{
     const answer=student.answers.find(a=>a.index===i+1);
     const records=Object.values(answer?.levels || {});
+    const attempted=records.length || answer?.checks>0 || answer?.helped || typeof answer?.correct==='boolean';
+    if(!attempted)return '';
+    const seconds=records.reduce((sum,record)=>sum+(record.seconds ?? 0),0);
+    const incomplete=!records.length || (answer.correct && records.length<recipe.levelMax-recipe.levelMin+1);
+    const unknown=incomplete || records.some(record=>record.seconds==null);
+    if(!unknown && seconds===0)return '';
+    const minutes=unknown?'–':Math.max(1,Math.floor(seconds/60));
     const buttons=[];
     for(let level=recipe.levelMin;level<=recipe.levelMax;level++){
       const record=answer?.levels?.[level];
@@ -15,8 +22,6 @@ export function stageBars(recipe,student,escape){
       const label=escape(`Stage ${i+1}, ${stage.title}, level ${level}. ${status}. ${duration(record?.seconds)}`);
       buttons.push(`<button type="button" class="level-segment ${independent?'independent':record?'assisted':''}" data-stage="${i}" data-level="${level}" data-student="${student.id}" title="${label}" aria-label="${label}"></button>`);
     }
-    const incomplete=answer && (!records.length || (answer.correct && records.length<recipe.levelMax-recipe.levelMin+1));
-    const minutes=incomplete || records.some(r=>r.seconds==null)?'–':Math.floor(records.reduce((sum,r)=>sum+r.seconds,0)/60);
     return `<span class="stage-bar" role="group" aria-label="Stage ${i+1}"><span class="level-buttons">${buttons.join('')}</span><span class="stage-minutes" title="Minutes in recorded levels">${minutes}</span></span>`;
   }).join('');
 }
