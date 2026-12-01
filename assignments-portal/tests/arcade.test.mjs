@@ -103,3 +103,26 @@ test('offline level checkpoints survive a new uploader and retry once per cleare
   assert.equal(requests.length,1);
   assert.deepEqual(requests[0],{...checkpoint,attemptId:'attempt'});
 });
+
+test('assigned order gates play and keeps separate level histories, saves and rewards',()=>{
+  const run=order=>campaignFromRecipe({...recipe(2,2,4),questionOrder:order},order);
+  const locked=freshState(run('sequential'));
+  assert.throws(()=>present(locked,1,{},'locked'));
+  assert.throws(()=>selectStage(locked,0,2));
+  const campaign=run('any');
+  let state=freshState(campaign);
+  const ask=(level,correct)=>{selectStage(state,1,level);present(state,1,{},crypto.randomUUID(),level);answer(state,correct,'x');};
+  ask(2,true);ask(2,true);
+  selectStage(state,1,0);present(state,1,{},'unfinished',0);help(state);
+  const id=state.active.id;
+  for(let n=0;n<3;n++)ask(2,true);
+  state=validateState(structuredClone(state),campaign);
+  assert.equal(state.exercises[1].cleared,1);
+  assert.deepEqual(state.exercises[1].levels.map(level=>level.done),[false,false,true]);
+  assert.deepEqual(state.events.find(e=>e.type==='level-completed').streakRuns,[5]);
+  assert.equal(state.rewards.length,1);
+  assert.throws(()=>selectStage(state,1,2));
+  selectStage(state,1,0);assert.equal(state.active.id,id);assert.equal(state.active.help,true);
+  assert.equal(answer(state,true,'x').independent,false);
+  assert.equal(stageIndex(state),0);
+});

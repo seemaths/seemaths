@@ -124,7 +124,7 @@ body{position:relative;min-height:100svh}
 .player-setting label span{display:grid;place-items:center;min-height:32px;padding:6px 10px;border-radius:7px}
 .player-setting input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
 .player-setting input:checked+span{background:var(--teal);color:#fff}
-.player-setting input:focus-visible+span{outline:0}
+.player-setting input:focus-visible+span{outline:2px solid currentColor;outline-offset:-3px}
 @media(max-width:480px){.activity-controls .setting>label,.activity-controls .setting>legend{display:grid;gap:4px;min-height:42px;align-content:start}}
 
 /* Centre the compact URL and social sharing icons between the player and actions. */
@@ -156,7 +156,7 @@ body.builder-started .math-margins{opacity:0}
 body.builder-started .masthead .brand,body.builder-started .masthead .player-links,body.builder-started .masthead .assignments-link{filter:grayscale(1);opacity:.4}
 .modes:has([aria-pressed=true]) .chip[aria-pressed=false]{filter:grayscale(1);opacity:.35}
 .modes:has([aria-pressed=true]) .chip[aria-pressed=false]:is(:hover,:focus-visible){opacity:.6}
-#activity-form.is-locked .topics,#activity-form.is-locked .modes,#activity-form.is-locked .settings-grid,#activity-form.is-locked #player-setting,#activity-form.is-locked #duration-setting{filter:grayscale(1);opacity:.4}
+#activity-form.is-locked .topics,#activity-form.is-locked .modes,#activity-form.is-locked .settings-grid,#activity-form.is-locked .player-setting,#activity-form.is-locked #duration-setting{filter:grayscale(1);opacity:.4}
 #activity-form.is-locked .topics .topic-symbol,#activity-form.is-locked .topics .topic-name,#activity-form.is-locked .modes .chip,#activity-form.is-locked input:disabled,#activity-form.is-locked button:disabled{opacity:1}
 #activity-form.is-locked .topics .topic-symbol{filter:none}
 #activity-form.is-locked .topic-tile:hover .topic-symbol,#activity-form.is-locked .chip:hover{transform:none;box-shadow:none}

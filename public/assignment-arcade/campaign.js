@@ -23,7 +23,7 @@ export async function generateExercise(path,init) {
 // Reuse the activity planner, including its subject balance and blueprint seed.
 // Production plans codes in the browser without generating throwaway questions.
 export async function selectStages(recipe) {
-  const {player, stages, ...activity} = recipe;
+  const {player, stages, questionOrder, ...activity} = recipe;
   const catalog=await browserCatalog();
   if(catalog) {
     const {planActivity}=await import('/runtime/activity-generation.mjs');
@@ -48,7 +48,7 @@ export function campaignFromRecipe(recipe, id) {
     throw new Error('This Arcade exercise has no valid question selection. Reopen the exercise link.');
   }
   return {
-    id, title:'Arcade', levels:levels.slice(recipe.levelMin-1, recipe.levelMax),
+    id, questionOrder:recipe.questionOrder, title:'Arcade', levels:levels.slice(recipe.levelMin-1, recipe.levelMax),
     levelNumbers:Array.from({length:recipe.levelMax-recipe.levelMin+1}, (_,i)=>recipe.levelMin+i),
     exercises:recipe.stages.map((stage,i)=>({
       // Repeated codes are separate stages, with separate progress and rewards.

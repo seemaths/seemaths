@@ -66,7 +66,7 @@
     setupLocked = locked;
     form.classList.toggle('is-locked', locked);
     $('open-activity').disabled = locked || !topic || !mode;
-    form.querySelectorAll('[data-topic], [data-mode], .settings-grid input, #player-setting input, #duration-setting input, [data-minutes]').forEach(control => {
+    form.querySelectorAll('[data-topic], [data-mode], .settings-grid input, #player-setting input, #order-setting input, #duration-setting input, [data-minutes]').forEach(control => {
       control.disabled = locked;
     });
   }
@@ -246,6 +246,7 @@
   }
   function activityUrl() {
     const params = new URLSearchParams({topic, mode, count:String(bounded($('question-count'),20)), levelMin:$('level-min').value, levelMax:$('level-max').value, blueprint});
+    if (mode === 'exam' || mode === 'practice') params.set('questionOrder', form.elements.questionOrder.value);
     params.set('player', mode === 'practice' ? form.elements.player.value : 'standard');
     if (mode === 'exam') params.set('minutes', String(bounded($('exam-minutes'),30)));
     const url = new URL('/play', location.origin);
@@ -258,6 +259,7 @@
     updateStepper();
     if (!topic || !mode) return;
     $('duration-setting').hidden = mode !== 'exam';
+    $('order-setting').hidden = !['practice','exam'].includes(mode);
     $('player-setting').hidden = mode !== 'practice';
     $('open-activity-label').textContent = 'Self Study';
     $('activity-link').value = activityUrl();
@@ -328,7 +330,7 @@
     update(); followSelection($('level-max'), nextAfterDifficulty());
   });
   $('exam-minutes').addEventListener('input', update);
-  form.querySelectorAll('[name="player"]').forEach(input => input.addEventListener('change', update));
+  form.querySelectorAll('[name="player"], [name="questionOrder"]').forEach(input => input.addEventListener('change', update));
   $('exam-minutes').addEventListener('change', () => followSelection($('exam-minutes'), document.querySelector('.actions')));
   document.querySelectorAll('[data-minutes]').forEach(button => button.addEventListener('click', () => { $('exam-minutes').value = button.dataset.minutes; update(); followSelection(button, document.querySelector('.actions')); }));
   $('activity-link').addEventListener('click', event => event.target.select());

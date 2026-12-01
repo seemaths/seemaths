@@ -47,10 +47,18 @@ export async function ensureStudentAttempt(id,recipe) {
   const db=await openAttempts();
   return new Promise((resolve,reject)=>{
     const tx=db.transaction('attempts','readwrite'),store=tx.objectStore('attempts'),request=store.get(id);
-    request.onsuccess=()=>{if(!request.result){
-      const {topic,mode,count,minutes,levelMin,levelMax,blueprint}=recipe;
-      store.add({id,recipe:{topic,mode,count,minutes,levelMin,levelMax,...(blueprint?{blueprint}:{})},questions:Array(count).fill(null),createdAt:Date.now(),updatedAt:Date.now()});
-    }};
+    request.onsuccess=()=>{
+      const existing=request.result;
+      if(existing){
+        if(recipe.questionOrder && existing.recipe.questionOrder!==recipe.questionOrder){
+          existing.recipe.questionOrder=recipe.questionOrder;
+          store.put(existing);
+        }
+        return;
+      }
+      const {topic,mode,count,minutes,levelMin,levelMax,blueprint,questionOrder}=recipe;
+      store.add({id,recipe:{topic,mode,count,minutes,levelMin,levelMax,...(blueprint?{blueprint}:{}),...(questionOrder?{questionOrder}:{})},questions:Array(count).fill(null),createdAt:Date.now(),updatedAt:Date.now()});
+    };
     tx.oncomplete=()=>resolve(id);tx.onerror=tx.onabort=()=>reject(new Error('Your shared activity could not be saved.'));
   });
 }

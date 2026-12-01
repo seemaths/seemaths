@@ -1,0 +1,88 @@
+--- a/runtime/questionnaire.js
++++ b/runtime/questionnaire.js
+@@ -187,5 +187,5 @@
+ }
+ export function mountQuestionnaire(app, { title = 'Practice paper', questions, search = window.location.search,
+-  answersEquivalent = defaultEquivalent, instruction = '', layoutControls = false, shortTitle = 'PSAT', branding = {}, changeDifficulty,
++  answersEquivalent = defaultEquivalent, instruction = '', layoutControls = false, shortTitle = 'PSAT', questionOrder, branding = {}, changeDifficulty,
+   tryAnother, initialState, onStateChange, manageURL = true, previewOnly = false } = {}) {
+   const generatedSessions = new Set();
+@@ -260,5 +260,22 @@
+   const states = [];
+   let answersLocked = false, restoringState = true;
+-  const getState = () => ({current, answers:states.map(state => ({value:state.value, checked:Boolean(state.checked), correct:Boolean(state.correct)}))});
++  const sequential = questionOrder === 'sequential';
++  let unlocked = 0;
++  function updateOrder() {
++    if (!sequential) return;
++    while (unlocked < states.length - 1) {
++      const previous = states[unlocked];
++      if (!(options.mode === 'exam' ? previous.value.trim() : previous.correct)) break;
++      unlocked++;
++    }
++    states.forEach((state, index) => {
++      const locked = index > unlocked && !answersLocked;
++      state.dot.disabled = locked;
++      state.card.inert = locked;
++      state.card.classList.toggle('seemaths-locked-question', locked);
++    });
++    next.disabled = current >= unlocked || current === states.length - 1;
++  }
++  const getState = () => ({current, ...(sequential ? {unlocked} : {}), answers:states.map(state => ({value:state.value, checked:Boolean(state.checked), correct:Boolean(state.correct)}))});
+   const notifyState = () => { if (!restoringState) onStateChange?.(getState()); };
+   const setLocked = locked => {
+@@ -270,4 +287,5 @@
+     }
+     app.classList.toggle('paper-answers-locked', answersLocked);
++    updateOrder();
+   };
+   const restoreState = snapshot => {
+@@ -286,4 +304,8 @@
+       state.updatePracticeActions?.();
+     });
++    if (sequential) {
++      unlocked = Math.min(states.length - 1, Math.max(unlocked, snapshot.unlocked || 0, snapshot.current || 0));
++      updateOrder();
++    }
+     if (Number.isInteger(snapshot.current)) current = Math.max(0, Math.min(states.length - 1, snapshot.current));
+     show(current); updateSummary(); setLocked(answersLocked);
+@@ -295,4 +317,5 @@
+   });
+   const updateSummary = () => {
++    updateOrder();
+     const answered = states.filter(s => s.value.trim()).length;
+     const checked = states.filter(s => s.checked).length;
+@@ -301,4 +324,5 @@
+   };
+   const show = (index, focus = false) => {
++    if (sequential && index > unlocked && !answersLocked) return;
+     current = Math.max(0, Math.min(states.length - 1, index));
+     states.forEach((state, i) => {
+@@ -329,4 +353,5 @@
+     if (selected?.correct && !selected.nextReady && !selected.pendingSuccess) check(selected);
+     previous.disabled = current === 0; next.disabled = current === states.length - 1;
++    updateOrder();
+     if (focus && states[current]) {
+       states[current].card.focus({ preventScroll: true });
+--- a/runtime/seemaths-player.js
++++ b/runtime/seemaths-player.js
+@@ -23,4 +23,5 @@
+     levelMin:integer(p.get('levelMin'),1,1,5,'Minimum level'), levelMax:integer(p.get('levelMax'),5,1,5,'Maximum level')};
+   if (recipe.levelMin > recipe.levelMax) throw new Error('Minimum level cannot exceed maximum level.');
++  if (p.has('questionOrder')) recipe.questionOrder = p.get('questionOrder');
+   if (p.has('blueprint')) recipe.blueprint = p.get('blueprint');
+   return recipe;
+@@ -89,5 +90,5 @@
+     if(!Array.isArray(data.questions)||data.offset!==offset||data.total!==attempt.recipe.count||data.questions.length!==limit)throw new Error('The server returned an incomplete activity. Please try again.');
+     attempt.id=data.attemptId||attempt.id;
+-    if(data.recipe)attempt.recipe=data.recipe;
++    if(data.recipe)attempt.recipe={...attempt.recipe,...data.recipe};
+     const questions=data.questions.map(adaptQuestion);
+     for(const [index,question] of questions.entries())attempt.questions[offset+index]=question;
+@@ -153,5 +154,5 @@
+     renderer=mountQuestionnaire(root,{title:attempt.recipe.mode==='exam'?'Exam':attempt.recipe.mode==='practice'?'Practice':attempt.recipe.mode==='workbook'?'Workbook':'Solutions',shortTitle:'See Maths',questions:attempt.questions,
+       search:presentation(attempt.recipe.mode),layoutControls:true,manageURL:false,branding:{name:'See Maths',home:'/',icon:'/seemaths-assets/favicon.svg?v=division'},
+-      initialState:attempt.state,tryAnother,onStateChange:state=>{if(!attempt.result){attempt.state=state;save();queueMicrotask(prefetch);}}});
++      questionOrder:attempt.recipe.questionOrder,initialState:attempt.state,tryAnother,onStateChange:state=>{if(!attempt.result){attempt.state=state;save();queueMicrotask(prefetch);}}});
+     await renderer.ready;renderer.restoreState(attempt.state);
+     if(attempt.recipe.mode==='exam') {
