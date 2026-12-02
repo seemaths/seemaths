@@ -294,7 +294,7 @@ async function dashboard(id) {
             const answer=s.answers.find(a=>a.index===index+1);
             const {state,label}=assignmentProgressDot(data.recipe.player,answer);
             return `<span class="progress-dot ${state}" role="img" aria-label="Question ${index+1}: ${label}" title="Question ${index+1}: ${label}"></span>`;
-          }).join('')}</div><span class="student-time" aria-label="Time spent">${escape(duration)}</span></div>`;
+          }).join('')}</div>${arcade ? '' : `<span class="student-time" aria-label="Time spent">${escape(duration)}</span>`}</div>`;
         }).join('')}</div>`
       : `<div class="empty"><div class="empty-mark" aria-hidden="true">÷</div><h3>No students have started yet.</h3><p>${data.closed ? "This exercise is closed to new students." : "Share the student link. Progress will appear here as students work."}</p></div>`;
     preview?.sync();
