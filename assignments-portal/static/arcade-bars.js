@@ -1,5 +1,5 @@
 const duration=seconds=>seconds==null?'Time unavailable':Math.floor(seconds/60)+' min '+seconds%60+' sec';
-const legend='<div class="level-legend"><span><i class="independent"></i>Independent</span><span><i class="assisted"></i>Used Help Me</span><span><i></i>No level record</span><span>Numbers show minutes</span></div>';
+const legend='<div class="level-legend"><span><i class="independent"></i>Independent</span><span><i class="assisted"></i>Used Help Me</span><span><i class="cleared"></i>Cleared · help history unavailable</span><span><i></i>No level record</span><span>Numbers show minutes</span></div>';
 export {legend};
 
 export function stageBars(recipe,student,escape){
@@ -17,10 +17,11 @@ export function stageBars(recipe,student,escape){
     for(let level=recipe.levelMin;level<=recipe.levelMax;level++){
       const record=answer?.levels?.[level];
       // A legacy independent stage clear proves every level was independent.
-      const independent=record ? !record.helped : !records.length && answer?.correct===true && !answer.helped;
-      const status=independent?'Independent':record?'Used Help Me':answer?.correct?'Cleared · help history unavailable':'No level record';
+      const independent=record ? record.helped===false : !records.length && answer?.correct===true && !answer.helped;
+      const assisted=record?.helped===true;
+      const status=independent?'Independent':assisted?'Used Help Me':record || answer?.correct?'Cleared · help history unavailable':'No level record';
       const label=escape(`Stage ${i+1}, ${stage.title}, level ${level}. ${status}. ${duration(record?.seconds)}`);
-      buttons.push(`<button type="button" class="level-segment ${independent?'independent':record?'assisted':''}" data-stage="${i}" data-level="${level}" data-student="${student.id}" title="${label}" aria-label="${label}"></button>`);
+      buttons.push(`<button type="button" class="level-segment ${independent?'independent':assisted?'assisted':record?'cleared':''}" data-stage="${i}" data-level="${level}" data-student="${student.id}" title="${label}" aria-label="${label}"></button>`);
     }
     return `<span class="stage-bar" role="group" aria-label="Stage ${i+1}"><span class="level-buttons">${buttons.join('')}</span><span class="stage-minutes" title="Minutes in recorded levels">${minutes}</span></span>`;
   }).join('');

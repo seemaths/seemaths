@@ -32,10 +32,9 @@ export async function startArcade(student) {
         if(student.sharedAttemptId) state.attemptId=student.sharedAttemptId;
         localStorage.setItem(storageKey(),JSON.stringify(state));
         if (!globalThis.seemathsExerciseSearch) {const url=new URL(location.href);url.searchParams.set('attempt',state.attemptId);history.replaceState(null,'',url);}
-        if(!globalThis.quodeArcadeManagedScope || campaign.questionOrder){
-          upload ??= levelUploader(student,storageKey,status=>endUnavailableExercise(student,status));
-          upload(state);
-        }
+        // Scope is assigned during the managed handshake, before the first save.
+        upload ??= levelUploader(student,storageKey,status=>endUnavailableExercise(student,status));
+        upload(state);
         if(!globalThis.quodeArcadeManagedScope)return;
         await putAttempt(progressAttempt(state,student.recipe));
       },
