@@ -40,7 +40,7 @@ function stopClock(){
   accrueTime();tick=undefined;timedQuestion=null;
 }
 function timeQuestion(a){
-  if(!host || (managedBySitNStudy && !campaign.questionOrder))return;
+  if(!host)return;
   const exercise=state.exercises[a.type];
   const key=a.bonus?'bonus':a.level;
   exercise.timing ||= {};
@@ -288,7 +288,7 @@ try{
   }
   store=host||localStore(`quode-arcade:${campaign.id}`);
   const loaded=await store.load();state=loaded?validateState(loaded,campaign):freshState(campaign);
-  if(host && (!managedBySitNStudy || campaign.questionOrder)){
+  if(host){
     if(state.activeMillis===undefined){
       state.activeMillis=(host.initialSeconds || 0)*1000;
       if(loaded){

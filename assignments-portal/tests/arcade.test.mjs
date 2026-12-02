@@ -126,3 +126,28 @@ test('assigned order gates play and keeps separate level histories, saves and re
   assert.equal(answer(state,true,'x').independent,false);
   assert.equal(stageIndex(state),0);
 });
+
+test('a recovered duration counts toward the total without implying Help Me history',async()=>{
+  const {stageBars}=await import('../static/arcade-bars.js');
+  const html=stageBars(recipe(1,4,5),{id:'test',answers:[{index:1,correct:true,levels:{4:{seconds:319,helped:null},5:{seconds:872,helped:false}}}]},s=>s);
+  assert.match(html,/class="level-segment cleared"[^>]+Cleared · help history unavailable/);
+  assert.match(html,/class="level-segment independent"/);
+  assert.match(html,/>19<\/span>/);
+});
+
+test('a managed save on a legacy exercise uploads the level and retains the overall attempt',async()=>{
+  const {readFile}=await import('node:fs/promises');
+  const {runInNewContext}=await import('node:vm');
+  const source=await readFile(new URL('../../public/assignment-arcade/bootstrap.js',import.meta.url),'utf8');
+  const calls=[];
+  const context={quodeArcadeManagedScope:'child',seemathsExerciseSearch:true,
+    document:{body:{classList:{add(){}}},querySelector:()=>({removeAttribute(){}}),dispatchEvent:()=>false},
+    campaignFromRecipe:()=>({exercises:[]}),localStorage:{setItem(){}},Event,watchProgress(){},
+    levelUploader:(student,key)=>{assert.equal(key(),'seemaths.arcade:assignment:student:child');return state=>calls.push(state.checkpoints);},
+    progressAttempt:()=> 'overall',putAttempt:async a=>calls.push(a)};
+  const start=runInNewContext(source.slice(source.indexOf('export async function')).replace('export ','').replace("await stylesheet('/arcade-player/style.css');",'').replace("await stylesheet('/assignment-arcade/style.css');",'').split("    await import('./app.js');")[0]+'}catch(e){throw e;}};startArcade',context);
+  await start({assignmentId:'assignment',id:'student',recipe:recipe(1,1,5)});
+  const checkpoints={'1-4':{index:1,level:4}};
+  await context.quodeArcadeHost.save({checkpoints});
+  assert.deepEqual(calls,[checkpoints,'overall']);
+});
