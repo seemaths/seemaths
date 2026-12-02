@@ -1102,7 +1102,7 @@ button.level-segment,.level-legend i{background:#d9dee1}
 button.level-segment{width:13px;min-width:0;min-height:0;height:100%;border:0;border-right:1px solid #102a54;border-radius:0;padding:0;box-shadow:none}
 button.level-segment:focus-visible{outline:2px solid #102a54;outline-offset:-3px}
 .stage-bar .independent,.level-legend .independent{background:#00b34c}
-.stage-bar .cleared,.level-legend .cleared{background:#55b5e5}
+.stage-bar .cleared::after,.level-legend .cleared::after{content:"✓";display:grid;place-items:center;height:100%;color:#242424;font:700 11px/1 system-ui}
 .stage-bar .assisted,.level-legend .assisted{background:#ffb300}
 .stage-minutes{align-self:center;min-width:23px;padding-inline:2px;text-align:center;color:white;font:700 11px/1 system-ui;font-variant-numeric:tabular-nums}
 .level-legend,.level-legend span{display:flex;align-items:center;gap:6px}
