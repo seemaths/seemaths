@@ -79,6 +79,13 @@ export async function buildQuodes(output) {
     await write('runtime/exercise-generation.mjs',exercise);
     // These live reward-slider fixes were deployed after the source snapshot.
     // Preserve them explicitly rather than rolling them back during migration.
+    // Keep additional engine imports introduced by newer Quode players.
+    for (const target of ['runtime/arcade/app.js','arcade-player/app.js']) {
+      const app=await readFile(path.join(output,target),'utf8');
+      const imports=/import \{([^}]+)\} from '\.\/engine\.js';/;
+      if(!imports.test(app))throw Error('Missing Arcade engine import in '+target);
+      await write(target,app.replace(imports,(line,names)=>names.split(',').map(n=>n.trim()).includes('COIN_SLIDER')?line:line.replace('} from',',COIN_SLIDER} from')));
+    }
     execFileSync('patch',['--batch','-p1','-d',output],{input:await readFile(new URL('./preserve-live-arcade.patch',import.meta.url))});
 
     await applyPlayerLoadingUI(output);

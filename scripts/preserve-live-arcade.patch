@@ -1,12 +1,5 @@
 --- a/runtime/arcade/app.js
 +++ b/runtime/arcade/app.js
-@@ -1,5 +1,5 @@
- import { fetchExercise } from "/runtime/exercise-generation.mjs";
--import {freshState,stageIndex,chooseType,present,help,answer,event,localStore,validateState,rewardSettings} from './engine.js';
-+import {freshState,stageIndex,chooseType,present,help,answer,event,localStore,validateState,rewardSettings,COIN_SLIDER} from './engine.js';
- import {renderQuestion} from '/runtime/question-sharing.js';
- import {mountQuodeTeaching} from '/runtime/quode-teaching.js';
- import {answersEquivalent} from '/runtime/questionnaire-answer.js';
 @@ -232,9 +232,12 @@
    const form=el('form','reward-form'),settings=rewardSettings(state),fields=[];
    function row(label,range,type){
@@ -23,13 +16,6 @@
      });
 --- a/arcade-player/app.js
 +++ b/arcade-player/app.js
-@@ -1,5 +1,5 @@
- import { fetchExercise } from "/runtime/exercise-generation.mjs";
--import {freshState,stageIndex,chooseType,present,help,answer,event,localStore,validateState,rewardSettings} from './engine.js';
-+import {freshState,stageIndex,chooseType,present,help,answer,event,localStore,validateState,rewardSettings,COIN_SLIDER} from './engine.js';
- import {renderQuestion} from '/runtime/question-sharing.js';
- import {mountQuodeTeaching} from '/runtime/quode-teaching.js';
- import {answersEquivalent} from '/runtime/questionnaire-answer.js';
 @@ -232,9 +232,12 @@
    const form=el('form','reward-form'),settings=rewardSettings(state),fields=[];
    function row(label,range,type){
