@@ -1,5 +1,5 @@
 const duration=seconds=>seconds==null?'Time unavailable':Math.floor(seconds/60)+' min '+seconds%60+' sec';
-const legend='<div class="level-legend"><span><i class="independent"></i>Independent</span><span><i class="assisted"></i>Used Help Me</span><span><i class="cleared"></i>Cleared · help history unavailable</span><span><i></i>No level record</span><span>Numbers show minutes</span></div>';
+const legend='<div class="level-legend"><span><i class="independent"></i>Independent</span><span><i class="assisted"></i>Used Help Me</span><span><i></i>No level record</span><span>Numbers show minutes</span></div>';
 export {legend};
 
 export function stageBars(recipe,student,escape){
