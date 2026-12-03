@@ -103,7 +103,8 @@ test('a stale managed window cannot roll back a finished level or a parent reset
   const {managedProgressStore}=await import('../../public/assignment-arcade/checkpoints.js');
   const map=new Map();
   const storage={getItem:key=>map.get(key)??null,setItem:(key,value)=>map.set(key,value)};
-  const open=()=>managedProgressStore('assignment:child',storage,navigator.locks,()=>{});
+  const locks={request:async(key,callback)=>{assert.equal(key,'assignment:child');return callback();}};
+  const open=()=>managedProgressStore('assignment:child',storage,locks,()=>{});
   const old=open(),current=open();
   assert.equal(old.load(),null);
   assert.equal(current.load(),null);
