@@ -48,3 +48,26 @@ export function levelUploader(student, storageKey, endExercise) {
     if(queued.size)void flush();
   };
 }
+
+// Each managed player remembers the snapshot it opened. The lock makes the
+// comparison and write one operation across windows sharing the same profile.
+export function managedProgressStore(key, storage, locks, onConflict) {
+  let previous;
+  return {
+    load() {
+      previous = storage.getItem(key);
+      return JSON.parse(previous);
+    },
+    async save(state) {
+      await locks.request(key, async () => {
+        if (storage.getItem(key) !== previous) {
+          onConflict();
+          throw new Error('Arcade progress changed in another window. Reopen the exercise.');
+        }
+        const next = JSON.stringify(state);
+        storage.setItem(key, next);
+        previous = next;
+      });
+    },
+  };
+}
