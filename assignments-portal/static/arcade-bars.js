@@ -1,6 +1,6 @@
 const roundedMinutes = seconds => Math.max(1, Math.ceil(seconds / 60));
 const duration = seconds => seconds == null ? 'Time unavailable' : roundedMinutes(seconds) + ' min';
-const legend='<div class="level-legend"><span><i class="independent"></i>Independent</span><span><i class="assisted"></i>Used Help Me</span><span><i></i>No level record</span><span>Numbers show minutes</span></div>';
+const legend='<div class="level-legend"><span><i class="completed"></i>Completed</span><span><i class="assisted"></i>Used Help Me</span><span><i></i>No level record</span><span>Numbers show minutes</span></div>';
 export {legend};
 
 export function stageBars(recipe,student,escape){
@@ -13,15 +13,15 @@ export function stageBars(recipe,student,escape){
     const incomplete=!records.length || (answer.correct && records.length<recipe.levelMax-recipe.levelMin+1);
     const unknown=incomplete || records.some(record=>record.seconds==null);
     const minutes=unknown?'–':roundedMinutes(seconds);
+    const highestCleared = answer.correct ? recipe.levelMax : Math.max(recipe.levelMin - 1, ...Object.keys(answer.levels || {}).map(Number));
     const buttons=[];
     for(let level=recipe.levelMin;level<=recipe.levelMax;level++){
       const record=answer?.levels?.[level];
-      // A legacy independent stage clear proves every level was independent.
-      const independent=record ? record.helped===false : !records.length && answer?.correct===true && !answer.helped;
-      const assisted=record?.helped===true;
-      const status=independent?'Independent':assisted?'Used Help Me':record || answer?.correct?'Cleared · help history unavailable':'No level record';
+      const completed = level <= highestCleared;
+      const assisted = record?.helped === true;
+      const status = assisted ? 'Used Help Me' : completed ? 'Completed' : 'No level record';
       const label=escape(`Stage ${i+1}, ${stage.title}, level ${level}. ${status}. ${duration(record?.seconds)}`);
-      buttons.push(`<button type="button" class="level-segment ${independent?'independent':assisted?'assisted':record?'cleared':''}" data-stage="${i}" data-level="${level}" data-student="${student.id}" title="${label}" aria-label="${label}"></button>`);
+      buttons.push(`<button type="button" class="level-segment ${assisted?'assisted':completed?'completed':''}" data-stage="${i}" data-level="${level}" data-student="${student.id}" title="${label}" aria-label="${label}"></button>`);
     }
     return `<span class="stage-bar" role="group" aria-label="Stage ${i+1}"><span class="level-buttons">${buttons.join('')}</span><span class="stage-minutes" title="Minutes in recorded levels">${minutes}</span></span>`;
   }).join('');

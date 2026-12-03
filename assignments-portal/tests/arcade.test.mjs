@@ -130,10 +130,17 @@ test('assigned order gates play and keeps separate level histories, saves and re
 test('a recovered duration counts toward the total without implying Help Me history',async()=>{
   const {stageBars}=await import('../static/arcade-bars.js');
   const html=stageBars(recipe(1,4,5),{id:'test',answers:[{index:1,correct:true,levels:{4:{seconds:319,helped:null},5:{seconds:872,helped:false}}}]},s=>s);
-  assert.match(html,/class="level-segment cleared"[^>]+Cleared · help history unavailable/);
-  assert.match(html,/class="level-segment independent"/);
-  assert.match(html,/level 4\. Cleared · help history unavailable\. 6 min"/);
+  assert.match(html,/class="level-segment completed"[^>]+Completed/);
+  assert.match(html,/class="level-segment completed"/);
+  assert.match(html,/level 4\. Completed\. 6 min"/);
   assert.match(html,/>20<\/span>/);
+});
+
+test('a later level proves earlier levels were cleared, preserving recorded help',async()=>{
+  const {stageBars}=await import('../static/arcade-bars.js');
+  const html=stageBars(recipe(1,1,5),{id:'test',answers:[{index:1,levels:{3:{seconds:60,helped:true}}}]},String);
+  const colors=[...html.matchAll(/class="level-segment ([^"]*)"/g)].map(match=>match[1]);
+  assert.deepEqual(colors,['completed','completed','assisted','','']);
 });
 
 test('a managed save on a legacy exercise uploads the level and retains the overall attempt',async()=>{
