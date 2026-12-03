@@ -132,7 +132,8 @@ test('a recovered duration counts toward the total without implying Help Me hist
   const html=stageBars(recipe(1,4,5),{id:'test',answers:[{index:1,correct:true,levels:{4:{seconds:319,helped:null},5:{seconds:872,helped:false}}}]},s=>s);
   assert.match(html,/class="level-segment cleared"[^>]+Cleared · help history unavailable/);
   assert.match(html,/class="level-segment independent"/);
-  assert.match(html,/>19<\/span>/);
+  assert.match(html,/level 4\. Cleared · help history unavailable\. 6 min"/);
+  assert.match(html,/>20<\/span>/);
 });
 
 test('a managed save on a legacy exercise uploads the level and retains the overall attempt',async()=>{

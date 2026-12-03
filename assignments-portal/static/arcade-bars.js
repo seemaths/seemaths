@@ -1,4 +1,5 @@
-const duration=seconds=>seconds==null?'Time unavailable':Math.floor(seconds/60)+' min '+seconds%60+' sec';
+const roundedMinutes = seconds => Math.max(1, Math.ceil(seconds / 60));
+const duration = seconds => seconds == null ? 'Time unavailable' : roundedMinutes(seconds) + ' min';
 const legend='<div class="level-legend"><span><i class="independent"></i>Independent</span><span><i class="assisted"></i>Used Help Me</span><span><i></i>No level record</span><span>Numbers show minutes</span></div>';
 export {legend};
 
@@ -11,8 +12,7 @@ export function stageBars(recipe,student,escape){
     const seconds=records.reduce((sum,record)=>sum+(record.seconds ?? 0),0);
     const incomplete=!records.length || (answer.correct && records.length<recipe.levelMax-recipe.levelMin+1);
     const unknown=incomplete || records.some(record=>record.seconds==null);
-    if(!unknown && seconds===0)return '';
-    const minutes=unknown?'–':Math.max(1,Math.floor(seconds/60));
+    const minutes=unknown?'–':roundedMinutes(seconds);
     const buttons=[];
     for(let level=recipe.levelMin;level<=recipe.levelMax;level++){
       const record=answer?.levels?.[level];
