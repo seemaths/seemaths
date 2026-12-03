@@ -88,7 +88,7 @@ test('offline level checkpoints survive a new uploader and retry once per cleare
   const sandbox=vm.createContext({localStorage:storage,window:{addEventListener:(name,fn)=>events.set(name,fn)},
     navigator,AbortSignal,console,setTimeout,clearTimeout,
     fetch:async(url,request)=>{requests.push(JSON.parse(request.body));return {ok:true,status:200};}});
-  const factory=vm.runInContext(source.replace('export function','function')+'\nlevelUploader',sandbox);
+  const factory=vm.runInContext(source.replaceAll('export function','function')+'\nlevelUploader',sandbox);
   const student={assignmentId:'assessment',id:'student',key:'test',sharedAttemptId:'attempt',expiresAt:Infinity};
   const start=()=>factory(student,()=> 'game',()=>{throw Error('Unexpected expiry');});
   const upload=start();

@@ -1,6 +1,6 @@
 import {prefetchQuodes,arcadeAssetRoots} from '/offline-downloads.js';
 import {campaignFromRecipe, progressAttempt} from './campaign.js';
-import {levelUploader} from './checkpoints.js';
+import {levelUploader,managedProgressStore} from './checkpoints.js';
 import {putAttempt} from '/runtime/seemaths-attempts.js';
 import {watchProgress,endUnavailableExercise} from '/student-session.js?v=18';
 
@@ -24,13 +24,31 @@ export async function startArcade(student) {
     root.id='game';root.removeAttribute('aria-label');
     document.title='Arcade · See Maths';
     globalThis.quodeArcadeCampaign=campaign;
-    let upload;
+    let upload, managedStore;
+    function showProgressConflict(){
+      if(document.getElementById('arcade-progress-conflict'))return;
+      const dialog=document.createElement('dialog');
+      dialog.id='arcade-progress-conflict';
+      dialog.textContent='Another Arcade window saved progress. Reopen the exercise to continue.';
+      const reopen=document.createElement('button');
+      reopen.textContent='Reopen exercise';
+      reopen.onclick=()=>location.reload();
+      dialog.addEventListener('cancel',event=>event.preventDefault());
+      dialog.append(reopen);document.body.append(dialog);dialog.showModal();
+    }
     globalThis.quodeArcadeHost={
       initialSeconds:student.activeSeconds || 0,
-      async load(){return JSON.parse(localStorage.getItem(storageKey()) || 'null');},
+      async load(){
+        if(globalThis.quodeArcadeManagedScope){
+          managedStore=managedProgressStore(storageKey(),localStorage,navigator.locks,showProgressConflict);
+          return managedStore.load();
+        }
+        return JSON.parse(localStorage.getItem(storageKey()) || 'null');
+      },
       async save(state){
         if(student.sharedAttemptId) state.attemptId=student.sharedAttemptId;
-        localStorage.setItem(storageKey(),JSON.stringify(state));
+        if(managedStore)await managedStore.save(state);
+        else localStorage.setItem(storageKey(),JSON.stringify(state));
         if (!globalThis.seemathsExerciseSearch) {const url=new URL(location.href);url.searchParams.set('attempt',state.attemptId);history.replaceState(null,'',url);}
         // Scope is assigned during the managed handshake, before the first save.
         upload ??= levelUploader(student,storageKey,status=>endUnavailableExercise(student,status));

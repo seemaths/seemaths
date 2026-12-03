@@ -98,3 +98,21 @@ test('Sit-N-Study receives every failed run followed by the winning five',async(
   assert.deepEqual(delivered.find(e=>e.type==='level-completed').streakRuns,[4,4,5]);
   assert.equal(delivered.filter(e=>e.type==='reward-earned').length,1);
 });
+
+test('a stale managed window cannot roll back a finished level or a parent reset', async()=>{
+  const {managedProgressStore}=await import('../../public/assignment-arcade/checkpoints.js');
+  const map=new Map();
+  const storage={getItem:key=>map.get(key)??null,setItem:(key,value)=>map.set(key,value)};
+  const open=()=>managedProgressStore('assignment:child',storage,navigator.locks,()=>{});
+  const old=open(),current=open();
+  assert.equal(old.load(),null);
+  assert.equal(current.load(),null);
+  const completed={exercises:[{cleared:3}],managedResetId:'first'};
+  await current.save(completed);
+  await assert.rejects(old.save({exercises:[{cleared:2}]}),/changed in another window/);
+  const reopened=open();
+  assert.deepEqual(reopened.load(),completed);
+  await reopened.save({exercises:[{cleared:0}],managedResetId:'next'});
+  await assert.rejects(current.save(completed),/changed in another window/);
+  assert.equal(open().load().managedResetId,'next');
+});
