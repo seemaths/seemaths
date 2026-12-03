@@ -1,4 +1,4 @@
-import {stageBars,legend,createLevelPreview,watchLevels} from './arcade-bars.js?v=2';
+import {stageBars,legend,createLevelPreview,watchLevels} from './arcade-bars.js?v=3';
 import {assignmentDateLabel,assignmentProgressDot} from '/assignment-display.js?v=3';
 import {studentAssignmentURL} from '/assignment-links.js?v=2';
 import '/assignment-library.js?v=2';
