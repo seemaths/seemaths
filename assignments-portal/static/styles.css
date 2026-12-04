@@ -1095,6 +1095,8 @@ dialog .actions {
 .exercise-list-view main{padding-top:16px}
 .exercise-list-view .assignment-toolbar{margin-top:0}
 @media(max-width:540px){.exercise-list-view main{padding-top:12px}}
+.stage-item{display:inline-grid;grid-template-columns:min-content;gap:3px}
+.stage-title{width:0;min-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:500 11px/1.25 system-ui;color:var(--muted)}
 .stage-bar{display:inline-flex;align-items:stretch;background:#102a54;border:1px solid #102a54;border-radius:3px;overflow:visible;height:20px}
 .level-buttons{display:flex}
 button.level-segment:first-child{border-top-left-radius:2px;border-bottom-left-radius:2px}

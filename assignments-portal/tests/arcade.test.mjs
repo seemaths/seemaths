@@ -159,3 +159,19 @@ test('a managed save on a legacy exercise uploads the level and retains the over
   await context.quodeArcadeHost.save({checkpoints});
   assert.deepEqual(calls,[checkpoints,'overall']);
 });
+
+test('returning to a question moves its labelled bar last and keeps its preview index',async()=>{
+  const {stageBars}=await import('../static/arcade-bars.js');
+  const {questionOutcomes,mergeQuestionOutcomes}=await import('../../public/progress-outcomes.js');
+  const r=recipe(2,1,2), state=freshState(campaignFromRecipe(r,'order'));
+  r.stages[0].title='First question';r.stages[1].title='Second question';
+  for(const type of [0,1,0]){
+    present(state,type,{},crypto.randomUUID());answer(state,true,'x');
+  }
+  state.events.forEach((event,index)=>{event.at=new Date(1700000000000+index).toISOString();});
+  const attempt=progressAttempt(state,r);
+  const answers=mergeQuestionOutcomes([],questionOutcomes(attempt,attempt.tracking));
+  const html=stageBars(r,{id:'student',answers},String);
+  assert.deepEqual([...html.matchAll(/class="stage-title" title="([^"]+)"/g)].map(m=>m[1]),['Second question','First question']);
+  assert.match(html,/data-stage="1".*Second question.*data-stage="0".*First question/);
+});

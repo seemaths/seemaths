@@ -346,6 +346,10 @@ def test_arcade_level_checkpoints_are_scoped_and_idempotent(portal):
     assert client.put(path, json=body, headers=auth).json() == saved
     later = client.put(path, json={**body, 'index': 1, 'activeSeconds': 50, 'helped': False}, headers=auth).json()
     assert later['activeSeconds'] == 60
+    assert all(a['lastPlayedAt'] for a in later['answers'])
+    played_at = later['answers'][0]['lastPlayedAt']
+    older = client.put(path, json={**body, 'level': 3, 'lastPlayedAt': played_at - 9000}, headers=auth).json()
+    assert next(a for a in older['answers'] if a['index'] == 2)['lastPlayedAt'] == played_at
     assert {a['index']: a['levels']['2']['helped'] for a in later['answers']} == {1: False, 2: True}
 
 

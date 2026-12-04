@@ -63,7 +63,14 @@ export function progressAttempt(state, recipe) {
     checked:exercise.stats.correct+exercise.stats.wrong > 0,
     correct:exercise.cleared === state.levelCount,
   }));
+  const lastPlayed = new Map();
+  for (const event of state.events || []) {
+    if (event.bonus || !['question-presented','question-answered','help-entered','level-completed'].includes(event.type)) continue;
+    const time = Date.parse(event.at);
+    if (Number.isFinite(time)) lastPlayed.set(event.module, Math.max(time, lastPlayed.get(event.module) || 0));
+  }
   const tracking = Object.fromEntries(state.exercises.map((exercise,i)=>[i,{
+    ...(lastPlayed.has(exercise.id) ? {lastPlayedAt:lastPlayed.get(exercise.id)} : {}),
     checks:Math.min(999,exercise.stats.correct+exercise.stats.wrong), helped:exercise.stats.helped > 0, skipped:false,
   }]));
   return {

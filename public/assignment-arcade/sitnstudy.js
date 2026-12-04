@@ -52,7 +52,7 @@ export function createSitNStudyIntegration({getState,campaign,save,onStatus,onRe
           }
         }
         try{
-          const title=event.bonus||event.module==='bonus'?'Final bonus':campaign.exercises.find(exercise=>exercise.id===event.module)?.displayTitle;
+          const title=event.bonus||event.module==='bonus'?'Final bonus':campaign.exercises.find(exercise=>exercise.id===event.module)?.name;
           await adapter.emit({...event,title:title||event.title});
           done.add(event.id);state.snsDeliveredIds=[...done];
           await save(false);
