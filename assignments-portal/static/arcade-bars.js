@@ -4,10 +4,13 @@ const legend='<div class="level-legend"><span><i class="completed"></i>Completed
 export {legend};
 
 export function stageBars(recipe,student,escape){
-  return recipe.stages.map((stage,i)=>{
-    const answer=student.answers.find(a=>a.index===i+1);
+  const ordered = [...student.answers].sort((a,b) =>
+    (a.lastPlayedAt || 0) - (b.lastPlayedAt || 0) || a.index - b.index);
+  return ordered.map(answer=>{
+    const i=answer.index-1, stage=recipe.stages[i];
+    if(!stage)return '';
     const records=Object.values(answer?.levels || {});
-    const attempted=records.length || answer?.checks>0 || answer?.helped || typeof answer?.correct==='boolean';
+    const attempted=answer.lastPlayedAt || records.length || answer?.checks>0 || answer?.helped || typeof answer?.correct==='boolean';
     if(!attempted)return '';
     const seconds=records.reduce((sum,record)=>sum+(record.seconds ?? 0),0);
     const incomplete=!records.length || (answer.correct && records.length<recipe.levelMax-recipe.levelMin+1);
@@ -23,7 +26,7 @@ export function stageBars(recipe,student,escape){
       const label=escape(`Stage ${i+1}, ${stage.title}, level ${level}. ${status}. ${duration(record?.seconds)}`);
       buttons.push(`<button type="button" class="level-segment ${assisted?'assisted':completed?'completed':''}" data-stage="${i}" data-level="${level}" data-student="${student.id}" title="${label}" aria-label="${label}"></button>`);
     }
-    return `<span class="stage-bar" role="group" aria-label="Stage ${i+1}"><span class="level-buttons">${buttons.join('')}</span><span class="stage-minutes" title="Minutes in recorded levels">${minutes}</span></span>`;
+    return `<span class="stage-item"><span class="stage-bar" role="group" aria-label="Stage ${i+1}"><span class="level-buttons">${buttons.join('')}</span><span class="stage-minutes" title="Minutes in recorded levels">${minutes}</span></span><span class="stage-title" title="${escape(stage.title)}">${escape(stage.title)}</span></span>`;
   }).join('');
 }
 

@@ -53,7 +53,7 @@ function recordClear(a){
   const presented=new Set(state.events.filter(e=>e.type==='question-presented' && e.module===state.exercises[a.type].id && e.level===campaign.levelNumbers[a.level] && !e.bonus).map(e=>e.questionId));
   const helped=a.timing.helped || state.events.some(e=>e.type==='help-entered' && presented.has(e.questionId));
   const index=a.type+1,level=campaign.levelNumbers[a.level];
-  (state.checkpoints ||= {})[a.bonus?'bonus':index+'-'+level]={index,level,bonus:a.bonus,helped,seconds:a.timing.known?Math.min(604800,Math.floor(a.timing.ms/1000)):null,activeSeconds:Math.min(604800,Math.floor(state.activeMillis/1000))};
+  (state.checkpoints ||= {})[a.bonus?'bonus':index+'-'+level]={index,level,lastPlayedAt:Date.now(),bonus:a.bonus,helped,seconds:a.timing.known?Math.min(604800,Math.floor(a.timing.ms/1000)):null,activeSeconds:Math.min(604800,Math.floor(state.activeMillis/1000))};
 }
 async function persist(deliver=true){
   accrueTime();

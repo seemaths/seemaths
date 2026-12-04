@@ -67,6 +67,7 @@ class Join(StrictModel):
 
 
 class Answer(StrictModel):
+    lastPlayedAt: Optional[int] = Field(default=None, ge=0, le=9999999999999, strict=True)
     index: int = Field(ge=1, le=99, strict=True)
     correct: Optional[bool] = Field(default=None, strict=True)
     helped: bool = Field(default=False, strict=True)
@@ -83,6 +84,7 @@ class Progress(StrictModel):
 
 
 class LevelCheckpoint(StrictModel):
+    lastPlayedAt: Optional[int] = Field(default=None, ge=0, le=9999999999999, strict=True)
     index: int = Field(ge=1, le=99, strict=True)
     level: int = Field(ge=1, le=5, strict=True)
     seconds: Optional[int] = Field(ge=0, le=604800, strict=True)
@@ -383,7 +385,8 @@ def create_app(database_url=None, now=None, rate_secret=None):
         with db.connect() as tx:
             row, student = get_student(tx, assignment_id, participant_id, request, lock=True)
             rate(tx, 'progress:'+student['id'], 60, 60)
-            count = json.loads(row['recipe'])['count']
+            recipe = json.loads(row['recipe'])
+            count = recipe['count']
             indices = [a.index for a in body.answers]
             if len(set(indices)) != len(indices) or any(i > count for i in indices):
                 raise HTTPException(422, 'Progress contains invalid question numbers.')
@@ -396,6 +399,13 @@ def create_app(database_url=None, now=None, rate_secret=None):
                 old=outcomes.get(answer['index'],{})
                 correct=True if old.get('correct') is True or answer['correct'] is True else False if old.get('correct') is False or answer['correct'] is False else None
                 outcomes[answer['index']]={**old,'index':answer['index'],'correct':correct,'checks':max(old.get('checks',0),answer['checks']),'helped':bool(old.get('helped') or answer['helped']),'skipped':False if correct is True else bool(old.get('skipped') or answer['skipped'])}
+                if recipe.get('player') == 'arcade':
+                    merged = outcomes[answer['index']]
+                    changed = any(merged[field] != old.get(field) for field in ('correct','checks','helped','skipped'))
+                    played = answer.get('lastPlayedAt')
+                    if played is not None or changed:
+                        now_ms = int(clock() * 1000)
+                        merged['lastPlayedAt'] = max(old.get('lastPlayedAt', 0), min(played or now_ms, now_ms))
             answers=[outcomes[index] for index in sorted(outcomes)]
             # A conditional UPDATE also protects against simultaneous requests on PostgreSQL.
             tx.execute('UPDATE participants SET answers=?,revision=?,updated_at=?,completed_at=?,attempt_id=?,active_seconds=CASE WHEN active_seconds>? THEN active_seconds ELSE ? END '
@@ -426,6 +436,8 @@ def create_app(database_url=None, now=None, rate_secret=None):
             if (body.bonus and not student['completed_at']) or (not body.bonus and key not in levels):
                 if not body.bonus:
                     levels[key] = dict(seconds=body.seconds, helped=body.helped)
+                    now_ms = int(clock() * 1000)
+                    stage['lastPlayedAt'] = max(stage.get('lastPlayedAt', 0), min(body.lastPlayedAt or now_ms, now_ms))
                     stage['helped'] |= body.helped
                     if all(str(level) in levels for level in range(recipe['levelMin'], recipe['levelMax'] + 1)):
                         stage['correct'] = True
