@@ -108,14 +108,26 @@ try {
     assert.equal(await count.getAttribute('min'),'1');
     assert.equal(await count.getAttribute('max'),'20');
     await count.fill('1');
-    assert.equal(await page.locator('#count-value').textContent(),'1 question');
+    assert.equal(await page.locator('#count-value').textContent(),'1');
     await count.fill('20');
-    assert.equal(await page.locator('#count-value').textContent(),'20 questions');
+    assert.equal(await page.locator('#count-value').textContent(),'20');
     const title=page.getByRole('textbox',{name:'Exercise title'});
     assert.match(await title.inputValue(),/^Algebra, Geometry questions on /);
     await title.fill('Questions for practice');
-    const choices=await page.locator('#player-setting label, #order-setting label').evaluateAll(labels=>labels.map(label=>label.getBoundingClientRect().y));
-    assert.ok(Math.max(...choices)-Math.min(...choices)<2);
+    const settings=await page.locator('.settings-grid > :visible').evaluateAll(nodes=>
+      nodes.map(node=>{const {left,right,top,bottom}=node.getBoundingClientRect();return {left,right,top,bottom};}));
+    for(let i=1;i<settings.length;i++){
+      if(viewport.width===390)assert.ok(settings[i].top>=settings[i-1].bottom);
+      else{
+        assert.ok(settings[i].left>=settings[i-1].right);
+        assert.ok(Math.abs(settings[i].bottom-settings[i-1].bottom)<2);
+      }
+    }
+    const focusStyle=await title.evaluate(input=>{
+      const css=getComputedStyle(input);
+      return [css.borderTopWidth,css.borderTopColor,css.outlineStyle,css.boxShadow];
+    });
+    assert.deepEqual(focusStyle,['1px','rgb(20, 99, 65)','none','none']);
     await page.locator('[name=player][value=arcade]').check();
     await page.locator('[name=questionOrder][value=any]').check();
     assert.equal(await gray(actions),false);
@@ -130,7 +142,7 @@ try {
       await page.locator('.exercise-share.is-ready').waitFor();
       await verifySelection();
       for(let i=0;i<4;i++)await completed(i);
-      for(const field of ['player']){
+      for(const field of ['player','questionOrder']){
         assert.equal(await gray(page.locator(`[name="${field}"]:checked + span`)),false);
         assert.equal(await gray(page.locator(`[name="${field}"]:not(:checked) + span`)),true);
         assert.equal(await page.locator(`[name="${field}"]:checked`).evaluate(node=>getComputedStyle(node).opacity),'0');
@@ -152,7 +164,7 @@ try {
     assert.equal(await gray(other),false);
     assert.deepEqual(await symbolAppearance(geometry),originalGeometry);
     assert.equal(await page.locator('[name=player]:checked').inputValue(),'standard');
-    assert.equal(await page.locator('[name=questionOrder]').isChecked(),false);
+    assert.equal(await page.locator('[name=questionOrder]:checked').inputValue(),'sequential');
     assert.equal(await page.evaluate(()=>sessionStorage.getItem('focus-proof-preference')),'saved');
     assert.ok(await page.evaluate(()=>new Promise(resolve=>{
       const open=indexedDB.open('seemaths-attempts',1);

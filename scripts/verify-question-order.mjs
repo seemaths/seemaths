@@ -14,7 +14,7 @@ try {
       await page.locator(`[data-mode="${mode==='arcade'?'practice':mode}"]`).click();
       await page.locator('#count-range').fill('4');
       assert.equal(await page.getByRole('slider').count(),1);
-      assert.equal(await page.locator('[name=questionOrder]').isChecked(),false);
+      assert.equal(await page.locator('[name=questionOrder]:checked').inputValue(),'sequential');
       if(mode==='arcade')await page.locator('[name=player][value=arcade]').check();
       if(order==='any')await page.locator('[name=questionOrder][value=any]').check();
       const created=page.waitForResponse(r=>r.url().endsWith('/api/assignments') && r.request().method()==='POST');

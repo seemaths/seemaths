@@ -8,7 +8,7 @@
   <meta property="og:title" content="See Maths">
   <meta property="og:url" content="https://seemaths.org/">
   <link rel="icon" href="/favicon.svg?v=division" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles.css?v=exercise-title-1">
+  <link rel="stylesheet" href="/styles.css?v=builder-controls-1">
   <link rel="stylesheet" href="/runtime/page-layout.css">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=division">
@@ -18,7 +18,7 @@
   <title>See Maths</title>
   <link rel="stylesheet" href="/assignment-library.css?v=1">
   <script src="/assignment-library.js?v=2" defer></script>
-  <script src="/script.js?v=exercise-title-1" defer></script>
+  <script src="/script.js?v=builder-controls-1" defer></script>
   <link rel="stylesheet" href="/seemaths-brand.css?v=1">
 </head>
 <body>
@@ -90,27 +90,42 @@
       <section class="step preferences" id="settings-step" aria-labelledby="settings-title" hidden>
         <h2 id="settings-title" class="visually-hidden">Settings</h2>
         <div class="settings-grid">
-          <div class="setting question-setting">
-            <label for="count-range">Questions (5 levels per question) <output id="count-value" for="count-range">20 questions</output></label>
-            <input id="question-count" name="count" type="hidden" min="1" max="20" value="20">
-            <input id="count-range" class="range" aria-label="Number of questions (5 levels per question)" type="range" min="1" max="20" value="20">
-            <div class="range-labels" aria-hidden="true"><span>1</span><span>20</span></div>
-          </div>
           <div class="setting" id="title-setting">
             <label for="exercise-title">Exercise title</label>
             <input id="exercise-title" type="text" maxlength="160" autocomplete="off">
           </div>
+          <div class="setting question-setting">
+            <label for="count-range">Questions (5 levels per question)</label>
+            <div class="count-slider">
+              <input id="count-range" name="count" class="range" aria-label="Number of questions (5 levels per question)" type="range" min="1" max="20" value="20">
+              <div class="count-scale"><output id="count-value" for="count-range" aria-hidden="true">20</output></div>
+            </div>
+          </div>
+          <fieldset class="player-setting" id="player-setting">
+            <legend class="visually-hidden">Player</legend>
+            <label><input type="radio" name="player" value="standard" checked><span>Standard</span></label>
+            <label><input type="radio" name="player" value="arcade"><span>Arcade</span></label>
+          </fieldset>
+          <fieldset class="player-setting" id="order-setting">
+            <legend class="visually-hidden">Question order</legend>
+            <label><input type="radio" name="questionOrder" value="sequential" checked><span>Sequential</span></label>
+            <label><input type="radio" name="questionOrder" value="any"><span>Any order</span></label>
+          </fieldset>
+          <fieldset class="duration-setting" id="duration-setting" hidden>
+            <legend>Time</legend>
+            <div class="duration-row">
+              <div class="number-control duration-control"><label class="visually-hidden" for="exam-minutes">Exam duration in minutes</label><input id="exam-minutes" name="minutes" type="number" min="1" max="180" value="30" inputmode="numeric"><span>minutes</span></div>
+              <div class="duration-presets" aria-label="Exam duration presets">
+                <button type="button" data-minutes="5" aria-pressed="false">5 min</button>
+                <button type="button" data-minutes="15" aria-pressed="false">15 min</button>
+                <button type="button" data-minutes="30" aria-pressed="true">30 min</button>
+                <button type="button" data-minutes="60" aria-pressed="false">60 min</button>
+                <button type="button" data-minutes="120" aria-pressed="false">2 hours</button>
+                <button type="button" data-minutes="180" aria-pressed="false">3 hours</button>
+              </div>
+            </div>
+          </fieldset>
         </div>
-        <div class="exercise-bottom-row">
-        <fieldset class="player-setting" id="player-setting">
-          <legend class="visually-hidden">Player</legend>
-          <label><input type="radio" name="player" value="standard" checked><span>Standard</span></label>
-          <label><input type="radio" name="player" value="arcade"><span>Arcade</span></label>
-        </fieldset>
-        <fieldset class="player-setting" id="order-setting">
-          <legend class="visually-hidden">Question order</legend>
-          <label><input type="checkbox" name="questionOrder" value="any"><span>Any order</span></label>
-        </fieldset>
         <section class="exercise-share" id="exercise-share" aria-label="Share exercise" aria-hidden="true" inert>
           <div class="exercise-share-content">
           <a id="exercise-share-url" class="exercise-share-url"></a>
@@ -126,21 +141,6 @@
           </div>
           <span id="share-feedback" class="visually-hidden" role="status" aria-live="polite"></span>
         </section>
-        </div>
-        <fieldset class="duration-setting" id="duration-setting" hidden>
-          <legend>Time</legend>
-          <div class="duration-row">
-            <div class="number-control duration-control"><label class="visually-hidden" for="exam-minutes">Exam duration in minutes</label><input id="exam-minutes" name="minutes" type="number" min="1" max="180" value="30" inputmode="numeric"><span>minutes</span></div>
-            <div class="duration-presets" aria-label="Exam duration presets">
-              <button type="button" data-minutes="5" aria-pressed="false">5 min</button>
-              <button type="button" data-minutes="15" aria-pressed="false">15 min</button>
-              <button type="button" data-minutes="30" aria-pressed="true">30 min</button>
-              <button type="button" data-minutes="60" aria-pressed="false">60 min</button>
-              <button type="button" data-minutes="120" aria-pressed="false">2 hours</button>
-              <button type="button" data-minutes="180" aria-pressed="false">3 hours</button>
-            </div>
-          </div>
-        </fieldset>
       </section>
 
       <section class="finish" id="finish-step" aria-label="Your activity link" hidden>

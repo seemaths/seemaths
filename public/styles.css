@@ -54,7 +54,9 @@ button:disabled{opacity:.45;cursor:default}
 .topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false]{filter:grayscale(1)}
 .topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false] .topic-symbol{filter:blur(.4px);opacity:.32}
 .topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false] .topic-name{color:#9297a2}
-.topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false]:is(:hover,:focus-visible) .topic-symbol{opacity:.55;filter:none}
+.topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false]:enabled:is(:hover,:focus-visible) .topic-symbol{opacity:.55;filter:none}
+.topic-tile:disabled{cursor:default}
+.topic-tile:disabled:hover .topic-symbol{transform:none;box-shadow:none}
 
 /* Horizontal progress below the topic buttons. */
 .topic-step{margin-bottom:0}
@@ -186,15 +188,34 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 .exercise-share-url:hover,.exercise-share-url:focus-visible{text-decoration:underline}
 
 #exercise-title{width:100%;min-height:40px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;color:var(--ink);background:#fff}
-.exercise-bottom-row #player-setting{flex:0 1 196px;min-width:0}
-.exercise-bottom-row #order-setting{display:block;flex:0 0 auto;width:auto}
-#order-setting label{display:flex;align-items:center;gap:6px;padding-inline:8px}
-#order-setting input{position:static;width:16px;height:16px;opacity:1;accent-color:var(--teal)}
-#order-setting label span{padding-inline:0;white-space:nowrap;background:transparent;color:var(--teal-dark)}
-@media(max-width:540px){
-  .activity-controls .settings-grid{grid-template-columns:minmax(0,1fr);gap:16px}
-  .exercise-bottom-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:8px}
-  .exercise-bottom-row #player-setting{width:100%;max-width:196px}
-  .exercise-share{grid-column:1/-1}
-  #player-setting label span{padding-inline:7px}
+
+#exercise-title:focus{outline:none;border-color:#146341;box-shadow:none}
+.activity-controls{grid-template-columns:minmax(0,1fr);gap:22px;padding-top:38px}
+.activity-controls .settings-grid{display:flex;align-items:flex-end;gap:16px}
+.activity-controls .setting{flex:1 1 0}
+.activity-controls .setting>label{display:block;min-height:0;margin:0 0 8px}
+.settings-grid .player-setting{width:auto;min-width:0;margin:0;flex:none}
+.player-setting label span{white-space:nowrap}
+.count-slider{--thumb-size:30px;position:relative;display:flex;align-items:center;height:40px}
+.count-slider .range{height:var(--thumb-size);margin:0;background:linear-gradient(#c5dfdc,#c5dfdc) center/100% 6px no-repeat}
+.count-slider .range::-webkit-slider-thumb{width:var(--thumb-size);height:var(--thumb-size)}
+.count-slider .range::-moz-range-thumb{width:var(--thumb-size);height:var(--thumb-size)}
+.count-slider .range:focus-visible{outline:2px solid var(--teal-dark);outline-offset:2px}
+.count-scale{position:absolute;inset:50% calc(var(--thumb-size) / 2) auto;pointer-events:none}
+.count-scale output{position:absolute;left:100%;transform:translate(-50%,-50%);color:#fff;font-size:14px;line-height:1;font-variant-numeric:tabular-nums}
+.activity-controls .actions{flex-direction:row;justify-content:flex-end}
+.activity-controls .actions button{flex:none;width:auto;padding-inline:24px}
+.exercise-share:not(.is-ready){display:none}
+.exercise-share.is-ready{margin-top:18px}
+.settings-grid .duration-setting{flex:1.2;min-width:0;margin:0;padding:0;border:0}
+.settings-grid .duration-setting legend{margin-bottom:8px}
+.settings-grid .duration-row{gap:6px}
+.settings-grid .duration-control,.settings-grid .duration-presets button{min-height:32px}
+.settings-grid .duration-control input{width:58px;min-height:32px;font-size:16px;padding:4px}
+.settings-grid .duration-presets{gap:4px}
+.settings-grid .duration-presets button{font-size:12px;padding:3px 6px}
+@media(max-width:800px){
+  .activity-controls .settings-grid{flex-direction:column;align-items:stretch;gap:18px}
+  .settings-grid .duration-presets{width:auto}
+  .activity-controls .actions button{flex:1;padding-inline:8px}
 }
