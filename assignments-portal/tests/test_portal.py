@@ -138,7 +138,7 @@ def test_only_student_activity_renews_expiry(portal):
     client, now, _ = portal
     item = assignment(client)
     path = '/api/assignments/' + item['id']
-    assert item['expiresAt'] == now[0] + 48 * 3600
+    assert item['expiresAt'] == now[0] + 72 * 3600
     key = secrets.token_urlsafe(32)
     now[0] += IDLE_WINDOW - 1
     learner, auth = student(client, item, key)
@@ -274,7 +274,7 @@ def test_standard_legacy_resolve_identity_is_unchanged(portal):
     assert client.post('/api/assignments/resolve',json={**legacy,'player':'standard'}).json()['id'] == expected
 
 
-def test_four_digit_references_are_unique_and_expire_after_two_days(portal,monkeypatch):
+def test_four_digit_references_are_unique_and_expire_after_three_days(portal,monkeypatch):
     client,now,_=portal
     candidates=iter([42,42,43])
     monkeypatch.setattr('app.secrets.randbelow',lambda bound:next(candidates))
