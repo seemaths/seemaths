@@ -13,9 +13,8 @@ try {
       await page.locator('[data-topic="number"]').click();
       await page.locator(`[data-mode="${mode==='arcade'?'practice':mode}"]`).click();
       await page.locator('#count-range').fill('4');
-      await page.locator('#level-min').fill('2');
-      await page.locator('#level-max').fill('3');
-      assert.equal(await page.locator('[name=questionOrder]:checked').inputValue(),'sequential');
+      assert.equal(await page.getByRole('slider').count(),1);
+      assert.equal(await page.locator('[name=questionOrder]').isChecked(),false);
       if(mode==='arcade')await page.locator('[name=player][value=arcade]').check();
       if(order==='any')await page.locator('[name=questionOrder][value=any]').check();
       const created=page.waitForResponse(r=>r.url().endsWith('/api/assignments') && r.request().method()==='POST');
@@ -32,7 +31,7 @@ try {
         const cards=page.locator('article.stage:not(.bonus)');
         await cards.first().waitFor();
         assert.equal(await cards.count(),4);
-        assert.deepEqual(await cards.first().locator('.level-choice').allTextContents(),['2','3']);
+        assert.deepEqual(await cards.first().locator('.level-choice').allTextContents(),['1','2','3','4','5']);
         assert.equal(await cards.last().getByRole('button',{name:/Level 3/}).isEnabled(),order==='any');
         const card=order==='any'?cards.last():cards.first();
         await card.locator('.level-choice').nth(order==='any'?1:0).click();
@@ -45,7 +44,7 @@ try {
           await page.getByRole('button',{name:'Journey'}).click();
         }
         await page.reload();
-        await card.getByRole('button',{name:order==='any'?'Level 3':'Level 2',exact:true}).click();
+        await card.getByRole('button',{name:order==='any'?'Level 2':'Level 1',exact:true}).click();
         await page.locator('.arcade-question .paper-question').waitFor();
         assert.equal(await page.locator('.paper-prompt').innerText(),prompt);
       }else if(mode==='practice'){

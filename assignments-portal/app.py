@@ -61,6 +61,10 @@ class Recipe(StrictModel):
         return self
 
 
+class CreateRecipe(Recipe):
+    title: Optional[str] = Field(default=None, min_length=1, max_length=160)
+
+
 class Join(StrictModel):
     # A browser-generated secret makes join retries idempotent. Never a display number.
     credential: str = Field(pattern=r'^[A-Za-z0-9_-]{43,86}$')
@@ -217,7 +221,9 @@ def create_app(database_url=None, now=None, rate_secret=None):
             raise HTTPException(403, 'Open your private link to access this page.')
 
     def public(row):
-        return dict(id=row['id'], reference=row['reference'], recipe=json.loads(row['recipe']),
+        recipe = json.loads(row['recipe'])
+        title = recipe.pop('title', None)
+        return dict(id=row['id'], reference=row['reference'], title=title, recipe=recipe,
                     createdAt=row['created_at'], expiresAt=row['expires_at'], closed=bool(row['closed']),
                     studentCount=int(row['student_count']) if 'student_count' in row.keys() else 0)
 
@@ -280,7 +286,7 @@ def create_app(database_url=None, now=None, rate_secret=None):
         return {**result, **({'managementToken': credential} if expose_management else {})}
 
     @app.post('/api/assignments', status_code=201)
-    def create(recipe: Recipe, request: Request):
+    def create(recipe: CreateRecipe, request: Request):
         if recipe.questionOrder is None:
             recipe.questionOrder = 'sequential'
         return create_record(recipe, request)
@@ -502,7 +508,7 @@ def create_app(database_url=None, now=None, rate_secret=None):
         with db.connect() as tx:
             row = assignment(tx, assignment_id)
             recipe = json.loads(row['recipe'])
-        return RedirectResponse('/play?' + urlencode({**{k:v for k,v in recipe.items() if k != 'stages'}, 'assignment': str(assignment_id)}))
+        return RedirectResponse('/play?' + urlencode({**{k:v for k,v in recipe.items() if k not in ('stages','title')}, 'assignment': str(assignment_id)}))
 
     @app.get('/')
     @app.get('/exercises')

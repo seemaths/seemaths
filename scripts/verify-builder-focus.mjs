@@ -104,6 +104,11 @@ try {
     assert.equal(await gray(page.locator('#player-setting')),false);
     assert.equal(await gray(page.locator('#order-setting')),false);
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    const title=page.getByRole('textbox',{name:'Exercise title'});
+    assert.match(await title.inputValue(),/^Algebra, Geometry questions on /);
+    await title.fill('Questions for practice');
+    const choices=await page.locator('#player-setting label, #order-setting label').evaluateAll(labels=>labels.map(label=>label.getBoundingClientRect().y));
+    assert.ok(Math.max(...choices)-Math.min(...choices)<2);
     await page.locator('[name=player][value=arcade]').check();
     await page.locator('[name=questionOrder][value=any]').check();
     assert.equal(await gray(actions),false);
@@ -114,10 +119,11 @@ try {
       const response=await created;assert.equal(response.status(),201);
       const exercise=await response.json();
       assert.equal(exercise.recipe.questionOrder,'any');
+      assert.equal(exercise.title,'Questions for practice');
       await page.locator('.exercise-share.is-ready').waitFor();
       await verifySelection();
       for(let i=0;i<4;i++)await completed(i);
-      for(const field of ['player','questionOrder']){
+      for(const field of ['player']){
         assert.equal(await gray(page.locator(`[name="${field}"]:checked + span`)),false);
         assert.equal(await gray(page.locator(`[name="${field}"]:not(:checked) + span`)),true);
         assert.equal(await page.locator(`[name="${field}"]:checked`).evaluate(node=>getComputedStyle(node).opacity),'0');
@@ -139,7 +145,7 @@ try {
     assert.equal(await gray(other),false);
     assert.deepEqual(await symbolAppearance(geometry),originalGeometry);
     assert.equal(await page.locator('[name=player]:checked').inputValue(),'standard');
-    assert.equal(await page.locator('[name=questionOrder]:checked').inputValue(),'sequential');
+    assert.equal(await page.locator('[name=questionOrder]').isChecked(),false);
     assert.equal(await page.evaluate(()=>sessionStorage.getItem('focus-proof-preference')),'saved');
     assert.ok(await page.evaluate(()=>new Promise(resolve=>{
       const open=indexedDB.open('seemaths-attempts',1);

@@ -184,3 +184,17 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 .exercise-share-content .exercise-share-actions button,.exercise-share-content .exercise-share-actions a{flex:1 1 0;min-width:0}
 
 .exercise-share-url:hover,.exercise-share-url:focus-visible{text-decoration:underline}
+
+#exercise-title{width:100%;min-height:40px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;color:var(--ink);background:#fff}
+.exercise-bottom-row #player-setting{flex:0 1 196px;min-width:0}
+.exercise-bottom-row #order-setting{display:block;flex:0 0 auto;width:auto}
+#order-setting label{display:flex;align-items:center;gap:6px;padding-inline:8px}
+#order-setting input{position:static;width:16px;height:16px;opacity:1;accent-color:var(--teal)}
+#order-setting label span{padding-inline:0;white-space:nowrap;background:transparent;color:var(--teal-dark)}
+@media(max-width:540px){
+  .activity-controls .settings-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+  .exercise-bottom-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:8px}
+  .exercise-bottom-row #player-setting{width:100%;max-width:196px}
+  .exercise-share{grid-column:1/-1}
+  #player-setting label span{padding-inline:7px}
+}
