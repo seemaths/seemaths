@@ -102,7 +102,7 @@
   const sharedAssignments = new Map();
   function updateCopyLabel() {
     const assignment = topic && mode ? sharedAssignments.get(activityUrl()) : null;
-    $('copy-link-label').textContent = assignment ? `Exercise ${assignment.reference}` : 'Create Exercise';
+    $('copy-link-label').textContent = assignment ? `Exercise ${assignment.reference}` : 'Create exercise';
     updateSharing(assignment);
   }
   let sharedURL = '', sharedTitle = '', sharedManagementURL = '';
@@ -113,7 +113,7 @@
     if (sharedManagementURL) link.href = sharedManagementURL;
     else link.removeAttribute('href');
     link.title = assignment ? `View exercise ${assignment.reference} progress` : '';
-    $('copy-link').title = assignment ? `View exercise ${assignment.reference} progress` : 'Create Exercise';
+    $('copy-link').title = assignment ? `View exercise ${assignment.reference} progress` : 'Create exercise';
     sharedTitle = assignment ? `See Maths · Exercise ${assignment.reference}` : '';
     $('exercise-share').classList.toggle('is-ready', Boolean(sharedURL));
     $('exercise-share').inert = !sharedURL;
@@ -162,9 +162,9 @@
     $('open-activity').disabled = true;
     $('copy-link').disabled = true;
     $('copy-feedback').hidden = true;
-    $('copy-link-label').textContent = 'Create Exercise';
+    $('copy-link-label').textContent = 'Create exercise';
     updateSharing(null);
-    $('open-activity-label').textContent = 'Self Study';
+    $('open-activity-label').textContent = 'Self study';
     $('activity-link').value = '';
     $('activity-summary').textContent = '';
     $('status').textContent = '';
@@ -237,10 +237,10 @@
         return false;
       }
     }
-    return !!topic && !!mode;
+    return !!topic && !!mode && $('count-range').valueAsNumber > 0;
   }
   function activityUrl() {
-    const params = new URLSearchParams({topic, mode, count:String(bounded($('count-range'),20)), levelMin:'1', levelMax:'5', blueprint});
+    const params = new URLSearchParams({topic, mode, count:String(bounded($('count-range'),10)), levelMin:'1', levelMax:'5', blueprint});
     if (mode === 'exam' || mode === 'practice') params.set('questionOrder', form.elements.questionOrder.value);
     params.set('player', mode === 'practice' ? form.elements.player.value : 'standard');
     if (mode === 'exam') params.set('minutes', String(bounded($('exam-minutes'),30)));
@@ -263,12 +263,15 @@
     $('order-setting').hidden = $('title-setting').hidden = !['practice','exam'].includes(mode);
     if (!titleEdited) $('exercise-title').value = defaultTitle();
     $('player-setting').hidden = mode !== 'practice';
-    $('open-activity-label').textContent = 'Self Study';
+    $('open-activity-label').textContent = 'Self study';
     $('activity-link').value = activityUrl();
-    const count = bounded($('count-range'),20);
+    const count = bounded($('count-range'),10);
+    const noQuestions = count === 0;
+    $('open-activity').disabled = noQuestions;
+    $('copy-link').disabled = noQuestions;
     updateCount();
     const duration = mode === 'exam' ? ` · ${bounded($('exam-minutes'),30)} minutes` : '';
-    $('activity-summary').textContent = `${topic.split(',').map(t => topics[t]).join(', ')} · ${count} ${count === 1 ? 'question' : 'questions'} · levels 1–5${duration}`;
+    $('activity-summary').textContent = `${topic.split(',').map(t => topics[t]).join(', ')} · ${count} ${count === 1 ? 'question' : 'questions'}${duration}`;
     $('status').textContent = '';
     document.querySelectorAll('[data-minutes]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.minutes) === Number($('exam-minutes').value))));
   }

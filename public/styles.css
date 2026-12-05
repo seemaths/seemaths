@@ -196,15 +196,19 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 .activity-controls .setting>label{display:block;min-height:0;margin:0 0 8px}
 .settings-grid .player-setting{width:auto;min-width:0;margin:0;flex:none}
 .player-setting label span{white-space:nowrap}
-.count-slider{--thumb-size:30px;position:relative;display:flex;align-items:center;height:40px}
+.count-row{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:14px}
+.count-slider{flex:1;min-width:0;--thumb-size:30px;position:relative;display:flex;align-items:center;height:40px}
 .count-slider .range{height:var(--thumb-size);margin:0;background:linear-gradient(#c5dfdc,#c5dfdc) center/100% 6px no-repeat}
 .count-slider .range::-webkit-slider-thumb{width:var(--thumb-size);height:var(--thumb-size)}
 .count-slider .range::-moz-range-thumb{width:var(--thumb-size);height:var(--thumb-size)}
 .count-slider .range:focus-visible{outline:2px solid var(--teal-dark);outline-offset:2px}
 .count-scale{position:absolute;inset:50% calc(var(--thumb-size) / 2) auto;pointer-events:none}
-.count-scale output{position:absolute;left:100%;transform:translate(-50%,-50%);color:#fff;font-size:14px;line-height:1;font-variant-numeric:tabular-nums}
-.activity-controls .actions{flex-direction:row;justify-content:flex-end}
-.activity-controls .actions button{flex:none;width:auto;padding-inline:24px}
+.count-scale output{position:absolute;left:50%;transform:translate(-50%,-50%);color:#fff;font-size:14px;line-height:1;font-variant-numeric:tabular-nums}
+.activity-controls .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;width:min(100%,380px);margin:0 auto}
+.activity-controls .actions :is(.primary-button,.copy-button){width:100%;padding-inline:8px;background:#12564b;color:#fff}
+.activity-controls .actions .primary-button{border-radius:12px 3px 3px 12px}
+.activity-controls .actions .copy-button{border-radius:3px 12px 12px 3px}
+.activity-controls .actions button:enabled:hover{background:#0b4239}
 .exercise-share:not(.is-ready){display:none}
 .exercise-share.is-ready{margin-top:18px}
 .settings-grid .duration-setting{flex:1.2;min-width:0;margin:0;padding:0;border:0}
