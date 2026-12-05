@@ -134,7 +134,7 @@ try {
       const css=getComputedStyle(input);
       return [css.borderTopWidth,css.borderTopColor,css.outlineStyle,css.boxShadow,css.backgroundColor];
     });
-    assert.deepEqual(focusStyle,['2px','rgb(20, 99, 65)','none','none','rgb(231, 245, 235)']);
+    assert.deepEqual(focusStyle,['2px','rgb(7, 126, 120)','none','none','rgb(231, 245, 235)']);
     await page.locator('[name=player][value=arcade]').check();
     await page.locator('[name=questionOrder][value=any]').check();
     assert.equal(await gray(actions),false);
