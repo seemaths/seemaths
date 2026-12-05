@@ -191,6 +191,15 @@
     section.classList.add('revealed');
   }
   let scrollFrame = 0;
+  function scrollToPageBottom() {
+    cancelAnimationFrame(scrollFrame);
+    scrollFrame = requestAnimationFrame(() => {
+      window.scrollTo({
+        top:document.scrollingElement.scrollHeight,
+        behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+      });
+    });
+  }
   function followSelection(selected, next = selected) {
     cancelAnimationFrame(scrollFrame);
     scrollFrame = requestAnimationFrame(() => {
@@ -299,13 +308,7 @@
     document.querySelectorAll('[data-mode]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
     reveal('settings-step'); reveal('finish-step'); update();
     if (mode === 'practice' && matchMedia('(max-width:800px)').matches) {
-      cancelAnimationFrame(scrollFrame);
-      scrollFrame = requestAnimationFrame(() => {
-        window.scrollTo({
-          top:document.scrollingElement.scrollHeight,
-          behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
-        });
-      });
+      scrollToPageBottom();
     } else {
       followSelection(button, document.querySelector('.settings-grid > :not([hidden])'));
     }
@@ -359,6 +362,13 @@
     updateCopyLabel();
     return assignment.studentURL;
   }
+  let copyNoticeTimer;
+  function showMobileCopyNotice() {
+    $('share-feedback').textContent = 'Exercise link copied';
+    clearTimeout(copyNoticeTimer);
+    copyNoticeTimer = setTimeout(() => { $('share-feedback').textContent = ''; }, 4000);
+    scrollToPageBottom();
+  }
   $('share-copy').addEventListener('click', async () => {
     if (!sharedURL) return;
     const copyingURL = sharedURL;
@@ -368,7 +378,8 @@
       if (copyingURL !== sharedURL) return;
       $('share-copy').classList.add('is-copied');
       $('share-copy').setAttribute('aria-label', 'Link copied'); $('share-copy').title = 'Link copied';
-      $('share-feedback').textContent = 'Link copied';
+      if (matchMedia('(max-width:800px)').matches) showMobileCopyNotice();
+      else $('share-feedback').textContent = 'Link copied';
     } catch {
       if (copyingURL !== sharedURL) return;
       $('activity-link').value = sharedURL; $('activity-link').hidden = false;
@@ -405,7 +416,8 @@
       if (creatingBlueprint !== blueprint) return;
       $('activity-link').hidden = true;
       $('status').textContent = '';
-      $('copy-feedback').hidden = false;
+      if (matchMedia('(max-width:800px)').matches) showMobileCopyNotice();
+      else $('copy-feedback').hidden = false;
     } catch {
       if (creatingBlueprint !== blueprint) return;
       $('activity-link').hidden = false; $('activity-link').focus(); $('activity-link').select();
