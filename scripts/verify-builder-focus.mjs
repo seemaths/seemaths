@@ -104,6 +104,13 @@ try {
     assert.equal(await gray(page.locator('#player-setting')),false);
     assert.equal(await gray(page.locator('#order-setting')),false);
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    const count=page.getByRole('slider',{name:'Number of questions (5 levels per question)'});
+    assert.equal(await count.getAttribute('min'),'1');
+    assert.equal(await count.getAttribute('max'),'20');
+    await count.fill('1');
+    assert.equal(await page.locator('#count-value').textContent(),'1 question');
+    await count.fill('20');
+    assert.equal(await page.locator('#count-value').textContent(),'20 questions');
     const title=page.getByRole('textbox',{name:'Exercise title'});
     assert.match(await title.inputValue(),/^Algebra, Geometry questions on /);
     await title.fill('Questions for practice');

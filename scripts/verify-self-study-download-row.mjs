@@ -25,7 +25,7 @@ try {
     await page.goto(origin);
     await page.getByRole('button', {name:'Geometry', exact:true}).click();
     await page.getByRole('button', {name:'Practice', exact:true}).click();
-    await page.locator('#count-range').fill('99');
+    await page.locator('#count-range').fill('20');
     await page.getByRole('button', {name:'Self Study', exact:true}).click();
     const panel = page.locator('.seemaths-downloads');
     await page.waitForFunction(() => {
