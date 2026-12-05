@@ -8,7 +8,7 @@
   <meta property="og:title" content="See Maths">
   <meta property="og:url" content="https://seemaths.org/">
   <link rel="icon" href="/favicon.svg?v=division" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles.css?v=completed-choices-1">
+  <link rel="stylesheet" href="/styles.css?v=exercise-title-1">
   <link rel="stylesheet" href="/runtime/page-layout.css">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=division">
@@ -18,7 +18,7 @@
   <title>See Maths</title>
   <link rel="stylesheet" href="/assignment-library.css?v=1">
   <script src="/assignment-library.js?v=2" defer></script>
-  <script src="/script.js?v=completed-choices-1" defer></script>
+  <script src="/script.js?v=exercise-title-1" defer></script>
   <link rel="stylesheet" href="/seemaths-brand.css?v=1">
 </head>
 <body>
@@ -96,14 +96,10 @@
             <input id="count-range" class="range" aria-label="Number of questions" type="range" min="1" max="99" value="20">
             <div class="range-labels" aria-hidden="true"><span>1</span><span>99</span></div>
           </div>
-          <fieldset class="setting difficulty-setting">
-            <legend>Difficulty <output id="difficulty-value" for="level-min level-max">1–5</output></legend>
-            <div class="difficulty-slider">
-              <input id="level-min" class="range" name="levelMin" type="range" min="1" max="5" value="1" aria-label="Minimum difficulty">
-              <input id="level-max" class="range" name="levelMax" type="range" min="1" max="5" value="5" aria-label="Maximum difficulty">
-            </div>
-            <div class="range-labels" aria-hidden="true"><span>1</span><span>5</span></div>
-          </fieldset>
+          <div class="setting" id="title-setting">
+            <label for="exercise-title">Exercise title</label>
+            <input id="exercise-title" type="text" maxlength="160" autocomplete="off">
+          </div>
         </div>
         <div class="exercise-bottom-row">
         <fieldset class="player-setting" id="player-setting">
@@ -113,8 +109,7 @@
         </fieldset>
         <fieldset class="player-setting" id="order-setting">
           <legend class="visually-hidden">Question order</legend>
-          <label><input type="radio" name="questionOrder" value="sequential" checked><span>Sequential</span></label>
-          <label><input type="radio" name="questionOrder" value="any"><span>Any order</span></label>
+          <label><input type="checkbox" name="questionOrder" value="any"><span>Any order</span></label>
         </fieldset>
         <section class="exercise-share" id="exercise-share" aria-label="Share exercise" aria-hidden="true" inert>
           <div class="exercise-share-content">

@@ -57,6 +57,7 @@
   });
 
   let topic = null;
+  let titleEdited = false;
   const selectedTopics = new Set();
   const subjectOrder = ['algebra','arithmetic','geometry','measurement','number','statistics'];
   let mode = null;
@@ -142,6 +143,7 @@
     cancelAnimationFrame(scrollFrame);
     document.body.classList.remove('builder-started');
     form.reset();
+    titleEdited = false;
     $('question-count').value = '20';
     topic = null;
     mode = null;
@@ -167,18 +169,21 @@
     $('activity-summary').textContent = '';
     $('status').textContent = '';
     $('count-value').textContent = '20 questions';
-    $('difficulty-value').textContent = '1–5';
-    const slider = document.querySelector('.difficulty-slider');
-    slider.style.setProperty('--low', '0%');
-    slider.style.setProperty('--high', '100%');
-    $('level-min').style.zIndex = '1';
     document.querySelectorAll('[data-minutes]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.minutes === '30')));
     window.scrollTo({top:0, behavior:'instant'});
   }
   // pageshow also runs when Back restores this page from the browser's cache.
   window.addEventListener('pageshow', freshHome);
 
-  const topics = {algebra:'Algebra', arithmetic:'Arithmetic', geometry:'Geometry', measurement:'Measurement', statistics:'Statistics', random:'Mixed'};
+  const topics = {algebra:'Algebra', arithmetic:'Arithmetic', geometry:'Geometry', measurement:'Measurement', number:'Number', statistics:'Statistics', random:'Mixed'};
+  function defaultTitle() {
+    const now = new Date();
+    const day = now.getDate();
+    const suffix = new Intl.PluralRules('en', {type:'ordinal'}).select(day);
+    const ordinal = {one:'st', two:'nd', few:'rd', other:'th'}[suffix];
+    const subjects = topic.split(',').map(t => topics[t]).join(', ');
+    return `${subjects} questions on ${day}${ordinal} ${now.toLocaleDateString('en-AU', {month:'long'})}`;
+  }
   function reveal(id) {
     const section = $(id);
     if (!section.hidden) return;
@@ -210,7 +215,6 @@
       });
     });
   }
-  const nextAfterDifficulty = () => mode === 'exam' ? $('duration-setting') : document.querySelector('.actions');
   form.addEventListener('focusin', event => {
     if (event.target.matches('input,select')) followSelection(event.target);
   });
@@ -236,8 +240,8 @@
     return !!topic && !!mode;
   }
   function activityUrl() {
-    const params = new URLSearchParams({topic, mode, count:String(bounded($('question-count'),20)), levelMin:$('level-min').value, levelMax:$('level-max').value, blueprint});
-    if (mode === 'exam' || mode === 'practice') params.set('questionOrder', form.elements.questionOrder.value);
+    const params = new URLSearchParams({topic, mode, count:String(bounded($('question-count'),20)), levelMin:'1', levelMax:'5', blueprint});
+    if (mode === 'exam' || mode === 'practice') params.set('questionOrder', form.elements.questionOrder.checked ? 'any' : 'sequential');
     params.set('player', mode === 'practice' ? form.elements.player.value : 'standard');
     if (mode === 'exam') params.set('minutes', String(bounded($('exam-minutes'),30)));
     const url = new URL('/play', location.origin);
@@ -250,20 +254,15 @@
     updateStepper();
     if (!topic || !mode) return;
     $('duration-setting').hidden = mode !== 'exam';
-    $('order-setting').hidden = !['practice','exam'].includes(mode);
+    $('order-setting').hidden = $('title-setting').hidden = !['practice','exam'].includes(mode);
+    if (!titleEdited) $('exercise-title').value = defaultTitle();
     $('player-setting').hidden = mode !== 'practice';
     $('open-activity-label').textContent = 'Self Study';
     $('activity-link').value = activityUrl();
     const count = bounded($('question-count'),20);
-    const min = $('level-min').value, max = $('level-max').value;
     $('count-value').textContent = `${count} ${count === 1 ? 'question' : 'questions'}`;
-    $('difficulty-value').textContent = min === max ? min : `${min}–${max}`;
-    document.querySelector('.difficulty-slider').style.setProperty('--low', `${(Number(min)-1)*25}%`);
-    document.querySelector('.difficulty-slider').style.setProperty('--high', `${(Number(max)-1)*25}%`);
-    $('level-min').style.zIndex = min === '5' || max === '1' ? '3' : '1';
-    const level = min === max ? `level ${min}` : `levels ${min}–${max}`;
     const duration = mode === 'exam' ? ` · ${bounded($('exam-minutes'),30)} minutes` : '';
-    $('activity-summary').textContent = `${topic.split(',').map(t => topics[t]).join(', ')} · ${count} ${count === 1 ? 'question' : 'questions'} · ${level}${duration}`;
+    $('activity-summary').textContent = `${topic.split(',').map(t => topics[t]).join(', ')} · ${count} ${count === 1 ? 'question' : 'questions'} · levels 1–5${duration}`;
     $('status').textContent = '';
     document.querySelectorAll('[data-minutes]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.minutes) === Number($('exam-minutes').value))));
   }
@@ -298,24 +297,15 @@
     if ($('question-count').checkValidity() && $('question-count').value) $('count-range').value = $('question-count').value;
     update();
   });
-  $('question-count').addEventListener('change', () => { if (!$('question-count').checkValidity()) $('question-count').reportValidity(); else followSelection($('question-count'), document.querySelector('.difficulty-setting')); });
+  $('question-count').addEventListener('change', () => { if (!$('question-count').checkValidity()) $('question-count').reportValidity(); else followSelection($('question-count'), $('exercise-title')); });
   $('count-range').addEventListener('input', () => { $('question-count').value = $('count-range').value; update(); });
-  $('count-range').addEventListener('change', () => followSelection($('count-range'), document.querySelector('.difficulty-setting')));
-  $('level-min').addEventListener('input', () => {
-    if (Number($('level-min').value) > Number($('level-max').value)) $('level-max').value = $('level-min').value;
-    update();
-  });
-  $('level-max').addEventListener('input', () => {
-    if (Number($('level-max').value) < Number($('level-min').value)) $('level-min').value = $('level-max').value;
-    update();
-  });
-  $('level-min').addEventListener('change', () => {
-    if (Number($('level-min').value) > Number($('level-max').value)) $('level-max').value = $('level-min').value;
-    update(); followSelection($('level-min'), $('level-max'));
-  });
-  $('level-max').addEventListener('change', () => {
-    if (Number($('level-max').value) < Number($('level-min').value)) $('level-min').value = $('level-max').value;
-    update(); followSelection($('level-max'), nextAfterDifficulty());
+  $('count-range').addEventListener('change', () => followSelection($('count-range'), $('exercise-title')));
+  $('exercise-title').addEventListener('input', () => { titleEdited = true; });
+  $('exercise-title').addEventListener('blur', () => {
+    if (!$('exercise-title').value.trim() && topic) {
+      titleEdited = false;
+      $('exercise-title').value = defaultTitle();
+    }
   });
   $('exam-minutes').addEventListener('input', update);
   form.querySelectorAll('[name="player"], [name="questionOrder"]').forEach(input => input.addEventListener('change', update));
@@ -325,6 +315,7 @@
   async function assignmentLink() {
     const exercise = activityUrl();
     if (!['practice', 'exam'].includes(mode)) return exercise;
+    const title = $('exercise-title').value.trim() || defaultTitle();
     let assignment = sharedAssignments.get(exercise);
     if (!assignment) {
       const params = new URL(exercise).searchParams;
@@ -334,14 +325,14 @@
         const {selectStages} = await import('/assignment-arcade/campaign.js');
         recipe.stages = await selectStages(recipe);
       }
-      const response = await fetch('/api/assignments', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(recipe)});
+      const response = await fetch('/api/assignments', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({...recipe,title})});
       const data = await response.json();
       if (!response.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Could not create the exercise.');
       assignment = data;
       const storageKey = 'seemaths.assignments.managed.v1';
       let existing = [];
       try { existing = JSON.parse(localStorage.getItem(storageKey) || '[]'); } catch {}
-      localStorage.setItem(storageKey, JSON.stringify([{id:data.id,key:data.managementToken,reference:data.reference,recipe:data.recipe,createdAt:data.createdAt,expiresAt:data.expiresAt}, ...existing.filter(a => a.id !== data.id)]));
+      localStorage.setItem(storageKey, JSON.stringify([{id:data.id,key:data.managementToken,reference:data.reference,title:data.title,recipe:data.recipe,createdAt:data.createdAt,expiresAt:data.expiresAt}, ...existing.filter(a => a.id !== data.id)]));
       sharedAssignments.set(exercise, assignment);
     }
     const {studentAssignmentURL}=await import('/assignment-links.js?v=2');
