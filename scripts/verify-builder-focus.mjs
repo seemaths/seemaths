@@ -147,8 +147,8 @@ try {
       const exercise=await response.json();
       assert.equal(exercise.recipe.questionOrder,'any');
       assert.equal(exercise.title,'Questions for practice');
-      await page.waitForURL(url=>url.pathname==='/'+exercise.reference);
-      await page.goto(origin);
+      await page.frameLocator('#creator-preview iframe').locator('article.stage').first().waitFor();
+      await close.click();
       assert.equal(await page.evaluate(id=>JSON.parse(localStorage.getItem('seemaths.assignments.managed.v1')).some(a=>a.id===id),exercise.id),true);
       console.log('Created and retained exercise',exercise.reference);
     }else await close.click();
@@ -184,7 +184,7 @@ try {
     }
     await page.locator('#count-range').fill('2');
     await page.locator('#open-activity').click();
-    await page.locator('.paper-question:not([hidden]) .paper-prompt').first().waitFor();
+    await page.frameLocator('#creator-preview iframe').locator('.paper-question:not([hidden]) .paper-prompt').first().waitFor();
     console.log('Verified focus, reset, second selection and playable Self Study',viewport);
     await context.close();
   }

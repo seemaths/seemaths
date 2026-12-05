@@ -108,6 +108,8 @@
   function freshHome() {
     cancelAnimationFrame(scrollFrame);
     document.body.classList.remove('builder-started');
+    $('creator-preview').hidden = true;
+    $('creator-preview').replaceChildren();
     form.reset();
     titleEdited = false;
     topic = null;
@@ -309,9 +311,12 @@
       localStorage.setItem(storageKey, JSON.stringify([{id:data.id,key:data.managementToken,reference:data.reference,title:data.title,recipe:data.recipe,createdAt:data.createdAt,expiresAt:data.expiresAt}, ...existing.filter(a => a.id !== data.id)]));
       sharedAssignments.set(exercise, assignment);
     }
-    const {studentAssignmentURL}=await import('/assignment-links.js?v=2');
-    assignment.studentURL = studentAssignmentURL(assignment);
-    return assignment.studentURL;
+    if (!assignment.creatorKey) throw new Error('Creator preview is unavailable. Please try again later.');
+    sessionStorage.setItem('seemaths.creator.key.' + assignment.id, assignment.creatorKey);
+    const preview = new URL(exercise);
+    preview.searchParams.set('assignment', assignment.id);
+    preview.searchParams.set('creator', '1');
+    return preview.href;
   }
   form.addEventListener('submit', async event => {
     event.preventDefault();
@@ -323,7 +328,12 @@
       const url = await assignmentLink();
       if (blueprint !== generatingBlueprint) return;
       designComplete = true; actionComplete = true; updateStepper();
-      location.assign(url);
+      const frame = document.createElement('iframe');
+      frame.title = $('title-setting').hidden ? 'Exercise preview' : $('exercise-title').value;
+      frame.src = url;
+      $('creator-preview').replaceChildren(frame);
+      $('creator-preview').hidden = false;
+      $('creator-preview').scrollIntoView({block:'start', behavior:'instant'});
     } catch (error) {
       if (blueprint !== generatingBlueprint) return;
       setSetupLocked(false);

@@ -229,7 +229,10 @@ def create_app(database_url=None, now=None, rate_secret=None):
 
     def participant(row):
         answers = json.loads(row['answers'])
-        return dict(id=row['id'], number=row['number'], startedAt=row['started_at'], updatedAt=row['updated_at'],
+        # Older exercises could assign storage slot 0 to a learner. Keep their
+        # identity and history intact, and reserve display number 00 for creators.
+        number = {-1: 0, 0: 100}.get(row['number'], row['number'])
+        return dict(id=row['id'], number=number, startedAt=row['started_at'], updatedAt=row['updated_at'],
                     completedAt=row['completed_at'], revision=row['revision'], answers=answers,
                     answered=sum(not a.get('skipped') or a.get('correct') is not None for a in answers), correct=sum(a['correct'] is True for a in answers), attemptId=row['attempt_id'], activeSeconds=row['active_seconds'])
 
@@ -282,8 +285,13 @@ def create_app(database_url=None, now=None, rate_secret=None):
                 reference = f'{secrets.randbelow(10_000):04d}'
             tx.execute('INSERT INTO assignments(id,reference,management_hash,recipe,created_at,expires_at) VALUES (?,?,?,?,?,?)',
                        (identifier, reference, digest(credential), recipe.model_dump_json(exclude_none=True), created, created+IDLE_WINDOW))
-            result = public(assignment(tx, identifier))
-        return {**result, **({'managementToken': credential} if expose_management else {})}
+            if expose_management:
+                creator_key = secrets.token_urlsafe(32)
+                hashed = digest(creator_key)
+                tx.execute('INSERT INTO participants(id,assignment_id,number,credential_hash,join_hash,started_at,updated_at,attempt_id) '
+                           'VALUES (?,?,?,?,?,?,?,?)', (str(uuid4()), identifier, -1, hashed, hashed, created, created, str(uuid4())))
+            result = public(assignment(tx, identifier, count_students=True))
+        return {**result, **({'managementToken': credential, 'creatorKey': creator_key} if expose_management else {})}
 
     @app.post('/api/assignments', status_code=201)
     def create(recipe: CreateRecipe, request: Request):
@@ -368,7 +376,7 @@ def create_app(database_url=None, now=None, rate_secret=None):
             if row['closed']:
                 raise HTTPException(409, 'This exercise is closed to new students.')
             used_numbers = {p['number'] for p in tx.execute('SELECT number FROM participants WHERE assignment_id=?', (str(assignment_id),)).fetchall()}
-            available_numbers = [number for number in range(100) if number not in used_numbers]
+            available_numbers = [number for number in range(1, 100) if number not in used_numbers]
             if len(used_numbers) >= 100 or not available_numbers:
                 raise HTTPException(409, 'This exercise has reached its student limit.')
             if tx.execute('SELECT COUNT(*) AS n FROM participants').fetchone()['n'] >= 10000:

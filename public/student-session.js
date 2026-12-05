@@ -3,7 +3,9 @@ import { getAttempt } from '/runtime/seemaths-attempts.js';
 import { questionOutcomes, mergeQuestionOutcomes } from './progress-outcomes.js?v=2';
 
 const parameters = new URLSearchParams(location.search);
-const prefix = 'seemaths.assignments.student.v1.';
+const creatorPreview = parameters.get('creator') === '1' && window.parent !== window;
+const prefix = creatorPreview ? 'seemaths.assignments.creator.v1.' : 'seemaths.assignments.student.v1.';
+const identityScope = id => creatorPreview ? 'creator:' + id : id;
 const uuid = /^[a-f0-9-]{36}$/i;
 const displayNumber = n => String(n).padStart(2, '0');
 let badge, messageTimer, pendingMessage;
@@ -91,15 +93,22 @@ export async function prepareStudent() {
       session = {...restored, key:fragment.get('key'), assignmentId};
       url.hash = '';restoring=true;
     }
-    const identity=await sharedStudentIdentity(assignmentId,{key:session?.key,attemptId:session?.attemptId || session?.sharedAttemptId,expiresAt:assignment.expiresAt,replace:restoring});
+    const previewKey = creatorPreview && sessionStorage.getItem('seemaths.creator.key.' + assignmentId);
+    if (creatorPreview && !previewKey) throw new Error('Reopen the preview from the exercise builder.');
+    const identity=await sharedStudentIdentity(identityScope(assignmentId),{key:previewKey || session?.key,attemptId:session?.attemptId || session?.sharedAttemptId,expiresAt:assignment.expiresAt,replace:restoring});
     if(session?.key!==identity.key) session={assignmentId,key:identity.key};
     session={...session,assignmentId,key:identity.key};
     if(!saveStudentSession(session)) throw new Error('Enable browser storage to keep your Student Id.');
     const joined = await request(`/api/assignments/${assignmentId}/join`, {method:'POST',body:{credential:session.key}});
+    if (creatorPreview && joined.number !== 0) throw new Error('Creator identity unavailable.');
+    if (creatorPreview) {
+      assignment.recipe = {...assignment.recipe, questionOrder:'any'};
+      url.searchParams.set('questionOrder','any');
+    }
     session = {...session,...joined,assignmentId,recipe:assignment.recipe,expiresAt:joined.expiresAt ?? assignment.expiresAt};
     // Reserve one local attempt before either tab starts generating questions.
     session.sharedAttemptId=joined.attemptId || identity.attemptId;
-    await bindStudentAttempt(assignmentId,session.key,session.sharedAttemptId);
+    await bindStudentAttempt(identityScope(assignmentId),session.key,session.sharedAttemptId);
     if(assignment.recipe.player!=='arcade') await ensureStudentAttempt(session.sharedAttemptId,assignment.recipe);
     url.searchParams.set('attempt',session.sharedAttemptId);
     history.replaceState(null,'',url);
@@ -227,7 +236,7 @@ export function watchProgress(session) {
         const next=JSON.stringify({answers,completed,attemptId:attempt.id});
         if((next!==signature || forceTime) && !session.completedAt) {
           const timeOnly=leaving && next===signature && !session.pending;
-          session.revision=await nextStudentRevision(session.assignmentId,session.key,Math.max(session.revision || 0,session.pending?.revision || 0),{expiresAt:session.expiresAt,attemptId:attempt.id});signature=next;
+          session.revision=await nextStudentRevision(identityScope(session.assignmentId),session.key,Math.max(session.revision || 0,session.pending?.revision || 0),{expiresAt:session.expiresAt,attemptId:attempt.id});signature=next;
           answers=mergeQuestionOutcomes(read(session.assignmentId)?.answers,answers);
           session.answers=answers;session.pending={...snapshot,...(timeOnly ? {timeOnly:true} : {}),answers,revision:session.revision};saveStudentSession(session);
         }

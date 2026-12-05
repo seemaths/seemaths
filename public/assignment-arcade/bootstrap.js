@@ -53,11 +53,11 @@ export async function startArcade(student) {
         // Scope is assigned during the managed handshake, before the first save.
         upload ??= levelUploader(student,storageKey,status=>endUnavailableExercise(student,status),saveStudentSession);
         upload(state);
-        if(!globalThis.quodeArcadeManagedScope)return;
+        if(!globalThis.quodeArcadeManagedScope && student.number!==0)return;
         await putAttempt(progressAttempt(state,student.recipe));
       },
     };
-    if(!document.dispatchEvent(new Event('quode-managed-host-check',{cancelable:true})))watchProgress(student);
+    if(!document.dispatchEvent(new Event('quode-managed-host-check',{cancelable:true})) || student.number===0)watchProgress(student);
     await import('./app.js');
     globalThis.quodeArcadeDownloads=prefetchQuodes(campaign.exercises.map(exercise=>exercise.quode||exercise.id),[location.href,'/assignment-arcade/bootstrap.js','/assignment-arcade/app.js',...await arcadeAssetRoots(),...performance.getEntriesByType('resource').map(entry=>entry.name)]).then(()=>true).catch(error=>{console.warn('Arcade downloads paused; reconnect to retry.',error);return false;});
   } catch(error) {
