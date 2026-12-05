@@ -35,15 +35,14 @@ export function stageBars(recipe,student,escape,table=false){
       timedLevels+=timed;
       const missing=unknown || highestCleared-recipe.levelMin+1>records.length;
       partial ||= missing;
-      if (!timed) return '';
-      const subtotal=duration(seconds)+(missing?' recorded':'');
+      const subtotal=timed ? duration(seconds)+(missing?' recorded':'') : '–';
       return `<tr><th scope="row">${escape(stage.title)}</th><td><div class="stage-bar history-minutes" role="group" aria-label="Level times in minutes">${buttons.join('')}</div></td><td>${subtotal}</td></tr>`;
     }
     return `<span class="stage-item"><span class="stage-bar" role="group" aria-label="Stage ${i+1}"><span class="level-buttons">${buttons.join('')}</span><span class="stage-minutes" title="Minutes in recorded levels">${minutes}</span></span><span class="stage-title" title="${escape(stage.title)}">${escape(stage.title)}</span></span>`;
   }).join('');
   if (!table) return rows;
   const total=timedLevels ? duration(totalSeconds)+(partial?' recorded':'') : '–';
-  return `<table class="history-table" aria-label="Student ${student.number} question history"><thead><tr><th scope="col">Question</th><th scope="col">Level times (min)</th><th scope="col">Total time</th></tr></thead><tbody>${rows || '<tr><td colspan="3">No level times recorded yet</td></tr>'}</tbody><tfoot><tr><th colspan="2" scope="row">Total time</th><td>${total}</td></tr></tfoot></table>`;
+  return `<table class="history-table" aria-label="Student ${student.number} question history"><thead><tr><th scope="col">Question</th><th scope="col">Level times (min)</th><th scope="col">Total time</th></tr></thead><tbody>${rows || '<tr><td colspan="3">No question activity yet</td></tr>'}</tbody><tfoot><tr><th colspan="2" scope="row">Total time</th><td>${total}</td></tr></tfoot></table>`;
 }
 
 export function historyViewControl(student, table) {
