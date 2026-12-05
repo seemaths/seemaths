@@ -297,7 +297,17 @@
     mode = button.dataset.mode;
     setSetupLocked(false);
     document.querySelectorAll('[data-mode]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-    reveal('settings-step'); reveal('finish-step'); update(); followSelection(button, document.querySelector('.settings-grid > :not([hidden])'));
+    reveal('settings-step'); reveal('finish-step'); update();
+    if (mode === 'practice' && matchMedia('(max-width:800px)').matches) {
+      cancelAnimationFrame(scrollFrame);
+      scrollFrame = requestAnimationFrame(() => {
+        document.querySelector('.activity-controls').scrollIntoView({
+          block:'end', behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+        });
+      });
+    } else {
+      followSelection(button, document.querySelector('.settings-grid > :not([hidden])'));
+    }
   }));
   $('close-activity-panel').addEventListener('click', () => {
     freshHome();
