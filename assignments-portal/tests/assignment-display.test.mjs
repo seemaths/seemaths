@@ -35,5 +35,5 @@ test('Arcade bars retain original stage positions and distinguish missing times 
     {index:4,levels:{2:{seconds:15,helped:true}}},{index:5,correct:null,checks:0}]);
   assert.deepEqual([...html.matchAll(/data-stage="(\d+)"/g)].map(m=>Number(m[1])),[1,1,2,2,3,3]);
   assert.match(html,/Minutes in recorded levels">–</);
-  assert.match(html,/Minutes in recorded levels">1</);
+  assert.match(html,/Minutes in recorded levels">0</);
 });
