@@ -132,7 +132,7 @@ test('a recovered duration counts toward the total without implying Help Me hist
   const html=stageBars(recipe(1,4,5),{id:'test',answers:[{index:1,correct:true,levels:{4:{seconds:319,helped:null},5:{seconds:872,helped:false}}}]},s=>s);
   assert.match(html,/class="level-segment completed"[^>]+Completed/);
   assert.match(html,/class="level-segment completed"/);
-  assert.match(html,/level 4\. Completed\. 6 min"/);
+  assert.match(html,/level 4\. Completed\. 5 min"/);
   assert.match(html,/>20<\/span>/);
 });
 
@@ -187,8 +187,9 @@ test('history table keeps bar order and adds measured seconds before formatting 
   ]};
   const table=stageBars(r,student,String,true);
   assert.ok(table.indexOf('Another question')<table.indexOf('Long question description'));
-  assert.match(table,/L1 · 0s|L2 · 0s/);
-  assert.match(table,/L1 · 31s/);
-  assert.match(table,/L3 · –/);
-  assert.match(table,/<tfoot>.*1m 1s recorded/);
+  assert.match(table,/level 2\. Completed\. 0 min">0<\/button>/);
+  assert.match(table,/level 1\. Completed\. 1 min">1<\/button>/);
+  assert.match(table,/level 2\. Used Help Me\. 1 min">1<\/button>/);
+  assert.match(table,/Time unavailable">–<\/button>/);
+  assert.match(table,/<tfoot>.*1 min recorded/);
 });

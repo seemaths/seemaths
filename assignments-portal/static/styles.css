@@ -1150,8 +1150,7 @@ body.with-level-preview{display:grid;height:100vh;height:100dvh;overflow:hidden;
 .history-table tbody th{background:transparent;color:var(--ink);border-top:0;border-bottom:1px solid #edf0f5}
 .history-table :is(th,td):last-child{text-align:right;font-variant-numeric:tabular-nums}
 .history-table tfoot :is(th,td){border-top:1px solid var(--line);font-weight:650}
-.history-tags{display:flex;flex-wrap:wrap;gap:4px}
-.history-tags button.level-segment{width:auto;height:auto;padding:3px 5px;border:1px solid #c5ced9;border-radius:5px;font:550 11px/1.25 system-ui;color:#263952;white-space:nowrap}
-.history-tags button.completed{background:#d9f3e4;border-color:#86cba4}
-.history-tags button.assisted{background:#fff0c3;border-color:#e4bd58}
-.history-tags button[aria-current=true]{outline:2px solid #425b7a}
+.history-minutes{max-width:100%;vertical-align:middle}
+.history-minutes button.level-segment{width:auto;min-width:0;padding-inline:3px;flex:1 1 auto;font:650 11px/1 system-ui;font-variant-numeric:tabular-nums;color:#10213a}
+.history-minutes button.level-segment:last-child{border-right:0;border-radius:0 2px 2px 0}
+@media(max-width:540px){.history-table td:has(.history-minutes){overflow-x:auto}.history-minutes{max-width:none}}
