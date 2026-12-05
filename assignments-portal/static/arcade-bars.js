@@ -3,10 +3,18 @@ const duration = seconds => seconds == null ? 'Time unavailable' : roundedMinute
 const legend='<div class="level-legend"><span><i class="completed"></i>Completed</span><span><i class="assisted"></i>Used Help Me</span><span><i></i>No level record</span><span>Numbers show minutes</span></div>';
 export {legend};
 
-export function stageBars(recipe,student,escape){
+function timeTaken(seconds) {
+  if (seconds == null) return '–';
+  const minutes = Math.floor(seconds / 60), remainder = seconds % 60;
+  if (!minutes) return remainder + 's';
+  return minutes + 'm' + (remainder ? ' ' + remainder + 's' : '');
+}
+
+export function stageBars(recipe,student,escape,table=false){
+  let totalSeconds=0, timedLevels=0, partial=false;
   const ordered = [...student.answers].sort((a,b) =>
     (a.lastPlayedAt || 0) - (b.lastPlayedAt || 0) || a.index - b.index);
-  return ordered.map(answer=>{
+  const rows=ordered.map(answer=>{
     const i=answer.index-1, stage=recipe.stages[i];
     if(!stage)return '';
     const records=Object.values(answer?.levels || {});
@@ -23,11 +31,34 @@ export function stageBars(recipe,student,escape){
       const completed = level <= highestCleared;
       const assisted = record?.helped === true;
       const status = assisted ? 'Used Help Me' : completed ? 'Completed' : 'No level record';
-      const label=escape(`Stage ${i+1}, ${stage.title}, level ${level}. ${status}. ${duration(record?.seconds)}`);
-      buttons.push(`<button type="button" class="level-segment ${assisted?'assisted':completed?'completed':''}" data-stage="${i}" data-level="${level}" data-student="${student.id}" title="${label}" aria-label="${label}"></button>`);
+      const labelTime=table && record?.seconds!=null ? timeTaken(record.seconds) : duration(record?.seconds);
+      const label=escape(`Stage ${i+1}, ${stage.title}, level ${level}. ${status}. ${labelTime}`);
+      const content=table ? `L${level} · ${timeTaken(record?.seconds)}` : '';
+      buttons.push(`<button type="button" class="level-segment ${assisted?'assisted':completed?'completed':''}" data-stage="${i}" data-level="${level}" data-student="${student.id}" title="${label}" aria-label="${label}">${content}</button>`);
+    }
+    if (table) {
+      const timed=records.filter(record=>record.seconds!=null).length;
+      totalSeconds+=seconds;
+      timedLevels+=timed;
+      const missing=unknown || highestCleared-recipe.levelMin+1>records.length;
+      partial ||= missing;
+      const subtotal=timed ? timeTaken(seconds)+(missing?' recorded':'') : '–';
+      return `<tr><th scope="row">${escape(stage.title)}</th><td><div class="history-tags">${buttons.join('')}</div></td><td>${subtotal}</td></tr>`;
     }
     return `<span class="stage-item"><span class="stage-bar" role="group" aria-label="Stage ${i+1}"><span class="level-buttons">${buttons.join('')}</span><span class="stage-minutes" title="Minutes in recorded levels">${minutes}</span></span><span class="stage-title" title="${escape(stage.title)}">${escape(stage.title)}</span></span>`;
   }).join('');
+  if (!table) return rows;
+  const total=timedLevels ? timeTaken(totalSeconds)+(partial?' recorded':'') : '–';
+  return `<table class="history-table" aria-label="Student ${student.number} question history"><thead><tr><th scope="col">Question</th><th scope="col">Level · time</th><th scope="col">Total time</th></tr></thead><tbody>${rows || '<tr><td colspan="3">No question activity yet</td></tr>'}</tbody><tfoot><tr><th colspan="2" scope="row">Total time</th><td>${total}</td></tr></tfoot></table>`;
+}
+
+export function historyViewControl(student, table) {
+  const options=[['bars','Bars','M3 9h3v5H3z M8 5h3v9H8z M13 2h3v12h-3z'],['table','Table','M2 3h15v12H2z M2 7h15 M2 11h15 M8 3v12']];
+  const buttons=options.map(([view,name,path])=>{
+    const label=`${name} view for student ${student.number}`;
+    return `<button type="button" data-view="${view}" data-student="${student.id}" aria-label="${label}" title="${name} view" aria-pressed="${table === (view==='table')}"><svg viewBox="0 0 19 17" aria-hidden="true"><path d="${path}" /></svg></button>`;
+  });
+  return `<div class="history-control" role="group" aria-label="Student ${student.number} history view">${buttons.join('')}</div>`;
 }
 
 export function watchLevels(id,update,refresh){
@@ -123,10 +154,11 @@ export function createLevelPreview(getAssignment){
     const {stage,level,studentId}=selection;
     const selector=`button[data-stage="${stage}"][data-level="${level}"][data-student="${CSS.escape(studentId)}"]`;
     topButton?.removeAttribute('aria-current');
-    topButton=dashboard.querySelector(selector);
+    topButton=Array.from(dashboard.querySelectorAll(selector)).find(button=>!button.closest('[hidden]'));
     if(!topButton){close();return;}
     topButton.setAttribute('aria-current','true');
-    const mirror=topButton.closest('.stage-bar').cloneNode(true);
+    const mirror=dashboard.querySelector('.stage-bar '+selector).closest('.stage-bar').cloneNode(true);
+    mirror.querySelector(`[data-level="${level}"]`).setAttribute('aria-current','true');
     const focusedLevel=levels.contains(document.activeElement) && document.activeElement.dataset.level;
     levels.replaceChildren(mirror);
     if(focusedLevel)levels.querySelector(`[data-level="${focusedLevel}"]`)?.focus({preventScroll:true});

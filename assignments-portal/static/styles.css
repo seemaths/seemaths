@@ -1133,3 +1133,25 @@ body.with-level-preview{display:grid;height:100vh;height:100dvh;overflow:hidden;
 #teacher-preview .loading{position:absolute;pointer-events:none}
 #teacher-preview iframe[aria-hidden=true]{visibility:hidden}
 @media(max-width:520px){.preview-toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px}.preview-caption h2{font-size:.9rem}.preview-detail{font-size:.72rem}}
+
+.student-history-id{display:grid;justify-items:center;gap:6px;align-self:start}
+.history-control{display:grid;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:white}
+.history-control button{display:grid;place-items:center;width:29px;height:25px;padding:4px;border:0;border-radius:0;background:transparent;color:var(--muted)}
+.history-control button+button{border-top:1px solid var(--line)}
+.history-control button[aria-pressed=true]{background:#102a54;color:white}
+.history-control button:focus-visible{outline:2px solid #479dcc;outline-offset:-3px}
+.history-control svg{height:15px;fill:none;stroke:currentColor;stroke-width:1.5}
+.student-history-content{min-width:0}
+.student-history-content [hidden]{display:none}
+.history-table{table-layout:fixed;font-size:.8rem}
+.history-table th,.history-table td{padding:7px 5px;vertical-align:top;white-space:normal;overflow-wrap:anywhere}
+.history-table th:first-child{width:35%}
+.history-table thead th:last-child{width:20%}
+.history-table tbody th{background:transparent;color:var(--ink);border-top:0;border-bottom:1px solid #edf0f5}
+.history-table :is(th,td):last-child{text-align:right;font-variant-numeric:tabular-nums}
+.history-table tfoot :is(th,td){border-top:1px solid var(--line);font-weight:650}
+.history-tags{display:flex;flex-wrap:wrap;gap:4px}
+.history-tags button.level-segment{width:auto;height:auto;padding:3px 5px;border:1px solid #c5ced9;border-radius:5px;font:550 11px/1.25 system-ui;color:#263952;white-space:nowrap}
+.history-tags button.completed{background:#d9f3e4;border-color:#86cba4}
+.history-tags button.assisted{background:#fff0c3;border-color:#e4bd58}
+.history-tags button[aria-current=true]{outline:2px solid #425b7a}
