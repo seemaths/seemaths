@@ -181,7 +181,7 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 
 /* Sharing controls span the full student address, which opens its progress page. */
 .exercise-share-content{width:max-content;max-width:100%;margin:0 auto}
-.exercise-share-url{width:auto;max-width:100%;height:auto;white-space:normal;overflow-wrap:anywhere;overflow:visible;text-overflow:clip;cursor:pointer;user-select:text}
+.exercise-share-url{text-align:left;width:auto;max-width:100%;height:auto;white-space:normal;overflow-wrap:anywhere;overflow:visible;text-overflow:clip;cursor:pointer;user-select:text}
 .exercise-share-content .exercise-share-actions{width:100%;justify-content:space-between}
 .exercise-share-content .exercise-share-actions button,.exercise-share-content .exercise-share-actions a{flex:1 1 0;min-width:0}
 
