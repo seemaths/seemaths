@@ -6,6 +6,15 @@ const arcade = desktopArcade || location.hostname === 'arcade.seemaths.org' || n
 const pinPath = location.pathname.startsWith(exerciseBase) ? location.pathname.slice(exerciseBase.length) : '';
 const pin = /^([0-9]{4})\/?$/.exec(pinPath)?.[1];
 document.title = arcade ? 'Arcade · See Maths' : 'See Maths';
+if (arcade) {
+  const favicon = document.querySelector('link[rel="icon"]');
+  favicon.type = 'image/png';
+  favicon.href = '/arcade-player/favicon-32.png';
+  const touchIcon = document.createElement('link');
+  touchIcon.rel = 'apple-touch-icon';
+  touchIcon.href = '/arcade-player/apple-touch-icon.png';
+  document.head.append(touchIcon);
+}
 
 function entry(message = '') {
   root.className = 'exercise-entry';
