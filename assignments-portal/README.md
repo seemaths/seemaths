@@ -36,7 +36,7 @@ not automatically loaded: export variables or use the host's environment setting
 - One current progress snapshot per student. Revision checks handle retries and
   out-of-order requests. Completed submissions are immutable.
 - Local offline queue, reconnect retries, origin/source validation for player messages.
-- Rolling expiry 48 hours after creation or the latest student use, enforced by every assignment/progress API.
+- Rolling expiry 72 hours after creation or the latest student use, enforced by every assignment/progress API.
 - Compact schema, strict request allowlists, no raw answers or question papers uploaded.
 - Per-client/participant rate limits plus global creation and active-record caps.
 
@@ -92,7 +92,7 @@ schemas. No Supabase anonymous-auth users are created, so they cannot accumulate
 
 Expired assignments disappear immediately from discovery and reject reads/writes.
 Native cron physically deletes them and their cascading progress every 15 minutes.
-Exercises expire after 48 hours of inactivity. A student joining, resuming, saving
+Exercises expire after 72 hours of inactivity. A student joining, resuming, saving
 progress or recording an Arcade checkpoint renews the deadline. Teacher views
 and duplicate progress uploads do not renew it. Cron execution history is also pruned.
 Configure monitoring for failed cleanup; a paused Supabase project cannot execute
