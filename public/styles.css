@@ -54,7 +54,9 @@ button:disabled{opacity:.45;cursor:default}
 .topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false]{filter:grayscale(1)}
 .topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false] .topic-symbol{filter:blur(.4px);opacity:.32}
 .topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false] .topic-name{color:#9297a2}
-.topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false]:is(:hover,:focus-visible) .topic-symbol{opacity:.55;filter:none}
+.topics:has([aria-pressed=true]) .topic-tile[aria-pressed=false]:enabled:is(:hover,:focus-visible) .topic-symbol{opacity:.55;filter:none}
+.topic-tile:disabled{cursor:default}
+.topic-tile:disabled:hover .topic-symbol{transform:none;box-shadow:none}
 
 /* Horizontal progress below the topic buttons. */
 .topic-step{margin-bottom:0}
@@ -118,7 +120,7 @@ body{position:relative;min-height:100svh}
 .assignment-management-link:hover{text-decoration:underline}
 
 /* Copy confirmation stays inside its action without adding rows. */
-.activity-controls .copy-button:has(.copy-feedback:not([hidden])){font-size:14px;gap:8px}
+@media(min-width:801px){.activity-controls .copy-button:has(.copy-feedback:not([hidden])){font-size:14px;gap:8px}}
 .copy-feedback{display:inline-flex;align-items:center;padding:3px 6px;border-radius:5px;background:#c9efd7;color:#166534;font-size:11px;font-weight:800;line-height:1.4;white-space:nowrap}
 
 
@@ -157,7 +159,7 @@ body{position:relative;min-height:100svh}
 body.builder-started .math-margins{opacity:0}
 body.builder-started{background:#f8f8f8}
 body.builder-started .builder > :not(#activity-form),
-body.builder-started > :not(.builder,.math-margins,.skip-link){filter:grayscale(1)}
+body.builder-started > :not(.builder,.math-margins,.skip-link,#share-feedback){filter:grayscale(1)}
 body.builder-started .masthead{opacity:.4}
 body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 .actions button:disabled,
@@ -179,22 +181,47 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 
 /* Sharing controls span the full student address, which opens its progress page. */
 .exercise-share-content{width:max-content;max-width:100%;margin:0 auto}
-.exercise-share-url{width:auto;max-width:100%;height:auto;white-space:normal;overflow-wrap:anywhere;overflow:visible;text-overflow:clip;cursor:pointer;user-select:text}
+.exercise-share-url{text-align:left;width:auto;max-width:100%;height:auto;white-space:normal;overflow-wrap:anywhere;overflow:visible;text-overflow:clip;cursor:pointer;user-select:text}
 .exercise-share-content .exercise-share-actions{width:100%;justify-content:space-between}
 .exercise-share-content .exercise-share-actions button,.exercise-share-content .exercise-share-actions a{flex:1 1 0;min-width:0}
 
 .exercise-share-url:hover,.exercise-share-url:focus-visible{text-decoration:underline}
 
-#exercise-title{width:100%;min-height:40px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;color:var(--ink);background:#fff}
-.exercise-bottom-row #player-setting{flex:0 1 196px;min-width:0}
-.exercise-bottom-row #order-setting{display:block;flex:0 0 auto;width:auto}
-#order-setting label{display:flex;align-items:center;gap:6px;padding-inline:8px}
-#order-setting input{position:static;width:16px;height:16px;opacity:1;accent-color:var(--teal)}
-#order-setting label span{padding-inline:0;white-space:nowrap;background:transparent;color:var(--teal-dark)}
-@media(max-width:540px){
-  .activity-controls .settings-grid{grid-template-columns:minmax(0,1fr);gap:16px}
-  .exercise-bottom-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:8px}
-  .exercise-bottom-row #player-setting{width:100%;max-width:196px}
-  .exercise-share{grid-column:1/-1}
-  #player-setting label span{padding-inline:7px}
+#exercise-title{font-weight:700;width:100%;min-height:40px;padding:7px 11px;border:2px solid var(--teal);border-radius:8px;color:var(--ink);background:#fff}
+
+#exercise-title:focus{outline:none;background:#e7f5eb;box-shadow:none}
+.activity-controls{grid-template-columns:minmax(0,1fr);gap:32px;padding-top:38px}
+.activity-controls .settings-grid{display:flex;align-items:flex-end;gap:16px}
+.activity-controls .setting{flex:1 1 0}
+.activity-controls .setting>label{display:block;min-height:0;margin:0 0 8px}
+.settings-grid .player-setting{width:auto;min-width:0;margin:0;flex:none}
+.player-setting label span{white-space:nowrap}
+.count-row{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:14px}
+.count-slider{flex:1;min-width:0;--thumb-size:30px;position:relative;display:flex;align-items:center;height:40px}
+.count-slider .range{height:var(--thumb-size);margin:0;background:linear-gradient(#c5dfdc,#c5dfdc) center/100% 6px no-repeat}
+.count-slider .range::-webkit-slider-thumb{width:var(--thumb-size);height:var(--thumb-size)}
+.count-slider .range::-moz-range-thumb{width:var(--thumb-size);height:var(--thumb-size)}
+.count-slider .range:focus-visible{outline:2px solid var(--teal-dark);outline-offset:2px}
+.count-scale{position:absolute;inset:50% calc(var(--thumb-size) / 2) auto;pointer-events:none}
+.count-scale output{position:absolute;left:50%;transform:translate(-50%,-50%);color:#fff;font-size:14px;line-height:1;font-variant-numeric:tabular-nums}
+.activity-controls .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;width:min(100%,380px);margin:0 auto}
+.activity-controls .actions :is(.primary-button,.copy-button){width:100%;height:40px;min-height:40px;padding:6px 8px;background:#465981;color:#fff}
+.activity-controls .actions .primary-button{border-radius:12px 3px 3px 12px}
+.activity-controls .actions .copy-button{border-radius:3px 12px 12px 3px}
+.activity-controls .actions button:enabled:hover{background:#334366}
+.exercise-share:not(.is-ready){display:none}
+.exercise-share.is-ready{margin-top:18px}
+.settings-grid .duration-setting{flex:1.2;min-width:0;margin:0;padding:0;border:0}
+.settings-grid .duration-setting legend{margin-bottom:8px}
+.settings-grid .duration-row{gap:6px}
+.settings-grid .duration-control,.settings-grid .duration-presets button{min-height:32px}
+.settings-grid .duration-control input{width:58px;min-height:32px;font-size:16px;padding:4px}
+.settings-grid .duration-presets{gap:4px}
+.settings-grid .duration-presets button{font-size:12px;padding:3px 6px}
+@media(max-width:800px){
+  .activity-controls .settings-grid{flex-direction:column;align-items:stretch;gap:18px}
+  .settings-grid .duration-presets{width:auto}
+  #copy-link .copy-feedback{display:none}
+  #share-feedback:not(:empty){position:fixed;inset:auto 0 0;z-index:10;width:auto;height:auto;margin:0;clip:auto;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#196640;color:#fff;text-align:center;font-weight:700;pointer-events:none}
+  .activity-controls .actions button{flex:1;padding-inline:8px}
 }
