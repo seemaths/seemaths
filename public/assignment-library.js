@@ -5,7 +5,7 @@
   try {
     localStorage.removeItem('seemaths.teacher.v1');
     const saved=JSON.parse(localStorage.getItem(key) || '[]');
-    if(Array.isArray(saved)) localStorage.setItem(key,JSON.stringify(saved.filter(a=>a.expiresAt>Date.now()/1000).map(({teacherNumber,...a})=>a)));
+    if(Array.isArray(saved)) localStorage.setItem(key,JSON.stringify(saved.map(({teacherNumber,...a})=>a)));
   } catch {}
   const header=document.querySelector('.masthead');
   if(header && document.querySelector('.player-links')) {

@@ -36,7 +36,7 @@ not automatically loaded: export variables or use the host's environment setting
 - One current progress snapshot per student. Revision checks handle retries and
   out-of-order requests. Completed submissions are immutable.
 - Local offline queue, reconnect retries, origin/source validation for player messages.
-- Fixed expiry 168 hours after creation, enforced by every assignment/progress API.
+- Rolling expiry 48 hours after creation or the latest student use, enforced by every assignment/progress API.
 - Compact schema, strict request allowlists, no raw answers or question papers uploaded.
 - Per-client/participant rate limits plus global creation and active-record caps.
 
@@ -92,15 +92,16 @@ schemas. No Supabase anonymous-auth users are created, so they cannot accumulate
 
 Expired assignments disappear immediately from discovery and reject reads/writes.
 Native cron physically deletes them and their cascading progress every 15 minutes.
-Therefore physical database retention is at most seven days plus the cleanup
-interval while the service is running. Cron execution history is also pruned.
+Exercises expire after 48 hours of inactivity. A student joining, resuming, saving
+progress or recording an Arcade checkpoint renews the deadline. Teacher views
+and duplicate progress uploads do not renew it. Cron execution history is also pruned.
 Configure monitoring for failed cleanup; a paused Supabase project cannot execute
 jobs until resumed. Logs/backups have their own provider retention policies.
 
 Local/non-Supabase deployments must schedule `python cleanup.py` every 15 minutes,
 or POST `/api/maintenance/cleanup` with the cron secret as a Bearer credential.
-Browser-only cleanup is not the retention mechanism. Expired local session queues
-are removed when the app next opens or detects expiry; we cannot erase storage on
+Browser-only cleanup is not the retention mechanism. The player discards local session queues
+when the server confirms expiry; we cannot erase storage on
 devices that never return, nor exported/downloaded files.
 
 Initial limits: 30 assignment creations/client/hour, 200 globally/hour, 1,000 live

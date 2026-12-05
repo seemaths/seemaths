@@ -5,7 +5,7 @@ from uuid import uuid4
 from fastapi.testclient import TestClient
 import pytest
 
-from app import create_app, WEEK
+from app import create_app, IDLE_WINDOW
 
 
 @pytest.fixture
@@ -134,11 +134,37 @@ def test_close_does_not_interrupt_existing_students_delete_cascades(portal):
     assert client.put(path+f"/students/{learner['id']}", json={'revision': 2, 'answers': []}, headers=auth).status_code == 404
 
 
+def test_only_student_activity_renews_expiry(portal):
+    client, now, _ = portal
+    item = assignment(client)
+    path = '/api/assignments/' + item['id']
+    assert item['expiresAt'] == now[0] + 48 * 3600
+    key = secrets.token_urlsafe(32)
+    now[0] += IDLE_WINDOW - 1
+    learner, auth = student(client, item, key)
+    endpoint = path + '/students/' + learner['id']
+    for use in (lambda: student(client, item, key)[0],
+                lambda: client.get(endpoint, headers=auth).json(),
+                lambda: client.put(endpoint, headers=auth, json={'revision': 1, 'answers': []}).json()):
+        now[0] += IDLE_WINDOW - 1
+        deadline = now[0] + IDLE_WINDOW
+        assert use()['expiresAt'] == deadline
+    now[0] += 1
+    assert client.get(endpoint).status_code == 403
+    assert client.put(endpoint, headers=auth, json={'revision': 1, 'answers': []}).json()['expiresAt'] == deadline
+    passive = {'revision': 2, 'answers': [], 'activeSeconds': 50, 'timeOnly': True}
+    assert client.put(endpoint, headers=auth, json=passive).json()['expiresAt'] == deadline
+    assert client.get(path+'/manage').json()['expiresAt'] == deadline
+    assert client.get('/api/assignments').json()['assignments'][0]['expiresAt'] == deadline
+    now[0] = deadline
+    assert client.post(path+'/join', json={'credential': key}).status_code == 410
+
+
 def test_expiry_hides_blocks_writes_then_cleanup_deletes(portal):
     client, now, db = portal
     item = assignment(client)
     learner, auth = student(client, item)
-    now[0] += WEEK
+    now[0] += IDLE_WINDOW
     path = f"/api/assignments/{item['id']}"
     assert client.get(path).status_code == 410
     assert client.get('/api/assignments').json()['assignments'] == []
@@ -248,20 +274,20 @@ def test_standard_legacy_resolve_identity_is_unchanged(portal):
     assert client.post('/api/assignments/resolve',json={**legacy,'player':'standard'}).json()['id'] == expected
 
 
-def test_four_digit_references_are_unique_and_expire_after_seven_days(portal,monkeypatch):
+def test_four_digit_references_are_unique_and_expire_after_two_days(portal,monkeypatch):
     client,now,_=portal
     candidates=iter([42,42,43])
     monkeypatch.setattr('app.secrets.randbelow',lambda bound:next(candidates))
     first=assignment(client)
     second=assignment(client)
     assert first['reference']=='0042' and second['reference']=='0043'
-    assert first['expiresAt']-first['createdAt']==WEEK
+    assert first['expiresAt']-first['createdAt']==IDLE_WINDOW
     assert client.get('/api/assignments',params={'ids':first['id']+','+second['id']}).status_code==200
     lookup=client.get('/api/assignments',params={'ids':first['id']+','+second['id']}).json()['assignments']
     assert {a['reference'] for a in lookup}=={'0042','0043'}
     assert 'managementToken' not in str(lookup)
     assert client.get('/api/assignments',params={'ids':'invalid'}).status_code==422
-    now[0]+=WEEK
+    now[0]+=IDLE_WINDOW
     assert client.get('/api/assignments',params={'ids':first['id']}).json()['assignments']==[]
 
 
@@ -305,7 +331,7 @@ def test_exact_four_digit_pin_lookup(portal):
     assert result.json()['id'] == item['id']
     assert 'managementToken' not in result.json()
     assert client.get('/api/assignments/123').status_code == 422
-    now[0] += WEEK + 1
+    now[0] += IDLE_WINDOW + 1
     assert client.get('/api/assignments/' + item['reference']).status_code == 410
 
 
@@ -334,7 +360,7 @@ def test_pin_lookup_preserves_leading_zeroes(portal):
 
 
 def test_arcade_level_checkpoints_are_scoped_and_idempotent(portal):
-    client, _, _ = portal
+    client, now, _ = portal
     stage = {'quode': 'geometry-solid_views_2', 'title': 'Solid views'}
     item = assignment(client, player='arcade', count=2, levelMin=2, levelMax=3, stages=[stage, stage])
     learner, auth = student(client, item)
@@ -342,7 +368,10 @@ def test_arcade_level_checkpoints_are_scoped_and_idempotent(portal):
     body = dict(index=2, level=2, seconds=40, activeSeconds=60, helped=True, bonus=False, attemptId=str(uuid4()))
     assert client.put(path, json=body).status_code == 403
     assert client.put(path, json={**body, 'level': 1}, headers=auth).status_code == 422
+    now[0] += IDLE_WINDOW - 1
     saved = client.put(path, json=body, headers=auth).json()
+    assert saved['expiresAt'] == now[0] + IDLE_WINDOW
+    now[0] += 1
     assert client.put(path, json=body, headers=auth).json() == saved
     later = client.put(path, json={**body, 'index': 1, 'activeSeconds': 50, 'helped': False}, headers=auth).json()
     assert later['activeSeconds'] == 60
