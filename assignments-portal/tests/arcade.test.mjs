@@ -193,3 +193,18 @@ test('history table keeps bar order and adds measured seconds before formatting 
   assert.match(table,/Time unavailable">–<\/button>/);
   assert.match(table,/<tfoot>.*1 min recorded/);
 });
+
+test('history table hides questions until a level has a recorded time',async()=>{
+  const {stageBars}=await import('../static/arcade-bars.js');
+  const r=recipe(2,1,3);
+  const student={id:'example',number:89,answers:[
+    {index:1,checks:2}, {index:2,levels:{1:{seconds:null}}},
+  ]};
+  const table=stageBars(r,student,String,true);
+  assert.match(table,/No level times recorded yet/);
+  assert.doesNotMatch(table,/scope="row">Stage|class="stage-bar/);
+  student.answers[1].levels[2]={seconds:0};
+  const updated=stageBars(r,student,String,true);
+  assert.equal((updated.match(/class="stage-bar/g)||[]).length,1);
+  assert.match(updated,/0 min">0<\/button>/);
+});
