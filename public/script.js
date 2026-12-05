@@ -301,8 +301,9 @@
     if (mode === 'practice' && matchMedia('(max-width:800px)').matches) {
       cancelAnimationFrame(scrollFrame);
       scrollFrame = requestAnimationFrame(() => {
-        document.querySelector('.activity-controls').scrollIntoView({
-          block:'end', behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+        window.scrollTo({
+          top:document.scrollingElement.scrollHeight,
+          behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
         });
       });
     } else {

@@ -185,6 +185,12 @@ try {
     assert.equal(await gray(brand),true);
     await close.click();
     await topic.click();await mode.click();
+    if(viewport.width<=800){
+      await page.waitForFunction(()=>{
+        const root=document.scrollingElement;
+        return Math.abs(root.scrollHeight-root.clientHeight-root.scrollTop)<=1;
+      });
+    }
     await page.locator('#count-range').fill('2');
     await page.locator('#open-activity').click();
     await page.locator('.paper-question:not([hidden]) .paper-prompt').first().waitFor();
