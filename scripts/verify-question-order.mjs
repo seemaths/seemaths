@@ -18,15 +18,12 @@ try {
       if(mode==='arcade')await page.locator('[name=player][value=arcade]').check();
       if(order==='any')await page.locator('[name=questionOrder][value=any]').check();
       const created=page.waitForResponse(r=>r.url().endsWith('/api/assignments') && r.request().method()==='POST');
-      await page.locator('#copy-link').click();
+      await page.getByRole('button',{name:'Generate Exercise'}).click();
       const response=await created;
       assert.equal(response.status(),201);
-      const {recipe}=await response.json();
+      const {recipe,reference}=await response.json();
       assert.equal(recipe.questionOrder,order);
-      await page.waitForSelector('.exercise-share.is-ready');
-      const url=await page.locator('#exercise-share-url').textContent();
-      console.log(mode,order,url);
-      await page.goto(url);
+      await page.waitForURL(url=>url.pathname==='/'+reference);
       if(mode==='arcade'){
         const cards=page.locator('article.stage:not(.bonus)');
         await cards.first().waitFor();

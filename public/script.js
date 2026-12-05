@@ -100,41 +100,6 @@
     designComplete = true; updateStepper();
   });
   const sharedAssignments = new Map();
-  function updateCopyLabel() {
-    const assignment = topic && mode ? sharedAssignments.get(activityUrl()) : null;
-    $('copy-link-label').textContent = assignment ? `Exercise ${assignment.reference}` : 'Create exercise';
-    updateSharing(assignment);
-  }
-  let sharedURL = '', sharedTitle = '', sharedManagementURL = '';
-  function updateSharing(assignment) {
-    sharedURL = assignment?.studentURL || '';
-    sharedManagementURL = assignment ? '/manage/' + assignment.id : '';
-    const link = $('exercise-share-url');
-    if (sharedManagementURL) link.href = sharedManagementURL;
-    else link.removeAttribute('href');
-    link.title = assignment ? `View exercise ${assignment.reference} progress` : '';
-    $('copy-link').title = assignment ? `View exercise ${assignment.reference} progress` : 'Create exercise';
-    sharedTitle = assignment ? `See Maths · Exercise ${assignment.reference}` : '';
-    $('exercise-share').classList.toggle('is-ready', Boolean(sharedURL));
-    $('exercise-share').inert = !sharedURL;
-    $('exercise-share').setAttribute('aria-hidden', String(!sharedURL));
-    $('share-feedback').textContent = '';
-    $('share-copy').classList.remove('is-copied');
-    $('share-copy').setAttribute('aria-label', 'Copy link');
-    $('share-copy').title = 'Copy link';
-    link.textContent = sharedURL;
-    if (!sharedURL) {
-      for (const action of document.querySelectorAll('.exercise-share-actions a')) action.removeAttribute('href');
-      return;
-    }
-    $('share-native').hidden = typeof navigator.share !== 'function';
-    const message = `${sharedTitle}\n${sharedURL}`;
-    $('share-whatsapp').href = 'https://wa.me/?' + new URLSearchParams({text:message});
-    $('share-email').href = 'mailto:?' + new URLSearchParams({subject:sharedTitle,body:message}).toString().replaceAll('+','%20');
-    $('share-gmail').href = 'https://mail.google.com/mail/?' + new URLSearchParams({view:'cm',fs:'1',su:sharedTitle,body:message});
-    $('share-facebook').href = 'https://www.facebook.com/sharer/sharer.php?' + new URLSearchParams({u:sharedURL});
-    $('share-linkedin').href = 'https://www.linkedin.com/sharing/share-offsite/?' + new URLSearchParams({url:sharedURL});
-  }
   // This identifies the shared question blueprint, never a student's generated values.
   const random = new Uint32Array(2);
   if (globalThis.crypto?.getRandomValues) crypto.getRandomValues(random);
@@ -155,17 +120,11 @@
     else { random[0] = Date.now() >>> 0; random[1] = Math.floor(Math.random() * 0xffffffff); }
     blueprint = [...random].map(n => n.toString(36)).join('-');
     document.querySelectorAll('[data-topic],[data-mode]').forEach(button => button.setAttribute('aria-pressed', 'false'));
-    for (const id of ['mode-step','settings-step','finish-step','duration-setting','activity-link']) {
+    for (const id of ['mode-step','settings-step','finish-step','duration-setting']) {
       $(id).hidden = true;
       $(id).classList.remove('revealed');
     }
     $('open-activity').disabled = true;
-    $('copy-link').disabled = true;
-    $('copy-feedback').hidden = true;
-    $('copy-link-label').textContent = 'Create exercise';
-    updateSharing(null);
-    $('open-activity-label').textContent = 'Self study';
-    $('activity-link').value = '';
     $('activity-summary').textContent = '';
     $('status').textContent = '';
     updateCount();
@@ -264,20 +223,15 @@
     $('count-value').style.left = `${fraction * 100}%`;
   }
   function update() {
-    $('copy-feedback').hidden = true;
-    updateCopyLabel();
     updateStepper();
     if (!topic || !mode) return;
     $('duration-setting').hidden = mode !== 'exam';
     $('order-setting').hidden = $('title-setting').hidden = !['practice','exam'].includes(mode);
     if (!titleEdited) $('exercise-title').value = defaultTitle();
     $('player-setting').hidden = mode !== 'practice';
-    $('open-activity-label').textContent = 'Self study';
-    $('activity-link').value = activityUrl();
     const count = bounded($('count-range'),10);
     const noQuestions = count === 0;
     $('open-activity').disabled = noQuestions;
-    $('copy-link').disabled = noQuestions;
     updateCount();
     const duration = mode === 'exam' ? ` · ${bounded($('exam-minutes'),30)} minutes` : '';
     $('activity-summary').textContent = `${topic.split(',').map(t => topics[t]).join(', ')} · ${count} ${count === 1 ? 'question' : 'questions'}${duration}`;
@@ -296,7 +250,6 @@
     topic = selectedTopics.has('random') || selectedTopics.size === subjectOrder.length ? 'random' : subjectOrder.filter(t => selectedTopics.has(t)).join(',') || null;
     document.querySelectorAll('[data-topic]').forEach(item => item.setAttribute('aria-pressed', String(selectedTopics.has(item.dataset.topic))));
     setSetupLocked(false);
-    $('copy-link').disabled = !topic;
     if (!topic) { freshHome(); return; }
     reveal('mode-step'); update(); followSelection(button, $('mode-step'));
   }));
@@ -333,7 +286,6 @@
   form.querySelectorAll('[name="player"], [name="questionOrder"]').forEach(input => input.addEventListener('change', update));
   $('exam-minutes').addEventListener('change', () => followSelection($('exam-minutes'), document.querySelector('.actions')));
   document.querySelectorAll('[data-minutes]').forEach(button => button.addEventListener('click', () => { $('exam-minutes').value = button.dataset.minutes; update(); followSelection(button, document.querySelector('.actions')); }));
-  $('activity-link').addEventListener('click', event => event.target.select());
   async function assignmentLink() {
     const exercise = activityUrl();
     if (!['practice', 'exam'].includes(mode)) return exercise;
@@ -359,76 +311,23 @@
     }
     const {studentAssignmentURL}=await import('/assignment-links.js?v=2');
     assignment.studentURL = studentAssignmentURL(assignment);
-    updateCopyLabel();
     return assignment.studentURL;
   }
-  let copyNoticeTimer;
-  function showMobileCopyNotice() {
-    $('share-feedback').textContent = 'Exercise link copied';
-    clearTimeout(copyNoticeTimer);
-    copyNoticeTimer = setTimeout(() => { $('share-feedback').textContent = ''; }, 4000);
-    scrollToPageBottom();
-  }
-  $('share-copy').addEventListener('click', async () => {
-    if (!sharedURL) return;
-    const copyingURL = sharedURL;
-    try {
-      if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable');
-      await navigator.clipboard.writeText(copyingURL);
-      if (copyingURL !== sharedURL) return;
-      $('share-copy').classList.add('is-copied');
-      $('share-copy').setAttribute('aria-label', 'Link copied'); $('share-copy').title = 'Link copied';
-      if (matchMedia('(max-width:800px)').matches) showMobileCopyNotice();
-      else $('share-feedback').textContent = 'Link copied';
-    } catch {
-      if (copyingURL !== sharedURL) return;
-      $('activity-link').value = sharedURL; $('activity-link').hidden = false;
-      $('activity-link').focus(); $('activity-link').select(); $('status').textContent = 'Copy the selected link.';
-    }
-  });
-  $('share-native').addEventListener('click', async () => {
-    if (!sharedURL || !navigator.share) return;
-    try {await navigator.share({title:sharedTitle,text:sharedTitle,url:sharedURL});}
-    catch (error) {if (error.name !== 'AbortError') $('status').textContent = 'Use Copy or choose another sharing option.';}
-  });
-  $('copy-link').addEventListener('click', async () => {
-    if (sharedManagementURL) { location.assign(sharedManagementURL); return; }
-    if (!validate(true)) return;
-    const creatingBlueprint = blueprint;
-    const button = $('copy-link'); button.disabled = true;
-    setSetupLocked(true);
-    $('status').textContent = ''; $('copy-feedback').hidden = true;
-    let url;
-    try { url = await assignmentLink(); }
-    catch (error) {
-      if (creatingBlueprint !== blueprint) return;
-      $('status').textContent = error.message; button.disabled = false;
-      setSetupLocked(false);
-      return;
-    }
-    if (creatingBlueprint !== blueprint) return;
-    button.disabled = false;
-    designComplete = true; actionComplete = true; updateStepper();
-    $('activity-link').value = url;
-    try {
-      if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable');
-      await navigator.clipboard.writeText(url);
-      if (creatingBlueprint !== blueprint) return;
-      $('activity-link').hidden = true;
-      $('status').textContent = '';
-      if (matchMedia('(max-width:800px)').matches) showMobileCopyNotice();
-      else $('copy-feedback').hidden = false;
-    } catch {
-      if (creatingBlueprint !== blueprint) return;
-      $('activity-link').hidden = false; $('activity-link').focus(); $('activity-link').select();
-      $('status').textContent = 'Copy the selected link.';
-      followSelection($('activity-link'));
-    }
-  });
-  form.addEventListener('submit', event => {
+  form.addEventListener('submit', async event => {
     event.preventDefault();
-    if (!validate(true)) return;
-    designComplete = true; actionComplete = true; updateStepper();
-    location.assign(activityUrl());
+    if (form.classList.contains('is-locked') || !validate(true)) return;
+    const generatingBlueprint = blueprint;
+    setSetupLocked(true);
+    $('status').textContent = '';
+    try {
+      const url = await assignmentLink();
+      if (blueprint !== generatingBlueprint) return;
+      designComplete = true; actionComplete = true; updateStepper();
+      location.assign(url);
+    } catch (error) {
+      if (blueprint !== generatingBlueprint) return;
+      setSetupLocked(false);
+      $('status').textContent = error.message;
+    }
   });
 })();

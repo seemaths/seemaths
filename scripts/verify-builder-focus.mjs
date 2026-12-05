@@ -108,9 +108,10 @@ try {
     assert.equal(await count.getAttribute('min'),'0');
     assert.equal(await count.getAttribute('max'),'20');
     assert.equal(await count.inputValue(),'10');
-    const [left,right]=await actions.locator('button').evaluateAll(buttons=>buttons.map(button=>button.getBoundingClientRect().toJSON()));
-    assert.ok(Math.abs(left.width-right.width)<1);
-    assert.ok(Math.abs(left.x+right.right-viewport.width)<2);
+    const generate=actions.getByRole('button',{name:'Generate Exercise',exact:true});
+    assert.equal(await actions.locator('button').count(),1);
+    const bounds=await generate.boundingBox();
+    assert.ok(Math.abs(2*bounds.x+bounds.width-viewport.width)<2);
     await count.fill('0');
     for(const button of await actions.locator('button').all())assert.equal(await button.isDisabled(),true);
     await count.fill('1');
@@ -141,23 +142,13 @@ try {
     await verifySelection();
     if(viewport.width===1280){
       const created=page.waitForResponse(r=>r.request().method()==='POST' && r.url().endsWith('/api/assignments'));
-      await page.locator('#copy-link').click();
+      await generate.click();
       const response=await created;assert.equal(response.status(),201);
       const exercise=await response.json();
       assert.equal(exercise.recipe.questionOrder,'any');
       assert.equal(exercise.title,'Questions for practice');
-      await page.locator('.exercise-share.is-ready').waitFor();
-      await verifySelection();
-      for(let i=0;i<4;i++)await completed(i);
-      for(const field of ['player','questionOrder']){
-        assert.equal(await gray(page.locator(`[name="${field}"]:checked + span`)),false);
-        assert.equal(await gray(page.locator(`[name="${field}"]:not(:checked) + span`)),true);
-        assert.equal(await page.locator(`[name="${field}"]:checked`).evaluate(node=>getComputedStyle(node).opacity),'0');
-      }
-      assert.equal(await gray(mode),false);
-      assert.equal(await gray(page.locator('#count-range')),false);
-      assert.equal(await gray(page.locator('#exercise-share-url')),false);
-      await close.click();
+      await page.waitForURL(url=>url.pathname==='/'+exercise.reference);
+      await page.goto(origin);
       assert.equal(await page.evaluate(id=>JSON.parse(localStorage.getItem('seemaths.assignments.managed.v1')).some(a=>a.id===id),exercise.id),true);
       console.log('Created and retained exercise',exercise.reference);
     }else await close.click();
