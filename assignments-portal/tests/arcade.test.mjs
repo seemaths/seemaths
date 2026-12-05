@@ -87,7 +87,7 @@ test('offline level checkpoints survive a new uploader and retry once per cleare
   const navigator={onLine:false};
   const sandbox=vm.createContext({localStorage:storage,window:{addEventListener:(name,fn)=>events.set(name,fn)},
     navigator,AbortSignal,console,setTimeout,clearTimeout,
-    fetch:async(url,request)=>{requests.push(JSON.parse(request.body));return {ok:true,status:200};}});
+    fetch:async(url,request)=>{requests.push(JSON.parse(request.body));return {ok:true,status:200,json:async()=>({})};}});
   const factory=vm.runInContext(source.replaceAll('export function','function')+'\nlevelUploader',sandbox);
   const student={assignmentId:'assessment',id:'student',key:'test',sharedAttemptId:'attempt',expiresAt:Infinity};
   const start=()=>factory(student,()=> 'game',()=>{throw Error('Unexpected expiry');});
@@ -150,7 +150,7 @@ test('a managed save on a legacy exercise uploads the level and retains the over
   const calls=[];
   const context={quodeArcadeManagedScope:'child',seemathsExerciseSearch:true,
     document:{body:{classList:{add(){}}},querySelector:()=>({removeAttribute(){}}),dispatchEvent:()=>false},
-    campaignFromRecipe:()=>({exercises:[]}),localStorage:{setItem(){}},Event,watchProgress(){},
+    campaignFromRecipe:()=>({exercises:[]}),localStorage:{setItem(){}},Event,watchProgress(){},saveStudentSession(){},
     levelUploader:(student,key)=>{assert.equal(key(),'seemaths.arcade:assignment:student:child');return state=>calls.push(state.checkpoints);},
     progressAttempt:()=> 'overall',putAttempt:async a=>calls.push(a)};
   const start=runInNewContext(source.slice(source.indexOf('export async function')).replace('export ','').replace("await stylesheet('/arcade-player/style.css');",'').replace("await stylesheet('/assignment-arcade/style.css');",'').split("    await import('./app.js');")[0]+'}catch(e){throw e;}};startArcade',context);

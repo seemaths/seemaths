@@ -30,6 +30,8 @@ test('student saves on local question events, never on an idle timer or unchange
   await events.get('seemaths:attempt-saved')();await flush();
   assert.equal(writes.length,2);assert.equal(writes[1].answers[0].correct,true);assert.equal(writes[1].activeSeconds,60);
   await events.get('seemaths:attempt-saved')();await flush();assert.equal(writes.length,2);
+  context.document.hidden=true;documentEvents.get('visibilitychange')();await flush();
+  assert.equal(writes.at(-1).timeOnly,true);
 });
 
 for (const status of [404,410]) test(`active exercise ${status} blocks play and returns to PIN after ten seconds without polling`,async()=>{

@@ -25,9 +25,9 @@ async function updateIdentity(assignmentId,change) {
 }
 export async function sharedStudentIdentity(assignmentId,{key,attemptId,expiresAt,replace=false}={}) {
   return updateIdentity(assignmentId,(existing,store)=>{
-    const expired=store.index('expiry').openCursor(IDBKeyRange.upperBound(Date.now()/1000));
-    expired.onsuccess=()=>{const cursor=expired.result;if(cursor){if(cursor.primaryKey!==assignmentId)cursor.delete();cursor.continue();}};
-    if(existing && existing.expiresAt>Date.now()/1000 && !replace) return existing;
+    if(existing && !replace && (!key || key===existing.key)) {
+      const value={...existing,expiresAt};store.put(value);return value;
+    }
     const value={assignmentId,key:key || credential(),attemptId:attemptId || crypto.randomUUID(),expiresAt,revision:0};
     store.put(value);return value;
   });

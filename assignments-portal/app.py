@@ -20,7 +20,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 ROOT = Path(__file__).resolve().parent
-WEEK = 7 * 86400
+IDLE_WINDOW = 2 * 86400
 
 
 class StrictModel(BaseModel):
@@ -76,6 +76,7 @@ class Answer(StrictModel):
 
 
 class Progress(StrictModel):
+    timeOnly: bool = Field(default=False, strict=True)
     revision: int = Field(ge=1, le=2147483647, strict=True)
     answers: list[Answer] = Field(max_length=99)
     completed: bool = False
@@ -200,6 +201,15 @@ def create_app(database_url=None, now=None, rate_secret=None):
             raise HTTPException(410, 'This exercise has expired. Its progress is no longer available.')
         return row
 
+    def renew(tx, assignment_id):
+        now = current_time()
+        deadline = now + IDLE_WINDOW
+        updated = tx.execute('UPDATE assignments SET expires_at=? WHERE id=? AND expires_at>?',
+                             (deadline, str(assignment_id), now))
+        if updated.rowcount != 1:
+            raise HTTPException(410, 'This exercise has expired. Its progress is no longer available.')
+        return deadline
+
     def authorize(request, stored_hash):
         authorization = request.headers.get('authorization', '')
         credential = authorization.removeprefix('Bearer ') if authorization.startswith('Bearer ') else ''
@@ -242,7 +252,7 @@ def create_app(database_url=None, now=None, rate_secret=None):
 
     @app.get('/api/config')
     def config():
-        return {'playerOrigin': player_origin, 'lifetimeDays': 7, 'maxParticipants': 100}
+        return {'playerOrigin': player_origin, 'lifetimeDays': IDLE_WINDOW // 86400, 'maxParticipants': 100}
 
     def create_record(recipe, request, identifier=None, expose_management=True):
         cleanup()
@@ -265,7 +275,7 @@ def create_app(database_url=None, now=None, rate_secret=None):
             while tx.execute('SELECT id FROM assignments WHERE reference=?', (reference,)).fetchone():
                 reference = f'{secrets.randbelow(10_000):04d}'
             tx.execute('INSERT INTO assignments(id,reference,management_hash,recipe,created_at,expires_at) VALUES (?,?,?,?,?,?)',
-                       (identifier, reference, digest(credential), recipe.model_dump_json(exclude_none=True), created, created+WEEK))
+                       (identifier, reference, digest(credential), recipe.model_dump_json(exclude_none=True), created, created+IDLE_WINDOW))
             result = public(assignment(tx, identifier))
         return {**result, **({'managementToken': credential} if expose_management else {})}
 
@@ -348,7 +358,7 @@ def create_app(database_url=None, now=None, rate_secret=None):
             previous = tx.execute('SELECT * FROM participants WHERE assignment_id=? AND join_hash=?',
                                   (str(assignment_id), hashed)).fetchone()
             if previous:
-                return participant(previous)
+                return {**participant(previous), 'expiresAt': renew(tx, assignment_id)}
             if row['closed']:
                 raise HTTPException(409, 'This exercise is closed to new students.')
             used_numbers = {p['number'] for p in tx.execute('SELECT number FROM participants WHERE assignment_id=?', (str(assignment_id),)).fetchall()}
@@ -362,10 +372,11 @@ def create_app(database_url=None, now=None, rate_secret=None):
             tx.execute('INSERT INTO participants(id,assignment_id,number,credential_hash,join_hash,started_at,updated_at) '
                        'VALUES (?,?,?,?,?,?,?)', (identifier, str(assignment_id), number, hashed, hashed, timestamp, timestamp))
             tx.execute('UPDATE assignments SET next_number=next_number+1 WHERE id=?', (str(assignment_id),))
-            return participant(tx.execute('SELECT * FROM participants WHERE id=?', (identifier,)).fetchone())
+            return {**participant(tx.execute('SELECT * FROM participants WHERE id=?', (identifier,)).fetchone()),
+                    'expiresAt': renew(tx, assignment_id)}
 
     def get_student(tx, assignment_id, participant_id, request, lock=False):
-        assignment_row = assignment(tx, assignment_id)
+        assignment_row = assignment(tx, assignment_id, lock=True)
         student = tx.execute('SELECT * FROM participants WHERE id=? AND assignment_id=?' + (' FOR UPDATE' if lock and db.postgres else ''),
                              (str(participant_id), str(assignment_id))).fetchone()
         if not student:
@@ -378,7 +389,7 @@ def create_app(database_url=None, now=None, rate_secret=None):
         with db.connect() as tx:
             rate(tx, 'student-read:'+peer(request), 180, 60)
             _, student = get_student(tx, assignment_id, participant_id, request)
-            return participant(student)
+            return {**participant(student), 'expiresAt': renew(tx, assignment_id)}
 
     @app.put('/api/assignments/{assignment_id}/students/{participant_id}')
     def progress(assignment_id: UUID, participant_id: UUID, body: Progress, request: Request):
@@ -408,12 +419,14 @@ def create_app(database_url=None, now=None, rate_secret=None):
                         merged['lastPlayedAt'] = max(old.get('lastPlayedAt', 0), min(played or now_ms, now_ms))
             answers=[outcomes[index] for index in sorted(outcomes)]
             # A conditional UPDATE also protects against simultaneous requests on PostgreSQL.
-            tx.execute('UPDATE participants SET answers=?,revision=?,updated_at=?,completed_at=?,attempt_id=?,active_seconds=CASE WHEN active_seconds>? THEN active_seconds ELSE ? END '
+            updated = tx.execute('UPDATE participants SET answers=?,revision=?,updated_at=?,completed_at=?,attempt_id=?,active_seconds=CASE WHEN active_seconds>? THEN active_seconds ELSE ? END '
                        'WHERE id=? AND revision<? AND completed_at IS NULL',
                        (json.dumps(answers, separators=(',', ':')), body.revision,
                         current_time(), current_time() if body.completed else None,
                         str(body.attemptId) if body.attemptId else student['attempt_id'], body.activeSeconds, body.activeSeconds, student['id'], body.revision))
-            return participant(tx.execute('SELECT * FROM participants WHERE id=?', (student['id'],)).fetchone())
+            deadline = renew(tx, assignment_id) if updated.rowcount and not body.timeOnly else row['expires_at']
+            return {**participant(tx.execute('SELECT * FROM participants WHERE id=?', (student['id'],)).fetchone()),
+                    'expiresAt': deadline}
 
     @app.put('/api/assignments/{assignment_id}/students/{participant_id}/level')
     def checkpoint(assignment_id: UUID, participant_id: UUID, body: LevelCheckpoint, request: Request):
@@ -433,6 +446,7 @@ def create_app(database_url=None, now=None, rate_secret=None):
                 answers.append(stage)
             levels = stage.setdefault('levels', {})
             key = str(body.level)
+            deadline = row['expires_at']
             if (body.bonus and not student['completed_at']) or (not body.bonus and key not in levels):
                 if not body.bonus:
                     levels[key] = dict(seconds=body.seconds, helped=body.helped)
@@ -446,7 +460,9 @@ def create_app(database_url=None, now=None, rate_secret=None):
                            (json.dumps(answers, separators=(',', ':')), current_time(), str(body.attemptId),
                             max(student['active_seconds'],body.activeSeconds),
                             current_time() if body.bonus else student['completed_at'], student['id']))
-            return participant(tx.execute('SELECT * FROM participants WHERE id=?', (student['id'],)).fetchone())
+                deadline = renew(tx, assignment_id)
+            return {**participant(tx.execute('SELECT * FROM participants WHERE id=?', (student['id'],)).fetchone()),
+                    'expiresAt': deadline}
 
     @app.get('/api/assignments/{assignment_id}/manage')
     def manage(assignment_id: UUID, request: Request):

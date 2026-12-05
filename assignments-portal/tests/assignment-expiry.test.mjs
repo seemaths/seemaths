@@ -24,7 +24,7 @@ for(const status of [404,410,409])test(`authoritative ${status} never falls back
 });
 for(const mode of ['practice','exam','workbook','solutions'])test(`known expiry blocks ${mode} even offline`,async()=>{
   const fixture=session({offline:true,mode,saved:{id:'child',number:1,key:'secret',expiresAt:Date.now()/1000-1}});
-  await assert.rejects(fixture.run(),error=>error.status===410);assert.equal(fixture.requests(),0);
+  await assert.rejects(fixture.run(),error=>error.status===410);assert.equal(fixture.requests(),1);
 });
 test('a saved unexpired assignment remains available during a network outage',async()=>{
   const fixture=session({offline:true,saved:{id:'child',number:1,key:'secret',expiresAt:Date.now()/1000+3600}});

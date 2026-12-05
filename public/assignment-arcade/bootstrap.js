@@ -2,7 +2,7 @@ import {prefetchQuodes,arcadeAssetRoots} from '/offline-downloads.js';
 import {campaignFromRecipe, progressAttempt} from './campaign.js';
 import {levelUploader,managedProgressStore} from './checkpoints.js';
 import {putAttempt} from '/runtime/seemaths-attempts.js';
-import {watchProgress,endUnavailableExercise} from '/student-session.js?v=18';
+import {watchProgress,endUnavailableExercise,saveStudentSession} from '/student-session.js?v=18';
 
 function stylesheet(href) {
   return new Promise((resolve,reject)=>{
@@ -51,7 +51,7 @@ export async function startArcade(student) {
         else localStorage.setItem(storageKey(),JSON.stringify(state));
         if (!globalThis.seemathsExerciseSearch) {const url=new URL(location.href);url.searchParams.set('attempt',state.attemptId);history.replaceState(null,'',url);}
         // Scope is assigned during the managed handshake, before the first save.
-        upload ??= levelUploader(student,storageKey,status=>endUnavailableExercise(student,status));
+        upload ??= levelUploader(student,storageKey,status=>endUnavailableExercise(student,status),saveStudentSession);
         upload(state);
         if(!globalThis.quodeArcadeManagedScope)return;
         await putAttempt(progressAttempt(state,student.recipe));

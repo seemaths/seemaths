@@ -1,6 +1,6 @@
 // Each cleared level has its own durable outbox entry. Two tabs completing
 // different stages offline cannot overwrite one another's pending uploads.
-export function levelUploader(student, storageKey, endExercise) {
+export function levelUploader(student, storageKey, endExercise, saveDeadline) {
   const prefix=storageKey()+':level:';
   const queued=new Set(), seen=new Set();
   let running=false, retry, stopped=false, delay=1000;
@@ -24,6 +24,11 @@ export function levelUploader(student, storageKey, endExercise) {
           });
           if([404,410].includes(response.status)){stopped=true;endExercise(response.status);return;}
           if(!response.ok)throw Error('Level upload returned '+response.status);
+          const result=await response.json();
+          if(result.expiresAt) {
+            student.expiresAt=result.expiresAt;
+            saveDeadline?.(student);
+          }
           localStorage.setItem(key,'saved');
         }
         queued.delete(key);
@@ -37,7 +42,7 @@ export function levelUploader(student, storageKey, endExercise) {
   restore();
   window.addEventListener('online',()=>{clearTimeout(retry);retry=null;restore();void flush();});
   return state=>{
-    if(!stopped && Date.now()/1000>=student.expiresAt){stopped=true;endExercise(410);return;}
+    if(!stopped && navigator.onLine === false && Date.now()/1000>=student.expiresAt){stopped=true;endExercise(410);return;}
     for(const [id,record] of Object.entries(state.checkpoints||{})){
       const key=prefix+id;
       if(seen.has(key))continue;

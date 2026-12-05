@@ -14,7 +14,7 @@ function notice(text) {
   clearTimeout(messageTimer); messageTimer = setTimeout(() => message.hidden = true, 4500);
 }
 function read(id) { try { return JSON.parse(localStorage.getItem(prefix + id) || sessionStorage.getItem(prefix + id)); } catch { return null; } }
-function save(session) {
+export function saveStudentSession(session) {
   try {
     const previous=JSON.parse(localStorage.getItem(prefix+session.assignmentId) || 'null');
     if(previous?.key===session.key){
@@ -67,10 +67,6 @@ export async function prepareStudent() {
   let session, assignmentId = parameters.get('assignment');
   try {
     session = assignmentId ? read(assignmentId) : null;
-    if (session?.expiresAt && session.expiresAt <= Date.now()/1000) {
-      const error = new Error('This exercise has expired. Ask for a new exercise link.');
-      error.status = 410; throw error;
-    }
     const recipe = recipeFromURL();
     if (!assignmentId && recipe.player === 'arcade') {
       const {selectStages} = await import('/assignment-arcade/campaign.js');
@@ -98,23 +94,28 @@ export async function prepareStudent() {
     const identity=await sharedStudentIdentity(assignmentId,{key:session?.key,attemptId:session?.attemptId || session?.sharedAttemptId,expiresAt:assignment.expiresAt,replace:restoring});
     if(session?.key!==identity.key) session={assignmentId,key:identity.key};
     session={...session,assignmentId,key:identity.key};
-    if(!save(session)) throw new Error('Enable browser storage to keep your Student Id.');
+    if(!saveStudentSession(session)) throw new Error('Enable browser storage to keep your Student Id.');
     const joined = await request(`/api/assignments/${assignmentId}/join`, {method:'POST',body:{credential:session.key}});
-    session = {...session,...joined,assignmentId,recipe:assignment.recipe,expiresAt:assignment.expiresAt};
+    session = {...session,...joined,assignmentId,recipe:assignment.recipe,expiresAt:joined.expiresAt ?? assignment.expiresAt};
     // Reserve one local attempt before either tab starts generating questions.
     session.sharedAttemptId=joined.attemptId || identity.attemptId;
     await bindStudentAttempt(assignmentId,session.key,session.sharedAttemptId);
     if(assignment.recipe.player!=='arcade') await ensureStudentAttempt(session.sharedAttemptId,assignment.recipe);
     url.searchParams.set('attempt',session.sharedAttemptId);
     history.replaceState(null,'',url);
-    if (!save(session)) notice('Keep this browser open: your Student Id could not be saved.');
+    if (!saveStudentSession(session)) notice('Keep this browser open: your Student Id could not be saved.');
     installBadge(session);
     return session;
   } catch (error) {
     session = assignmentId ? read(assignmentId) : null;
     // An authoritative expiry/deletion must not become untracked local play.
     // Cached, unexpired sessions still work through temporary network outages.
-    if (assignmentId && [404,410,409].includes(error.status)) throw error;
+    if (assignmentId && [404,410].includes(error.status)) {
+      localStorage.removeItem(prefix+assignmentId);
+      sessionStorage.removeItem(prefix+assignmentId);
+      throw error;
+    }
+    if (assignmentId && error.status===409) throw error;
     if (session?.expiresAt && session.expiresAt <= Date.now()/1000) {
       const expired = new Error('This exercise has expired. Ask for a new exercise link.');
       expired.status = 410; throw expired;
@@ -201,16 +202,21 @@ export function watchProgress(session) {
         if (!session.recipe?.questionOrder && !answer?.correct) detail.skipped=true;
       }
     }
-    accrue();save(session);
+    accrue();saveStudentSession(session);
     if(!/^Check answer$|^Submit(?: exam)?$/i.test(label)) queueMicrotask(()=>sync(true));
   }
-  async function sync(forceTime=false) {
+  async function sync(forceTime=false, leaving=false) {
     if (stopped) return;
     accrue();
     if (busy) { rerun=true; return; }
-    if (Date.now()/1000 >= session.expiresAt) { stopped=true;endUnavailableExercise(session,410);return; }
+    if (navigator.onLine === false && Date.now()/1000 >= session.expiresAt) { stopped=true;endUnavailableExercise(session,410);return; }
     busy=true;
     try {
+      if (Date.now()/1000 >= session.expiresAt) {
+        const live=await request('/api/assignments/'+session.assignmentId);
+        session.expiresAt=live.expiresAt;
+        saveStudentSession(session);
+      }
       const attemptId=new URLSearchParams(location.search).get('attempt') || session.sharedAttemptId;
       const attempt=attemptId && await getAttempt(attemptId);
       if(attempt) {
@@ -220,14 +226,16 @@ export function watchProgress(session) {
         const snapshot={answers,completed,attemptId:attempt.id,activeSeconds:Math.min(604800,Math.floor(activeSeconds))};
         const next=JSON.stringify({answers,completed,attemptId:attempt.id});
         if((next!==signature || forceTime) && !session.completedAt) {
+          const timeOnly=leaving && next===signature && !session.pending;
           session.revision=await nextStudentRevision(session.assignmentId,session.key,Math.max(session.revision || 0,session.pending?.revision || 0),{expiresAt:session.expiresAt,attemptId:attempt.id});signature=next;
           answers=mergeQuestionOutcomes(read(session.assignmentId)?.answers,answers);
-          session.answers=answers;session.pending={...snapshot,answers,revision:session.revision};save(session);
+          session.answers=answers;session.pending={...snapshot,...(timeOnly ? {timeOnly:true} : {}),answers,revision:session.revision};saveStudentSession(session);
         }
       }
       if(session.pending && navigator.onLine) {
         const result=await request(`/api/assignments/${session.assignmentId}/students/${session.id}`,{method:'PUT',key:session.key,body:session.pending});
-        session.pending=null;session.answers=mergeQuestionOutcomes(session.answers,result.answers);session.revision=Math.max(session.revision || 0,result.revision || 0);session.updatedAt=result.updatedAt;session.completedAt=result.completedAt;session.activeSeconds=result.activeSeconds;save(session);
+        session.expiresAt=result.expiresAt ?? session.expiresAt;
+        session.pending=null;session.answers=mergeQuestionOutcomes(session.answers,result.answers);session.revision=Math.max(session.revision || 0,result.revision || 0);session.updatedAt=result.updatedAt;session.completedAt=result.completedAt;session.activeSeconds=result.activeSeconds;saveStudentSession(session);
       }
     } catch(error) {
       if([404,410].includes(error.status)){stopped=true;endUnavailableExercise(session,error.status);}
@@ -239,7 +247,7 @@ export function watchProgress(session) {
   const onOnline=()=>sync();
   window.addEventListener('seemaths:attempt-saved',onSaved);
   window.addEventListener('online',onOnline);
-  document.addEventListener('visibilitychange',()=>{if(stopped)return;accrue();save(session);if(document.hidden)sync(true);});
-  window.addEventListener('pagehide',()=>{if(!stopped){accrue();save(session);sync(true);}window.removeEventListener('seemaths:attempt-saved',onSaved);window.removeEventListener('online',onOnline);document.removeEventListener('click',interaction,true);},{once:true});
+  document.addEventListener('visibilitychange',()=>{if(stopped)return;accrue();saveStudentSession(session);if(document.hidden)sync(true,true);});
+  window.addEventListener('pagehide',()=>{if(!stopped){accrue();saveStudentSession(session);sync(true,true);}window.removeEventListener('seemaths:attempt-saved',onSaved);window.removeEventListener('online',onOnline);document.removeEventListener('click',interaction,true);},{once:true});
   sync();
 }

@@ -64,19 +64,6 @@ function read(key, fallback) {
     return fallback;
   }
 }
-function purgeExpiredSessions() {
-  try {
-    for (const key of Object.keys(localStorage)) {
-      if (!key.startsWith("seemaths.assignments.student.v1.")) continue;
-      const session = read(key, null);
-      if (session?.expiresAt && session.expiresAt <= Date.now() / 1000)
-        localStorage.removeItem(key);
-    }
-    write(mineKey, savedAssignments());
-  } catch {
-    storageFailed = true;
-  }
-}
 function write(key, value) {
   try {
     localStorage.setItem(key, JSON.stringify(value));
@@ -102,8 +89,7 @@ function savedAssignments() {
         (e) =>
           e &&
           /^[a-f0-9-]{36}$/.test(e.id) &&
-          typeof e.key === "string" &&
-          e.expiresAt > Date.now() / 1000,
+          typeof e.key === "string",
       )
     : [];
 }
@@ -207,7 +193,7 @@ function searchTerm(value) {
 }
 async function refreshLegacyReferences() {
   const saved=savedAssignments();
-  if(!saved.some(a=>String(a.reference).length!==4)) return;
+  if(!saved.some(a=>String(a.reference).length!==4 || a.expiresAt<=Date.now()/1000)) return;
   try {
     const current=new Map();
     for(let offset=0;offset<saved.length;offset+=100){
@@ -407,7 +393,6 @@ async function dashboard(id) {
 
 
 try {
-  purgeExpiredSessions();
   config = await api("/api/config");
   const parts = location.pathname.split("/").filter(Boolean);
   if (parts[0] === "manage" && parts[1]) await dashboard(parts[1]);
