@@ -1,4 +1,4 @@
-import {stageBars,legend,createLevelPreview,watchLevels} from './arcade-bars.js?v=4';
+import {stageBars,historyViewControl,legend,createLevelPreview,watchLevels} from './arcade-bars.js?v=5';
 import {assignmentDateLabel,assignmentProgressDot} from '/assignment-display.js?v=3';
 import {studentAssignmentURL} from '/assignment-links.js?v=2';
 import '/assignment-library.js?v=2';
@@ -283,21 +283,28 @@ async function dashboard(id) {
   <div class="dashboard-footer"><div class="actions"><button class="secondary" id="export-results">Download results</button><button class="danger" id="delete-assignment">Delete</button></div></div><p class="error-text" id="dashboard-error" role="alert"></p>`;
   let latest = assignment,
     busy = false;
+  const tableStudents=new Set();
   const preview=arcade ? createLevelPreview(()=>latest) : null;
   function render(data) {
+    const focusedView=document.activeElement?.closest('.history-control button')?.dataset;
     latest = data;
     document.querySelector("#students").innerHTML = data.students.length
       ? `<div class="student-progress-list">${data.students.map(s => {
+          if (arcade) {
+            const table=tableStudents.has(s.id);
+            return `<div class="student-progress-row"><div class="student-history-id"><span class="student-number">${studentNumber(s.number)}</span>${historyViewControl(s,table)}</div><div class="student-history-content"><div class="student-progress-dots" aria-label="Stage progress" ${table?'hidden':''}>${stageBars(data.recipe,s,escape)}</div>${table?stageBars(data.recipe,s,escape,true):''}</div></div>`;
+          }
           const minutes = Math.floor((s.activeSeconds || 0) / 60);
           const duration = minutes>=60 ? Math.floor(minutes/60)+':'+String(minutes%60).padStart(2,'0') : minutes ? `${minutes} ${minutes === 1 ? 'min' : 'mins'}` : s.activeSeconds ? '<1 min' : '0 mins';
-          return `<div class="student-progress-row"><span class="student-number">${studentNumber(s.number)}</span><div class="student-progress-dots" aria-label="${arcade?'Stage':'Question'} progress">${arcade?stageBars(data.recipe,s,escape):Array.from({length:data.recipe.count},(_,index) => {
+          return `<div class="student-progress-row"><span class="student-number">${studentNumber(s.number)}</span><div class="student-progress-dots" aria-label="Question progress">${Array.from({length:data.recipe.count},(_,index) => {
             const answer=s.answers.find(a=>a.index===index+1);
             const {state,label}=assignmentProgressDot(data.recipe.player,answer);
             return `<span class="progress-dot ${state}" role="img" aria-label="Question ${index+1}: ${label}" title="Question ${index+1}: ${label}"></span>`;
-          }).join('')}</div>${arcade ? '' : `<span class="student-time" aria-label="Time spent">${escape(duration)}</span>`}</div>`;
+          }).join('')}</div><span class="student-time" aria-label="Time spent">${escape(duration)}</span></div>`;
         }).join('')}</div>`
       : `<div class="empty"><div class="empty-mark" aria-hidden="true">÷</div><h3>No students have started yet.</h3><p>${data.closed ? "This exercise is closed to new students." : "Share the student link. Progress will appear here as students work."}</p></div>`;
     preview?.sync();
+    if (focusedView) document.querySelector(`.history-control button[data-student="${CSS.escape(focusedView.student)}"][data-view="${focusedView.view}"]`)?.focus({preventScroll:true});
     document.querySelector("#dashboard-error").textContent = "";
   }
   async function refresh() {
@@ -329,6 +336,16 @@ async function dashboard(id) {
   render(assignment);
   if(arcade){
     document.querySelector('#students').onclick=e=>{
+      const control=e.target.closest('.history-control button');
+      if (control) {
+        const {student,view}=control.dataset;
+        if ((view==='table')!==tableStudents.has(student)) {
+          if (view==='table') tableStudents.add(student);
+          else tableStudents.delete(student);
+          render(latest);
+        }
+        return;
+      }
       const button=e.target.closest('.level-segment');
       if(button)preview.open(button);
     };

@@ -175,3 +175,20 @@ test('returning to a question moves its labelled bar last and keeps its preview 
   assert.deepEqual([...html.matchAll(/class="stage-title" title="([^"]+)"/g)].map(m=>m[1]),['Second question','First question']);
   assert.match(html,/data-stage="1".*Second question.*data-stage="0".*First question/);
 });
+
+test('history table keeps bar order and adds measured seconds before formatting totals',async()=>{
+  const {stageBars}=await import('../static/arcade-bars.js');
+  const r=recipe(2,1,3);
+  r.stages[0].title='Long question description';
+  r.stages[1].title='Another question';
+  const student={id:'example',number:61,answers:[
+    {index:1,lastPlayedAt:9,levels:{1:{seconds:31},2:{seconds:30,helped:true}}},
+    {index:2,lastPlayedAt:7,levels:{1:{seconds:null},2:{seconds:0}}},
+  ]};
+  const table=stageBars(r,student,String,true);
+  assert.ok(table.indexOf('Another question')<table.indexOf('Long question description'));
+  assert.match(table,/L1 · 0s|L2 · 0s/);
+  assert.match(table,/L1 · 31s/);
+  assert.match(table,/L3 · –/);
+  assert.match(table,/<tfoot>.*1m 1s recorded/);
+});
