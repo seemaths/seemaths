@@ -72,6 +72,7 @@
     $('start-again').hidden = !document.body.classList.contains('builder-started');
     const valid = validate();
     const actionComplete = valid && generatedDesign === designKey();
+    $('publish-exercise').disabled = generating || !actionComplete;
     $('open-activity').disabled = generating || !valid || actionComplete;
     const active = !topic ? 0 : !mode ? 1 : !designComplete || !valid ? 2 : actionComplete ? 4 : 3;
     form.dataset.step = ['topic','mode','design','actions','shared'][active];
@@ -134,6 +135,7 @@
       $(id).hidden = true;
       $(id).classList.remove('revealed');
     }
+    $('publish-exercise').disabled = generating || !actionComplete;
     $('open-activity').disabled = true;
     $('activity-summary').textContent = '';
     $('status').textContent = '';
@@ -390,41 +392,75 @@
       const {selectStages} = await import('/assignment-arcade/campaign.js');
       recipe.stages = await selectStages(recipe);
     }
-    const response = await fetch('/api/assignments', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({...recipe,title})});
-    const data = await response.json();
-    if (!response.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Could not create the exercise.');
-    const storageKey = 'seemaths.assignments.managed.v1';
-    let existing = [];
-    try { existing = JSON.parse(localStorage.getItem(storageKey) || '[]'); } catch {}
-    localStorage.setItem(storageKey, JSON.stringify([{id:data.id,key:data.managementToken,reference:data.reference,title:data.title,recipe:data.recipe,createdAt:data.createdAt,expiresAt:data.expiresAt}, ...existing.filter(a => a.id !== data.id)]));
-    if (!data.creatorKey) throw new Error('Creator preview is unavailable. Please try again later.');
-    sessionStorage.setItem('seemaths.creator.key.' + data.id, data.creatorKey);
+    const id = crypto.randomUUID();
+    const token = Array.from(crypto.getRandomValues(new Uint8Array(32)), n=>n.toString(16).padStart(2,'0')).join('');
+    const digest = await crypto.subtle.digest('SHA-256',new TextEncoder().encode('creator:'+token));
+    const key = Array.from(new Uint8Array(digest), n=>n.toString(16).padStart(2,'0')).join('');
+    sessionStorage.setItem('seemaths.draft.'+id, JSON.stringify({recipe,title,token,key}));
     const preview = new URL(exercise);
-    preview.searchParams.set('assignment', data.id);
-    preview.searchParams.set('creator', '1');
-    const {studentAssignmentURL} = await import('/assignment-links.js?v=2');
-    return {previewURL:preview.href, studentURL:studentAssignmentURL(data)};
+    preview.searchParams.set('draft',id);
+    preview.searchParams.set('creator','1');
+    return {previewURL:preview.href, studentURL:''};
   }
+  $('publish-exercise').onclick = async () => {
+    const button = $('publish-exercise'), frame = $('preview-player').querySelector('iframe');
+    if (!frame || button.disabled) return;
+    if (studentShareURL) { configureSharing(studentShareURL,frame.title); $('share-copy').click(); return; }
+    const id = new URL(frame.src).searchParams.get('draft');
+    const draft = JSON.parse(sessionStorage.getItem('seemaths.draft.'+id));
+    button.disabled = true;
+    try {
+      const {snapshotDraft} = await import('/student-session.js?v=19');
+      const {progress,checkpoints} = await snapshotDraft(id,draft.recipe);
+      const response = await fetch('/api/assignments/'+id+'/publish',{method:'PUT',headers:{'Content-Type':'application/json',Authorization:'Bearer '+draft.token},body:JSON.stringify({recipe:{...draft.recipe,title:draft.title},progress,checkpoints})});
+      const data = await response.json();
+      if (!response.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Could not create the exercise.');
+      const storageKey = 'seemaths.assignments.managed.v1';
+      let existing = [];
+      try { existing = JSON.parse(localStorage.getItem(storageKey) || '[]'); } catch {}
+      localStorage.setItem(storageKey, JSON.stringify([{id:data.id,key:data.managementToken,reference:data.reference,title:data.title,recipe:data.recipe,createdAt:data.createdAt,expiresAt:data.expiresAt}, ...existing.filter(a => a.id !== data.id)]));
+      if (!data.creatorKey) throw new Error('Creator preview is unavailable. Please try again later.');
+      sessionStorage.setItem('seemaths.creator.key.' + data.id, data.creatorKey);
+      draft.published=true;
+      sessionStorage.setItem('seemaths.draft.'+id,JSON.stringify(draft));
+      frame.contentWindow?.dispatchEvent(new Event('online'));
+      if (!frame.isConnected) return;
+      const {studentAssignmentURL} = await import('/assignment-links.js?v=2');
+      configureSharing(studentAssignmentURL(data),draft.title);
+      $('share-copy').click();
+    } catch(error) {
+      $('share-feedback').textContent = error.message || 'Could not publish. Please try again.';
+    } finally { updateStepper(); }
+  };
   function showPreview(title, previewURL, studentURL) {
     $('preview-title').textContent = title;
     const frame = document.createElement('iframe');
     frame.title = title;
     frame.addEventListener('load', () => watchPlayerReady(frame));
     frame.src = previewURL;
-    configureSharing(studentURL, frame.title);
+    studentShareURL = studentURL || '';
+    $('share-feedback').textContent='';
+    $('share-fallback').hidden=true;
+    $('publish-exercise').hidden=!new URL(previewURL).searchParams.has('draft');
+    $('preview-link-group').hidden=true;
+    $('preview-share-actions').hidden=true;
+    if (studentURL) configureSharing(studentURL, frame.title);
     $('preview-player').replaceChildren(frame);
   }
 
-  if (window.seeMathsLivePreview) {
+  {
     const draftKey='seemaths.local-preview.draft';
-    window.addEventListener('preview-before-reload', () => {
+    function saveBuilder() {
+      if (!generatedDesign) {sessionStorage.removeItem(draftKey);return;}
       const frame=$('preview-player').querySelector('iframe');
       const draft={topics:[...selectedTopics], mode, blueprint, generatedDesign, designComplete, suggestedTitle,
         title:$('exercise-title').value, count:$('count-range').value, minutes:$('exam-minutes').value,
         player:form.elements.player.value, order:form.elements.questionOrder.value, skin:form.elements.arcadeSkin.value,
         preview:frame && {url:frame.src,title:frame.title,studentURL:studentShareURL}, scroll:scrollY};
       sessionStorage.setItem(draftKey,JSON.stringify(draft));
-    });
+    }
+    window.addEventListener('preview-before-reload',saveBuilder);
+    window.addEventListener('pagehide',saveBuilder);
     window.addEventListener('pageshow', () => {
       const draft=JSON.parse(sessionStorage.getItem(draftKey) || 'null');
       sessionStorage.removeItem(draftKey);

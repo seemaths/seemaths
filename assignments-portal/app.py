@@ -104,6 +104,12 @@ class Closing(StrictModel):
     closed: bool
 
 
+class Publication(StrictModel):
+    recipe: CreateRecipe
+    progress: Progress
+    checkpoints: list[LevelCheckpoint] = Field(default_factory=list, max_length=496)
+
+
 def digest(value: str) -> str:
     return hashlib.sha256(value.encode()).hexdigest()
 
@@ -246,7 +252,7 @@ def create_app(database_url=None, now=None, rate_secret=None):
             body = bytearray()
             async for chunk in request.stream():
                 body.extend(chunk)
-                if len(body) > 16384:
+                if len(body) > (262144 if request.url.path.endswith('/publish') else 16384):
                     return JSONResponse({'detail': 'Request is too large.'}, status_code=413)
             request._body = bytes(body)
         response = await call_next(request)
@@ -264,15 +270,21 @@ def create_app(database_url=None, now=None, rate_secret=None):
     def config():
         return {'playerOrigin': player_origin, 'lifetimeDays': IDLE_WINDOW // 86400, 'maxParticipants': 100}
 
-    def create_record(recipe, request, identifier=None, expose_management=True):
+    def create_record(recipe, request, identifier=None, expose_management=True, publication=None, token=None):
         cleanup()
-        identifier, credential = identifier or str(uuid4()), secrets.token_urlsafe(32)
+        identifier, credential = identifier or str(uuid4()), token or secrets.token_urlsafe(32)
         # Numeric references are labels, never authorization credentials.
         reference = f'{secrets.randbelow(10_000):04d}'
         created = current_time()
         with db.connect() as tx:
             if db.postgres:
                 tx.execute('SELECT pg_advisory_xact_lock(742001)')
+            if publication:
+                creator_key = digest('creator:' + credential)
+                existing = tx.execute('SELECT * FROM assignments WHERE id=?', (identifier,)).fetchone()
+                if existing:
+                    authorize(request, existing['management_hash'])
+                    return {**public(existing), 'managementToken': credential, 'creatorKey': creator_key}
             if not expose_management and tx.execute('SELECT id FROM assignments WHERE id=?', (identifier,)).fetchone():
                 rate(tx, 'resolve:'+peer(request), 300, 3600)
                 return public(assignment(tx, identifier))
@@ -287,10 +299,29 @@ def create_app(database_url=None, now=None, rate_secret=None):
             tx.execute('INSERT INTO assignments(id,reference,management_hash,recipe,created_at,expires_at) VALUES (?,?,?,?,?,?)',
                        (identifier, reference, digest(credential), recipe.model_dump_json(exclude_none=True), created, created+IDLE_WINDOW))
             if expose_management:
-                creator_key = secrets.token_urlsafe(32)
+                creator_key = creator_key if publication else secrets.token_urlsafe(32)
                 hashed = digest(creator_key)
                 tx.execute('INSERT INTO participants(id,assignment_id,number,credential_hash,join_hash,started_at,updated_at,attempt_id) '
-                           'VALUES (?,?,?,?,?,?,?,?)', (str(uuid4()), identifier, -1, hashed, hashed, created, created, str(uuid4())))
+                           'VALUES (?,?,?,?,?,?,?,?)', (identifier if publication else str(uuid4()), identifier, -1, hashed, hashed, created, created, identifier if publication else str(uuid4())))
+            if publication:
+                progress = publication.progress
+                answers = {a.index: a.model_dump(exclude_none=False) for a in progress.answers}
+                if len(answers) != len(progress.answers) or any(i > recipe.count for i in answers):
+                    raise HTTPException(422, 'Invalid preview question.')
+                for cp in publication.checkpoints:
+                    if recipe.player != 'arcade' or cp.index > recipe.count or not recipe.levelMin <= cp.level <= recipe.levelMax or str(cp.attemptId) != identifier:
+                        raise HTTPException(422, 'Invalid preview level.')
+                    if cp.bonus:
+                        continue
+                    a = answers.setdefault(cp.index, Answer(index=cp.index).model_dump())
+                    a.setdefault('levels', {})[str(cp.level)] = {'helped': cp.helped, 'seconds': cp.seconds}
+                    a['helped'] |= cp.helped
+                    a['lastPlayedAt'] = max(a.get('lastPlayedAt') or 0, cp.lastPlayedAt or 0)
+                    if len(a['levels']) == recipe.levelMax - recipe.levelMin + 1:
+                        a['correct'] = True
+                tx.execute('UPDATE participants SET answers=?,revision=?,active_seconds=?,completed_at=? WHERE id=?',
+                           (json.dumps(list(answers.values())), progress.revision, progress.activeSeconds,
+                            created if progress.completed else None, identifier))
             result = public(assignment(tx, identifier, count_students=True))
         return {**result, **({'managementToken': credential, 'creatorKey': creator_key} if expose_management else {})}
 
@@ -299,6 +330,16 @@ def create_app(database_url=None, now=None, rate_secret=None):
         if recipe.questionOrder is None:
             recipe.questionOrder = 'sequential'
         return create_record(recipe, request)
+
+    @app.put('/api/assignments/{assignment_id}/publish')
+    def publish(assignment_id: UUID, body: Publication, request: Request):
+        auth = request.headers.get('authorization', '')
+        token = auth.removeprefix('Bearer ')
+        if not auth.startswith('Bearer ') or len(token) != 64 or any(c not in '0123456789abcdef' for c in token):
+            raise HTTPException(403, 'A private draft key is required.')
+        if str(body.progress.attemptId) != str(assignment_id):
+            raise HTTPException(422, 'Invalid preview attempt.')
+        return create_record(body.recipe, request, str(assignment_id), publication=body, token=token)
 
     @app.post('/api/assignments/resolve')
     def resolve(recipe: Recipe, request: Request):
