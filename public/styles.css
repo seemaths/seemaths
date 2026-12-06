@@ -240,8 +240,10 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 .preview-toolbar #preview-link-group{display:flex;align-items:center;justify-content:center;gap:4px;min-width:0;flex:1 1 240px}
 #preview-student-link,#publish-exercise{min-width:0;overflow-wrap:anywhere;color:var(--teal-dark);font-weight:650;font-size:14px}
 #preview-student-link{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-#publish-exercise{padding:0;border:0;background:none;text-decoration:underline;cursor:pointer}
-#publish-exercise:disabled{cursor:default}
+#publish-exercise{color:#14532d;padding:0;border:0;background:none;text-decoration:underline;cursor:pointer}
+#publish-exercise:is(:hover,:focus-visible):enabled{color:#067349;text-decoration-thickness:2px}
+#publish-exercise:disabled{cursor:progress}
+#share-error{color:#8b2430;margin:4px 0;font-size:14px}
 #preview-link-group:has(#publish-exercise:not([hidden])){min-height:36px}
 .preview-toolbar:has(#publish-exercise:not([hidden])) #preview-share-actions{visibility:hidden}
 #share-copy{flex:none;display:grid;place-items:center;width:36px;height:36px;border:0;border-radius:50%;color:var(--teal-dark);background:transparent;cursor:pointer}

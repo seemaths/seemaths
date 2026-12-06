@@ -72,7 +72,6 @@
     $('start-again').hidden = !document.body.classList.contains('builder-started');
     const valid = validate();
     const actionComplete = valid && generatedDesign === designKey();
-    $('publish-exercise').disabled = generating || !actionComplete;
     $('open-activity').disabled = generating || !valid || actionComplete;
     const active = !topic ? 0 : !mode ? 1 : !designComplete || !valid ? 2 : actionComplete ? 4 : 3;
     form.dataset.step = ['topic','mode','design','actions','shared'][active];
@@ -135,7 +134,6 @@
       $(id).hidden = true;
       $(id).classList.remove('revealed');
     }
-    $('publish-exercise').disabled = generating || !actionComplete;
     $('open-activity').disabled = true;
     $('activity-summary').textContent = '';
     $('status').textContent = '';
@@ -409,9 +407,11 @@
     const button = $('publish-exercise'), frame = $('preview-player').querySelector('iframe');
     if (!frame || button.disabled) return;
     const id = new URL(frame.src).searchParams.get('draft');
-    const draft = JSON.parse(sessionStorage.getItem('seemaths.draft.'+id));
     button.disabled = true;
+    $('share-error').hidden = true;
     try {
+      const draft = JSON.parse(sessionStorage.getItem('seemaths.draft.'+id));
+      if (!draft) throw new Error('This draft is unavailable. Generate the exercise again to share it.');
       const {snapshotDraft} = await import('/student-session.js?v=19');
       const {progress,checkpoints} = await snapshotDraft(id,draft.recipe);
       const response = await fetch('/api/assignments/'+id+'/publish',{method:'PUT',headers:{'Content-Type':'application/json',Authorization:'Bearer '+draft.token},body:JSON.stringify({recipe:{...draft.recipe,title:draft.title},progress,checkpoints})});
@@ -431,8 +431,11 @@
       configureSharing(studentAssignmentURL(data),draft.title);
       $('share-copy').click();
     } catch(error) {
-      $('share-feedback').textContent = error.message || 'Could not publish. Please try again.';
-    } finally { updateStepper(); }
+      if (frame.isConnected) {
+        $('share-error').textContent = error.message || 'Could not publish. Please try again.';
+        $('share-error').hidden = false;
+      }
+    } finally { if (frame.isConnected) button.disabled = false; }
   };
   function showPreview(title, previewURL, studentURL) {
     $('preview-title').textContent = title;
@@ -444,6 +447,8 @@
     $('share-feedback').textContent='';
     $('share-fallback').hidden=true;
     const draft = new URL(previewURL).searchParams.has('draft');
+    $('share-error').hidden = true;
+    $('publish-exercise').disabled = false;
     $('publish-exercise').hidden = !draft;
     $('preview-student-link').hidden = true;
     $('share-copy').hidden = true;
