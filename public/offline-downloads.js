@@ -231,7 +231,10 @@ export async function prefetchQuodes(ids, roots = []) {
   });
   await navigator.serviceWorker.ready;
   const worker=navigator.serviceWorker.controller || registration.active;
-  const urls=[...roots,...[...new Set(ids)].flatMap(id=>{
+  // The catalogue, generator entry point and question header load on first play.
+  const questionResources=['/api/activities/js-catalog','/runtime/exercise-generation.mjs',
+    '/runtime/psat-icon-192.png','/seemaths-logo.svg'];
+  const urls=[...questionResources,...roots,...[...new Set(ids)].flatMap(id=>{
     if(!/^[a-z0-9][a-z0-9_-]*$/.test(id))throw Error('Invalid exercise question code');
     return [`/${id}/web/generator.mjs`,`/${id}/web/generator-data.json`,`/api/quodes/${id}`];
   })];

@@ -18,7 +18,12 @@ try {
  assert.equal(await page.evaluate(()=>globalThis.quodeArcadeDownloads),true);
  await page.waitForLoadState('networkidle');
  const ready=await status(page);assert.deepEqual(ready.missing,[]);assert.deepEqual(ready.quodes.map(q=>q.id).sort(),ids.sort());
- const saved=page.url();await context.setOffline(true);await page.goto(saved);await page.waitForSelector('#game .topbar');
+ const saved=page.url();await context.setOffline(true);
+ // Enter the first stage from the real map before any test imports the generator.
+ await page.locator('.stage-play').first().click();
+ await page.locator('.paper-question').first().waitFor();
+ await page.getByRole('button',{name:'Journey'}).click();
+ await page.goto(saved);await page.waitForSelector('#game .topbar');
  assert.deepEqual((await status(page)).missing,[]);
  const generated=await page.evaluate(async ids=>{const {fetchExercise}=await import('/runtime/exercise-generation.mjs');const out=[];for(const id of ids){const r=await fetchExercise('/api/quodes/'+id+'/exercises',{method:'POST',body:JSON.stringify({options:{'--count':1,'--difficulty':'low','--seed':'53743'}})});out.push({id,status:r.status,count:(await r.json()).questions?.length});}return out;},ids);
  assert.ok(generated.every(q=>q.status===200&&q.count===1),JSON.stringify(generated));
