@@ -61,18 +61,18 @@
   const selectedTopics = new Set();
   const subjectOrder = ['algebra','arithmetic','geometry','measurement','number','statistics'];
   let mode = null;
-  let designComplete = false, actionComplete = false;
-  function setSetupLocked(locked) {
-    form.classList.toggle('is-locked', locked);
-    $('open-activity').disabled = locked || !topic || !mode;
-    form.querySelectorAll('[data-topic], [data-mode], .settings-grid input, #player-setting input, #order-setting input, #duration-setting input, [data-minutes]').forEach(control => {
-      const coveredByMixed = control.dataset.topic && control.dataset.topic !== 'random' && selectedTopics.has('random');
-      control.disabled = locked || coveredByMixed || Boolean(mode && control.dataset.mode && control.dataset.mode !== mode);
-    });
+  let designComplete = false, generating = false, generatedDesign = '';
+  function currentTitle() {
+    return ['practice','exam'].includes(mode) ? $('exercise-title').value.trim() || defaultTitle() : 'Exercise preview';
   }
-
+  function designKey() {
+    return JSON.stringify([activityUrl(), currentTitle()]);
+  }
   function updateStepper() {
-    const active = !topic ? 0 : !mode ? 1 : !designComplete || !validate() ? 2 : actionComplete ? 4 : 3;
+    const valid = validate();
+    const actionComplete = valid && generatedDesign === designKey();
+    $('open-activity').disabled = generating || !valid || actionComplete;
+    const active = !topic ? 0 : !mode ? 1 : !designComplete || !valid ? 2 : actionComplete ? 4 : 3;
     form.dataset.step = ['topic','mode','design','actions','shared'][active];
     document.querySelectorAll('[data-builder-step]').forEach((step, index) => {
       const complete = index < active;
@@ -88,18 +88,17 @@
   }
   // Defaults are valid too: reaching the actions accepts the current design.
   $('settings-step').addEventListener('input', () => {
-    designComplete = true; actionComplete = false; updateStepper();
+    designComplete = true; updateStepper();
   });
   $('settings-step').addEventListener('change', () => {
-    designComplete = true; actionComplete = false; updateStepper();
+    designComplete = true; updateStepper();
   });
   $('settings-step').addEventListener('click', event => {
-    if (event.target.closest('[data-minutes]')) { designComplete = true; actionComplete = false; updateStepper(); }
+    if (event.target.closest('[data-minutes]')) { designComplete = true; updateStepper(); }
   });
   document.querySelector('.actions').addEventListener('focusin', () => {
     designComplete = true; updateStepper();
   });
-  const sharedAssignments = new Map();
   // This identifies the shared question blueprint, never a student's generated values.
   const random = new Uint32Array(2);
   if (globalThis.crypto?.getRandomValues) crypto.getRandomValues(random);
@@ -111,6 +110,7 @@
     $('creator-preview').hidden = true;
     previewObserver?.disconnect();
     $('preview-player').replaceChildren();
+    $('preview-link-group').hidden = true;
     $('preview-share-actions').hidden = true;
     $('share-fallback').hidden = true;
     $('share-feedback').textContent = '';
@@ -120,8 +120,10 @@
     topic = null;
     mode = null;
     selectedTopics.clear();
-    setSetupLocked(false);
-    designComplete = false; actionComplete = false;
+    generating = false;
+    generatedDesign = '';
+    document.querySelectorAll('[data-topic]').forEach(item => { item.disabled = false; });
+    designComplete = false;
     updateStepper();
     if (globalThis.crypto?.getRandomValues) crypto.getRandomValues(random);
     else { random[0] = Date.now() >>> 0; random[1] = Math.floor(Math.random() * 0xffffffff); }
@@ -214,8 +216,8 @@
     }
     return !!topic && !!mode && $('count-range').valueAsNumber > 0;
   }
-  function activityUrl() {
-    const params = new URLSearchParams({topic, mode, count:String(bounded($('count-range'),10)), levelMin:'1', levelMax:'5', blueprint});
+  function activityUrl(seed = blueprint) {
+    const params = new URLSearchParams({topic, mode, count:String(bounded($('count-range'),10)), levelMin:'1', levelMax:'5', blueprint:seed});
     if (mode === 'exam' || mode === 'practice') params.set('questionOrder', form.elements.questionOrder.value);
     params.set('player', mode === 'practice' ? form.elements.player.value : 'standard');
     if (mode === 'exam') params.set('minutes', String(bounded($('exam-minutes'),30)));
@@ -230,15 +232,13 @@
     $('count-value').style.left = `${fraction * 100}%`;
   }
   function update() {
-    updateStepper();
-    if (!topic || !mode) return;
+    if (!topic || !mode) { updateStepper(); return; }
     $('duration-setting').hidden = mode !== 'exam';
     $('order-setting').hidden = $('title-setting').hidden = !['practice','exam'].includes(mode);
     if (!titleEdited) $('exercise-title').value = defaultTitle();
     $('player-setting').hidden = mode !== 'practice';
     const count = bounded($('count-range'),10);
-    const noQuestions = count === 0;
-    $('open-activity').disabled = noQuestions;
+    updateStepper();
     updateCount();
     const duration = mode === 'exam' ? ` · ${bounded($('exam-minutes'),30)} minutes` : '';
     $('activity-summary').textContent = `${topic.split(',').map(t => topics[t]).join(', ')} · ${count} ${count === 1 ? 'question' : 'questions'}${duration}`;
@@ -246,7 +246,6 @@
     document.querySelectorAll('[data-minutes]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.minutes) === Number($('exam-minutes').value))));
   }
   document.querySelectorAll('[data-topic]').forEach(button => button.addEventListener('click', () => {
-    actionComplete = false;
     const chosen = button.dataset.topic;
     if (selectedTopics.has(chosen)) selectedTopics.delete(chosen);
     else {
@@ -256,18 +255,18 @@
     document.body.classList.add('builder-started');
     topic = selectedTopics.has('random') || selectedTopics.size === subjectOrder.length ? 'random' : subjectOrder.filter(t => selectedTopics.has(t)).join(',') || null;
     document.querySelectorAll('[data-topic]').forEach(item => item.setAttribute('aria-pressed', String(selectedTopics.has(item.dataset.topic))));
-    setSetupLocked(false);
-    if (!topic) { freshHome(); return; }
+    document.querySelectorAll('[data-topic]').forEach(item => {
+      item.disabled = selectedTopics.has('random') && item.dataset.topic !== 'random';
+    });
+    if (!topic && !generatedDesign && !generating) { freshHome(); return; }
     reveal('mode-step'); update(); followSelection(button, $('mode-step'));
   }));
   document.querySelectorAll('[data-mode]').forEach(button => button.addEventListener('click', () => {
     if (mode !== button.dataset.mode) designComplete = false;
-    actionComplete = false;
     mode = button.dataset.mode;
-    setSetupLocked(false);
     document.querySelectorAll('[data-mode]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
     reveal('settings-step'); reveal('finish-step'); update();
-    if (mode === 'practice' && matchMedia('(max-width:800px)').matches) {
+    if ($('creator-preview').hidden && mode === 'practice' && matchMedia('(max-width:800px)').matches) {
       scrollToPageBottom();
     } else {
       followSelection(button, document.querySelector('.settings-grid > :not([hidden])'));
@@ -287,6 +286,7 @@
     if (!$('exercise-title').value.trim() && topic) {
       titleEdited = false;
       $('exercise-title').value = defaultTitle();
+      updateStepper();
     }
   });
   $('exam-minutes').addEventListener('input', update);
@@ -296,6 +296,10 @@
   let studentShareURL = '', noticeTimeout, previewObserver;
   function configureSharing(url, title) {
     studentShareURL = url;
+    $('share-fallback').hidden = true;
+    $('preview-student-link').href = url;
+    $('preview-student-link').textContent = url;
+    $('preview-link-group').hidden = false;
     $('share-native').hidden = typeof navigator.share !== 'function';
     const message = `${title}\n${studentShareURL}`;
     $('share-whatsapp').href = 'https://wa.me/?' + new URLSearchParams({text:message});
@@ -342,52 +346,53 @@
     previewObserver.observe(doc.body, {childList:true, subtree:true});
     check();
   }
-  async function assignmentLink() {
-    const exercise = activityUrl();
+  async function assignmentLink(exercise, title) {
     if (!['practice', 'exam'].includes(mode)) return {previewURL:exercise, studentURL:exercise};
-    const title = $('exercise-title').value.trim() || defaultTitle();
-    let assignment = sharedAssignments.get(exercise);
-    if (!assignment) {
-      const params = new URL(exercise).searchParams;
-      const recipe = Object.fromEntries(params);
-      for (const key of ['count','levelMin','levelMax','minutes']) if (key in recipe) recipe[key] = Number(recipe[key]);
-      if (recipe.player === 'arcade') {
-        const {selectStages} = await import('/assignment-arcade/campaign.js');
-        recipe.stages = await selectStages(recipe);
-      }
-      const response = await fetch('/api/assignments', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({...recipe,title})});
-      const data = await response.json();
-      if (!response.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Could not create the exercise.');
-      assignment = data;
-      const storageKey = 'seemaths.assignments.managed.v1';
-      let existing = [];
-      try { existing = JSON.parse(localStorage.getItem(storageKey) || '[]'); } catch {}
-      localStorage.setItem(storageKey, JSON.stringify([{id:data.id,key:data.managementToken,reference:data.reference,title:data.title,recipe:data.recipe,createdAt:data.createdAt,expiresAt:data.expiresAt}, ...existing.filter(a => a.id !== data.id)]));
-      sharedAssignments.set(exercise, assignment);
+    const params = new URL(exercise).searchParams;
+    const recipe = Object.fromEntries(params);
+    for (const key of ['count','levelMin','levelMax','minutes']) if (key in recipe) recipe[key] = Number(recipe[key]);
+    if (recipe.player === 'arcade') {
+      const {selectStages} = await import('/assignment-arcade/campaign.js');
+      recipe.stages = await selectStages(recipe);
     }
-    if (!assignment.creatorKey) throw new Error('Creator preview is unavailable. Please try again later.');
-    sessionStorage.setItem('seemaths.creator.key.' + assignment.id, assignment.creatorKey);
+    const response = await fetch('/api/assignments', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({...recipe,title})});
+    const data = await response.json();
+    if (!response.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Could not create the exercise.');
+    const storageKey = 'seemaths.assignments.managed.v1';
+    let existing = [];
+    try { existing = JSON.parse(localStorage.getItem(storageKey) || '[]'); } catch {}
+    localStorage.setItem(storageKey, JSON.stringify([{id:data.id,key:data.managementToken,reference:data.reference,title:data.title,recipe:data.recipe,createdAt:data.createdAt,expiresAt:data.expiresAt}, ...existing.filter(a => a.id !== data.id)]));
+    if (!data.creatorKey) throw new Error('Creator preview is unavailable. Please try again later.');
+    sessionStorage.setItem('seemaths.creator.key.' + data.id, data.creatorKey);
     const preview = new URL(exercise);
-    preview.searchParams.set('assignment', assignment.id);
+    preview.searchParams.set('assignment', data.id);
     preview.searchParams.set('creator', '1');
     const {studentAssignmentURL} = await import('/assignment-links.js?v=2');
-    return {previewURL:preview.href, studentURL:studentAssignmentURL(assignment)};
+    return {previewURL:preview.href, studentURL:studentAssignmentURL(data)};
   }
   form.addEventListener('submit', async event => {
     event.preventDefault();
-    if (form.classList.contains('is-locked') || !validate(true)) return;
+    if (generating || !validate(true) || generatedDesign === designKey()) return;
     const generatingBlueprint = blueprint;
-    setSetupLocked(true);
+    const submittedDesign = designKey(), title = currentTitle();
+    const exercise = activityUrl(generatedDesign ? crypto.randomUUID() : blueprint);
+    generating = true;
+    updateStepper();
     $('status').textContent = '';
     try {
-      $('preview-title').textContent = $('title-setting').hidden ? 'Exercise preview' : $('exercise-title').value;
+      if (!generatedDesign) $('preview-title').textContent = title;
+      previewObserver?.disconnect();
       $('creator-preview').hidden = false;
       $('preview-progress').hidden = false;
       cancelAnimationFrame(scrollFrame);
       $('creator-preview').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
-      const {previewURL, studentURL} = await assignmentLink();
+      const {previewURL, studentURL} = await assignmentLink(exercise, title);
       if (blueprint !== generatingBlueprint) return;
-      designComplete = true; actionComplete = true; updateStepper();
+      generatedDesign = submittedDesign;
+      generating = false;
+      designComplete = true;
+      updateStepper();
+      $('preview-title').textContent = title;
       const frame = document.createElement('iframe');
       frame.title = $('preview-title').textContent;
       frame.addEventListener('load', () => watchPlayerReady(frame));
@@ -396,8 +401,10 @@
       $('preview-player').replaceChildren(frame);
     } catch (error) {
       if (blueprint !== generatingBlueprint) return;
-      $('creator-preview').hidden = true;
-      setSetupLocked(false);
+      $('creator-preview').hidden = !generatedDesign;
+      $('preview-progress').hidden = true;
+      generating = false;
+      updateStepper();
       $('status').textContent = error.message;
     }
   });

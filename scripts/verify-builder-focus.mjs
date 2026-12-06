@@ -81,7 +81,7 @@ try {
       assert.equal(await alternatives.count(),3);
       for(const inactive of await alternatives.all()){
         assert.equal(await gray(inactive),true);
-        assert.equal(await inactive.isDisabled(),true);
+        assert.equal(await inactive.isEnabled(),true);
       }
       if(type==='exam'){
         await page.locator('[data-minutes="15"]').click();
