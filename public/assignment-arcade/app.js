@@ -35,8 +35,8 @@ async function loadArt(skin) {
     const animations=createCastArt(characters,url,'quode-arcade-'+skin+'-character');
     return {skin,animations,picker:{createCharacterPicker:(change,hero)=>castPicker(animations,illustratedSkins[skin],change,hero)}};
   }
-  const base = skin === 'shrek' ? '/assignment-arcade/skins/shrek' : '/arcade-player';
-  const [animations, picker] = await Promise.all([import(base + '/animations.js'), import(base + '/character-picker.js')]);
+  const base = skin === 'shrek' ? '/assignment-arcade/skins/shrek/' : '/arcade-player/';
+  const [animations, picker] = await Promise.all([import(base + 'animations.js'), import(base + 'character-picker.js')]);
   return {skin, animations, picker};
 }
 let art = await loadArt(currentSkin());

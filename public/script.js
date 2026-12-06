@@ -320,6 +320,12 @@
     const frame = $('preview-player').querySelector('iframe');
     if (!frame) return;
     if (new URL(frame.src).searchParams.get('player') === 'arcade') {
+      const id = new URL(frame.src).searchParams.get('draft');
+      const draft = id && JSON.parse(sessionStorage.getItem('seemaths.draft.' + id));
+      if (draft && !draft.published) {
+        draft.recipe.arcadeSkin = form.elements.arcadeSkin.value;
+        sessionStorage.setItem('seemaths.draft.' + id, JSON.stringify(draft));
+      }
       frame.contentWindow.dispatchEvent(new Event('seemaths-skin-change'));
     } else if (!generating) {
       form.requestSubmit();
@@ -427,7 +433,7 @@
       sessionStorage.setItem('seemaths.draft.'+id,JSON.stringify(draft));
       frame.contentWindow?.dispatchEvent(new Event('online'));
       if (!frame.isConnected) return;
-      const {studentAssignmentURL} = await import('/assignment-links.js?v=2');
+      const {studentAssignmentURL} = await import('/assignment-links.js?v=3');
       configureSharing(studentAssignmentURL(data),draft.title);
       $('share-copy').click();
     } catch(error) {

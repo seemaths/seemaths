@@ -61,6 +61,7 @@ function assetPath(url,manifest) {
   if(name==='/api/quode') name='/api/quodes/'+url.searchParams.get('quode');
   if(name==='/favicon.ico') name='/favicon.svg';
   if(name==='/'&&self.location.hostname==='mathspace.seemaths.org') name='/mathspace-player/';
+  if(/^\/[0-9]{4}\/?$/.test(name) && self.location.hostname==='seemaths.org') name='/exercise-player.html';
   if((name==='/'||/^\/[0-9]{4}\/?$/.test(name))&&['player.seemaths.org','arcade.seemaths.org'].includes(self.location.hostname)) name='/exercise-player.html';
   if(blocked(name)) return null;
   return manifest.assets[name]?name:manifest.assets[name+'/']?name+'/':null;

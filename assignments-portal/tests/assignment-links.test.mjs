@@ -17,10 +17,15 @@ test('exam time and Arcade launch choice survive copying without serialising sta
   assert.equal(arcade.searchParams.get('assignment'),item.id);
 });
 
-test('four-digit PIN links use the matching player host and contain no recipe or credentials',()=>{
+test('four-digit PIN links use one shared host and contain no recipe or credentials',()=>{
   for (const player of ['standard','arcade']) {
     const url=new URL(studentAssignmentURL({...item,reference:'0012',recipe:{...item.recipe,player}},'https://seemaths.org'));
-    assert.equal(url.hostname,player==='arcade'?'arcade.seemaths.org':'player.seemaths.org');
+    assert.equal(url.hostname,'seemaths.org');
     assert.equal(url.pathname,'/0012');assert.equal(url.search,'');assert.equal(url.hash,'');
   }
+});
+
+test('local PIN links select the saved player and skin using only the code',()=>{
+  const url=studentAssignmentURL({...item,reference:'1289',recipe:{...item.recipe,player:'arcade',arcadeSkin:'scientists'}},'http://127.0.0.1:18977');
+  assert.equal(url,'http://127.0.0.1:18977/1289');
 });

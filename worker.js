@@ -42,7 +42,8 @@ async function handleRequest(request, env, ctx) {
     if (arcadeHost && incoming.pathname === '/favicon.ico') incoming.pathname = '/arcade-player/favicon.ico';
     else if (!mathspaceHost && incoming.pathname === '/favicon.ico') {incoming.pathname = '/favicon.svg';incoming.searchParams.set('v','division');}
     const localPlayer = ['localhost','127.0.0.1'].includes(incoming.hostname) && (/^\/[0-9]{4}\/?$/.test(publicPath) || incoming.searchParams.has('player'));
-    if ((arcadeHost || playerHost || localPlayer) && (publicPath === '/' || /^\/[0-9]{4}\/?$/.test(publicPath))) {
+    const pinPath = /^\/[0-9]{4}\/?$/.test(publicPath);
+    if ((incoming.hostname === 'seemaths.org' && pinPath) || ((arcadeHost || playerHost || localPlayer) && (publicPath === '/' || pinPath))) {
       const shell = new URL('/exercise-player', incoming);
       const response = await env.ASSETS.fetch(new Request(shell, request));
       const headers = new Headers(response.headers);

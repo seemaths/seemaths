@@ -81,7 +81,6 @@ function entry(message = '') {
         return;
       }
       const target = new URL(exerciseBase + code, location.origin);
-      if (!location.hostname.endsWith('.seemaths.org')) target.searchParams.set('player', arcade ? 'arcade' : 'standard');
       if (desktopArcade) {
         history.replaceState(null, '', target);
         await openExercise(code, response);
@@ -108,7 +107,7 @@ async function openExercise(pin, validatedResponse) {
     const exercise = await response.json();
     if (!response.ok) throw new Error([404,410].includes(response.status) ? 'Exercise Not Found' : 'Could not open this exercise. Please try again.');
     const expected = exercise.recipe.player === 'arcade' ? 'arcade.seemaths.org' : 'player.seemaths.org';
-    if (location.hostname.endsWith('.seemaths.org') && location.hostname !== expected) {
+    if ((location.hostname === 'seemaths.org' || location.hostname.endsWith('.seemaths.org')) && location.hostname !== expected) {
       location.replace(`https://${expected}/${pin}${location.hash}`); return;
     }
     const url = new URL(location.href);
