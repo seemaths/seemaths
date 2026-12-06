@@ -33,3 +33,14 @@ body.assignment-arcade{margin:0;background:#14152b;color:#f7f8ff}
 .assignment-arcade .level-choice:disabled{cursor:default;opacity:.42}
 .assignment-arcade .level-choice.cleared{background:var(--accent);color:#171624;opacity:1}
 .assignment-arcade .fighter-gif.still-pose{visibility:visible}
+
+.profile-feature{max-width:900px;margin:0 auto 1.4rem}
+.profile-feature .home-fight-banner:not(.choosing-character){height:clamp(260px,49vh,520px);aspect-ratio:auto;margin:0;background:#111521}
+.profile-image{display:block;width:100%;height:100%;min-height:0;object-fit:contain;image-rendering:auto}
+.profile-caption{padding:12px 4px 0;line-height:1.45}
+.profile-caption h2{margin:0;font-size:1.35rem}
+.profile-caption p{margin:4px 0 6px}
+.profile-caption a,.profile-credit{color:#b9e6ee;font-size:.88rem}
+.profile-credit{margin-top:6px}.profile-credit summary{width:fit-content;cursor:pointer}
+.profile-credit[open]>:not(summary){display:block;margin:.25rem 0}
+.profile-feature .character-preview img,.profile-feature .character-thumbnail img{image-rendering:auto}

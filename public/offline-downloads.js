@@ -248,7 +248,7 @@ export async function prefetchQuodes(ids, roots = []) {
 export async function arcadeAssetRoots(skin) {
   if (Object.hasOwn(illustratedSkins,skin)) {
     const {url,characters}=await illustratedCatalogue(skin);
-    return [url.href,...characters.flatMap(c=>c.poses.map(file=>new URL(file,url).href))];
+    return [...new Set([url.href,...characters.flatMap(c=>[...c.poses,c.hero].filter(Boolean).map(file=>new URL(file,url).href))])];
   }
   const base=new URL(skin === 'shrek' ? '/assignment-arcade/skins/shrek/' : '/arcade-player/',location.origin);
   const response=await fetch(new URL('assets/manifest.json',base));

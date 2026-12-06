@@ -3,6 +3,20 @@
 import {characterMusic as fighterMusic} from '/arcade-player/music-themes.js';
 
 const scores = {
+  'jurassic-park': {
+    title:'Fern Valley', bpm:94, studyBpm:68, ticks:16,
+    instruments:['brass','round','pad'], study:'flute', swing:0,
+    beats:[0,3,8,12],melody:[[62,69,72,71],[67,74,72,69],[65,72,77,76],[69,67,64,62]],
+    chords:[[38,57,65],[43,59,62],[41,57,60],[45,55,64]],
+    bass:[0,8],comp:[0,10],drum:{tom:[0,6,12]}
+  },
+  scientists: {
+    title:'Small Discoveries', bpm:104, studyBpm:72, ticks:16,
+    instruments:['marimba','picked','piano'], study:'bell', swing:0,
+    beats:[0,4,7,10,14],melody:[[60,64,67,72,71],[62,65,69,74,72],[64,67,71,76,74],[67,65,62,64,60]],
+    chords:[[48,55,64],[50,57,65],[52,59,67],[43,55,62]],
+    bass:[0,8],comp:[4,12],drum:{hat:[2,10]}
+  },
   shrek: {
     // A loping jig in two groups of three eighth notes.
     title:'Through the Reeds', bpm:108, studyBpm:76, ticks:12,

@@ -3,98 +3,167 @@
     {
       "id": "rumi",
       "name": "Rumi",
+      "description": "HUNTR/X’s leader uses her singing voice to help protect her fans.",
+      "hero": "art/rumi-hero.webp",
       "poses": [
-        "art/rumi-idol.webp",
-        "art/rumi-golden-stage.webp"
-      ]
+        "art/rumi-1.webp",
+        "art/rumi-2.webp"
+      ],
+      "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-rumi-bio",
+      "credit": "Netflix Tudum · Netflix / Sony Pictures Animation",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.netflix.com/terms"
     },
     {
       "id": "mira",
       "name": "Mira",
+      "description": "Mira choreographs the moves that keep HUNTR/X dancing together.",
+      "hero": "art/mira-hero.webp",
       "poses": [
-        "art/mira-idol.webp",
-        "art/mira-choreography.webp"
-      ]
+        "art/mira-1.webp",
+        "art/mira-2.webp"
+      ],
+      "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-mira-bio",
+      "credit": "Netflix Tudum · Netflix / Sony Pictures Animation",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.netflix.com/terms"
     },
     {
       "id": "zoey",
       "name": "Zoey",
+      "description": "Zoey writes lyrics and raps for HUNTR/X.",
+      "hero": "art/zoey-hero.webp",
       "poses": [
-        "art/zoey-idol.webp",
-        "art/zoey-spotlight.webp"
-      ]
+        "art/zoey-1.webp",
+        "art/zoey-2.webp"
+      ],
+      "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-zoey-bio",
+      "credit": "Netflix Tudum · Netflix / Sony Pictures Animation",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.netflix.com/terms"
     },
     {
       "id": "jinu",
       "name": "Jinu",
+      "description": "Jinu is the smooth-voiced leader of the Saja Boys.",
+      "hero": "art/jinu-hero.webp",
       "poses": [
-        "art/jinu-idol.webp",
-        "art/jinu-microphone.webp"
-      ]
+        "art/jinu-1.webp",
+        "art/jinu-2.webp"
+      ],
+      "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-jinu-bio",
+      "credit": "Netflix Tudum · Netflix / Sony Pictures Animation",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.netflix.com/terms"
     },
     {
       "id": "derpy",
-      "name": "Derpy",
+      "name": "Derpy Tiger",
+      "description": "This bright blue tiger delivers messages and loves to set things upright.",
+      "hero": "art/derpy-hero.webp",
       "poses": [
-        "art/derpy-grin.webp",
-        "art/derpy-curious.webp"
-      ]
-    },
-    {
-      "id": "sussie",
-      "name": "Sussie",
-      "poses": [
-        "art/sussie-perched.webp",
-        "art/sussie-wings.webp"
-      ]
+        "art/derpy-1.webp",
+        "art/derpy-2.webp"
+      ],
+      "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-derpy-tiger-bio",
+      "credit": "Netflix Tudum · Netflix / Sony Pictures Animation",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.netflix.com/terms"
     },
     {
       "id": "celine",
       "name": "Celine",
+      "description": "Once a singer and demon hunter herself, Celine trains the HUNTR/X trio.",
+      "hero": "art/celine-hero.webp",
       "poses": [
-        "art/celine-mentor.webp",
-        "art/celine-rehearsal.webp"
-      ]
+        "art/celine-1.webp"
+      ],
+      "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-cast",
+      "credit": "Netflix Tudum · Netflix / Sony Pictures Animation",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.netflix.com/terms"
     },
     {
       "id": "bobby",
       "name": "Bobby",
+      "description": "Bobby is the HUNTR/X manager who looks after the trio on tour.",
+      "hero": "art/bobby-hero.webp",
       "poses": [
-        "art/bobby-manager.webp",
-        "art/bobby-backstage.webp"
-      ]
+        "art/bobby-1.webp"
+      ],
+      "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-cast",
+      "credit": "Netflix Tudum · Netflix / Sony Pictures Animation",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.netflix.com/terms"
     },
     {
       "id": "baby",
       "name": "Baby Saja",
+      "description": "The youngest-looking Saja Boy brings the rap to the group’s songs.",
+      "hero": "art/baby-hero.webp",
       "poses": [
-        "art/baby-smile.webp",
-        "art/baby-dance.webp"
-      ]
+        "art/baby-1.webp",
+        "art/baby-2.webp"
+      ],
+      "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-baby-saja-character-bio",
+      "credit": "Netflix Tudum · Netflix / Sony Pictures Animation",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.netflix.com/terms"
     },
     {
       "id": "romance",
       "name": "Romance Saja",
+      "description": "Romance Saja charms the crowd with his singing and dramatic poses.",
+      "hero": "art/romance-hero.webp",
       "poses": [
-        "art/romance-rose.webp",
-        "art/romance-serenade.webp"
-      ]
+        "art/romance-1.webp",
+        "art/romance-2.webp"
+      ],
+      "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-romance-saja-bio",
+      "credit": "Netflix Tudum · Netflix / Sony Pictures Animation",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.netflix.com/terms"
     },
     {
       "id": "abby",
       "name": "Abby Saja",
+      "description": "Abby is the Saja Boys’ lead dancer.",
+      "hero": "art/abby-hero.webp",
       "poses": [
-        "art/abby-spotlight.webp",
-        "art/abby-drums.webp"
-      ]
+        "art/abby-1.webp",
+        "art/abby-2.webp"
+      ],
+      "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-abby-saja",
+      "credit": "Netflix Tudum · Netflix / Sony Pictures Animation",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.netflix.com/terms"
     },
     {
       "id": "mystery",
       "name": "Mystery Saja",
+      "description": "Mystery’s long fringe hides his eyes while he performs with the Saja Boys.",
+      "hero": "art/mystery-hero.webp",
       "poses": [
-        "art/mystery-synthesizer.webp",
-        "art/mystery-singing.webp"
-      ]
+        "art/mystery-1.webp",
+        "art/mystery-2.webp"
+      ],
+      "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-mystery-saja-character-bio",
+      "credit": "Netflix Tudum · Netflix / Sony Pictures Animation",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.netflix.com/terms"
+    },
+    {
+      "id": "healer",
+      "name": "Healer Han",
+      "description": "HUNTR/X visits Healer Han when Rumi needs help with her voice.",
+      "hero": "art/healer-hero.webp",
+      "poses": [
+        "art/healer-1.webp"
+      ],
+      "source": "https://www.netflix.com/tudum/articles/kpop-demon-hunters-cast",
+      "credit": "Netflix Tudum · Netflix / Sony Pictures Animation",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.netflix.com/terms"
     }
   ]
 }

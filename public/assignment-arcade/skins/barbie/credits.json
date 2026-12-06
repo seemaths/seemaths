@@ -1,0 +1,208 @@
+{
+  "assets": [
+    {
+      "file": "art/malibu-hero.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/apps/hero/bardh_website_videothumbnail_allcharacters-en-1568838034.jpg"
+    },
+    {
+      "file": "art/malibu-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_barbie-en-1533759455.png"
+    },
+    {
+      "file": "art/malibu-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://giphy.com/gifs/b05JAvbq44dKKFBcQO",
+      "sourceImage": "https://media.giphy.com/media/b05JAvbq44dKKFBcQO/200.gif"
+    },
+    {
+      "file": "icon.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_barbie-en-1533759455.png"
+    },
+    {
+      "file": "art/brooklyn-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=N50X7CrlMGU",
+      "sourceImage": "https://i.ytimg.com/vi/N50X7CrlMGU/maxresdefault.jpg"
+    },
+    {
+      "file": "art/brooklyn-1.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://giphy.com/gifs/WBdCF4vpzoY7PkMY8u",
+      "sourceImage": "https://media.giphy.com/media/WBdCF4vpzoY7PkMY8u/200.gif"
+    },
+    {
+      "file": "art/brooklyn-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://giphy.com/gifs/1OUBavtWNpnUch4d9s",
+      "sourceImage": "https://media.giphy.com/media/1OUBavtWNpnUch4d9s/200.gif"
+    },
+    {
+      "file": "art/ken-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=dG5osXAgNIg",
+      "sourceImage": "https://i.ytimg.com/vi/dG5osXAgNIg/maxresdefault.jpg"
+    },
+    {
+      "file": "art/ken-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_ken-en-1533759508.png"
+    },
+    {
+      "file": "art/ken-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=dG5osXAgNIg",
+      "sourceImage": "https://i.ytimg.com/vi/dG5osXAgNIg/maxresdefault.jpg"
+    },
+    {
+      "file": "art/nikki-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=sp7pZ7a-OD4",
+      "sourceImage": "https://i.ytimg.com/vi/sp7pZ7a-OD4/maxresdefault.jpg"
+    },
+    {
+      "file": "art/nikki-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_nikki-en-1533759571.png"
+    },
+    {
+      "file": "art/nikki-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=sp7pZ7a-OD4",
+      "sourceImage": "https://i.ytimg.com/vi/sp7pZ7a-OD4/maxresdefault.jpg"
+    },
+    {
+      "file": "art/daisy-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=SsCcw3FtWxo",
+      "sourceImage": "https://i.ytimg.com/vi/SsCcw3FtWxo/maxresdefault.jpg"
+    },
+    {
+      "file": "art/daisy-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_daisy-en-1533759591.png"
+    },
+    {
+      "file": "art/daisy-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=SsCcw3FtWxo",
+      "sourceImage": "https://i.ytimg.com/vi/SsCcw3FtWxo/maxresdefault.jpg"
+    },
+    {
+      "file": "art/renee-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=aMuH_CKE58M",
+      "sourceImage": "https://i.ytimg.com/vi/aMuH_CKE58M/maxresdefault.jpg"
+    },
+    {
+      "file": "art/renee-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_rene-en-1533759620.png"
+    },
+    {
+      "file": "art/renee-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=aMuH_CKE58M",
+      "sourceImage": "https://i.ytimg.com/vi/aMuH_CKE58M/maxresdefault.jpg"
+    },
+    {
+      "file": "art/teresa-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=jEPDrFBfy7c",
+      "sourceImage": "https://i.ytimg.com/vi/jEPDrFBfy7c/maxresdefault.jpg"
+    },
+    {
+      "file": "art/teresa-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_teresa-en-1533759658.png"
+    },
+    {
+      "file": "art/teresa-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=jEPDrFBfy7c",
+      "sourceImage": "https://i.ytimg.com/vi/jEPDrFBfy7c/maxresdefault.jpg"
+    },
+    {
+      "file": "art/skipper-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=Cs_UGYX0KHA",
+      "sourceImage": "https://i.ytimg.com/vi/Cs_UGYX0KHA/maxresdefault.jpg"
+    },
+    {
+      "file": "art/skipper-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_skipper-en-1533759677.png"
+    },
+    {
+      "file": "art/skipper-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=Cs_UGYX0KHA",
+      "sourceImage": "https://i.ytimg.com/vi/Cs_UGYX0KHA/maxresdefault.jpg"
+    },
+    {
+      "file": "art/stacie-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=BESozImIfEA",
+      "sourceImage": "https://i.ytimg.com/vi/BESozImIfEA/maxresdefault.jpg"
+    },
+    {
+      "file": "art/stacie-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_stacie-en-1568905702.png"
+    },
+    {
+      "file": "art/stacie-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=BESozImIfEA",
+      "sourceImage": "https://i.ytimg.com/vi/BESozImIfEA/maxresdefault.jpg"
+    },
+    {
+      "file": "art/chelsea-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=4HGJYCWgATo",
+      "sourceImage": "https://i.ytimg.com/vi/4HGJYCWgATo/maxresdefault.jpg"
+    },
+    {
+      "file": "art/chelsea-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_chelsea-en-1568905725.png"
+    },
+    {
+      "file": "art/chelsea-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://giphy.com/gifs/RCrpwb9ALSrXnAZEvH",
+      "sourceImage": "https://media.giphy.com/media/RCrpwb9ALSrXnAZEvH/200.gif"
+    },
+    {
+      "file": "art/puppies-hero.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_puppiesb-en-1533760586.png"
+    },
+    {
+      "file": "art/puppies-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_puppiesb-en-1533760586.png"
+    },
+    {
+      "file": "art/puppies-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://giphy.com/gifs/gV98bnd51bauwTLCUa",
+      "sourceImage": "https://media.giphy.com/media/gV98bnd51bauwTLCUa/200.gif"
+    }
+  ]
+}

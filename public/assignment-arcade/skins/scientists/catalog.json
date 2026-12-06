@@ -1,0 +1,564 @@
+{
+  "characters": [
+    {
+      "id": "marie-curie",
+      "name": "Marie Curie",
+      "poses": [
+        "art/marie-curie-card.webp"
+      ],
+      "hero": "art/marie-curie.webp",
+      "description": "She studied radioactivity and helped discover the elements polonium and radium.",
+      "source": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Marie_Curie",
+      "credit": "Henri Manuel",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Marie_Curie_c._1920s.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "albert-einstein",
+      "name": "Albert Einstein",
+      "poses": [
+        "art/albert-einstein-card.webp"
+      ],
+      "hero": "art/albert-einstein.webp",
+      "description": "He showed that light can behave like packets of energy and developed the theory of relativity.",
+      "source": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Albert_Einstein",
+      "credit": "Photograph by Orren Jack Turner , Princeton, N.J. Modified with Photoshop by PM_Poon and later by Dantadd .",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Albert_Einstein_Head.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "katherine-johnson",
+      "name": "Katherine Johnson",
+      "poses": [
+        "art/katherine-johnson-card.webp"
+      ],
+      "hero": "art/katherine-johnson.webp",
+      "description": "She calculated paths through space and checked the orbit for astronaut John Glenn.",
+      "source": "https://commons.wikimedia.org/wiki/File:Katherine_Johnson_1983.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Katherine_Johnson",
+      "credit": "NASA",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Katherine_Johnson_1983.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "charles-darwin",
+      "name": "Charles Darwin",
+      "poses": [
+        "art/charles-darwin-card.webp"
+      ],
+      "hero": "art/charles-darwin.webp",
+      "description": "He explained how living things can change over generations through natural selection.",
+      "source": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Charles_Darwin",
+      "credit": "Charles_Darwin_seated.jpg : Henry Maull (1829–1914) and John Fox (1832–1907) (Maull & Fox) [ 3 ] derivative work: Bea o",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Charles_Darwin_seated_crop.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "chien-shiung-wu",
+      "name": "Chien-Shiung Wu",
+      "poses": [
+        "art/chien-shiung-wu-card.webp"
+      ],
+      "hero": "art/chien-shiung-wu.webp",
+      "description": "Her experiments showed that a mirror image of a process inside an atom can behave differently from the original.",
+      "source": "https://commons.wikimedia.org/wiki/File:Chien-shiung_Wu_(1912-1997)_C.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+      "credit": "Smithsonian Institution",
+      "license": "No restrictions",
+      "licenseURL": "https://www.flickr.com/commons/usage/",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chien-shiung_Wu_%281912-1997%29_C.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "george-washington-carver",
+      "name": "George Washington Carver",
+      "poses": [
+        "art/george-washington-carver-card.webp"
+      ],
+      "hero": "art/george-washington-carver.webp",
+      "description": "He studied crops and helped farmers keep their soil healthy.",
+      "source": "https://commons.wikimedia.org/wiki/File:George_Washington_Carver_c1910_-_Restoration.jpg",
+      "biography": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+      "credit": "Adam Cuerden",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/George_Washington_Carver_c1910_-_Restoration.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "jane-goodall",
+      "name": "Jane Goodall",
+      "poses": [
+        "art/jane-goodall-card.webp"
+      ],
+      "hero": "art/jane-goodall.webp",
+      "description": "She watched wild chimpanzees closely and saw them make and use tools.",
+      "source": "https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department%27s_Global_Health_Diplomacy_Director_Jordan_in_Washington_(22365513310)_(2)_(cropped_2).jpg",
+      "biography": "https://en.wikipedia.org/wiki/Jane_Goodall",
+      "credit": "U.S. Department of State from United States",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/98/Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department%27s_Global_Health_Diplomacy_Director_Jordan_in_Washington_%2822365513310%29_%282%29_%28cropped_2%29.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "c-v-raman",
+      "name": "C. V. Raman",
+      "poses": [
+        "art/c-v-raman-card.webp"
+      ],
+      "hero": "art/c-v-raman.webp",
+      "description": "He discovered that light can change colour slightly when it scatters through a material.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sir_CV_Raman.JPG",
+      "biography": "https://en.wikipedia.org/wiki/C._V._Raman",
+      "credit": "Nobel Foundation",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Sir_CV_Raman.JPG",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "alan-turing",
+      "name": "Alan Turing",
+      "poses": [
+        "art/alan-turing-card.webp"
+      ],
+      "hero": "art/alan-turing.webp",
+      "description": "He explored what machines can compute and helped lay the foundations of computer science.",
+      "source": "https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Alan_Turing",
+      "credit": "Elliott & Fry",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alan_turing_header.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "mary-anning",
+      "name": "Mary Anning",
+      "poses": [
+        "art/mary-anning-card.webp"
+      ],
+      "hero": "art/mary-anning.webp",
+      "description": "She uncovered fossils of ancient sea reptiles on the English coast.",
+      "source": "https://commons.wikimedia.org/wiki/File:Mary_Anning_painting.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Mary_Anning",
+      "credit": "Credited to 'Mr. Grey' in Crispin Tickell's book 'Mary Anning of Lyme Regis' (1996)",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Mary_Anning_painting.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "srinivasa-ramanujan",
+      "name": "Srinivasa Ramanujan",
+      "poses": [
+        "art/srinivasa-ramanujan-card.webp"
+      ],
+      "hero": "art/srinivasa-ramanujan.webp",
+      "description": "He discovered surprising patterns in numbers and infinite series.",
+      "source": "https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan-Add._MS_a94_version2_(cropped).jpg",
+      "biography": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+      "credit": "Unknown author Unknown author",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "galileo-galilei",
+      "name": "Galileo Galilei",
+      "poses": [
+        "art/galileo-galilei-card.webp"
+      ],
+      "hero": "art/galileo-galilei.webp",
+      "description": "He used a telescope to observe four moons orbiting Jupiter.",
+      "source": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff",
+      "biography": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+      "credit": "Justus Sustermans",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "isaac-newton",
+      "name": "Isaac Newton",
+      "poses": [
+        "art/isaac-newton-card.webp"
+      ],
+      "hero": "art/isaac-newton.webp",
+      "description": "He explained how gravity and motion link falling objects on Earth with orbits in space.",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg",
+      "biography": "https://en.wikipedia.org/wiki/Isaac_Newton",
+      "credit": "Godfrey Kneller",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "ada-lovelace",
+      "name": "Ada Lovelace",
+      "poses": [
+        "art/ada-lovelace-card.webp"
+      ],
+      "hero": "art/ada-lovelace.webp",
+      "description": "She described how a proposed calculating machine could follow instructions to work with numbers.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+      "biography": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+      "credit": "Antoine Claudet",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "michael-faraday",
+      "name": "Michael Faraday",
+      "poses": [
+        "art/michael-faraday-card.webp"
+      ],
+      "hero": "art/michael-faraday.webp",
+      "description": "He discovered how a changing magnetic field can produce an electric current.",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_Faraday_sitting_crop.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Michael_Faraday",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Michael_Faraday_sitting_crop.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "rachel-carson",
+      "name": "Rachel Carson",
+      "poses": [
+        "art/rachel-carson-card.webp"
+      ],
+      "hero": "art/rachel-carson.webp",
+      "description": "She described how pesticides can affect birds and other wildlife.",
+      "source": "https://commons.wikimedia.org/wiki/File:Rachel-Carson.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Rachel_Carson",
+      "credit": "U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Rachel-Carson.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "louis-pasteur",
+      "name": "Louis Pasteur",
+      "poses": [
+        "art/louis-pasteur-card.webp"
+      ],
+      "hero": "art/louis-pasteur.webp",
+      "description": "He showed that tiny living things play an important part in fermentation.",
+      "source": "https://commons.wikimedia.org/wiki/File:Louis_Pasteur,_foto_av_Paul_Nadar,_Crisco_edit.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+      "credit": "Paul Nadar",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Louis_Pasteur%2C_foto_av_Paul_Nadar%2C_Crisco_edit.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "jocelyn-bell-burnell",
+      "name": "Jocelyn Bell Burnell",
+      "poses": [
+        "art/jocelyn-bell-burnell-card.webp"
+      ],
+      "hero": "art/jocelyn-bell-burnell.webp",
+      "description": "She spotted the first radio signals from a pulsar, a rapidly spinning star.",
+      "source": "https://commons.wikimedia.org/wiki/File:Launch_of_IYA_2009,_Paris_-_Grygar,_Bell_Burnell_cropped.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell",
+      "credit": "Launch_of_IYA_2009,_Paris_-_Grygar,_Bell_Burnell.jpg : Astronomical Institute, Academy of Sciences of the Czech Republic derivative work: Anrie ( talk )",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Launch_of_IYA_2009%2C_Paris_-_Grygar%2C_Bell_Burnell_cropped.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "lise-meitner",
+      "name": "Lise Meitner",
+      "poses": [
+        "art/lise-meitner-card.webp"
+      ],
+      "hero": "art/lise-meitner.webp",
+      "description": "She helped explain how splitting an atomic nucleus releases energy.",
+      "source": "https://commons.wikimedia.org/wiki/File:Lise_Meitner_NatGeo.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Lise_Meitner",
+      "credit": "Harris & Ewing",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Lise_Meitner_NatGeo.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "alexander-fleming",
+      "name": "Alexander Fleming",
+      "poses": [
+        "art/alexander-fleming-card.webp"
+      ],
+      "hero": "art/alexander-fleming.webp",
+      "description": "He noticed that a mould could stop nearby bacteria from growing.",
+      "source": "https://commons.wikimedia.org/wiki/File:Synthetic_Production_of_Penicillin_TR1468.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+      "credit": "Official photographer",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Synthetic_Production_of_Penicillin_TR1468.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "henrietta-swan-leavitt",
+      "name": "Henrietta Swan Leavitt",
+      "poses": [
+        "art/henrietta-swan-leavitt-card.webp"
+      ],
+      "hero": "art/henrietta-swan-leavitt.webp",
+      "description": "She found a pattern in pulsating stars that helps astronomers measure distances.",
+      "source": "https://commons.wikimedia.org/wiki/File:Henrietta_Swan_Leavitt.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Henrietta_Swan_Leavitt.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "annie-jump-cannon",
+      "name": "Annie Jump Cannon",
+      "poses": [
+        "art/annie-jump-cannon-card.webp"
+      ],
+      "hero": "art/annie-jump-cannon.webp",
+      "description": "She classified stars by studying the patterns in their light.",
+      "source": "https://commons.wikimedia.org/wiki/File:Annie_Jump_Cannon_1922_Portrait.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Annie_Jump_Cannon",
+      "credit": "New York World-Telegram and the Sun Newspaper",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Annie_Jump_Cannon_1922_Portrait.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "carl-friedrich-gauss",
+      "name": "Carl Friedrich Gauss",
+      "poses": [
+        "art/carl-friedrich-gauss-card.webp"
+      ],
+      "hero": "art/carl-friedrich-gauss.webp",
+      "description": "He found patterns in prime numbers and helped develop ways to describe curved surfaces.",
+      "source": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss",
+      "credit": "Christian Albrecht Jensen",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Carl_Friedrich_Gauss_1840_by_Jensen.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "gregor-mendel",
+      "name": "Gregor Mendel",
+      "poses": [
+        "art/gregor-mendel-card.webp"
+      ],
+      "hero": "art/gregor-mendel.webp",
+      "description": "He grew pea plants and counted their traits to discover patterns of inheritance.",
+      "source": "https://commons.wikimedia.org/wiki/File:Gregor_Mendel_2.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Gregor_Mendel_2.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "emmy-noether",
+      "name": "Emmy Noether",
+      "poses": [
+        "art/emmy-noether-card.webp"
+      ],
+      "hero": "art/emmy-noether.webp",
+      "description": "She showed how symmetries in nature are connected to quantities that stay constant.",
+      "source": "https://commons.wikimedia.org/wiki/File:Emmy_Noether_(3x4_cropped).jpg",
+      "biography": "https://en.wikipedia.org/wiki/Emmy_Noether",
+      "credit": "Unknown author Unknown author Publisher: Mathematical Association of America [3] , Brooklyn Museum [4] , Agnes Scott College [5] , [6]",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Emmy_Noether_%283x4_cropped%29.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "dmitri-mendeleev",
+      "name": "Dmitri Mendeleev",
+      "poses": [
+        "art/dmitri-mendeleev-card.webp"
+      ],
+      "hero": "art/dmitri-mendeleev.webp",
+      "description": "He arranged elements in a table and predicted the properties of elements still to be found.",
+      "source": "https://commons.wikimedia.org/wiki/File:Dmitri_Mendeleev.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+      "credit": "Original: Unknown author Unknown author Upload: Germansociety2014",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/af/Dmitri_Mendeleev.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "maria-sibylla-merian",
+      "name": "Maria Sibylla Merian",
+      "poses": [
+        "art/maria-sibylla-merian-card.webp"
+      ],
+      "hero": "art/maria-sibylla-merian.webp",
+      "description": "She painted insects at different stages of their lives and recorded the plants they needed.",
+      "source": "https://commons.wikimedia.org/wiki/File:Bildnis_der_Maria_Sibylla_Merian,_1679.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Maria_Sibylla_Merian",
+      "credit": "Jacob Marrel",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Bildnis_der_Maria_Sibylla_Merian%2C_1679.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "satyendra-nath-bose",
+      "name": "Satyendra Nath Bose",
+      "poses": [
+        "art/satyendra-nath-bose-card.webp"
+      ],
+      "hero": "art/satyendra-nath-bose.webp",
+      "description": "He found a new way to count particles of light, helping scientists understand quantum physics.",
+      "source": "https://commons.wikimedia.org/wiki/File:SatyenBose1925.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Satyendra_Nath_Bose",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fe/SatyenBose1925.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "grace-hopper",
+      "name": "Grace Hopper",
+      "poses": [
+        "art/grace-hopper-card.webp"
+      ],
+      "hero": "art/grace-hopper.webp",
+      "description": "She developed tools that helped people write computer programs in more familiar language.",
+      "source": "https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered)_head_and_shoulders_crop.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Grace_Hopper",
+      "credit": "James S. Davis",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/98/Commodore_Grace_M._Hopper%2C_USN_%28covered%29_head_and_shoulders_crop.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "ernest-rutherford",
+      "name": "Ernest Rutherford",
+      "poses": [
+        "art/ernest-rutherford-card.webp"
+      ],
+      "hero": "art/ernest-rutherford.webp",
+      "description": "His experiments helped reveal the tiny nucleus at the centre of an atom.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Ernest_Rutherford",
+      "credit": "Bain News Service, publisher Restored by: Bammesk",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "tu-youyou",
+      "name": "Tu Youyou",
+      "poses": [
+        "art/tu-youyou-card.webp"
+      ],
+      "hero": "art/tu-youyou.webp",
+      "description": "She helped discover artemisinin, a medicine used to treat malaria.",
+      "source": "https://commons.wikimedia.org/wiki/File:D810_4987_Tu_Youyou,_medicine_(22945001843)_(cropped).jpg",
+      "biography": "https://en.wikipedia.org/wiki/Tu_Youyou",
+      "credit": "Bengt Nyman from Vaxholm, Sweden",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/D810_4987_Tu_Youyou%2C_medicine_%2822945001843%29_%28cropped%29.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "barbara-mcclintock",
+      "name": "Barbara McClintock",
+      "poses": [
+        "art/barbara-mcclintock-card.webp"
+      ],
+      "hero": "art/barbara-mcclintock.webp",
+      "description": "She studied maize and discovered that some stretches of DNA can move.",
+      "source": "https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Barbara_McClintock",
+      "credit": "Smithsonian Institution /Science Service; Restored by Adam Cuerden",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Barbara_McClintock_%281902-1992%29_shown_in_her_laboratory_in_1947.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "niels-bohr",
+      "name": "Niels Bohr",
+      "poses": [
+        "art/niels-bohr-card.webp"
+      ],
+      "hero": "art/niels-bohr.webp",
+      "description": "He proposed a model of the atom in which electrons can occupy particular energy levels.",
+      "source": "https://commons.wikimedia.org/wiki/File:Niels_Bohr.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Niels_Bohr",
+      "credit": "AB Lagrelius & Westphal",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Niels_Bohr.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "max-planck",
+      "name": "Max Planck",
+      "poses": [
+        "art/max-planck-card.webp"
+      ],
+      "hero": "art/max-planck.webp",
+      "description": "He proposed that energy can be emitted in small packets.",
+      "source": "https://commons.wikimedia.org/wiki/File:Max_Planck_(1858-1947).jpg",
+      "biography": "https://en.wikipedia.org/wiki/Max_Planck",
+      "credit": "Unknown author Unknown author , credited to Transocean Berlin (see imprint in the lower right corner)",
+      "license": "Public domain",
+      "licenseURL": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Max_Planck_%281858-1947%29.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    },
+    {
+      "id": "abdus-salam",
+      "name": "Abdus Salam",
+      "poses": [
+        "art/abdus-salam-card.webp"
+      ],
+      "hero": "art/abdus-salam.webp",
+      "description": "He helped explain how two of the fundamental forces in nature are connected.",
+      "source": "https://commons.wikimedia.org/wiki/File:Abdus_Salam_1987.jpg",
+      "biography": "https://en.wikipedia.org/wiki/Abdus_Salam",
+      "credit": "Molendijk, Bart / Anefo",
+      "license": "CC BY-SA 3.0 nl",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/53/Abdus_Salam_1987.jpg",
+      "changes": "Resized for the hero and cropped for the character card."
+    }
+  ]
+}

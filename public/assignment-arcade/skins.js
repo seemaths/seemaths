@@ -4,6 +4,8 @@ export const illustratedSkins = Object.freeze({
   'festivals-of-light':'Festivals of Light',
   barbie:'Barbie: Dream Careers',
   kpop:'KPop Demon Hunters',
+  'jurassic-park':'Jurassic Park',
+  scientists:'Scientists',
 });
 
 export function validSkin(id) {

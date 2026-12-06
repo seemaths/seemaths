@@ -247,18 +247,19 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 .builder-stepper{position:relative}
 #start-again{position:absolute;z-index:1;left:0;top:0;padding:7px 10px;border:1px solid #cbd9d6;border-radius:8px;background:white;color:var(--teal-dark);font:inherit;font-size:13px;font-weight:700}
 @media(max-width:850px){#start-again{top:auto;bottom:calc(100% + 2px);padding:3px 7px;font-size:12px}}
-#arcade-skins{grid-column:2;grid-row:1;justify-self:center;display:grid;grid-template-columns:repeat(6,42px);gap:24px 6px;min-width:0;border:0;margin:0;padding:0}
+#arcade-skins{grid-column:2;grid-row:1;justify-self:center;display:grid;grid-template-columns:repeat(8,42px);gap:24px 6px;min-width:0;border:0;margin:0;padding:0}
 #arcade-skins[inert]{visibility:hidden}
 #arcade-skins label{position:relative;display:grid;place-items:center;cursor:pointer}
 #arcade-skins input{position:absolute;opacity:0}
 #arcade-skins img{width:42px;height:42px;object-fit:cover;object-position:top;border:2px solid #d2dade;border-radius:50%;background:#f4f6f8}
 #arcade-skins input:checked + img{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal)}
 #arcade-skins input:focus-visible + img{outline:2px solid var(--ink);outline-offset:3px}
-#skin-name{position:absolute;bottom:calc(100% + 4px);left:-4px;white-space:nowrap;pointer-events:none;font-size:13px;font-weight:650;line-height:16px;color:var(--ink)}
-@media(max-width:760px){
+#skin-name{position:absolute;bottom:calc(100% + 4px);left:50%;width:max-content;max-width:calc(100vw - 16px);transform:translateX(calc(-50% + var(--edge-shift,0px)));white-space:nowrap;pointer-events:none;font-size:13px;font-weight:650;line-height:16px;color:var(--ink)}
+@media(max-width:880px){
   .activity-controls .actions{grid-template-columns:minmax(0,1fr) minmax(125px,28%)}
   #arcade-skins{grid-column:1}
   .activity-controls .actions #open-activity{grid-column:2}
 }
-@media(max-width:540px){#arcade-skins{grid-template-columns:repeat(3,42px)}}
+@media(max-width:650px){#arcade-skins{grid-template-columns:repeat(4,42px)}}
+@media(max-width:470px){#arcade-skins{grid-template-columns:repeat(3,42px)}}
 @media(max-width:360px){#arcade-skins{grid-template-columns:repeat(2,42px)}}

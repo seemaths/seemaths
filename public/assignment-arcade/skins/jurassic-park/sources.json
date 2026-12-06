@@ -1,0 +1,375 @@
+{
+  "assets": {
+    "scenes/tyrannosaurus-forest-roar.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "url": "https://www.ilm.com/wp-content/uploads/2025/10/jurassic-world-rebirth-ilm-david-vickery-6-scaled.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/tyrannosaurus-island-valley.webp": {
+      "page": "https://www.ilm.com/vfx/jurassic-world-fallen-kingdom/",
+      "url": "https://www.ilm.com/wp-content/uploads/2023/06/Jurassic_World_Fallen-Kingdom-hero-scaled-aspect-ratio-654-334.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/tyrannosaurus-first-encounter.webp": {
+      "page": "https://www.ilm.com/vfx/jurassic-park/",
+      "url": "https://www.ilm.com/wp-content/uploads/2023/05/jurassic_park_thumb.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/tyrannosaurus-forest-edge.webp": {
+      "page": "https://giphy.com/gifs/tjTr8oMNOjuUboagIX",
+      "url": "https://media.giphy.com/media/tjTr8oMNOjuUboagIX/giphy.gif",
+      "credit": "Jurassic World / Universal Pictures on GIPHY",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Official GIF frame"
+    },
+    "scenes/tyrannosaurus-at-sunrise.webp": {
+      "page": "https://amblin.com/movie/jurassic-world/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworld_2015_photo_10-1920x1080.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/blue-at-the-paddock.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-fallen-kingdom/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworldfallenkingdom_2018_photo_1920x1080-3.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/blue-training-the-pack.webp": {
+      "page": "https://giphy.com/gifs/18OHZ31BVamEoefDoL",
+      "url": "https://media.giphy.com/media/18OHZ31BVamEoefDoL/200.gif",
+      "credit": "Jurassic World / Universal Pictures on GIPHY",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Official GIF frame"
+    },
+    "scenes/blue-close-encounter.webp": {
+      "page": "https://giphy.com/gifs/2wYWTmrYHOXO7CaULd",
+      "url": "https://media.giphy.com/media/2wYWTmrYHOXO7CaULd/giphy.gif",
+      "credit": "Jurassic World / Universal Pictures on GIPHY",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Official GIF frame"
+    },
+    "scenes/blue-raptor-patrol.webp": {
+      "page": "https://giphy.com/gifs/pjYPKCmnedvCwnDQLK",
+      "url": "https://media.giphy.com/media/pjYPKCmnedvCwnDQLK/giphy.gif",
+      "credit": "Jurassic World / Universal Pictures on GIPHY",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Official GIF frame"
+    },
+    "scenes/titanosaurus-the-herd.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "url": "https://www.ilm.com/wp-content/uploads/2025/10/jurassic-world-rebirth-ilm-david-vickery-4-scaled.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/titanosaurus-necks-in-the-sky.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-ilm-vfx-supervisors-interview-oscars/",
+      "url": "https://www.ilm.com/wp-content/uploads/2026/02/jurassic-world-rebirth-ilm-vfx-2-scaled.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/titanosaurus-sunlit-valley.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "url": "https://www.ilm.com/wp-content/uploads/2025/10/jurassic-world-rebirth-ilm-david-vickery-5-scaled.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/dilophosaurus-rainforest-frill.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicpark_1993_photo_1920x1080-8.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/dilophosaurus-nighttime-crest.webp": {
+      "page": "https://giphy.com/gifs/yA1EPzJbpmCCPsZOWg",
+      "url": "https://media.giphy.com/media/yA1EPzJbpmCCPsZOWg/giphy.gif",
+      "credit": "Jurassic World / Universal Pictures on GIPHY",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Official GIF frame"
+    },
+    "scenes/parasaurolophus-curved-crest.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2022/01/jurassic_world_dominion_photo_6.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/parasaurolophus-snowy-trail.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2021/12/jurassic_world_dominion_photo_3.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/spinosaurus-sail-on-the-river.webp": {
+      "page": "https://amblin.com/movie/jurassic-park-iii/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicparkIII_2001_photo_1920x1080-4.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/spinosaurus-surfacing.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "url": "https://www.ilm.com/wp-content/uploads/2025/10/jurassic-world-rebirth-ilm-david-vickery-preview.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/mosasaurus-deep-water.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "url": "https://www.ilm.com/wp-content/uploads/2025/10/jurassic-world-rebirth-ilm-david-vickery-11-scaled.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/mosasaurus-lagoon-show.webp": {
+      "page": "https://giphy.com/gifs/W3H8EvgIF5eTe",
+      "url": "https://media.giphy.com/media/W3H8EvgIF5eTe/giphy.gif",
+      "credit": "Jurassic World / Universal Pictures on GIPHY",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Official GIF frame"
+    },
+    "scenes/mosasaurus-underwater-gallery.webp": {
+      "page": "https://giphy.com/gifs/nbR6vHMdpuObe",
+      "url": "https://media.giphy.com/media/nbR6vHMdpuObe/giphy.gif",
+      "credit": "Jurassic World / Universal Pictures on GIPHY",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Official GIF frame"
+    },
+    "scenes/quetzalcoatlus-above-the-cliffs.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-ilm-vfx-supervisors-interview-oscars/",
+      "url": "https://www.ilm.com/wp-content/uploads/2026/02/jurassic-world-rebirth-ilm-vfx-6-scaled.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/quetzalcoatlus-flight.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2022/06/jurassic_world_dominion_photo_28.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/stegosaurus-forest-family.webp": {
+      "page": "https://www.ilm.com/vfx/the-lost-world-jurassic-park/",
+      "url": "https://www.ilm.com/wp-content/uploads/2023/05/jurassic_park_2_thumb.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/stegosaurus-prairie-herd.webp": {
+      "page": "https://www.ilm.com/vfx/jurassic-world/",
+      "url": "https://www.ilm.com/wp-content/uploads/2023/05/3.ga0370.FINALCOMP.1151.-scaled-aspect-ratio-2.7-1-scaled-1.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/triceratops-gyrosphere-valley.webp": {
+      "page": "https://amblin.com/movie/jurassic-world/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworld_2015_photo_2-1920x1080.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/triceratops-field-study.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicpark_1993_photo_1920x1080-13.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/triceratops-grassland.webp": {
+      "page": "https://www.ilm.com/vfx/jurassic-world/",
+      "url": "https://www.ilm.com/wp-content/uploads/2023/05/3.ga0370.FINALCOMP.1151.-scaled-aspect-ratio-2.7-1-scaled-1.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/apatosaurus-beside-the-gyrosphere.webp": {
+      "page": "https://amblin.com/movie/jurassic-world/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworld_2015_photo_2-1920x1080.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/apatosaurus-open-grassland.webp": {
+      "page": "https://amblin.com/movie/jurassic-world/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworld_2015_photo_2-1920x1080.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/beta-on-the-log.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2022/06/jurassic_world_dominion_photo_29.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/beta-young-raptor.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2022/06/jurassic_world_dominion_photo_29.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/dolores-a-new-friend.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-ilm-vfx-supervisors-interview-oscars/",
+      "url": "https://www.ilm.com/wp-content/uploads/2026/02/jurassic-world-rebirth-ilm-vfx-5-scaled.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/dolores-aquilops-portrait.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-ilm-vfx-supervisors-interview-oscars/",
+      "url": "https://www.ilm.com/wp-content/uploads/2026/02/jurassic-world-rebirth-ilm-vfx-5-scaled.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/alan-grant-on-isla-sorna.webp": {
+      "page": "https://amblin.com/movie/jurassic-park-iii/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicparkIII_2001_photo_1920x1080-12.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/alan-grant-with-the-raptors.webp": {
+      "page": "https://amblin.com/movie/jurassic-park-iii/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicparkIII_2001_photo_1920x1080-13.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/alan-grant-at-the-fence.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2019/03/jurassicpark_1993_photo_21.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/ellie-sattler-field-scientist.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2019/03/jurassicpark_1993_photo_16.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/ellie-sattler-checking-the-triceratops.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicpark_1993_photo_1920x1080-13.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/ellie-sattler-hatching-day.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2019/03/jurassicpark_1993_photo_18.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/john-hammond-welcome-to-the-park.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2019/03/jurassicpark_1993_photo_17.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/john-hammond-amber-cane.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicpark_1993_photo_1920x1080-11.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/john-hammond-hatchery.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicpark_1993_photo_1920x1080-12.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/kayla-watts-in-the-cockpit.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2022/06/jurassic_world_dominion_photo_27.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/kayla-watts-on-the-ice.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2022/01/jurassic_world_dominion_photo_5.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/owen-grady-park-expedition.webp": {
+      "page": "https://amblin.com/movie/jurassic-world/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworld_2015_photo_4-1920x1080.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/owen-grady-raptor-handler.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-fallen-kingdom/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworldfallenkingdom_2018_photo_1920x1080-3.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/owen-grady-on-the-ice.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2022/01/jurassic_world_dominion_photo_5.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/owen-grady-with-the-herd.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2021/12/jurassic_world_dominion_photo_3.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/claire-dearing-operations-room.webp": {
+      "page": "https://amblin.com/movie/jurassic-world/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworld_2015_photo_1-1920x1080.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/claire-dearing-in-the-wetlands.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2021/12/jurassic_world_dominion_photo_2.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "scenes/claire-dearing-island-expedition.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-fallen-kingdom/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworldfallenkingdom_2018_photo_1920x1080-7.jpg",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Studio-published film or production still"
+    },
+    "icon.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "url": "https://www.ilm.com/wp-content/uploads/2025/10/jurassic-world-rebirth-ilm-david-vickery-6-scaled.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Detail from a studio-published film still"
+    }
+  }
+}

@@ -233,6 +233,18 @@
     $('count-value').value = range.value;
     $('count-value').style.left = `${fraction * 100}%`;
   }
+  const skinCaption = $('skin-name');
+  function centerSkinCaption() {
+    const circle = skinCaption.parentElement.getBoundingClientRect();
+    if (!circle.width) return;
+    const half = skinCaption.offsetWidth / 2;
+    const center = circle.left + circle.width / 2;
+    const viewport = document.documentElement.clientWidth;
+    const safeCenter = Math.max(8 + half, Math.min(viewport - 8 - half, center));
+    skinCaption.style.setProperty('--edge-shift', (safeCenter - center) + 'px');
+  }
+  new ResizeObserver(centerSkinCaption).observe(skinCaption);
+  window.addEventListener('resize', centerSkinCaption);
   function update() {
     if (!topic || !mode) { updateStepper(); return; }
     $('duration-setting').hidden = mode !== 'exam';
@@ -249,6 +261,7 @@
       selectedSkin.parentElement.append(caption);
     }
     skins.inert = mode !== 'practice' || form.elements.player.value !== 'arcade';
+    if (!skins.inert) centerSkinCaption();
     $('player-setting').hidden = mode !== 'practice';
     const count = bounded($('count-range'),10);
     updateStepper();
@@ -392,6 +405,48 @@
     const {studentAssignmentURL} = await import('/assignment-links.js?v=2');
     return {previewURL:preview.href, studentURL:studentAssignmentURL(data)};
   }
+  function showPreview(title, previewURL, studentURL) {
+    $('preview-title').textContent = title;
+    const frame = document.createElement('iframe');
+    frame.title = title;
+    frame.addEventListener('load', () => watchPlayerReady(frame));
+    frame.src = previewURL;
+    configureSharing(studentURL, frame.title);
+    $('preview-player').replaceChildren(frame);
+  }
+
+  if (window.seeMathsLivePreview) {
+    const draftKey='seemaths.local-preview.draft';
+    window.addEventListener('preview-before-reload', () => {
+      const frame=$('preview-player').querySelector('iframe');
+      const draft={topics:[...selectedTopics], mode, blueprint, generatedDesign, designComplete, suggestedTitle,
+        title:$('exercise-title').value, count:$('count-range').value, minutes:$('exam-minutes').value,
+        player:form.elements.player.value, order:form.elements.questionOrder.value, skin:form.elements.arcadeSkin.value,
+        preview:frame && {url:frame.src,title:frame.title,studentURL:studentShareURL}, scroll:scrollY};
+      sessionStorage.setItem(draftKey,JSON.stringify(draft));
+    });
+    window.addEventListener('pageshow', () => {
+      const draft=JSON.parse(sessionStorage.getItem(draftKey) || 'null');
+      sessionStorage.removeItem(draftKey);
+      if (!draft) return;
+      for (const button of form.querySelectorAll('[data-topic]')) {
+        if (draft.topics.includes(button.dataset.topic)) button.click();
+      }
+      Array.from(form.querySelectorAll('[data-mode]')).find(b=>b.dataset.mode===draft.mode)?.click();
+      blueprint=draft.blueprint; generatedDesign=draft.generatedDesign;
+      designComplete=draft.designComplete; suggestedTitle=draft.suggestedTitle;
+      $('exercise-title').value=draft.title; $('count-range').value=draft.count; $('exam-minutes').value=draft.minutes;
+      form.elements.player.value=draft.player; form.elements.questionOrder.value=draft.order;
+      form.elements.arcadeSkin.value=draft.skin;
+      update();
+      if (draft.preview) {
+        $('creator-preview').hidden=false;
+        showPreview(draft.preview.title,draft.preview.url,draft.preview.studentURL);
+      }
+      cancelAnimationFrame(scrollFrame);
+      window.scrollTo({top:draft.scroll,behavior:'instant'});
+    });
+  }
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (generating || !validate(true) || generatedDesign === designKey()) return;
@@ -414,13 +469,7 @@
       generating = false;
       designComplete = true;
       updateStepper();
-      $('preview-title').textContent = title;
-      const frame = document.createElement('iframe');
-      frame.title = $('preview-title').textContent;
-      frame.addEventListener('load', () => watchPlayerReady(frame));
-      frame.src = previewURL;
-      configureSharing(studentURL, frame.title);
-      $('preview-player').replaceChildren(frame);
+      showPreview(title, previewURL, studentURL);
     } catch (error) {
       if (blueprint !== generatingBlueprint) return;
       $('creator-preview').hidden = !generatedDesign;

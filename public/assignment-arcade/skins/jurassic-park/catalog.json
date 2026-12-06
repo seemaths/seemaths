@@ -1,0 +1,265 @@
+{
+  "characters": [
+    {
+      "id": "tyrannosaurus",
+      "name": "Tyrannosaurus rex",
+      "poses": [
+        "scenes/tyrannosaurus-forest-roar.webp",
+        "scenes/tyrannosaurus-island-valley.webp",
+        "scenes/tyrannosaurus-first-encounter.webp",
+        "scenes/tyrannosaurus-forest-edge.webp",
+        "scenes/tyrannosaurus-at-sunrise.webp"
+      ],
+      "hero": "scenes/tyrannosaurus-forest-roar.webp",
+      "description": "A T. rex balances its large head with a long, heavy tail.",
+      "source": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "poses": [
+        "scenes/blue-at-the-paddock.webp",
+        "scenes/blue-training-the-pack.webp",
+        "scenes/blue-close-encounter.webp",
+        "scenes/blue-raptor-patrol.webp"
+      ],
+      "hero": "scenes/blue-at-the-paddock.webp",
+      "description": "Look for the blue stripe along this Velociraptor’s side. Owen has known her since she was a hatchling.",
+      "source": "https://amblin.com/movie/jurassic-world-fallen-kingdom/",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "titanosaurus",
+      "name": "Titanosaurus",
+      "poses": [
+        "scenes/titanosaurus-the-herd.webp",
+        "scenes/titanosaurus-necks-in-the-sky.webp",
+        "scenes/titanosaurus-sunlit-valley.webp"
+      ],
+      "hero": "scenes/titanosaurus-the-herd.webp",
+      "description": "These towering plant eaters use their long necks to reach leaves high above the ground.",
+      "source": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "dilophosaurus",
+      "name": "Dilophosaurus",
+      "poses": [
+        "scenes/dilophosaurus-rainforest-frill.webp",
+        "scenes/dilophosaurus-nighttime-crest.webp"
+      ],
+      "hero": "scenes/dilophosaurus-rainforest-frill.webp",
+      "description": "Look above its eyes for two crests. The spreading neck frill is a special feature of the movie creature.",
+      "source": "https://amblin.com/movie/jurassic-park/",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "parasaurolophus",
+      "name": "Parasaurolophus",
+      "poses": [
+        "scenes/parasaurolophus-curved-crest.webp",
+        "scenes/parasaurolophus-snowy-trail.webp"
+      ],
+      "hero": "scenes/parasaurolophus-curved-crest.webp",
+      "description": "Its long, hollow head crest may have helped it make calls that other members of the herd could hear.",
+      "source": "https://amblin.com/movie/jurassic-world-dominion/",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "spinosaurus",
+      "name": "Spinosaurus",
+      "poses": [
+        "scenes/spinosaurus-sail-on-the-river.webp",
+        "scenes/spinosaurus-surfacing.webp"
+      ],
+      "hero": "scenes/spinosaurus-sail-on-the-river.webp",
+      "description": "Spot the tall sail along its back and the long, narrow jaws that make this dinosaur easy to recognize.",
+      "source": "https://amblin.com/movie/jurassic-park-iii/",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "mosasaurus",
+      "name": "Mosasaurus",
+      "poses": [
+        "scenes/mosasaurus-deep-water.webp",
+        "scenes/mosasaurus-lagoon-show.webp",
+        "scenes/mosasaurus-underwater-gallery.webp"
+      ],
+      "hero": "scenes/mosasaurus-deep-water.webp",
+      "description": "This giant swimmer is a marine reptile. Paddles help it steer underwater.",
+      "source": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "quetzalcoatlus",
+      "name": "Quetzalcoatlus",
+      "poses": [
+        "scenes/quetzalcoatlus-above-the-cliffs.webp",
+        "scenes/quetzalcoatlus-flight.webp"
+      ],
+      "hero": "scenes/quetzalcoatlus-above-the-cliffs.webp",
+      "description": "This long-beaked pterosaur glides on enormous wings. Pterosaurs are flying relatives of dinosaurs.",
+      "source": "https://www.ilm.com/jurassic-world-rebirth-ilm-vfx-supervisors-interview-oscars/",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "stegosaurus",
+      "name": "Stegosaurus",
+      "poses": [
+        "scenes/stegosaurus-forest-family.webp",
+        "scenes/stegosaurus-prairie-herd.webp"
+      ],
+      "hero": "scenes/stegosaurus-forest-family.webp",
+      "description": "Rows of tall plates rise along its back, with spikes at the end of its tail.",
+      "source": "https://www.ilm.com/vfx/the-lost-world-jurassic-park/",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "triceratops",
+      "name": "Triceratops",
+      "poses": [
+        "scenes/triceratops-gyrosphere-valley.webp",
+        "scenes/triceratops-field-study.webp",
+        "scenes/triceratops-grassland.webp"
+      ],
+      "hero": "scenes/triceratops-gyrosphere-valley.webp",
+      "description": "Two long horns above its eyes and a smaller horn above its nose give this plant eater its name.",
+      "source": "https://amblin.com/movie/jurassic-world/",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "apatosaurus",
+      "name": "Apatosaurus",
+      "poses": [
+        "scenes/apatosaurus-beside-the-gyrosphere.webp",
+        "scenes/apatosaurus-open-grassland.webp"
+      ],
+      "hero": "scenes/apatosaurus-beside-the-gyrosphere.webp",
+      "description": "A long neck and an even longer tail give this plant eater its distinctive shape. Watch it walk alongside the gyrosphere.",
+      "source": "https://amblin.com/movie/jurassic-world/",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "beta",
+      "name": "Beta",
+      "poses": [
+        "scenes/beta-on-the-log.webp",
+        "scenes/beta-young-raptor.webp"
+      ],
+      "hero": "scenes/beta-on-the-log.webp",
+      "description": "Blue’s young Velociraptor stays close as the pair explore the woods in Jurassic World Dominion.",
+      "source": "https://amblin.com/movie/jurassic-world-dominion/",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "dolores",
+      "name": "Dolores",
+      "poses": [
+        "scenes/dolores-a-new-friend.webp",
+        "scenes/dolores-aquilops-portrait.webp"
+      ],
+      "hero": "scenes/dolores-a-new-friend.webp",
+      "description": "Dolores is the small, beaked Aquilops that befriends Isabella during their island adventure.",
+      "source": "https://www.ilm.com/jurassic-world-rebirth-ilm-vfx-supervisors-interview-oscars/",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "alan-grant",
+      "name": "Dr. Alan Grant",
+      "poses": [
+        "scenes/alan-grant-on-isla-sorna.webp",
+        "scenes/alan-grant-with-the-raptors.webp",
+        "scenes/alan-grant-at-the-fence.webp"
+      ],
+      "hero": "scenes/alan-grant-on-isla-sorna.webp",
+      "description": "Alan is a palaeontologist. He pieces together clues from fossils to understand how dinosaurs lived.",
+      "source": "https://amblin.com/movie/jurassic-park-iii/",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "ellie-sattler",
+      "name": "Dr. Ellie Sattler",
+      "poses": [
+        "scenes/ellie-sattler-field-scientist.webp",
+        "scenes/ellie-sattler-checking-the-triceratops.webp",
+        "scenes/ellie-sattler-hatching-day.webp"
+      ],
+      "hero": "scenes/ellie-sattler-field-scientist.webp",
+      "description": "Ellie studies ancient plants. Her knowledge helps her notice things that the other park visitors miss.",
+      "source": "https://amblin.com/movie/jurassic-park/",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "john-hammond",
+      "name": "John Hammond",
+      "poses": [
+        "scenes/john-hammond-welcome-to-the-park.webp",
+        "scenes/john-hammond-amber-cane.webp",
+        "scenes/john-hammond-hatchery.webp"
+      ],
+      "hero": "scenes/john-hammond-welcome-to-the-park.webp",
+      "description": "Hammond invites scientists to visit his dinosaur park. His walking stick holds a piece of amber.",
+      "source": "https://amblin.com/movie/jurassic-park/",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "kayla-watts",
+      "name": "Kayla Watts",
+      "poses": [
+        "scenes/kayla-watts-in-the-cockpit.webp",
+        "scenes/kayla-watts-on-the-ice.webp"
+      ],
+      "hero": "scenes/kayla-watts-in-the-cockpit.webp",
+      "description": "Kayla is a pilot in Jurassic World Dominion. She can navigate a plane through a mountain valley.",
+      "source": "https://amblin.com/movie/jurassic-world-dominion/",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "owen-grady",
+      "name": "Owen Grady",
+      "poses": [
+        "scenes/owen-grady-park-expedition.webp",
+        "scenes/owen-grady-raptor-handler.webp",
+        "scenes/owen-grady-on-the-ice.webp",
+        "scenes/owen-grady-with-the-herd.webp"
+      ],
+      "hero": "scenes/owen-grady-park-expedition.webp",
+      "description": "Owen watches how raptors move and communicate. He uses hand signals when working with Blue.",
+      "source": "https://amblin.com/movie/jurassic-world/",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "claire-dearing",
+      "name": "Claire Dearing",
+      "poses": [
+        "scenes/claire-dearing-operations-room.webp",
+        "scenes/claire-dearing-in-the-wetlands.webp",
+        "scenes/claire-dearing-island-expedition.webp"
+      ],
+      "hero": "scenes/claire-dearing-operations-room.webp",
+      "description": "Claire works to protect the dinosaurs after her time managing Jurassic World.",
+      "source": "https://amblin.com/movie/jurassic-world/",
+      "credit": "Amblin Entertainment / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+    }
+  ]
+}

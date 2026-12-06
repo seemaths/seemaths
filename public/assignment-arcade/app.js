@@ -20,14 +20,15 @@ async function loadArt(skin) {
   if (Object.hasOwn(illustratedSkins,skin)) {
     const {url, characters:cast}=await illustratedCatalogue(skin);
     const characters={};
-    for (const {id,name,poses:files} of cast) {
+    for (const profile of cast) {
+      const {id,name,poses:files}=profile;
       const assets={}, poses=[];
       for (const [i,file] of files.entries()) {
         const key=id+'-'+i, localURL=new URL(file,url).href;
         assets[key]={name,kind:'sprite',character:id,localURL,poster:localURL};
         poses.push(key);
       }
-      characters[id]={name,assets,poses,correct:poses,streak:poses.at(-1),nextLevel:poses[0],cleared:poses.at(-1)};
+      characters[id]={...profile,hero:profile.hero && new URL(profile.hero,url).href,assets,poses,correct:poses,streak:poses.at(-1),nextLevel:poses[0],cleared:poses.at(-1)};
     }
     const animations=createCastArt(characters,url,'quode-arcade-'+skin+'-character');
     return {skin,animations,picker:{createCharacterPicker:(change,hero)=>castPicker(animations,illustratedSkins[skin],change,hero)}};
@@ -144,7 +145,40 @@ function askParentPin(){
   form.append(label,input,submit,cancel);form.onsubmit=e=>{e.preventDefault();if(input.value==='1978'){dialog.close();parents();}else{input.value='';input.setAttribute('aria-invalid','true');input.setAttribute('aria-label','Incorrect PIN. Try again');input.focus();}};
   dialog.append(form);root.append(dialog);dialog.addEventListener('close',()=>dialog.remove());dialog.showModal();input.focus();
 }
-function homeBanner(){const id=art.animations.nextHomeBanner(),box=el('div','arena home-fight-banner'),image=art.animations.animationImage(id);box.style.backgroundImage=`url("${art.animations.bannerPoster(id)}")`;box.style.backgroundSize='contain';box.style.backgroundPosition='center';box.style.backgroundRepeat='no-repeat';image.fetchPriority='high';image.loading='eager';image.addEventListener('load',()=>{box.style.backgroundImage='none';},{once:true});box.append(image);return art.picker.createCharacterPicker(showMap,box);}
+function creditLink(text, url) {
+  const link=el('a','',text);
+  link.href=url;
+  link.target='_blank';
+  link.rel='noopener noreferrer';
+  return link;
+}
+function homeBanner(){
+  const animations=art.animations, profile=animations.characters[animations.selectedCharacter];
+  const box=el('div','arena home-fight-banner');
+  if (profile.hero) {
+    const figure=el('figure','profile-feature');
+    const image=el('img','profile-image');
+    image.src=profile.hero;image.alt=profile.name;image.fetchPriority='high';
+    box.append(image);
+    const caption=el('figcaption','profile-caption');
+    caption.append(el('h2','',profile.name),el('p','',profile.description));
+    const credit=el('details','profile-credit');
+    credit.append(el('summary','','Image credit'),el('span','',profile.credit || ''),creditLink('Image source',profile.source));
+    if(profile.license)credit.append(profile.licenseURL ? creditLink(profile.license,profile.licenseURL) : el('span','',profile.license));
+    if(profile.changes)credit.append(el('span','',profile.changes));
+    if (profile.biography) caption.append(creditLink('About '+profile.name,profile.biography));
+    caption.append(credit);
+    figure.append(art.picker.createCharacterPicker(showMap,box),caption);
+    return figure;
+  }
+  const id=animations.nextHomeBanner(),image=animations.animationImage(id);
+  box.style.backgroundImage=`url("${animations.bannerPoster(id)}")`;
+  box.style.backgroundSize='contain';box.style.backgroundPosition='center';box.style.backgroundRepeat='no-repeat';
+  image.fetchPriority='high';image.loading='eager';
+  image.addEventListener('load',()=>{box.style.backgroundImage='none';},{once:true});
+  box.append(image);
+  return art.picker.createCharacterPicker(showMap,box);
+}
 function rewardBadge(module){if(managedBySitNStudy)return null;const prefix=`${campaign.id}:${module}${module==='bonus'?'':':'}`,award=state.rewards.filter(r=>module==='bonus'?r.id===prefix:r.id.startsWith(prefix)).at(-1);if(!award)return null;const badge=el('span','stage-earned',`+${award.coins} ◈`);badge.setAttribute('aria-label',`Last level reward: ${award.coins} coins`);return badge;}
 function glove(){const image=art.animations.frozenPose(art.animations.slots.cleared);image.className='level-glove';return image;}
 function showMap(){runGeneration++;busy=false;screen='map';audio.setCharacter(musicKey(art));audio.setScene('arena');root.dataset.music=audio.scene;const main=shell();

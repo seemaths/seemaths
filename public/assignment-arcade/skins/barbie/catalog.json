@@ -3,98 +3,156 @@
     {
       "id": "malibu",
       "name": "Barbie Malibu",
+      "description": "Barbie loves trying new things and lives in the DreamHouse with her sisters.",
+      "hero": "art/malibu-hero.webp",
       "poses": [
-        "art/malibu-flight-school.webp",
-        "art/malibu-moonwalk.webp"
-      ]
+        "art/malibu-1.webp",
+        "art/malibu-2.webp"
+      ],
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://budgestudios.com/en/legal/terms-of-use/"
     },
     {
       "id": "brooklyn",
       "name": "Barbie Brooklyn",
+      "description": "A singer from Brooklyn, Barbie meets her namesake through their shared love of music.",
+      "hero": "art/brooklyn-hero.webp",
       "poses": [
-        "art/brooklyn-spotlight.webp",
-        "art/brooklyn-recording-booth.webp"
-      ]
-    },
-    {
-      "id": "teresa",
-      "name": "Teresa",
-      "poses": [
-        "art/teresa-kitten-clinic.webp",
-        "art/teresa-puppy-checkup.webp"
-      ]
-    },
-    {
-      "id": "nikki",
-      "name": "Nikki",
-      "poses": [
-        "art/nikki-designer-studio.webp",
-        "art/nikki-couture.webp"
-      ]
-    },
-    {
-      "id": "midge",
-      "name": "Midge",
-      "poses": [
-        "art/midge-wildlife-photography.webp",
-        "art/midge-filmmaking.webp"
-      ]
-    },
-    {
-      "id": "renee",
-      "name": "Renee",
-      "poses": [
-        "art/renee-race-day.webp",
-        "art/renee-drivers-seat.webp"
-      ]
-    },
-    {
-      "id": "daisy",
-      "name": "Daisy",
-      "poses": [
-        "art/daisy-dj-booth.webp",
-        "art/daisy-keytar.webp"
-      ]
+        "art/brooklyn-1.webp",
+        "art/brooklyn-2.webp"
+      ],
+      "source": "https://www.youtube.com/watch?v=N50X7CrlMGU",
+      "credit": "Barbie · Mattel",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.youtube.com/static?template=terms"
     },
     {
       "id": "ken",
       "name": "Ken",
+      "description": "Ken lives next door to Barbie and enjoys spending time outdoors.",
+      "hero": "art/ken-hero.webp",
       "poses": [
-        "art/ken-robotics.webp",
-        "art/ken-workbench.webp"
-      ]
+        "art/ken-1.webp",
+        "art/ken-2.webp"
+      ],
+      "source": "https://www.youtube.com/watch?v=dG5osXAgNIg",
+      "credit": "Barbie · Mattel",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.youtube.com/static?template=terms"
+    },
+    {
+      "id": "nikki",
+      "name": "Nikki",
+      "description": "Nikki designs outfits and loves putting a new look together.",
+      "hero": "art/nikki-hero.webp",
+      "poses": [
+        "art/nikki-1.webp",
+        "art/nikki-2.webp"
+      ],
+      "source": "https://www.youtube.com/watch?v=sp7pZ7a-OD4",
+      "credit": "Barbie · Mattel",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.youtube.com/static?template=terms"
+    },
+    {
+      "id": "daisy",
+      "name": "Daisy",
+      "description": "Daisy mixes music and gets the party moving from behind her DJ decks.",
+      "hero": "art/daisy-hero.webp",
+      "poses": [
+        "art/daisy-1.webp",
+        "art/daisy-2.webp"
+      ],
+      "source": "https://www.youtube.com/watch?v=SsCcw3FtWxo",
+      "credit": "Barbie · Mattel",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.youtube.com/static?template=terms"
+    },
+    {
+      "id": "renee",
+      "name": "Renee",
+      "description": "Renee brings energy to every game and loves sports.",
+      "hero": "art/renee-hero.webp",
+      "poses": [
+        "art/renee-1.webp",
+        "art/renee-2.webp"
+      ],
+      "source": "https://www.youtube.com/watch?v=aMuH_CKE58M",
+      "credit": "Barbie · Mattel",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.youtube.com/static?template=terms"
+    },
+    {
+      "id": "teresa",
+      "name": "Teresa",
+      "description": "Teresa is curious about science and loves exploring with her friends.",
+      "hero": "art/teresa-hero.webp",
+      "poses": [
+        "art/teresa-1.webp",
+        "art/teresa-2.webp"
+      ],
+      "source": "https://www.youtube.com/watch?v=jEPDrFBfy7c",
+      "credit": "Barbie · Mattel",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.youtube.com/static?template=terms"
     },
     {
       "id": "skipper",
       "name": "Skipper",
+      "description": "Barbie’s tech-loving sister Skipper enjoys music and babysitting.",
+      "hero": "art/skipper-hero.webp",
       "poses": [
-        "art/skipper-coding.webp",
-        "art/skipper-app-demo.webp"
-      ]
+        "art/skipper-1.webp",
+        "art/skipper-2.webp"
+      ],
+      "source": "https://www.youtube.com/watch?v=Cs_UGYX0KHA",
+      "credit": "Barbie · Mattel",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.youtube.com/static?template=terms"
     },
     {
       "id": "stacie",
       "name": "Stacie",
+      "description": "Stacie is Barbie’s sporty younger sister and is always up for a challenge.",
+      "hero": "art/stacie-hero.webp",
       "poses": [
-        "art/stacie-soccer.webp",
-        "art/stacie-trophy.webp"
-      ]
+        "art/stacie-1.webp",
+        "art/stacie-2.webp"
+      ],
+      "source": "https://www.youtube.com/watch?v=BESozImIfEA",
+      "credit": "Barbie · Mattel",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.youtube.com/static?template=terms"
     },
     {
       "id": "chelsea",
       "name": "Chelsea",
+      "description": "Barbie’s youngest sister Chelsea has a big imagination and a soft spot for puppies.",
+      "hero": "art/chelsea-hero.webp",
       "poses": [
-        "art/chelsea-little-robot.webp",
-        "art/chelsea-gardening.webp"
-      ]
+        "art/chelsea-1.webp",
+        "art/chelsea-2.webp"
+      ],
+      "source": "https://www.youtube.com/watch?v=4HGJYCWgATo",
+      "credit": "Barbie · Mattel",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://www.youtube.com/static?template=terms"
     },
     {
-      "id": "grace",
-      "name": "Grace",
+      "id": "puppies",
+      "name": "DreamHouse puppies",
+      "description": "Barbie and her sisters look after four playful pups in the DreamHouse.",
+      "hero": "art/puppies-hero.webp",
       "poses": [
-        "art/grace-marine-survey.webp",
-        "art/grace-aquarium.webp"
-      ]
+        "art/puppies-1.webp",
+        "art/puppies-2.webp"
+      ],
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "license": "All rights reserved. Commercial reuse permission unverified.",
+      "licenseURL": "https://budgestudios.com/en/legal/terms-of-use/"
     }
   ]
 }

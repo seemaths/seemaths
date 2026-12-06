@@ -2,75 +2,397 @@
   "characters": [
     {
       "id": "diwali",
-      "name": "Diwali lamp maker",
+      "name": "Diwali",
+      "description": "Families light diyas and make colourful rangoli during Diwali.",
       "poses": [
-        "art/diwali-portrait.svg",
-        "art/diwali-journey.svg",
-        "art/diwali-gathering.svg"
-      ]
+        "art/diwali-1.webp",
+        "art/diwali-2.webp",
+        "art/diwali-3.webp"
+      ],
+      "hero": "art/diwali-hero.webp",
+      "title": "The Rangoli of Lights",
+      "credit": "Subharnab Majumdar",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Rangoli_of_Lights.jpg"
     },
     {
       "id": "hanukkah",
-      "name": "Hanukkah candle lighter",
+      "name": "Hanukkah",
+      "description": "Across eight nights, families light candles and celebrate together.",
       "poses": [
-        "art/hanukkah-portrait.svg",
-        "art/hanukkah-journey.svg",
-        "art/hanukkah-gathering.svg"
-      ]
+        "art/hanukkah-1.webp",
+        "art/hanukkah-2.webp",
+        "art/hanukkah-3.webp"
+      ],
+      "hero": "art/hanukkah-hero.webp",
+      "title": "Hanukkah lights and sufganiyot",
+      "credit": "YB13D",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanukkah_%D7%97%D7%92_%D7%97%D7%A0%D7%95%D7%9B%D7%94.jpg"
     },
     {
       "id": "eid",
-      "name": "Eid host",
+      "name": "Eid al-Fitr",
+      "description": "After Ramadan, families and friends gather for prayers and a shared feast.",
       "poses": [
-        "art/eid-portrait.svg",
-        "art/eid-journey.svg",
-        "art/eid-gathering.svg"
-      ]
+        "art/eid-1.webp",
+        "art/eid-2.webp",
+        "art/eid-3.webp"
+      ],
+      "hero": "art/eid-hero.webp",
+      "title": "Eid al-Fitr prayer in Bandar Torkaman",
+      "credit": "Moein Motlagh",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eid_al-Fitr_prayer,_Bandar_Torkaman_-_26_June_2017_05.jpg"
     },
     {
       "id": "vesak",
-      "name": "Vesak lantern artist",
+      "name": "Vesak",
+      "description": "Buddhist communities celebrate the Buddha’s life with lanterns, offerings and reflection.",
       "poses": [
-        "art/vesak-portrait.svg",
-        "art/vesak-journey.svg",
-        "art/vesak-gathering.svg"
-      ]
+        "art/vesak-1.webp",
+        "art/vesak-2.webp",
+        "art/vesak-3.webp"
+      ],
+      "hero": "art/vesak-hero.webp",
+      "title": "Vesak lanterns",
+      "credit": "Dilanja Manorathna",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lanterns_for_vesak.jpg"
     },
     {
       "id": "christmas",
-      "name": "Christmas caroller",
+      "name": "Christmas",
+      "description": "Christians celebrate the birth of Jesus. Lights and songs bring communities together.",
       "poses": [
-        "art/christmas-portrait.svg",
-        "art/christmas-journey.svg",
-        "art/christmas-gathering.svg"
-      ]
+        "art/christmas-1.webp",
+        "art/christmas-2.webp",
+        "art/christmas-3.webp"
+      ],
+      "hero": "art/christmas-hero.webp",
+      "title": "Christmas market in Frankfurt",
+      "credit": "Dr. Thomas Liptak",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_Frankfurter_Weihnachtsmarkt_(2025)_1.jpg"
     },
     {
       "id": "gurpurab",
-      "name": "Gurpurab kitchen volunteer",
+      "name": "Guru Nanak Gurpurab",
+      "description": "Sikhs celebrate Guru Nanak’s birth with prayers, music and shared meals.",
       "poses": [
-        "art/gurpurab-portrait.svg",
-        "art/gurpurab-journey.svg",
-        "art/gurpurab-gathering.svg"
-      ]
+        "art/gurpurab-1.webp",
+        "art/gurpurab-2.webp",
+        "art/gurpurab-3.webp"
+      ],
+      "hero": "art/gurpurab-hero.webp",
+      "title": "The illuminated Akal Takht in Amritsar",
+      "credit": "Giridhar Appaji Nag Y from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Akal_Takht_illuminated,_in_Harmandir_Sahib_complex,_Amritsar.jpg"
     },
     {
       "id": "nowruz",
-      "name": "Nowruz gardener",
+      "name": "Nowruz",
+      "description": "Spring arrives with Nowruz. A haft-seen table holds symbols of renewal.",
       "poses": [
-        "art/nowruz-portrait.svg",
-        "art/nowruz-journey.svg",
-        "art/nowruz-gathering.svg"
-      ]
+        "art/nowruz-1.webp",
+        "art/nowruz-2.webp",
+        "art/nowruz-3.webp"
+      ],
+      "hero": "art/nowruz-hero.webp",
+      "title": "Haft-seen for Nowruz",
+      "credit": "Katzenfee50",
+      "license": "CC0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Haft-sin,_Nowruz,_Still-life-3205068.jpg"
     },
     {
       "id": "sukkot",
-      "name": "Sukkot harvest helper",
+      "name": "Sukkot",
+      "description": "During Sukkot, families gather in a sukkah, a shelter with a leafy roof.",
       "poses": [
-        "art/sukkot-portrait.svg",
-        "art/sukkot-journey.svg",
-        "art/sukkot-gathering.svg"
-      ]
+        "art/sukkot-1.webp",
+        "art/sukkot-2.webp",
+        "art/sukkot-3.webp"
+      ],
+      "hero": "art/sukkot-hero.webp",
+      "title": "Decorating a sukkah in Tel Aviv",
+      "credit": "U.S. Embassy Tel Aviv",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_U.S._Embassy_Tel_Aviv_-_Sukkot2011No.075.jpg"
     }
-  ]
+  ],
+  "artworkCredits": {
+    "art/diwali-hero.webp": {
+      "title": "The Rangoli of Lights",
+      "credit": "Subharnab Majumdar",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Rangoli_of_Lights.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "icon.webp": {
+      "title": "The Rangoli of Lights",
+      "credit": "Subharnab Majumdar",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Rangoli_of_Lights.jpg",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/diwali-1.webp": {
+      "title": "The Rangoli of Lights",
+      "credit": "Subharnab Majumdar",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Rangoli_of_Lights.jpg",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/diwali-2.webp": {
+      "title": "Lighting candles in West Bengal",
+      "credit": "Original: AjoyDutta1997 Derivative work: Aristeas",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Woman_lighting_the_candles_for_the_Festival_of_Lights_in_India_(cropped).jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/diwali-3.webp": {
+      "title": "Diwali, Feast of Lamps, 1867",
+      "credit": "Simpson, William (1823-1899)",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:1867_CE_chromolithograph,_Diwali,_feast_of_lamps,_by_William_Simpson.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/hanukkah-hero.webp": {
+      "title": "Hanukkah lights and sufganiyot",
+      "credit": "YB13D",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanukkah_%D7%97%D7%92_%D7%97%D7%A0%D7%95%D7%9B%D7%94.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/hanukkah-1.webp": {
+      "title": "Hanukkah lights and sufganiyot",
+      "credit": "YB13D",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanukkah_%D7%97%D7%92_%D7%97%D7%A0%D7%95%D7%9B%D7%94.jpg",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/hanukkah-2.webp": {
+      "title": "Colourful dreidels at a market",
+      "credit": "Adiel lo",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Colorful_dreidels2.JPG",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/hanukkah-3.webp": {
+      "title": "Hanukkah at the Brandenburg Gate",
+      "credit": "Olga Ernst",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanukkah,_Brandenburg_Gate_(Berlin).jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/eid-hero.webp": {
+      "title": "Eid al-Fitr prayer in Bandar Torkaman",
+      "credit": "Moein Motlagh",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eid_al-Fitr_prayer,_Bandar_Torkaman_-_26_June_2017_05.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/eid-1.webp": {
+      "title": "Eid al-Fitr prayer in Bandar Torkaman",
+      "credit": "Moein Motlagh",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eid_al-Fitr_prayer,_Bandar_Torkaman_-_26_June_2017_05.jpg",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/eid-2.webp": {
+      "title": "Hari Raya lights in Geylang Serai",
+      "credit": "Jnzl's Photos",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Geylang_Serai_light_up.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/eid-3.webp": {
+      "title": "A Lebaran feast in Indonesia",
+      "credit": "Gunawan Kartapranata",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hidangan_Lebaran.JPG",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/vesak-hero.webp": {
+      "title": "Vesak lanterns",
+      "credit": "Dilanja Manorathna",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lanterns_for_vesak.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/vesak-1.webp": {
+      "title": "Vesak lanterns",
+      "credit": "Dilanja Manorathna",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lanterns_for_vesak.jpg",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/vesak-2.webp": {
+      "title": "Vesak at Borobudur",
+      "credit": "pwbaker",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Borobudur_on_Vesak_Day_2011.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/vesak-3.webp": {
+      "title": "Vesak in Thailand",
+      "credit": "เทวประภาส มากคล้าย",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1_Wesak_Day_(in_Thailand)_2007.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/christmas-hero.webp": {
+      "title": "Christmas market in Frankfurt",
+      "credit": "Dr. Thomas Liptak",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_Frankfurter_Weihnachtsmarkt_(2025)_1.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/christmas-1.webp": {
+      "title": "Christmas market in Frankfurt",
+      "credit": "Dr. Thomas Liptak",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_Frankfurter_Weihnachtsmarkt_(2025)_1.jpg",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/christmas-2.webp": {
+      "title": "A Nativity made of lights",
+      "credit": "Wikimedia Commons, edited by Crumpled Fire",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:NativityChristmasLights2.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/christmas-3.webp": {
+      "title": "Adoration of the Shepherds",
+      "credit": "Gerard van Honthorst",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Gerard_van_Honthorst_-_Adoration_of_the_Shepherds_(1622).jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/gurpurab-hero.webp": {
+      "title": "The illuminated Akal Takht in Amritsar",
+      "credit": "Giridhar Appaji Nag Y from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Akal_Takht_illuminated,_in_Harmandir_Sahib_complex,_Amritsar.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/gurpurab-1.webp": {
+      "title": "The illuminated Akal Takht in Amritsar",
+      "credit": "Giridhar Appaji Nag Y from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Akal_Takht_illuminated,_in_Harmandir_Sahib_complex,_Amritsar.jpg",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/gurpurab-2.webp": {
+      "title": "A decorated palki",
+      "credit": "TheyCallMeHeartbreaker",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Palki.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/gurpurab-3.webp": {
+      "title": "Gurdwara Janam Asthan at Nankana Sahib",
+      "credit": "Jeev at English Wikipedia",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Nankana_Sahib.JPG",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/nowruz-hero.webp": {
+      "title": "Haft-seen for Nowruz",
+      "credit": "Katzenfee50",
+      "license": "CC0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Haft-sin,_Nowruz,_Still-life-3205068.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/nowruz-1.webp": {
+      "title": "Haft-seen for Nowruz",
+      "credit": "Katzenfee50",
+      "license": "CC0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Haft-sin,_Nowruz,_Still-life-3205068.jpg",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/nowruz-2.webp": {
+      "title": "Traditional costumes at a Nowruz celebration",
+      "credit": "Stomac",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Traditional_costume_for_Nowruz.JPG",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/nowruz-3.webp": {
+      "title": "A haft-seen table in Tehran",
+      "credit": "Firoozg [creator:Safoura_Zoroofchi]",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:7SEEN_89.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/sukkot-hero.webp": {
+      "title": "Decorating a sukkah in Tel Aviv",
+      "credit": "U.S. Embassy Tel Aviv",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_U.S._Embassy_Tel_Aviv_-_Sukkot2011No.075.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/sukkot-1.webp": {
+      "title": "Decorating a sukkah in Tel Aviv",
+      "credit": "U.S. Embassy Tel Aviv",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_U.S._Embassy_Tel_Aviv_-_Sukkot2011No.075.jpg",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/sukkot-2.webp": {
+      "title": "A sukkah in Kfar Etzyon",
+      "credit": "Zachi Evenor",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sukkoth_-_IZE10160.jpg",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/sukkot-3.webp": {
+      "title": "An etrog and lulav for Sukkot",
+      "credit": "Gilabrand",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:EtrogC.jpg",
+      "changes": "Resized and converted to WebP."
+    }
+  }
 }

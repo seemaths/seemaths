@@ -3,7 +3,7 @@ import {chromium} from 'playwright';
 
 const origin = new URL(process.env.PROOF_ORIGIN || 'http://127.0.0.1:18953');
 if (!['localhost','127.0.0.1'].includes(origin.hostname)) throw Error('Use a local assignments fixture.');
-const expected = ['street-fighter','shrek','paths-of-wisdom','festivals-of-light','barbie','kpop'];
+const expected = ['street-fighter','shrek','paths-of-wisdom','festivals-of-light','barbie','kpop','jurassic-park','scientists'];
 const browser = await chromium.launch({channel:'chrome'});
 try {
   const page = await browser.newPage({viewport:{width:390,height:844},reducedMotion:'reduce'});
@@ -45,7 +45,16 @@ try {
     const characters=student.locator('.character-thumbnail');
     assert((await characters.count())>=8,skin);
     await characters.locator('img').evaluateAll(imgs=>Promise.all(imgs.map(i=>i.decode())));
+    const lastCharacter=await characters.last().getAttribute('aria-label');
     await characters.last().click();
+    if (!['street-fighter','shrek'].includes(skin)) {
+      const profile=student.locator('.profile-feature');
+      await profile.locator('img.profile-image').evaluate(image=>image.decode());
+      assert.equal(await profile.locator('h2').textContent(),lastCharacter);
+      assert((await profile.locator('.profile-image').boundingBox()).height>=250);
+      assert((await profile.locator('.profile-caption p').innerText()).trim().length>12);
+      assert.match(await profile.getByText('Image source',{exact:true}).getAttribute('href'),/^https?:/);
+    }
     const art=await student.locator('.stage-fighter').evaluateAll(async imgs=>{
       await Promise.all(imgs.map(i=>i.decode()));
       return imgs.map(i=>i.dataset.animation);
