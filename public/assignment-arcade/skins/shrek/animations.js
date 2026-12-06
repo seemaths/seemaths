@@ -7,6 +7,26 @@ const selection=characterSelection(new URLSearchParams(globalThis.location?.sear
 export const availableCharacters=selection.allowed.sort((a,b)=>characters[a].name.localeCompare(characters[b].name));
 export let selectedCharacter;
 export const library={},slots={},stagePoses=[],banners=[];
+function shuffled(items) {
+  const result = [...items];
+  for (let end = result.length - 1; end > 0; end--) {
+    const pick = Math.floor(Math.random() * (end + 1));
+    [result[end], result[pick]] = [result[pick], result[end]];
+  }
+  return result;
+}
+
+function journeyPoses(lead) {
+  const cast = [lead, ...shuffled(availableCharacters.filter(id => id !== lead))];
+  const poses = cast.map(id => shuffled(characters[id].poses));
+  const rounds = Math.max(...poses.map(list => list.length));
+  const journey = [];
+  for (let round = 0; round < rounds; round++) {
+    for (const list of poses) journey.push(list[round % list.length]);
+  }
+  return journey;
+}
+
 export function selectCharacter(id){
   if(!availableCharacters.includes(id))return false;
   clearFighterAnimation();loaded.clear();preloads.clear();
@@ -19,11 +39,14 @@ export function selectCharacter(id){
       library[key]={...asset,localURL:new URL(`./assets/sprites/${key}.gif`,import.meta.url).href};
     }
   }
-  stagePoses.splice(0,stagePoses.length,...Array.from({length:5},(_,i)=>character.poses[i%character.poses.length]));
+  stagePoses.splice(0,stagePoses.length,...journeyPoses(id));
   Object.assign(slots,{home:character.poses[0],stages:[...stagePoses],correct:character.correct,streak:character.streak,nextLevel:character.nextLevel,cleared:character.cleared});
   banners.splice(0,banners.length,...character.poses);
   try{localStorage.setItem(preferenceKey,id);}catch{}
   return true;
+}
+export function questionPose(stage, questionNumber, marker) {
+  return stagePoses[(stage + Math.max(0, questionNumber - 1) + marker) % stagePoses.length];
 }
 export function randomCharacter(){
   const choices=availableCharacters.filter(id=>id!==selectedCharacter);
@@ -41,7 +64,11 @@ export function bannerPoster(id){return new URL(library[id].kind==='banner'?`./a
 const loaded=new Set(),preloads=new Map();
 export function preloadCelebrations(){for(const id of new Set([...slots.correct,slots.streak,slots.nextLevel]))if(!preloads.has(id)){const image=animationImage(id);preloads.set(id,image);}}
 export function animationImage(id,className=''){
-  const asset=library[id],img=document.createElement('img');img.className=`fighter-gif ${className}`;img.src=matchMedia('(prefers-reduced-motion:reduce)').matches?bannerPoster(id):asset.localURL;img.alt=asset.name;img.referrerPolicy='no-referrer';img.decoding='async';img.dataset.animation=id;img.dataset.kind=asset.kind;
+  const asset=library[id],img=document.createElement('img');
+  const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  img.className=`fighter-gif ${className}`;
+  img.classList.toggle('still-pose',still);
+  img.src=still?bannerPoster(id):asset.localURL;img.alt=asset.name;img.referrerPolicy='no-referrer';img.decoding='async';img.dataset.animation=id;img.dataset.kind=asset.kind;
   img.onload=()=>{if(!img.dataset.failed)loaded.add(id);};img.onerror=()=>{img.dataset.failed='true';img.src=new URL('/arcade-player/icon.svg',import.meta.url).href;img.onerror=null;};return img;
 }
 let current;

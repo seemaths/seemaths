@@ -32,3 +32,4 @@ body.assignment-arcade{margin:0;background:#14152b;color:#f7f8ff}
 .assignment-arcade .level-choice{min-width:36px;min-height:36px;border:1px solid var(--accent);border-radius:50%;background:transparent;color:white;font-weight:700}
 .assignment-arcade .level-choice:disabled{cursor:default;opacity:.42}
 .assignment-arcade .level-choice.cleared{background:var(--accent);color:#171624;opacity:1}
+.assignment-arcade .fighter-gif.still-pose{visibility:visible}

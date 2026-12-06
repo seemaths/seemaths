@@ -221,7 +221,12 @@ async function play(stage,requestedLevel){
 function renderHUD(container){
   container.replaceChildren();const a=state.active,count=a.bonus?state.bonus.streaks[a.type]:levelDone(state.exercises[a.type],a.level)?5:currentReportStreak(state,a);
   container.setAttribute('role','img');container.setAttribute('aria-label',`Streak: ${count} of 5`);
-  for(let i=0;i<5;i++){const figure=el('span',`streak-figure ${i<count?'filled':'shadow'}`);figure.append(art.animations.frozenPose(pose(a.type)));container.append(figure);}
+  for(let i=0;i<5;i++){
+    const figure=el('span',`streak-figure ${i<count?'filled':'shadow'}`);
+    const portrait=art.animations.questionPose?.(a.type,state.exercises[a.type].stats.attempted,i) ?? pose(a.type);
+    figure.append(art.animations.frozenPose(portrait));
+    container.append(figure);
+  }
 }
 function renderPlay(){
   art.animations.preloadCelebrations();audio.setScene('piano');root.dataset.music=audio.scene;
