@@ -1,0 +1,1237 @@
+{
+  "characters": [
+    {
+      "id": "tyrannosaurus",
+      "name": "Tyrannosaurus rex",
+      "poses": [
+        "scenes/tyrannosaurus-forest-roar.webp",
+        "scenes/tyrannosaurus-island-valley.webp",
+        "scenes/tyrannosaurus-first-encounter.webp",
+        "scenes/tyrannosaurus-forest-edge.webp",
+        "scenes/tyrannosaurus-at-sunrise.webp"
+      ],
+      "hero": "scenes/tyrannosaurus-forest-roar.webp",
+      "description": "A T. rex balances its large head with a long, heavy tail.",
+      "source": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Tyrannosaurus rex on the linked film or production page. It is preserved as the source’s file jurassic-world-rebirth-ilm-david-vickery-6-scaled.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "Look at a Tyrannosaurus skull and the thick teeth are hard to miss. Its powerful back legs carried its weight, while its tail balanced the front of its body. In Jurassic Park, ripples spreading through a cup of water give the visitors their first hint that an enormous animal is approaching.\n\nIts scientific name means tyrant lizard king. A real Tyrannosaurus rex lived near the end of the Cretaceous Period in what is now western North America. The animal seen on screen is a film creation: in the original park sequence, the artists combined a full-size moving model with computer animation to make a single animal seem to walk among the vehicles.",
+      "references": [
+        {
+          "label": "Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park/"
+        },
+        {
+          "label": "Tyrannosaurus rex · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Tyrannosaurus_rex"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "poses": [
+        "scenes/blue-at-the-paddock.webp",
+        "scenes/blue-training-the-pack.webp",
+        "scenes/blue-close-encounter.webp",
+        "scenes/blue-raptor-patrol.webp"
+      ],
+      "hero": "scenes/blue-at-the-paddock.webp",
+      "description": "Look for the blue stripe along this Velociraptor’s side. Owen has known her since she was a hatchling.",
+      "source": "https://amblin.com/movie/jurassic-world-fallen-kingdom/",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Blue on the linked film or production page. It is preserved as the source’s file jurassicworldfallenkingdom_2018_photo_1920x1080-3.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "Blue is one of four raptors trained by Owen Grady in Jurassic World. Her name comes from the stripe running along her body. Owen watches her reactions closely because his hand signals depend on a relationship built over time. Later, Blue has a young raptor of her own named Beta.\n\nThe four raptors have names as well as different markings: the other three are Charlie, Delta and Echo. Early scenes beside their enclosure show Owen trying to keep the group's attention while Barry watches from outside. Those little exchanges matter later, when there is no enclosure between the humans and the animals.",
+      "references": [
+        {
+          "label": "Jurassic World · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world/"
+        },
+        {
+          "label": "Blue · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Blue"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "titanosaurus",
+      "name": "Titanosaurus",
+      "poses": [
+        "scenes/titanosaurus-the-herd.webp",
+        "scenes/titanosaurus-necks-in-the-sky.webp",
+        "scenes/titanosaurus-sunlit-valley.webp"
+      ],
+      "hero": "scenes/titanosaurus-the-herd.webp",
+      "description": "These towering plant eaters use their long necks to reach leaves high above the ground.",
+      "source": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Titanosaurus on the linked film or production page. It is preserved as the source’s file jurassic-world-rebirth-ilm-david-vickery-4-scaled.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "The towering Titanosaurus herd in Jurassic World Rebirth moves through a broad valley. The film draws on a group of real dinosaurs called titanosaurs, four-legged plant eaters with long necks and tails. Members of the group varied enormously in size, and some grew into the largest land animals known.\n\nA human observer looking at one animal might see only its legs or part of its neck. Showing the herd, people and landscape in the same wide shot lets the audience judge the animals' enormous size. Industrial Light & Magic's account of the film describes how the artists developed this meeting between the expedition and the herd.",
+      "references": [
+        {
+          "label": "Jurassic World Rebirth · official film guide",
+          "url": "https://www.universalpictures.com/movies/jurassic-world-rebirth"
+        },
+        {
+          "label": "Titanosaurus · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Titanosaurus"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "dilophosaurus",
+      "name": "Dilophosaurus",
+      "poses": [
+        "scenes/dilophosaurus-rainforest-frill.webp",
+        "scenes/dilophosaurus-nighttime-crest.webp"
+      ],
+      "hero": "scenes/dilophosaurus-rainforest-frill.webp",
+      "description": "Look above its eyes for two crests. The spreading neck frill is a special feature of the movie creature.",
+      "source": "https://amblin.com/movie/jurassic-park/",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Dilophosaurus on the linked film or production page. It is preserved as the source’s file jurassicpark_1993_photo_1920x1080-8.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "Dilophosaurus takes its name from the two crests on its skull. The movie artists added a folding neck frill and the ability to spit venom to create a memorable surprise for Jurassic Park. Fossils tell us about the real animal’s crests, teeth and bones, while those extra effects belong to the film.\n\nRemains of the real animal have been found in Arizona, in rocks dating to the Early Jurassic. Its name refers to those paired crests, which are a better clue to its identity than the film's invented frill. Comparing a museum skeleton with the movie version is an opportunity to ask which parts of an animal a fossil can actually preserve.",
+      "references": [
+        {
+          "label": "Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park/"
+        },
+        {
+          "label": "Dilophosaurus · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Dilophosaurus"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "parasaurolophus",
+      "name": "Parasaurolophus",
+      "poses": [
+        "scenes/parasaurolophus-curved-crest.webp",
+        "scenes/parasaurolophus-snowy-trail.webp"
+      ],
+      "hero": "scenes/parasaurolophus-curved-crest.webp",
+      "description": "Its long, hollow head crest may have helped it make calls that other members of the herd could hear.",
+      "source": "https://amblin.com/movie/jurassic-world-dominion/",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Parasaurolophus on the linked film or production page. It is preserved as the source’s file jurassic_world_dominion_photo_6.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "A long, hollow crest curves back from the head of Parasaurolophus. Air could travel through passages inside it, and scientists have investigated how that shape might have affected its calls. In the Jurassic films, its silhouette helps viewers pick this plant-eating dinosaur out of a moving herd.\n\nIt belonged to the duck-billed dinosaurs, a group also known as hadrosaurs. The shape of its mouth helped it gather plants, and many teeth inside the jaws processed the food. In a stampeding film herd, it may be hard to follow one animal for long. The outline of the crest can identify it even while its head is turned away.",
+      "references": [
+        {
+          "label": "Jurassic World Dominion · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world-dominion/"
+        },
+        {
+          "label": "Parasaurolophus · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Parasaurolophus"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "spinosaurus",
+      "name": "Spinosaurus",
+      "poses": [
+        "scenes/spinosaurus-sail-on-the-river.webp",
+        "scenes/spinosaurus-surfacing.webp"
+      ],
+      "hero": "scenes/spinosaurus-sail-on-the-river.webp",
+      "description": "Spot the tall sail along its back and the long, narrow jaws that make this dinosaur easy to recognize.",
+      "source": "https://amblin.com/movie/jurassic-park-iii/",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Spinosaurus on the linked film or production page. It is preserved as the source’s file jurassicparkIII_2001_photo_1920x1080-4.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "The tall spines along this dinosaur’s back give Spinosaurus its distinctive sail. Its narrow jaws and cone-shaped teeth suited catching slippery prey such as fish. In Jurassic Park III, the filmmakers use the high outline of its back to let the audience recognise it even from a distance.\n\nSome of the best clues to its habits come from comparing different parts of its skeleton, from the shape of the snout to the unusually tall spines. Scientists still debate exactly how much time it spent in water and how it moved there. The animals in the film reflect a particular production's design, while reconstructions in museums can change as researchers find more evidence.",
+      "references": [
+        {
+          "label": "Jurassic Park III · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park-iii/"
+        },
+        {
+          "label": "Spinosaurus · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Spinosaurus"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "mosasaurus",
+      "name": "Mosasaurus",
+      "poses": [
+        "scenes/mosasaurus-deep-water.webp",
+        "scenes/mosasaurus-lagoon-show.webp",
+        "scenes/mosasaurus-underwater-gallery.webp"
+      ],
+      "hero": "scenes/mosasaurus-deep-water.webp",
+      "description": "This giant swimmer is a marine reptile. Paddles help it steer underwater.",
+      "source": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Mosasaurus on the linked film or production page. It is preserved as the source’s file jurassic-world-rebirth-ilm-david-vickery-11-scaled.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "Mosasaurus was a marine reptile that breathed air. Paddle-shaped limbs helped it steer through the sea, and a long tail provided propulsion. In Jurassic World a giant movie version lives in a lagoon. Watch how its body moves differently from the large dinosaurs that walk around the park.\n\nThe plesiosaurs and giant marine lizards that shared ancient seas with dinosaurs belonged to different groups from the dinosaurs on land. In the park's arena, seats arranged around the lagoon turn the audience's gaze towards the surface. A small ripple gives almost no indication of how much of the movie animal is hidden underneath.",
+      "references": [
+        {
+          "label": "Jurassic World · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world/"
+        },
+        {
+          "label": "Mosasaurus · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Mosasaurus"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "quetzalcoatlus",
+      "name": "Quetzalcoatlus",
+      "poses": [
+        "scenes/quetzalcoatlus-above-the-cliffs.webp",
+        "scenes/quetzalcoatlus-flight.webp"
+      ],
+      "hero": "scenes/quetzalcoatlus-above-the-cliffs.webp",
+      "description": "This long-beaked pterosaur glides on enormous wings. Pterosaurs are flying relatives of dinosaurs.",
+      "source": "https://www.ilm.com/jurassic-world-rebirth-ilm-vfx-supervisors-interview-oscars/",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Quetzalcoatlus on the linked film or production page. It is preserved as the source’s file jurassic-world-rebirth-ilm-vfx-6-scaled.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "Quetzalcoatlus belonged to a group of flying reptiles called pterosaurs. An extremely long finger supported each wing membrane. Fossils suggest that it could also move about on the ground. Its appearances in the Jurassic films give the characters a reason to watch the skies as well as the forest.\n\nPterosaurs and dinosaurs lived at the same time but were different branches of the reptile family tree. The wing of a pterosaur was skin stretched over bone, quite a different design from a bird's feathers. In the films, the change from a distant shape in the sky to a creature beside an aircraft is an especially effective way to show its size.",
+      "references": [
+        {
+          "label": "Jurassic World Rebirth · official film guide",
+          "url": "https://www.universalpictures.com/movies/jurassic-world-rebirth"
+        },
+        {
+          "label": "Quetzalcoatlus · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Quetzalcoatlus"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "stegosaurus",
+      "name": "Stegosaurus",
+      "poses": [
+        "scenes/stegosaurus-forest-family.webp",
+        "scenes/stegosaurus-prairie-herd.webp"
+      ],
+      "hero": "scenes/stegosaurus-forest-family.webp",
+      "description": "Rows of tall plates rise along its back, with spikes at the end of its tail.",
+      "source": "https://www.ilm.com/vfx/the-lost-world-jurassic-park/",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Stegosaurus on the linked film or production page. It is preserved as the source’s file jurassic_park_2_thumb.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "Two rows of plates and a tail tipped with spikes make Stegosaurus easy to recognise. Its small head sat low above the plants it ate. In The Lost World, the explorers discover a group with a youngster, and learn how important it is to give a herd plenty of space.\n\nThe fossil record places Stegosaurus in the Late Jurassic, much earlier than Tyrannosaurus rex. The park brings creatures from different times to one island, which is convenient for a film adventure but unlike a real ancient ecosystem. Its tall plates are excellent markers in a movie crowd because you can see them while much of the body is hidden by trees.",
+      "references": [
+        {
+          "label": "The Lost World: Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/lost-world-the-jurassic-park/"
+        },
+        {
+          "label": "Stegosaurus · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Stegosaurus"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "triceratops",
+      "name": "Triceratops",
+      "poses": [
+        "scenes/triceratops-gyrosphere-valley.webp",
+        "scenes/triceratops-field-study.webp",
+        "scenes/triceratops-grassland.webp"
+      ],
+      "hero": "scenes/triceratops-gyrosphere-valley.webp",
+      "description": "Two long horns above its eyes and a smaller horn above its nose give this plant eater its name.",
+      "source": "https://amblin.com/movie/jurassic-world/",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Triceratops on the linked film or production page. It is preserved as the source’s file jurassicworld_2015_photo_2-1920x1080.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "Triceratops had two long horns above its eyes and a shorter horn on its nose. A bony frill extended over its neck. In Jurassic Park, Ellie Sattler takes a closer look when the visitors find a sick animal. The scene gives her a chance to think like a plant scientist.\n\nThe animal's name refers to its three horns. In addition to the beak at the front of its mouth, it had rows of teeth farther back for working on tough vegetation. The original park scene uses a full-size model that the actors can kneel beside, making the slow rise and fall of its breathing as important to the sequence as its extraordinary size.",
+      "references": [
+        {
+          "label": "Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park/"
+        },
+        {
+          "label": "Triceratops · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Triceratops"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "apatosaurus",
+      "name": "Apatosaurus",
+      "poses": [
+        "scenes/apatosaurus-beside-the-gyrosphere.webp",
+        "scenes/apatosaurus-open-grassland.webp"
+      ],
+      "hero": "scenes/apatosaurus-beside-the-gyrosphere.webp",
+      "description": "A long neck and an even longer tail give this plant eater its distinctive shape. Watch it walk alongside the gyrosphere.",
+      "source": "https://amblin.com/movie/jurassic-world/",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Apatosaurus on the linked film or production page. It is preserved as the source’s file jurassicworld_2015_photo_2-1920x1080.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "Apatosaurus was one of the long-necked dinosaurs called sauropods. It walked on four sturdy legs and carried a long tail. The Jurassic World films show these enormous animals sharing a landscape with other species. Comparing their feet and teeth with a predator’s gives clues to their very different ways of life.\n\nThe length of its neck, its broad body and the heavy bones of its limbs all contribute to its recognisable outline. In Jurassic World, Owen and Claire pause beside an injured Apatosaurus. By slowing down a film full of running and chases, the scene lets Claire look closely at one individual animal in the park she manages.",
+      "references": [
+        {
+          "label": "Jurassic World · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world/"
+        },
+        {
+          "label": "Apatosaurus · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Apatosaurus"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "beta",
+      "name": "Beta",
+      "poses": [
+        "scenes/beta-on-the-log.webp",
+        "scenes/beta-young-raptor.webp"
+      ],
+      "hero": "scenes/beta-on-the-log.webp",
+      "description": "Blue’s young Velociraptor stays close as the pair explore the woods in Jurassic World Dominion.",
+      "source": "https://amblin.com/movie/jurassic-world-dominion/",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Beta on the linked film or production page. It is preserved as the source’s file jurassic_world_dominion_photo_29.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "Beta is the young raptor that appears beside Blue in Jurassic World Dominion. She watches her mother and follows her through a snowy landscape. When the two become separated, bringing Beta home becomes part of the adventure for Owen, Claire and Maisie.\n\nThe young raptor's name continues an idea from the first Jurassic World film: the animals have names that allow trainers and viewers to distinguish individuals. In Dominion, Blue's concern for her youngster mirrors the human characters' concern for Maisie. Those two searches bring together people and animals who began the film far apart.",
+      "references": [
+        {
+          "label": "Jurassic World Dominion · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world-dominion/"
+        },
+        {
+          "label": "Beta · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Beta"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "dolores",
+      "name": "Dolores",
+      "poses": [
+        "scenes/dolores-a-new-friend.webp",
+        "scenes/dolores-aquilops-portrait.webp"
+      ],
+      "hero": "scenes/dolores-a-new-friend.webp",
+      "description": "Dolores is the small, beaked Aquilops that befriends Isabella during their island adventure.",
+      "source": "https://www.ilm.com/jurassic-world-rebirth-ilm-vfx-supervisors-interview-oscars/",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Dolores on the linked film or production page. It is preserved as the source’s file jurassic-world-rebirth-ilm-vfx-5-scaled.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "Dolores is the small dinosaur that befriends Isabella Delgado in Jurassic World Rebirth. She belongs to a species called Aquilops, an early relative of the much larger horned dinosaurs. Her small body and beaked face offer a different picture of a dinosaur from the towering animals the expedition is seeking.\n\nThe larger horned dinosaurs are easy to recognise by their frills and horns. Aquilops gives the story a way to show a much smaller member of the broader horned-dinosaur family. Around Isabella, its scale changes the relationship between human and dinosaur: she can carry and look after it rather than watching it from a vehicle.",
+      "references": [
+        {
+          "label": "Jurassic World Rebirth · official film guide",
+          "url": "https://www.universalpictures.com/movies/jurassic-world-rebirth"
+        },
+        {
+          "label": "Dolores · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Dolores"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "alan-grant",
+      "name": "Dr. Alan Grant",
+      "poses": [
+        "scenes/alan-grant-on-isla-sorna.webp",
+        "scenes/alan-grant-with-the-raptors.webp",
+        "scenes/alan-grant-at-the-fence.webp"
+      ],
+      "hero": "scenes/alan-grant-on-isla-sorna.webp",
+      "description": "Alan is a palaeontologist. He pieces together clues from fossils to understand how dinosaurs lived.",
+      "source": "https://amblin.com/movie/jurassic-park-iii/",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Dr. Alan Grant on the linked film or production page. It is preserved as the source’s file jurassicparkIII_2001_photo_1920x1080-12.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "Alan Grant studies fossil bones to understand how dinosaurs lived and moved. Visiting Jurassic Park gives him the startling chance to compare his ideas with a living animal. As the tour runs into trouble, he uses his knowledge and patience to guide Lex and Tim across the island.\n\nOne of the tools he uses at the start of the film is a raptor claw, which helps him explain how scientists use the shape of a fossil to reason about behaviour. Later he meets animals whose movements he had only imagined. The change from studying clues at a dig to listening carefully in the field is an important part of his story.",
+      "references": [
+        {
+          "label": "Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park/"
+        },
+        {
+          "label": "Alan Grant · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Alan_Grant"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "ellie-sattler",
+      "name": "Dr. Ellie Sattler",
+      "poses": [
+        "scenes/ellie-sattler-field-scientist.webp",
+        "scenes/ellie-sattler-checking-the-triceratops.webp",
+        "scenes/ellie-sattler-hatching-day.webp"
+      ],
+      "hero": "scenes/ellie-sattler-field-scientist.webp",
+      "description": "Ellie studies ancient plants. Her knowledge helps her notice things that the other park visitors miss.",
+      "source": "https://amblin.com/movie/jurassic-park/",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Dr. Ellie Sattler on the linked film or production page. It is preserved as the source’s file jurassicpark_1993_photo_16.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "Ellie Sattler is a palaeobotanist, a scientist who studies ancient plant life. From her first visit to Jurassic Park she notices plants that other visitors overlook. Years later, her investigation into unusual crop damage reunites her with Alan Grant and Ian Malcolm.\n\nEllie examines vegetation near a sick Triceratops and asks how a landscaped park can affect the animals that live in it. This is a different kind of detective work from identifying dinosaur bones. Dominion gives her another reason to follow the plants: damage in fields can reveal a threat that is difficult to see from a laboratory.",
+      "references": [
+        {
+          "label": "Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park/"
+        },
+        {
+          "label": "Ellie Sattler · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Ellie_Sattler"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "john-hammond",
+      "name": "John Hammond",
+      "poses": [
+        "scenes/john-hammond-welcome-to-the-park.webp",
+        "scenes/john-hammond-amber-cane.webp",
+        "scenes/john-hammond-hatchery.webp"
+      ],
+      "hero": "scenes/john-hammond-welcome-to-the-park.webp",
+      "description": "Hammond invites scientists to visit his dinosaur park. His walking stick holds a piece of amber.",
+      "source": "https://amblin.com/movie/jurassic-park/",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of John Hammond on the linked film or production page. It is preserved as the source’s file jurassicpark_1993_photo_17.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "John Hammond invites a small group to see the dinosaur park his team has built on Isla Nublar. His excitement is unmistakable, especially when he watches someone see a dinosaur for the first time. As the visit unfolds, he must reconsider what it means to care for the creatures in his park.\n\nHis story about running a flea circus when he was younger helps explain his fascination with shows and audiences. The park is meant to make his visitors feel that same excitement on a far greater scale. His conversations with Ellie raise a harder question: who is responsible when living animals behave differently from the performance a visitor was promised?",
+      "references": [
+        {
+          "label": "Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park/"
+        },
+        {
+          "label": "John Hammond · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/John_Hammond"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "kayla-watts",
+      "name": "Kayla Watts",
+      "poses": [
+        "scenes/kayla-watts-in-the-cockpit.webp",
+        "scenes/kayla-watts-on-the-ice.webp"
+      ],
+      "hero": "scenes/kayla-watts-in-the-cockpit.webp",
+      "description": "Kayla is a pilot in Jurassic World Dominion. She can navigate a plane through a mountain valley.",
+      "source": "https://amblin.com/movie/jurassic-world-dominion/",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Kayla Watts on the linked film or production page. It is preserved as the source’s file jurassic_world_dominion_photo_27.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "Kayla Watts is an experienced cargo pilot who knows the routes used to move dinosaurs. In Jurassic World Dominion she meets Owen and Claire while they are searching for Maisie. Helping them means choosing a difficult flight and trusting her passengers as much as they trust her at the controls.\n\nHer aeroplane is an important part of her livelihood, and choosing to carry extra passengers puts that livelihood at risk. The journey takes the travellers from Malta towards the isolated Biosyn valley. Kayla's knowledge of the route is as important to the rescue as the dinosaur expertise that other members of the party bring with them.",
+      "references": [
+        {
+          "label": "Jurassic World Dominion · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world-dominion/"
+        },
+        {
+          "label": "Kayla Watts · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Kayla_Watts"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "owen-grady",
+      "name": "Owen Grady",
+      "poses": [
+        "scenes/owen-grady-park-expedition.webp",
+        "scenes/owen-grady-raptor-handler.webp",
+        "scenes/owen-grady-on-the-ice.webp",
+        "scenes/owen-grady-with-the-herd.webp"
+      ],
+      "hero": "scenes/owen-grady-park-expedition.webp",
+      "description": "Owen watches how raptors move and communicate. He uses hand signals when working with Blue.",
+      "source": "https://amblin.com/movie/jurassic-world/",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Owen Grady on the linked film or production page. It is preserved as the source’s file jurassicworld_2015_photo_4-1920x1080.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "Owen works with Jurassic World’s raptors by observing their movements and building trust through repeated training. He knows each member of the group as an individual. His connection with Blue continues long after the park closes, when both must find ways to live in a much larger world.\n\nEarly in Jurassic World, a worker falls into the raptor enclosure. Owen steps between him and the animals, using gestures they know while watching how close each one comes. The scene teaches the audience to pay attention to the limits of his influence. A trained animal that recognises a signal still makes its own decisions.",
+      "references": [
+        {
+          "label": "Jurassic World · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world/"
+        },
+        {
+          "label": "Owen Grady · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Owen_Grady"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "claire-dearing",
+      "name": "Claire Dearing",
+      "poses": [
+        "scenes/claire-dearing-operations-room.webp",
+        "scenes/claire-dearing-in-the-wetlands.webp",
+        "scenes/claire-dearing-island-expedition.webp"
+      ],
+      "hero": "scenes/claire-dearing-operations-room.webp",
+      "description": "Claire works to protect the dinosaurs after her time managing Jurassic World.",
+      "source": "https://amblin.com/movie/jurassic-world/",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Claire Dearing on the linked film or production page. It is preserved as the source’s file jurassicworld_2015_photo_1-1920x1080.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "about": "Claire begins as the operations manager of Jurassic World, responsible for a park full of visitors. A crisis brings her into close contact with the animals and changes how she sees them. She later helps organise the Dinosaur Protection Group and works alongside Owen to protect dinosaurs in danger.\n\nVisitors usually see the park from a viewing platform or a ride. Claire begins on the other side of that arrangement, watching information arrive in the control room. Going out on foot changes what she can see and whom she depends on. By the next film, she is arguing for the future of animals that once appeared on her management screens.",
+      "references": [
+        {
+          "label": "Jurassic World · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world/"
+        },
+        {
+          "label": "Claire Dearing · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Claire_Dearing"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "ian-malcolm",
+      "name": "Ian Malcolm",
+      "poses": [
+        "scenes/ian-malcolm-portrait.webp"
+      ],
+      "hero": "scenes/ian-malcolm-portrait.webp",
+      "description": "A mathematician asks the park’s founders how they plan for surprises.",
+      "about": "Ian Malcolm studies chaos, the way small differences can lead to large and unexpected results. He visits Jurassic Park to judge whether its systems can work as promised. Years later, his experience makes him an outspoken voice in debates about the responsibilities that come with bringing dinosaurs back.\n\nA drop of water on the back of a hand becomes a small demonstration of how hard it can be to reproduce the same result twice. Later, in The Lost World, his role changes from guest observer to someone with a personal reason to return to the islands. A scientific warning is no longer enough when people he cares about are already on the expedition.",
+      "source": "https://jurassicpark.fandom.com/wiki/Ian_Malcolm",
+      "credit": "Ian Malcolm appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Ian_Malcolm_in_2022_1p.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "references": [
+        {
+          "label": "Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park/"
+        },
+        {
+          "label": "Ian Malcolm · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Ian_Malcolm"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "lex-murphy",
+      "name": "Lex Murphy",
+      "poses": [
+        "scenes/lex-murphy-portrait.webp"
+      ],
+      "hero": "scenes/lex-murphy-portrait.webp",
+      "description": "John Hammond’s granddaughter knows her way around a computer.",
+      "about": "Lex visits her grandfather’s dinosaur park with her younger brother, Tim. During their interrupted tour she stays close to Alan Grant and helps look after Tim. Back at the visitor centre, her familiarity with computers gives the group a much-needed way to operate the building’s security system.\n\nDuring the trip she and Tim first see the park from a tour vehicle, with grown-ups and a recorded guide to explain the sights. Once the group is separated, the two children have to make decisions together. In the visitor centre, the adults suddenly depend on something Lex knows, giving the youngest visitors a very real part in the rescue.",
+      "source": "https://jurassicpark.fandom.com/wiki/Lex_Murphy",
+      "credit": "Lex Murphy appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Lex1997.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "references": [
+        {
+          "label": "Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park/"
+        },
+        {
+          "label": "Lex Murphy · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Lex_Murphy"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "tim-murphy",
+      "name": "Tim Murphy",
+      "poses": [
+        "scenes/tim-murphy-portrait.webp"
+      ],
+      "hero": "scenes/tim-murphy-portrait.webp",
+      "description": "This young dinosaur enthusiast has plenty of questions for Alan Grant.",
+      "about": "Tim arrives on Isla Nublar already familiar with Grant’s work. A chance to see real dinosaurs seems better than anything in his books. When the tour vehicles stop, his adventure becomes much more demanding and he must rely on his sister Lex and the adults travelling with them.\n\nThe first moments he spends questioning Grant make the difference between the two of them very clear. One knows the animals from books and the other from studying fossils. On the island, both find themselves learning from animals that can move. Tim's enthusiasm and Grant's steady attention become particularly important after they are separated from the other visitors.",
+      "source": "https://jurassicpark.fandom.com/wiki/Tim_Murphy",
+      "credit": "Tim Murphy appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Tim_Murphy_JP_2.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "references": [
+        {
+          "label": "Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park/"
+        },
+        {
+          "label": "Tim Murphy · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Tim_Murphy"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "henry-wu",
+      "name": "Henry Wu",
+      "poses": [
+        "scenes/henry-wu-portrait.webp"
+      ],
+      "hero": "scenes/henry-wu-portrait.webp",
+      "description": "A geneticist helps develop the science behind the park’s dinosaurs.",
+      "about": "Henry Wu works in the laboratory where the park’s dinosaurs hatch. He explains some of the science to the first visitors, then continues his research as new parks and projects appear. His later choices show how one scientist’s work can affect animals, people and food supplies far beyond a laboratory.\n\nThe laboratory scene in the first film introduces him beside a hatching egg. In Jurassic World the creatures people ask him to design are increasingly different from the dinosaurs palaeontologists study. Dominion carries that idea beyond the park gates, giving him a chance to consider how genetic research might help repair damage as well as create new possibilities.",
+      "source": "https://jurassicpark.fandom.com/wiki/Henry_Wu",
+      "credit": "Henry Wu appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Henry_Wu_2022_.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "references": [
+        {
+          "label": "Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park/"
+        },
+        {
+          "label": "Henry Wu · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Henry_Wu"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "sarah-harding",
+      "name": "Sarah Harding",
+      "poses": [
+        "scenes/sarah-harding-portrait.webp"
+      ],
+      "hero": "scenes/sarah-harding-portrait.webp",
+      "description": "A field scientist studies how dinosaurs behave in their own habitat.",
+      "about": "Sarah Harding travels to Isla Sorna to observe living dinosaurs. She watches families and herds, paying particular attention to behaviour that bones alone could never reveal. Her fieldwork also shows how quickly the presence of an observer can change a situation involving protective adult animals.\n\nA camera, patience and a knowledge of animal behaviour are central to her work. The meeting with a young Stegosaurus shows why an observer must watch more than the one animal directly in front of the lens. What looks like a peaceful encounter to a photographer may look very different to a protective adult nearby.",
+      "source": "https://jurassicpark.fandom.com/wiki/Sarah_Harding",
+      "credit": "Sarah Harding appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Sarah_Harding_JP_II.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "references": [
+        {
+          "label": "The Lost World: Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/lost-world-the-jurassic-park/"
+        },
+        {
+          "label": "Sarah Harding · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Sarah_Harding"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "nick-van-owen",
+      "name": "Nick Van Owen",
+      "poses": [
+        "scenes/nick-van-owen-portrait.webp"
+      ],
+      "hero": "scenes/nick-van-owen-portrait.webp",
+      "description": "A photographer joins an expedition to record life on Isla Sorna.",
+      "about": "Nick carries a camera as part of the team sent to document the island’s dinosaurs in The Lost World. A second expedition arrives with a very different purpose. Nick’s choices reflect his concern for the animals and have important consequences for both groups.\n\nThe two groups on Isla Sorna look at the same animals through different equipment. Nick's camera can leave a record of what is there, while the other expedition brings cages and vehicles capable of moving living creatures. His part in the story turns that difference of purpose into choices that affect the whole camp.",
+      "source": "https://jurassicpark.fandom.com/wiki/Nick_Van_Owen",
+      "credit": "Nick Van Owen appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Nick_Van_Owen_(JP_II).png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "references": [
+        {
+          "label": "The Lost World: Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/lost-world-the-jurassic-park/"
+        },
+        {
+          "label": "Nick Van Owen · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Nick_Van_Owen"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "eddie-carr",
+      "name": "Eddie Carr",
+      "poses": [
+        "scenes/eddie-carr-portrait.webp"
+      ],
+      "hero": "scenes/eddie-carr-portrait.webp",
+      "description": "A field engineer equips the team travelling to Isla Sorna.",
+      "about": "Eddie prepares the specialised vehicles and equipment used by Ian Malcolm’s team in The Lost World. The island puts his designs through tests no workshop could reproduce. When his friends need him, he brings engineering knowledge, quick decisions and an extraordinary willingness to help.\n\nA climbing hide, field trailers and a vehicle with a winch all give the expedition a way to work in unfamiliar forest. Eddie knows how to use those tools when the situation changes faster than anyone expected. His scenes show why a wildlife expedition depends on people who can design and repair its equipment as well as those who study animals.",
+      "source": "https://jurassicpark.fandom.com/wiki/Eddie_Carr",
+      "credit": "Eddie Carr appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Eddie_Carr_JP_II.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "references": [
+        {
+          "label": "The Lost World: Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/lost-world-the-jurassic-park/"
+        },
+        {
+          "label": "Eddie Carr · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Eddie_Carr"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "simon-masrani",
+      "name": "Simon Masrani",
+      "poses": [
+        "scenes/simon-masrani-portrait.webp"
+      ],
+      "hero": "scenes/simon-masrani-portrait.webp",
+      "description": "The owner of Jurassic World wants visitors to share his sense of wonder.",
+      "about": "Simon Masrani takes an interest in everything from guests’ reactions to the care of the park’s animals. He also enjoys flying helicopters. During his visit to Jurassic World, he discovers how difficult it is to supervise an enormous attraction when an unfamiliar dinosaur behaves in unexpected ways.\n\nHis visit includes an inspection of a new enclosure and a conversation about the health of the attraction inside. A design can look impressive on a drawing while still making it hard for keepers to see how an animal behaves. His questions help introduce the tension between running an attraction and understanding the creature at its centre.",
+      "source": "https://jurassicpark.fandom.com/wiki/Simon_Masrani",
+      "credit": "Simon Masrani appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Still015.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "references": [
+        {
+          "label": "Jurassic World · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world/"
+        },
+        {
+          "label": "Simon Masrani · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Simon_Masrani"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "barry-sembene",
+      "name": "Barry Sembène",
+      "poses": [
+        "scenes/barry-sembene-portrait.webp"
+      ],
+      "hero": "scenes/barry-sembene-portrait.webp",
+      "description": "Owen’s fellow raptor trainer keeps a close eye on the pack.",
+      "about": "Barry works beside Owen at the raptor enclosure in Jurassic World. He can recognise individuals and understands the care needed around the pack. In Jurassic World Dominion he meets Owen again far from the old park, where their experience helps them face a different kind of dinosaur problem.\n\nVisitors see Owen giving the most obvious hand signals, but Barry watches from another position and can notice what the trainer inside the enclosure might miss. The pair's partnership makes the raptor sequences easier to follow: one person works close to the animals while another keeps track of the larger situation around them.",
+      "source": "https://jurassicpark.fandom.com/wiki/Barry_Semb%C3%A8ne",
+      "credit": "Barry Sembène appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Barry_Sembène_(JWD).png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "references": [
+        {
+          "label": "Jurassic World · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world/"
+        },
+        {
+          "label": "Barry Sembène · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Barry_Semb%C3%A8ne"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "zia-rodriguez",
+      "name": "Zia Rodriguez",
+      "poses": [
+        "scenes/zia-rodriguez-portrait.webp"
+      ],
+      "hero": "scenes/zia-rodriguez-portrait.webp",
+      "description": "A member of the Dinosaur Protection Group brings animal-care skills to a rescue.",
+      "about": "Zia joins Claire’s expedition to Isla Nublar when a volcano threatens the dinosaurs. Her most urgent patient is Blue. Treating a raptor during the journey calls for careful observation, teamwork and medical supplies that are much harder to find at sea than in a well-equipped clinic.\n\nThe expedition introduces her alongside Franklin, whose expertise is in technology. On the ship, saving Blue requires a team with several different skills, so Claire and Owen have to help obtain what Zia needs. The sequence gives the story an unfamiliar kind of dinosaur encounter, with a large predator becoming a patient under someone's care.",
+      "source": "https://jurassicpark.fandom.com/wiki/Zia_Rodriguez",
+      "credit": "Zia Rodriguez appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file ZiaRodriguez(2022).png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "references": [
+        {
+          "label": "Jurassic World: Fallen Kingdom · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world-fallen-kingdom/"
+        },
+        {
+          "label": "Zia Rodriguez · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Zia_Rodriguez"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "maisie-lockwood",
+      "name": "Maisie Lockwood",
+      "poses": [
+        "scenes/maisie-lockwood-portrait.webp"
+      ],
+      "hero": "scenes/maisie-lockwood-portrait.webp",
+      "description": "A curious young explorer uncovers secrets about her own family.",
+      "about": "Maisie grows up at the Lockwood estate, where the family’s history is linked to the beginnings of Jurassic Park. In Dominion she tries to understand her origins and the work of her mother, Charlotte. Her story also connects with Beta, another youngster separated from her family.\n\nInside the great house she can notice conversations and hidden spaces that the adults believe are private. As the story continues, the questions she asks about herself lead back to a scientist's choices from before she was born. Her relationship with the raptors makes those questions about family feel immediate rather than distant history.",
+      "source": "https://jurassicpark.fandom.com/wiki/Maisie_Lockwood",
+      "credit": "Maisie Lockwood appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Maisie.Dominion.Png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "references": [
+        {
+          "label": "Jurassic World: Fallen Kingdom · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world-fallen-kingdom/"
+        },
+        {
+          "label": "Maisie Lockwood · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Maisie_Lockwood"
+        }
+      ],
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "zora-bennett",
+      "name": "Zora Bennett",
+      "poses": [
+        "scenes/zora-bennett-portrait.webp"
+      ],
+      "hero": "scenes/zora-bennett-portrait.webp",
+      "description": "An expedition leader brings a team together for a difficult island mission.",
+      "about": "Zora is hired to obtain samples from three enormous prehistoric animals in Jurassic World Rebirth. For the mission she needs people who understand boats, field expeditions and the animals themselves, so she turns to her old friend Duncan and works alongside the palaeontologist Henry Loomis. At sea they meet a family whose voyage has gone badly wrong. Suddenly her responsibility reaches beyond the assignment she has accepted. Her decisions about whom to help tell us more about her than the list of jobs on her résumé.",
+      "references": [
+        {
+          "label": "Jurassic World Rebirth · official film guide",
+          "url": "https://www.universalpictures.com/movies/jurassic-world-rebirth"
+        },
+        {
+          "label": "Zora Bennett · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Zora_Bennett"
+        }
+      ],
+      "credit": "Zora Bennett appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Zora_Bennett_2p.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Zora_Bennett_2p.jpg",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "robert-muldoon",
+      "name": "Robert Muldoon",
+      "poses": [
+        "scenes/robert-muldoon-portrait.webp"
+      ],
+      "hero": "scenes/robert-muldoon-portrait.webp",
+      "description": "The park's warden watches the raptors closely and warns the visitors about them.",
+      "about": "Robert Muldoon works with the animals of Jurassic Park every day. When Dr Grant visits the raptor enclosure, Muldoon describes what the animals have learned about its fences. It is a keeper's kind of knowledge, gathered from repeated observation of the same individuals. Later he and Ellie go looking for the missing visitors, and he helps her on the journey to restore power. The dense island vegetation gives a sense of the difference between watching an enclosure from above and walking through it on the ground.",
+      "references": [
+        {
+          "label": "Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park/"
+        },
+        {
+          "label": "Robert Muldoon · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Robert_Muldoon"
+        }
+      ],
+      "credit": "Robert Muldoon appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Robert_Muldoon_.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Robert_Muldoon_.jpg",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "roland-tembo",
+      "name": "Roland Tembo",
+      "poses": [
+        "scenes/roland-tembo-portrait.webp"
+      ],
+      "hero": "scenes/roland-tembo-portrait.webp",
+      "description": "An experienced tracker leads the field team sent to collect dinosaurs on Isla Sorna.",
+      "about": "In The Lost World, Roland travels with the InGen expedition that wants to capture living dinosaurs. He works closely with his friend Ajay and takes a particular interest in the island's adult Tyrannosaurus. Roland and Sarah Harding both read tracks and animal behaviour, yet they arrive on the island for very different purposes. As the expedition changes from a planned collection to a struggle to get home, his choices show the difference between achieving the goal he set out with and judging its cost.",
+      "references": [
+        {
+          "label": "The Lost World: Jurassic Park · official film guide",
+          "url": "https://amblin.com/movie/lost-world-the-jurassic-park/"
+        },
+        {
+          "label": "Roland Tembo · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Roland_Tembo"
+        }
+      ],
+      "credit": "Roland Tembo appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Roland_Tembo_JP_II.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Roland_Tembo_JP_II.png",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "franklin-webb",
+      "name": "Franklin Webb",
+      "poses": [
+        "scenes/franklin-webb-portrait.webp"
+      ],
+      "hero": "scenes/franklin-webb-portrait.webp",
+      "description": "A systems analyst brings computer skills to the Dinosaur Protection Group.",
+      "about": "Franklin works with Claire Dearing and Zia Rodriguez in Jurassic World: Fallen Kingdom. His contribution to the island mission involves systems and equipment, a rather different job from crossing forest in the middle of a volcanic eruption. He is frank about being frightened, which makes the moments when he helps his companions especially memorable. In Dominion, Claire turns to him again. By then he has new contacts, and information he can find from a desk is just as valuable as anything the team finds in the field.",
+      "references": [
+        {
+          "label": "Jurassic World: Fallen Kingdom · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world-fallen-kingdom/"
+        },
+        {
+          "label": "Franklin Webb · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Franklin_Webb"
+        }
+      ],
+      "credit": "Franklin Webb appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Franklin_Webb.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Franklin_Webb.jpg",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "duncan-kincaid",
+      "name": "Duncan Kincaid",
+      "poses": [
+        "scenes/duncan-kincaid-portrait.webp"
+      ],
+      "hero": "scenes/duncan-kincaid-portrait.webp",
+      "description": "A ship's captain takes Zora's team into the waters around a research island.",
+      "about": "Duncan is an old friend of Zora Bennett in Jurassic World Rebirth. He knows how to bring a crew together and handle a boat when the sea stops behaving like a safe route from one point to another. The team needs to find a marine reptile before continuing its expedition on land, but another boat needs their help along the way. Duncan's part in the story shows how much an expedition depends on local experience, the ability to read conditions and a willingness to make decisions for other people.",
+      "references": [
+        {
+          "label": "Jurassic World Rebirth · official film guide",
+          "url": "https://www.universalpictures.com/movies/jurassic-world-rebirth"
+        },
+        {
+          "label": "Duncan Kincaid · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Duncan_Kincaid"
+        }
+      ],
+      "credit": "Duncan Kincaid appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Duncan_Kincaid_stands_at_the_bow.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Duncan_Kincaid_stands_at_the_bow.png",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "henry-loomis",
+      "name": "Henry Loomis",
+      "poses": [
+        "scenes/henry-loomis-portrait.webp"
+      ],
+      "hero": "scenes/henry-loomis-portrait.webp",
+      "description": "A palaeontologist leaves the museum to study enormous living animals at close range.",
+      "about": "Henry Loomis joins a mission to gather genetic material in Jurassic World Rebirth. In a museum, specimens stand still while a visitor moves around them. On the expedition, Loomis has to bring the same patience and curiosity to meetings in which the animal sets the pace. His delight at seeing a herd makes room for a different kind of dinosaur scene amid the chases. Zora can organise the journey, but the team also needs someone who recognises the scientific significance of what they are seeing.",
+      "references": [
+        {
+          "label": "Jurassic World Rebirth · official film guide",
+          "url": "https://www.universalpictures.com/movies/jurassic-world-rebirth"
+        },
+        {
+          "label": "Henry Loomis · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Henry_Loomis"
+        }
+      ],
+      "credit": "Henry Loomis appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Jurassic_World_Rebirth_Stills_01.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Jurassic_World_Rebirth_Stills_01.jpg",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "amanda-kirby",
+      "name": "Amanda Kirby",
+      "poses": [
+        "scenes/amanda-kirby-portrait.webp"
+      ],
+      "hero": "scenes/amanda-kirby-portrait.webp",
+      "description": "Eric's mother joins the search for her missing son on Isla Sorna.",
+      "about": "When Eric disappears after a parasailing outing, Amanda and Paul Kirby turn to Alan Grant for help. In Jurassic Park III, the explanation they first give him for the flight leaves out its real purpose. Once they land, there is no tour route or visitor centre to guide them. Amanda searches for clues that could tell her where Eric went after the accident. Near the end of the journey she faces a raptor family with concerns of its own, giving the island's animals a reason for following the human party.",
+      "references": [
+        {
+          "label": "Jurassic Park III · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park-iii/"
+        },
+        {
+          "label": "Amanda Kirby · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Amanda_Kirby"
+        }
+      ],
+      "credit": "Amanda Kirby appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file 300full.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:300full.jpg",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "paul-kirby",
+      "name": "Paul Kirby",
+      "poses": [
+        "scenes/paul-kirby-portrait.webp"
+      ],
+      "hero": "scenes/paul-kirby-portrait.webp",
+      "description": "A small-business owner sets out to bring his son home from a dinosaur island.",
+      "about": "Paul presents himself to Alan Grant as a wealthy visitor who can pay for an unusual trip. His real business is much more ordinary, and his reason for hiring a plane is much more urgent: his son Eric is missing. The difference comes to light only after the party lands on Isla Sorna in Jurassic Park III. A ringing satellite phone becomes an important clue during the search. Paul's adventure depends less on the impressive background he invented than on whether his family and their companions can work together.",
+      "references": [
+        {
+          "label": "Jurassic Park III · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park-iii/"
+        },
+        {
+          "label": "Paul Kirby · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Paul_Kirby"
+        }
+      ],
+      "credit": "Paul Kirby appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Paul_Kirby_(Jurassic_Park_3).jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Paul_Kirby_(Jurassic_Park_3).jpg",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "eric-kirby",
+      "name": "Eric Kirby",
+      "poses": [
+        "scenes/eric-kirby-portrait.webp"
+      ],
+      "hero": "scenes/eric-kirby-portrait.webp",
+      "description": "A stranded young visitor learns to survive on Isla Sorna while waiting for help.",
+      "about": "Before the adults arrive in Jurassic Park III, Eric has already spent weeks on an island full of large animals. He finds shelter and learns which places and sounds mean danger, collecting practical knowledge that surprises Dr Grant. Eric also knows Grant's books, so their meeting turns the usual relationship between expert and reader on its head. Grant can explain a dinosaur skeleton, while Eric can explain how this particular stretch of forest works today. Together they try to reunite with his parents.",
+      "references": [
+        {
+          "label": "Jurassic Park III · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park-iii/"
+        },
+        {
+          "label": "Eric Kirby · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Eric_Kirby"
+        }
+      ],
+      "credit": "Eric Kirby appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Eric_Kirby_(Jurassic_Park_III)_1p.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Eric_Kirby_(Jurassic_Park_III)_1p.png",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "billy-brennan",
+      "name": "Billy Brennan",
+      "poses": [
+        "scenes/billy-brennan-portrait.webp"
+      ],
+      "hero": "scenes/billy-brennan-portrait.webp",
+      "description": "A young palaeontologist on Grant's team experiments with replicas of fossil structures.",
+      "about": "At the excavation near the opening of Jurassic Park III, Billy demonstrates a model of a raptor's resonating chamber. The model turns an idea about an ancient sound into something the group can try out. On Isla Sorna he makes a much riskier decision about taking specimens from a nest. Grant's reaction draws a sharp line between learning from the remains of an extinct animal and interfering with the family of a living one. Billy gets a chance to put the safety of another member of the expedition first.",
+      "references": [
+        {
+          "label": "Jurassic Park III · official film guide",
+          "url": "https://amblin.com/movie/jurassic-park-iii/"
+        },
+        {
+          "label": "Billy Brennan · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Billy_Brennan"
+        }
+      ],
+      "credit": "Billy Brennan appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file BillyByPlane.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:BillyByPlane.png",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "gray-mitchell",
+      "name": "Gray Mitchell",
+      "poses": [
+        "scenes/gray-mitchell-portrait.webp"
+      ],
+      "hero": "scenes/gray-mitchell-portrait.webp",
+      "description": "Claire's younger nephew is eager to see every dinosaur in Jurassic World.",
+      "about": "Gray arrives on Isla Nublar with a head full of facts and a long list of things he hopes to see. His older brother Zach has been put in charge of him. A ride in a transparent gyrosphere lets the two boys approach the herds very differently from the visitors on the park's main street. When their vehicle is damaged, Gray's attention to detail matters more than a favourite attraction. The brothers find traces of the original Jurassic Park and must work together to find a way back.",
+      "references": [
+        {
+          "label": "Jurassic World · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world/"
+        },
+        {
+          "label": "Gray Mitchell · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Gray_Mitchell"
+        }
+      ],
+      "credit": "Gray Mitchell appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Gray_Mitchell_in_Jurassic_world.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Gray_Mitchell_in_Jurassic_world.png",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "zach-mitchell",
+      "name": "Zach Mitchell",
+      "poses": [
+        "scenes/zach-mitchell-portrait.webp"
+      ],
+      "hero": "scenes/zach-mitchell-portrait.webp",
+      "description": "Gray's older brother has to look after him when their park visit goes wrong.",
+      "about": "Zach starts his holiday with interests rather different from Gray's fascination with dinosaurs. The freedom of a gyrosphere seems like a chance to explore beyond the usual limits. Once the brothers are on foot, however, there is no guide on a loudspeaker and no grown-up in the next seat. Finding an old vehicle gives them a practical problem to solve together. Zach's part in Jurassic World is also a story about learning what looking after a younger sibling actually requires.",
+      "references": [
+        {
+          "label": "Jurassic World · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world/"
+        },
+        {
+          "label": "Zach Mitchell · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Zach_Mitchell"
+        }
+      ],
+      "credit": "Zach Mitchell appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Zack_in_Jurassic_world.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Zack_in_Jurassic_world.png",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "benjamin-lockwood",
+      "name": "Benjamin Lockwood",
+      "poses": [
+        "scenes/benjamin-lockwood-portrait.webp"
+      ],
+      "hero": "scenes/benjamin-lockwood-portrait.webp",
+      "description": "A former associate of John Hammond keeps reminders of the park's beginnings at his estate.",
+      "about": "Visitors entering the Lockwood home in Fallen Kingdom see exhibits that resemble a private natural-history museum. Sir Benjamin has a connection to John Hammond and to the early project that brought dinosaurs back. He hopes the surviving animals on Isla Nublar can be moved before its volcano erupts. His granddaughter Maisie knows the house better than the arriving adults do. What she discovers behind its public rooms changes the meaning of the rescue mission that the estate appears to be funding.",
+      "references": [
+        {
+          "label": "Jurassic World: Fallen Kingdom · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world-fallen-kingdom/"
+        },
+        {
+          "label": "Benjamin Lockwood · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Benjamin_Lockwood"
+        }
+      ],
+      "credit": "Benjamin Lockwood appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file LockwoodReading.PNG. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:LockwoodReading.PNG",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "ramsay-cole",
+      "name": "Ramsay Cole",
+      "poses": [
+        "scenes/ramsay-cole-portrait.webp"
+      ],
+      "hero": "scenes/ramsay-cole-portrait.webp",
+      "description": "A Biosyn insider helps visiting scientists find their way around an unfamiliar facility.",
+      "about": "In Dominion, Ramsay welcomes Alan Grant and Ellie Sattler to a valley that combines a dinosaur sanctuary with a research complex. He can explain the transport system, the buildings and the company's public account of its work. He also knows that what visitors are shown is only part of the story. His cooperation with Ian Malcolm gives the visiting scientists a chance to examine evidence for themselves. In a place full of locked doors, knowing whom to trust can be as important as knowing the route.",
+      "references": [
+        {
+          "label": "Jurassic World Dominion · official film guide",
+          "url": "https://amblin.com/movie/jurassic-world-dominion/"
+        },
+        {
+          "label": "Ramsay Cole · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Ramsay_Cole"
+        }
+      ],
+      "credit": "Ramsay Cole appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Dominion_-_RamsayCole.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Dominion_-_RamsayCole.jpg",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "bumpy",
+      "name": "Bumpy",
+      "poses": [
+        "scenes/bumpy-portrait.webp"
+      ],
+      "hero": "scenes/bumpy-portrait.webp",
+      "description": "An Ankylosaurus with uneven head bumps forms an unlikely friendship with a camper.",
+      "about": "In the animated series Camp Cretaceous, Ben meets Bumpy shortly after she hatches. Her uneven horns make her easy to recognise among the animals that the campers encounter, even as she grows larger. An adult Ankylosaurus has armour and a heavy tail, but Ben first sees a small creature in need of company. Their meetings across the series let viewers watch both characters change. As Bumpy becomes stronger, the cautious boy who first looked after her learns to rely on himself and on his unusual friend.",
+      "references": [
+        {
+          "label": "Jurassic World: Camp Cretaceous · official series guide",
+          "url": "https://www.dreamworks.com/shows/jurassic-world-camp-cretaceous"
+        },
+        {
+          "label": "Bumpy · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Bumpy"
+        }
+      ],
+      "credit": "Bumpy appears in this Jurassic franchise image from DreamWorks Animation / Universal Pictures. The Jurassic Park Wiki hosts the source file Bumpy_(Season_1_CC).jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Bumpy_(Season_1_CC).jpg",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "darius-bowman",
+      "name": "Darius Bowman",
+      "poses": [
+        "scenes/darius-bowman-portrait.webp"
+      ],
+      "hero": "scenes/darius-bowman-portrait.webp",
+      "description": "A dinosaur enthusiast wins a place at Camp Cretaceous and puts his knowledge to the test.",
+      "about": "Darius has spent years learning about dinosaurs before he arrives on Isla Nublar. He hoped to share the experience with his father, and that connection helps explain why the trip means so much to him. A game can reward a player for knowing a fact, but getting six campers across a park in trouble means reading a real situation and listening to other people. His friends bring skills that a dinosaur book cannot teach. Through their adventures he grows from a knowledgeable fan into someone the group can turn to.",
+      "references": [
+        {
+          "label": "Jurassic World: Camp Cretaceous · official series guide",
+          "url": "https://www.dreamworks.com/shows/jurassic-world-camp-cretaceous"
+        },
+        {
+          "label": "Darius Bowman · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Darius_Bowman"
+        }
+      ],
+      "credit": "Darius Bowman appears in this Jurassic franchise image from DreamWorks Animation / Universal Pictures. The Jurassic Park Wiki hosts the source file Darius_Bowman.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Darius_Bowman.jpg",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "ben-pincus",
+      "name": "Ben Pincus",
+      "poses": [
+        "scenes/ben-pincus-portrait.webp"
+      ],
+      "hero": "scenes/ben-pincus-portrait.webp",
+      "description": "A cautious camper's friendship with a young Ankylosaurus changes his island adventure.",
+      "about": "At first Ben is worried about almost every part of the camp experience, from the animals to the risks of travelling around the island. Looking after Bumpy gives him a responsibility entirely different from following a safety rule. The small dinosaur is dependent on him, and in time he discovers how much he depends on her too. When circumstances separate him from the group, the island forces him to practise skills he once doubted he had. His friends later meet a much more confident version of the boy they remember.",
+      "references": [
+        {
+          "label": "Jurassic World: Camp Cretaceous · official series guide",
+          "url": "https://www.dreamworks.com/shows/jurassic-world-camp-cretaceous"
+        },
+        {
+          "label": "Ben Pincus · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Ben_Pincus"
+        }
+      ],
+      "credit": "Ben Pincus appears in this Jurassic franchise image from DreamWorks Animation / Universal Pictures. The Jurassic Park Wiki hosts the source file Ben_Pincus.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Ben_Pincus.jpg",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "sammy-gutierrez",
+      "name": "Sammy Gutierrez",
+      "poses": [
+        "scenes/sammy-gutierrez-portrait.webp"
+      ],
+      "hero": "scenes/sammy-gutierrez-portrait.webp",
+      "description": "A camper raised on a cattle ranch brings warmth and practical animal experience to the group.",
+      "about": "Sammy approaches her new companions at Camp Cretaceous with the friendliness of someone who expects a group to become a family. Growing up around animals on a Texas ranch gives her a different starting point from campers who know dinosaurs mainly through books or screens. Difficult circumstances back home also give her a secret reason for coming to the island. Telling her friends the truth becomes a test of the trust they have built, particularly in her growing friendship with Yasmina.",
+      "references": [
+        {
+          "label": "Jurassic World: Camp Cretaceous · official series guide",
+          "url": "https://www.dreamworks.com/shows/jurassic-world-camp-cretaceous"
+        },
+        {
+          "label": "Sammy Gutierrez · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Sammy_Gutierrez"
+        }
+      ],
+      "credit": "Sammy Gutierrez appears in this Jurassic franchise image from DreamWorks Animation / Universal Pictures. The Jurassic Park Wiki hosts the source file Sammy_Gutierrez.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Sammy_Gutierrez.jpg",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "kenji-kon",
+      "name": "Kenji Kon",
+      "poses": [
+        "scenes/kenji-kon-portrait.webp"
+      ],
+      "hero": "scenes/kenji-kon-portrait.webp",
+      "description": "A well-connected camper learns that knowing a park is different from keeping his friends safe.",
+      "about": "Kenji is familiar with the privileged side of Jurassic World before the six campers meet. He likes to impress his companions with what he knows about the island and with the places his family's connections allow him to visit. After the park breaks down, familiar landmarks and access routes become useful in ways he never expected. His friendship with Darius develops out of that shared adventure. Later, questions about his father's work force him to think carefully about loyalty to family and to friends.",
+      "references": [
+        {
+          "label": "Jurassic World: Camp Cretaceous · official series guide",
+          "url": "https://www.dreamworks.com/shows/jurassic-world-camp-cretaceous"
+        },
+        {
+          "label": "Kenji Kon · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Kenji_Kon"
+        }
+      ],
+      "credit": "Kenji Kon appears in this Jurassic franchise image from DreamWorks Animation / Universal Pictures. The Jurassic Park Wiki hosts the source file Kenji_Kon_(Season_2).png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Kenji_Kon_(Season_2).png",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    {
+      "id": "yasmina-fadoula",
+      "name": "Yasmina Fadoula",
+      "poses": [
+        "scenes/yasmina-fadoula-portrait.webp"
+      ],
+      "hero": "scenes/yasmina-fadoula-portrait.webp",
+      "description": "A dedicated young runner brings athletic skill and determination to Camp Cretaceous.",
+      "about": "Yasmina, often called Yaz by the other campers, has spent much of her life training as an athlete. Running quickly is an obvious advantage on an island with dinosaurs, but it is only one part of what she contributes. She also enjoys sketching and takes time to let other people get to know her. Her friendship with Sammy grows through ordinary moments together and through dangerous situations. The times she must trust someone else to help are as important to her story as the runs she can complete alone.",
+      "references": [
+        {
+          "label": "Jurassic World: Camp Cretaceous · official series guide",
+          "url": "https://www.dreamworks.com/shows/jurassic-world-camp-cretaceous"
+        },
+        {
+          "label": "Yasmina Fadoula · Jurassic Park Wiki",
+          "url": "https://jurassicpark.fandom.com/wiki/Yasmina_Fadoula"
+        }
+      ],
+      "credit": "Yasmina Fadoula appears in this Jurassic franchise image from DreamWorks Animation / Universal Pictures. The Jurassic Park Wiki hosts the source file Yasmina_(Season_3).png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "source": "https://jurassicpark.fandom.com/wiki/File:Yasmina_(Season_3).png",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    }
+  ]
+}

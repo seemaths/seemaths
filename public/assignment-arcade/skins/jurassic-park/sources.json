@@ -1,0 +1,675 @@
+{
+  "assets": {
+    "scenes/tyrannosaurus-forest-roar.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "url": "https://www.ilm.com/wp-content/uploads/2025/10/jurassic-world-rebirth-ilm-david-vickery-6-scaled.jpg",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Tyrannosaurus rex on the linked film or production page. It is preserved as the source’s file jurassic-world-rebirth-ilm-david-vickery-6-scaled.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/tyrannosaurus-island-valley.webp": {
+      "page": "https://www.ilm.com/vfx/jurassic-world-fallen-kingdom/",
+      "url": "https://www.ilm.com/wp-content/uploads/2023/06/Jurassic_World_Fallen-Kingdom-hero-scaled-aspect-ratio-654-334.jpg",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Tyrannosaurus rex on the linked film or production page. It is preserved as the source’s file Jurassic_World_Fallen-Kingdom-hero-scaled-aspect-ratio-654-334.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/tyrannosaurus-first-encounter.webp": {
+      "page": "https://www.ilm.com/vfx/jurassic-park/",
+      "url": "https://www.ilm.com/wp-content/uploads/2023/05/jurassic_park_thumb.jpg",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Tyrannosaurus rex on the linked film or production page. It is preserved as the source’s file jurassic_park_thumb.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/tyrannosaurus-forest-edge.webp": {
+      "page": "https://giphy.com/gifs/tjTr8oMNOjuUboagIX",
+      "url": "https://media.giphy.com/media/tjTr8oMNOjuUboagIX/giphy.gif",
+      "credit": "This Jurassic franchise image of Tyrannosaurus rex comes from the linked GIPHY animation listing. The clip contains film imagery associated with Universal Pictures. Individual frame authorship is not documented in the local source record.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Official GIF frame",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/tyrannosaurus-at-sunrise.webp": {
+      "page": "https://amblin.com/movie/jurassic-world/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworld_2015_photo_10-1920x1080.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Tyrannosaurus rex on the linked film or production page. It is preserved as the source’s file jurassicworld_2015_photo_10-1920x1080.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/blue-at-the-paddock.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-fallen-kingdom/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworldfallenkingdom_2018_photo_1920x1080-3.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Blue on the linked film or production page. It is preserved as the source’s file jurassicworldfallenkingdom_2018_photo_1920x1080-3.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/blue-training-the-pack.webp": {
+      "page": "https://giphy.com/gifs/18OHZ31BVamEoefDoL",
+      "url": "https://media.giphy.com/media/18OHZ31BVamEoefDoL/200.gif",
+      "credit": "This Jurassic franchise image of Blue comes from the linked GIPHY animation listing. The clip contains film imagery associated with Universal Pictures. Individual frame authorship is not documented in the local source record.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Official GIF frame",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/blue-close-encounter.webp": {
+      "page": "https://giphy.com/gifs/2wYWTmrYHOXO7CaULd",
+      "url": "https://media.giphy.com/media/2wYWTmrYHOXO7CaULd/giphy.gif",
+      "credit": "This Jurassic franchise image of Blue comes from the linked GIPHY animation listing. The clip contains film imagery associated with Universal Pictures. Individual frame authorship is not documented in the local source record.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Official GIF frame",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/blue-raptor-patrol.webp": {
+      "page": "https://giphy.com/gifs/pjYPKCmnedvCwnDQLK",
+      "url": "https://media.giphy.com/media/pjYPKCmnedvCwnDQLK/giphy.gif",
+      "credit": "This Jurassic franchise image of Blue comes from the linked GIPHY animation listing. The clip contains film imagery associated with Universal Pictures. Individual frame authorship is not documented in the local source record.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Official GIF frame",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/titanosaurus-the-herd.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "url": "https://www.ilm.com/wp-content/uploads/2025/10/jurassic-world-rebirth-ilm-david-vickery-4-scaled.jpg",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Titanosaurus on the linked film or production page. It is preserved as the source’s file jurassic-world-rebirth-ilm-david-vickery-4-scaled.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/titanosaurus-necks-in-the-sky.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-ilm-vfx-supervisors-interview-oscars/",
+      "url": "https://www.ilm.com/wp-content/uploads/2026/02/jurassic-world-rebirth-ilm-vfx-2-scaled.jpg",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Titanosaurus on the linked film or production page. It is preserved as the source’s file jurassic-world-rebirth-ilm-vfx-2-scaled.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/titanosaurus-sunlit-valley.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "url": "https://www.ilm.com/wp-content/uploads/2025/10/jurassic-world-rebirth-ilm-david-vickery-5-scaled.jpg",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Titanosaurus on the linked film or production page. It is preserved as the source’s file jurassic-world-rebirth-ilm-david-vickery-5-scaled.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/dilophosaurus-rainforest-frill.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicpark_1993_photo_1920x1080-8.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Dilophosaurus on the linked film or production page. It is preserved as the source’s file jurassicpark_1993_photo_1920x1080-8.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/dilophosaurus-nighttime-crest.webp": {
+      "page": "https://giphy.com/gifs/yA1EPzJbpmCCPsZOWg",
+      "url": "https://media.giphy.com/media/yA1EPzJbpmCCPsZOWg/giphy.gif",
+      "credit": "This Jurassic franchise image of Dilophosaurus comes from the linked GIPHY animation listing. The clip contains film imagery associated with Universal Pictures. Individual frame authorship is not documented in the local source record.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Official GIF frame",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/parasaurolophus-curved-crest.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2022/01/jurassic_world_dominion_photo_6.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Parasaurolophus on the linked film or production page. It is preserved as the source’s file jurassic_world_dominion_photo_6.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/parasaurolophus-snowy-trail.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2021/12/jurassic_world_dominion_photo_3.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Parasaurolophus on the linked film or production page. It is preserved as the source’s file jurassic_world_dominion_photo_3.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/spinosaurus-sail-on-the-river.webp": {
+      "page": "https://amblin.com/movie/jurassic-park-iii/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicparkIII_2001_photo_1920x1080-4.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Spinosaurus on the linked film or production page. It is preserved as the source’s file jurassicparkIII_2001_photo_1920x1080-4.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/spinosaurus-surfacing.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "url": "https://www.ilm.com/wp-content/uploads/2025/10/jurassic-world-rebirth-ilm-david-vickery-preview.jpg",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Spinosaurus on the linked film or production page. It is preserved as the source’s file jurassic-world-rebirth-ilm-david-vickery-preview.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/mosasaurus-deep-water.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "url": "https://www.ilm.com/wp-content/uploads/2025/10/jurassic-world-rebirth-ilm-david-vickery-11-scaled.jpg",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Mosasaurus on the linked film or production page. It is preserved as the source’s file jurassic-world-rebirth-ilm-david-vickery-11-scaled.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/mosasaurus-lagoon-show.webp": {
+      "page": "https://giphy.com/gifs/W3H8EvgIF5eTe",
+      "url": "https://media.giphy.com/media/W3H8EvgIF5eTe/giphy.gif",
+      "credit": "This Jurassic franchise image of Mosasaurus comes from the linked GIPHY animation listing. The clip contains film imagery associated with Universal Pictures. Individual frame authorship is not documented in the local source record.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Official GIF frame",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/mosasaurus-underwater-gallery.webp": {
+      "page": "https://giphy.com/gifs/nbR6vHMdpuObe",
+      "url": "https://media.giphy.com/media/nbR6vHMdpuObe/giphy.gif",
+      "credit": "This Jurassic franchise image of Mosasaurus comes from the linked GIPHY animation listing. The clip contains film imagery associated with Universal Pictures. Individual frame authorship is not documented in the local source record.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Official GIF frame",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/quetzalcoatlus-above-the-cliffs.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-ilm-vfx-supervisors-interview-oscars/",
+      "url": "https://www.ilm.com/wp-content/uploads/2026/02/jurassic-world-rebirth-ilm-vfx-6-scaled.jpg",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Quetzalcoatlus on the linked film or production page. It is preserved as the source’s file jurassic-world-rebirth-ilm-vfx-6-scaled.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/quetzalcoatlus-flight.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2022/06/jurassic_world_dominion_photo_28.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Quetzalcoatlus on the linked film or production page. It is preserved as the source’s file jurassic_world_dominion_photo_28.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/stegosaurus-forest-family.webp": {
+      "page": "https://www.ilm.com/vfx/the-lost-world-jurassic-park/",
+      "url": "https://www.ilm.com/wp-content/uploads/2023/05/jurassic_park_2_thumb.jpg",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Stegosaurus on the linked film or production page. It is preserved as the source’s file jurassic_park_2_thumb.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/stegosaurus-prairie-herd.webp": {
+      "page": "https://www.ilm.com/vfx/jurassic-world/",
+      "url": "https://www.ilm.com/wp-content/uploads/2023/05/3.ga0370.FINALCOMP.1151.-scaled-aspect-ratio-2.7-1-scaled-1.jpg",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Stegosaurus on the linked film or production page. It is preserved as the source’s file 3.ga0370.FINALCOMP.1151.-scaled-aspect-ratio-2.7-1-scaled-1.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/triceratops-gyrosphere-valley.webp": {
+      "page": "https://amblin.com/movie/jurassic-world/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworld_2015_photo_2-1920x1080.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Triceratops on the linked film or production page. It is preserved as the source’s file jurassicworld_2015_photo_2-1920x1080.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/triceratops-field-study.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicpark_1993_photo_1920x1080-13.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Triceratops on the linked film or production page. It is preserved as the source’s file jurassicpark_1993_photo_1920x1080-13.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/triceratops-grassland.webp": {
+      "page": "https://www.ilm.com/vfx/jurassic-world/",
+      "url": "https://www.ilm.com/wp-content/uploads/2023/05/3.ga0370.FINALCOMP.1151.-scaled-aspect-ratio-2.7-1-scaled-1.jpg",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Triceratops on the linked film or production page. It is preserved as the source’s file 3.ga0370.FINALCOMP.1151.-scaled-aspect-ratio-2.7-1-scaled-1.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/apatosaurus-beside-the-gyrosphere.webp": {
+      "page": "https://amblin.com/movie/jurassic-world/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworld_2015_photo_2-1920x1080.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Apatosaurus on the linked film or production page. It is preserved as the source’s file jurassicworld_2015_photo_2-1920x1080.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/apatosaurus-open-grassland.webp": {
+      "page": "https://amblin.com/movie/jurassic-world/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworld_2015_photo_2-1920x1080.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Apatosaurus on the linked film or production page. It is preserved as the source’s file jurassicworld_2015_photo_2-1920x1080.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/beta-on-the-log.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2022/06/jurassic_world_dominion_photo_29.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Beta on the linked film or production page. It is preserved as the source’s file jurassic_world_dominion_photo_29.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/beta-young-raptor.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2022/06/jurassic_world_dominion_photo_29.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Beta on the linked film or production page. It is preserved as the source’s file jurassic_world_dominion_photo_29.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/dolores-a-new-friend.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-ilm-vfx-supervisors-interview-oscars/",
+      "url": "https://www.ilm.com/wp-content/uploads/2026/02/jurassic-world-rebirth-ilm-vfx-5-scaled.jpg",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Dolores on the linked film or production page. It is preserved as the source’s file jurassic-world-rebirth-ilm-vfx-5-scaled.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/dolores-aquilops-portrait.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-ilm-vfx-supervisors-interview-oscars/",
+      "url": "https://www.ilm.com/wp-content/uploads/2026/02/jurassic-world-rebirth-ilm-vfx-5-scaled.jpg",
+      "credit": "Industrial Light & Magic published this Jurassic franchise image of Dolores on the linked film or production page. It is preserved as the source’s file jurassic-world-rebirth-ilm-vfx-5-scaled.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/alan-grant-on-isla-sorna.webp": {
+      "page": "https://amblin.com/movie/jurassic-park-iii/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicparkIII_2001_photo_1920x1080-12.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Dr. Alan Grant on the linked film or production page. It is preserved as the source’s file jurassicparkIII_2001_photo_1920x1080-12.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/alan-grant-with-the-raptors.webp": {
+      "page": "https://amblin.com/movie/jurassic-park-iii/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicparkIII_2001_photo_1920x1080-13.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Dr. Alan Grant on the linked film or production page. It is preserved as the source’s file jurassicparkIII_2001_photo_1920x1080-13.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/alan-grant-at-the-fence.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2019/03/jurassicpark_1993_photo_21.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Dr. Alan Grant on the linked film or production page. It is preserved as the source’s file jurassicpark_1993_photo_21.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/ellie-sattler-field-scientist.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2019/03/jurassicpark_1993_photo_16.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Dr. Ellie Sattler on the linked film or production page. It is preserved as the source’s file jurassicpark_1993_photo_16.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/ellie-sattler-checking-the-triceratops.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicpark_1993_photo_1920x1080-13.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Dr. Ellie Sattler on the linked film or production page. It is preserved as the source’s file jurassicpark_1993_photo_1920x1080-13.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/ellie-sattler-hatching-day.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2019/03/jurassicpark_1993_photo_18.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Dr. Ellie Sattler on the linked film or production page. It is preserved as the source’s file jurassicpark_1993_photo_18.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/john-hammond-welcome-to-the-park.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2019/03/jurassicpark_1993_photo_17.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of John Hammond on the linked film or production page. It is preserved as the source’s file jurassicpark_1993_photo_17.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/john-hammond-amber-cane.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicpark_1993_photo_1920x1080-11.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of John Hammond on the linked film or production page. It is preserved as the source’s file jurassicpark_1993_photo_1920x1080-11.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/john-hammond-hatchery.webp": {
+      "page": "https://amblin.com/movie/jurassic-park/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicpark_1993_photo_1920x1080-12.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of John Hammond on the linked film or production page. It is preserved as the source’s file jurassicpark_1993_photo_1920x1080-12.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/kayla-watts-in-the-cockpit.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2022/06/jurassic_world_dominion_photo_27.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Kayla Watts on the linked film or production page. It is preserved as the source’s file jurassic_world_dominion_photo_27.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/kayla-watts-on-the-ice.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2022/01/jurassic_world_dominion_photo_5.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Kayla Watts on the linked film or production page. It is preserved as the source’s file jurassic_world_dominion_photo_5.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/owen-grady-park-expedition.webp": {
+      "page": "https://amblin.com/movie/jurassic-world/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworld_2015_photo_4-1920x1080.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Owen Grady on the linked film or production page. It is preserved as the source’s file jurassicworld_2015_photo_4-1920x1080.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/owen-grady-raptor-handler.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-fallen-kingdom/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworldfallenkingdom_2018_photo_1920x1080-3.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Owen Grady on the linked film or production page. It is preserved as the source’s file jurassicworldfallenkingdom_2018_photo_1920x1080-3.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/owen-grady-on-the-ice.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2022/01/jurassic_world_dominion_photo_5.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Owen Grady on the linked film or production page. It is preserved as the source’s file jurassic_world_dominion_photo_5.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/owen-grady-with-the-herd.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2021/12/jurassic_world_dominion_photo_3.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Owen Grady on the linked film or production page. It is preserved as the source’s file jurassic_world_dominion_photo_3.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/claire-dearing-operations-room.webp": {
+      "page": "https://amblin.com/movie/jurassic-world/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworld_2015_photo_1-1920x1080.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Claire Dearing on the linked film or production page. It is preserved as the source’s file jurassicworld_2015_photo_1-1920x1080.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/claire-dearing-in-the-wetlands.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-dominion/",
+      "url": "https://amblin.com/wp-content/uploads/2021/12/jurassic_world_dominion_photo_2.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Claire Dearing on the linked film or production page. It is preserved as the source’s file jurassic_world_dominion_photo_2.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/claire-dearing-island-expedition.webp": {
+      "page": "https://amblin.com/movie/jurassic-world-fallen-kingdom/",
+      "url": "https://amblin.com/wp-content/uploads/2018/09/jurassicworldfallenkingdom_2018_photo_1920x1080-7.jpg",
+      "credit": "Amblin Entertainment published this Jurassic franchise image of Claire Dearing on the linked film or production page. It is preserved as the source’s file jurassicworldfallenkingdom_2018_photo_1920x1080-7.jpg. Universal Pictures is associated with the film; the local source record does not identify a separate still photographer.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Studio-published film or production still",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "icon.webp": {
+      "page": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
+      "url": "https://www.ilm.com/wp-content/uploads/2025/10/jurassic-world-rebirth-ilm-david-vickery-6-scaled.jpg",
+      "credit": "Industrial Light & Magic / Universal Pictures",
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "sourceType": "Detail from a studio-published film still"
+    },
+    "scenes/ian-malcolm-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Ian_Malcolm",
+      "url": "https://images.wikia.com/jurassicpark/images/0/0a/Ian_Malcolm_in_2022_1p.png/revision/latest?cb=20250706044511",
+      "credit": "Ian Malcolm appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Ian_Malcolm_in_2022_1p.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Film character portrait",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/lex-murphy-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Lex_Murphy",
+      "url": "https://images.wikia.com/jurassicpark/images/a/a7/Lex1997.png/revision/latest?cb=20240224204654",
+      "credit": "Lex Murphy appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Lex1997.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Film character portrait",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/tim-murphy-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Tim_Murphy",
+      "url": "https://images.wikia.com/jurassicpark/images/1/10/Tim_Murphy_JP_2.png/revision/latest?cb=20250130051816",
+      "credit": "Tim Murphy appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Tim_Murphy_JP_2.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Film character portrait",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/henry-wu-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Henry_Wu",
+      "url": "https://images.wikia.com/jurassicpark/images/8/83/Henry_Wu_2022_.png/revision/latest?cb=20250131004450",
+      "credit": "Henry Wu appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Henry_Wu_2022_.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Film character portrait",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/sarah-harding-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Sarah_Harding",
+      "url": "https://images.wikia.com/jurassicpark/images/2/24/Sarah_Harding_JP_II.png/revision/latest?cb=20261001064209",
+      "credit": "Sarah Harding appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Sarah_Harding_JP_II.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Film character portrait",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/nick-van-owen-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Nick_Van_Owen",
+      "url": "https://images.wikia.com/jurassicpark/images/2/29/Nick_Van_Owen_%28JP_II%29.png/revision/latest?cb=20261002063449",
+      "credit": "Nick Van Owen appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Nick_Van_Owen_(JP_II).png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Film character portrait",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/eddie-carr-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Eddie_Carr",
+      "url": "https://images.wikia.com/jurassicpark/images/8/89/Eddie_Carr_JP_II.png/revision/latest?cb=20261001070624",
+      "credit": "Eddie Carr appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Eddie_Carr_JP_II.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Film character portrait",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/simon-masrani-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Simon_Masrani",
+      "url": "https://images.wikia.com/jurassicpark/images/b/b0/Still015.jpg/revision/latest/scale-to-width-down/628?cb=20150622124907",
+      "credit": "Simon Masrani appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Still015.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Film character portrait",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/barry-sembene-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Barry_Semb%C3%A8ne",
+      "url": "https://images.wikia.com/jurassicpark/images/b/b1/Barry_Semb%C3%A8ne_%28JWD%29.png/revision/latest?cb=20250711063113",
+      "credit": "Barry Sembène appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Barry_Sembène_(JWD).png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Film character portrait",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/zia-rodriguez-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Zia_Rodriguez",
+      "url": "https://images.wikia.com/jurassicpark/images/5/5e/ZiaRodriguez%282022%29.png/revision/latest?cb=20240224215242",
+      "credit": "Zia Rodriguez appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file ZiaRodriguez(2022).png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Film character portrait",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/maisie-lockwood-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Maisie_Lockwood",
+      "url": "https://images.wikia.com/jurassicpark/images/f/fe/Maisie.Dominion.Png/revision/latest/scale-to-width-down/924?cb=20220430200626",
+      "credit": "Maisie Lockwood appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Maisie.Dominion.Png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "sourceType": "Film character portrait",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/zora-bennett-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Zora_Bennett_2p.jpg",
+      "url": "https://images.wikia.com/jurassicpark/images/3/36/Zora_Bennett_2p.jpg/revision/latest?cb=20250704135243",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Zora Bennett appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Zora_Bennett_2p.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/robert-muldoon-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Robert_Muldoon_.jpg",
+      "url": "https://images.wikia.com/jurassicpark/images/b/b0/Robert_Muldoon_.jpg/revision/latest?cb=20250529065308",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Robert Muldoon appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Robert_Muldoon_.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/roland-tembo-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Roland_Tembo_JP_II.png",
+      "url": "https://images.wikia.com/jurassicpark/images/4/48/Roland_Tembo_JP_II.png/revision/latest?cb=20261001074311",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Roland Tembo appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Roland_Tembo_JP_II.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/franklin-webb-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Franklin_Webb.jpg",
+      "url": "https://images.wikia.com/jurassicpark/images/3/3a/Franklin_Webb.jpg/revision/latest?cb=20180319220405",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Franklin Webb appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Franklin_Webb.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/duncan-kincaid-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Duncan_Kincaid_stands_at_the_bow.png",
+      "url": "https://images.wikia.com/jurassicpark/images/6/69/Duncan_Kincaid_stands_at_the_bow.png/revision/latest?cb=20250702180002",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Duncan Kincaid appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Duncan_Kincaid_stands_at_the_bow.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/henry-loomis-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Jurassic_World_Rebirth_Stills_01.jpg",
+      "url": "https://images.wikia.com/jurassicpark/images/8/8a/Jurassic_World_Rebirth_Stills_01.jpg/revision/latest?cb=20240829175300",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Henry Loomis appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Jurassic_World_Rebirth_Stills_01.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/amanda-kirby-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:300full.jpg",
+      "url": "https://images.wikia.com/jurassicpark/images/4/4f/300full.jpg/revision/latest?cb=20220526001424",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Amanda Kirby appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file 300full.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/paul-kirby-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Paul_Kirby_(Jurassic_Park_3).jpg",
+      "url": "https://images.wikia.com/jurassicpark/images/0/0b/Paul_Kirby_%28Jurassic_Park_3%29.jpg/revision/latest?cb=20261002073054",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Paul Kirby appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Paul_Kirby_(Jurassic_Park_3).jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/eric-kirby-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Eric_Kirby_(Jurassic_Park_III)_1p.png",
+      "url": "https://images.wikia.com/jurassicpark/images/0/00/Eric_Kirby_%28Jurassic_Park_III%29_1p.png/revision/latest?cb=20261002191703",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Eric Kirby appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Eric_Kirby_(Jurassic_Park_III)_1p.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/billy-brennan-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:BillyByPlane.png",
+      "url": "https://images.wikia.com/jurassicpark/images/1/1c/BillyByPlane.png/revision/latest?cb=20251003222900",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Billy Brennan appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file BillyByPlane.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/gray-mitchell-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Gray_Mitchell_in_Jurassic_world.png",
+      "url": "https://images.wikia.com/jurassicpark/images/2/2a/Gray_Mitchell_in_Jurassic_world.png/revision/latest?cb=20250412141832",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Gray Mitchell appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Gray_Mitchell_in_Jurassic_world.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/zach-mitchell-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Zack_in_Jurassic_world.png",
+      "url": "https://images.wikia.com/jurassicpark/images/0/07/Zack_in_Jurassic_world.png/revision/latest?cb=20250412141527",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Zach Mitchell appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Zack_in_Jurassic_world.png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/benjamin-lockwood-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:LockwoodReading.PNG",
+      "url": "https://images.wikia.com/jurassicpark/images/f/f6/LockwoodReading.PNG/revision/latest?cb=20190907002815",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Benjamin Lockwood appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file LockwoodReading.PNG. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/ramsay-cole-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Dominion_-_RamsayCole.jpg",
+      "url": "https://images.wikia.com/jurassicpark/images/b/b3/Dominion_-_RamsayCole.jpg/revision/latest?cb=20250707082156",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Ramsay Cole appears in this Jurassic franchise image from Universal Pictures. The Jurassic Park Wiki hosts the source file Dominion_-_RamsayCole.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/bumpy-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Bumpy_(Season_1_CC).jpg",
+      "url": "https://images.wikia.com/jurassicpark/images/a/a0/Bumpy_%28Season_1_CC%29.jpg/revision/latest?cb=20250406004205",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Bumpy appears in this Jurassic franchise image from DreamWorks Animation / Universal Pictures. The Jurassic Park Wiki hosts the source file Bumpy_(Season_1_CC).jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/darius-bowman-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Darius_Bowman.jpg",
+      "url": "https://images.wikia.com/jurassicpark/images/2/27/Darius_Bowman.jpg/revision/latest?cb=20210522112836",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Darius Bowman appears in this Jurassic franchise image from DreamWorks Animation / Universal Pictures. The Jurassic Park Wiki hosts the source file Darius_Bowman.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/ben-pincus-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Ben_Pincus.jpg",
+      "url": "https://images.wikia.com/jurassicpark/images/7/7f/Ben_Pincus.jpg/revision/latest?cb=20210522112758",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Ben Pincus appears in this Jurassic franchise image from DreamWorks Animation / Universal Pictures. The Jurassic Park Wiki hosts the source file Ben_Pincus.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/sammy-gutierrez-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Sammy_Gutierrez.jpg",
+      "url": "https://images.wikia.com/jurassicpark/images/b/be/Sammy_Gutierrez.jpg/revision/latest?cb=20210522112912",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Sammy Gutierrez appears in this Jurassic franchise image from DreamWorks Animation / Universal Pictures. The Jurassic Park Wiki hosts the source file Sammy_Gutierrez.jpg. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/kenji-kon-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Kenji_Kon_(Season_2).png",
+      "url": "https://images.wikia.com/jurassicpark/images/8/8c/Kenji_Kon_%28Season_2%29.png/revision/latest?cb=20250404222735",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Kenji Kon appears in this Jurassic franchise image from DreamWorks Animation / Universal Pictures. The Jurassic Park Wiki hosts the source file Kenji_Kon_(Season_2).png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    },
+    "scenes/yasmina-fadoula-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/File:Yasmina_(Season_3).png",
+      "url": "https://images.wikia.com/jurassicpark/images/8/85/Yasmina_%28Season_3%29.png/revision/latest?cb=20250428064048",
+      "sourceType": "Character image from the screen production",
+      "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+      "credit": "Yasmina Fadoula appears in this Jurassic franchise image from DreamWorks Animation / Universal Pictures. The Jurassic Park Wiki hosts the source file Yasmina_(Season_3).png. The community archive supplies this copy; the local source record does not identify an individual image maker.",
+      "changes": "The source image was converted to a local WebP for the hero and character picker; the player scales it to fit the available frame."
+    }
+  }
+}

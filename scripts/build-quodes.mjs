@@ -26,6 +26,11 @@ export async function buildQuodes(output) {
     await cp(path.join(players,'psat-player/psat_player/web'),path.join(output,'runtime'),{recursive:true});
     await cp(path.join(players,'quode-player/quode_player/web'),path.join(output,'runtime'),{recursive:true});
     await cp(path.join(players,'quode-player/quode_player/web/arcade'),path.join(output,'arcade-player'),{recursive:true});
+    // Use the same mixer, gesture handling and effects for assignment skins.
+    const arcadeAudio=await readFile(path.join(output,'arcade-player/audio.js'),'utf8');
+    const musicImport="from './music-themes.js'";
+    if(!arcadeAudio.includes(musicImport))throw Error('Arcade music import changed');
+    await write('assignment-arcade/audio.js',arcadeAudio.replace(musicImport,"from './skin-music.js'"));
     for(const name of ['mathspace','naplan','psat']) {
       const source=path.join(players,`${name}-player/${name}_player/web`);
       await cp(source,path.join(output,`${name}-player/assets`),{recursive:true});

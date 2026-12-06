@@ -8,7 +8,7 @@
   <meta property="og:title" content="See Maths">
   <meta property="og:url" content="https://seemaths.org/">
   <link rel="icon" href="/favicon.svg?v=division" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles.css?v=builder-controls-2">
+  <link rel="stylesheet" href="/styles.css?v=generate-exercise-1">
   <link rel="stylesheet" href="/runtime/page-layout.css">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=division">
@@ -18,7 +18,7 @@
   <title>See Maths</title>
   <link rel="stylesheet" href="/assignment-library.css?v=1">
   <script src="/assignment-library.js?v=2" defer></script>
-  <script src="/script.js?v=builder-controls-2" defer></script>
+  <script src="/script.js?v=generate-exercise-1" defer></script>
   <link rel="stylesheet" href="/seemaths-brand.css?v=1">
 </head>
 <body>
@@ -66,11 +66,12 @@
       </fieldset>
 
       <nav class="builder-stepper" aria-label="Question-set progress">
+        <button type="button" id="start-again" hidden>Start Again</button>
         <ol>
           <li data-builder-step="0" aria-current="step"><span class="stepper-icon" aria-hidden="true">1</span><span>Choose a topic</span></li>
           <li data-builder-step="1"><span class="stepper-icon" aria-hidden="true">2</span><span>Choose a type</span></li>
           <li data-builder-step="2"><span class="stepper-icon" aria-hidden="true">3</span><span>Design question-set</span></li>
-          <li data-builder-step="3"><span class="stepper-icon" aria-hidden="true">4</span><span>Self-study or Create Exercise</span></li>
+          <li data-builder-step="3"><span class="stepper-icon" aria-hidden="true">4</span><span>Generate Exercise</span></li>
         </ol>
         <span id="stepper-status" class="visually-hidden" role="status" aria-live="polite">Step 1 of 4: Choose a topic</span>
       </nav>
@@ -86,7 +87,6 @@
       </fieldset>
 
       <div class="activity-controls">
-      <button id="close-activity-panel" class="close-activity-panel" type="button" aria-label="Reset exercise builder" title="Reset exercise builder"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m7 7 10 10M17 7 7 17"/></svg></button>
       <section class="step preferences" id="settings-step" aria-labelledby="settings-title" hidden>
         <h2 id="settings-title" class="visually-hidden">Settings</h2>
         <div class="settings-grid">
@@ -130,11 +130,37 @@
             </div>
           </fieldset>
         </div>
-        <section class="exercise-share" id="exercise-share" aria-label="Share exercise" aria-hidden="true" inert>
-          <div class="exercise-share-content">
-          <a id="exercise-share-url" class="exercise-share-url"></a>
-          <div class="exercise-share-actions">
+      </section>
+
+      <section class="finish" id="finish-step" aria-label="Generate exercise" hidden>
+        <p id="activity-summary" class="visually-hidden" aria-live="polite"></p>
+        <div class="actions">
+          <fieldset id="arcade-skins" inert>
+            <legend class="visually-hidden">Arcade skin</legend>
+            <label title="Street Fighter"><input type="radio" name="arcadeSkin" value="street-fighter" aria-label="Street Fighter" checked><img src="/arcade-player/assets/poses/stance.png" alt=""><span id="skin-name" aria-hidden="true">Street Fighter</span></label>
+            <label title="Shrek"><input type="radio" name="arcadeSkin" value="shrek" aria-label="Shrek"><img src="/assignment-arcade/skins/shrek/assets/poses/shrek-portrait.png" alt=""></label>
+            <label title="Paths of Wisdom"><input type="radio" name="arcadeSkin" value="paths-of-wisdom" aria-label="Paths of Wisdom"><img src="/assignment-arcade/skins/paths-of-wisdom/icon.webp" alt=""></label>
+            <label title="Festivals of Light"><input type="radio" name="arcadeSkin" value="festivals-of-light" aria-label="Festivals of Light"><img src="/assignment-arcade/skins/festivals-of-light/icon.webp" alt=""></label>
+            <label title="Barbie: Dream Careers"><input type="radio" name="arcadeSkin" value="barbie" aria-label="Barbie: Dream Careers"><img src="/assignment-arcade/skins/barbie/icon.webp" alt=""></label>
+            <label title="KPop Demon Hunters"><input type="radio" name="arcadeSkin" value="kpop" aria-label="KPop Demon Hunters"><img src="/assignment-arcade/skins/kpop/icon.webp" alt=""></label>
+            <label title="Jurassic Park"><input type="radio" name="arcadeSkin" value="jurassic-park" aria-label="Jurassic Park"><img src="/assignment-arcade/skins/jurassic-park/icon.webp" alt=""></label>
+            <label title="Scientists"><input type="radio" name="arcadeSkin" value="scientists" aria-label="Scientists"><img src="/assignment-arcade/skins/scientists/icon.webp" alt=""></label>
+          </fieldset>
+          <button class="primary-button" id="open-activity" type="submit">Generate Exercise</button>
+        </div>
+        <p id="status" class="status" aria-live="polite" role="status"></p>
+      </section>
+      </div>
+    </form>
+    <section id="creator-preview" aria-label="Exercise preview" hidden>
+      <header class="preview-toolbar">
+        <strong id="preview-title"></strong>
+        <div id="preview-link-group" hidden>
+          <a id="preview-student-link" target="_blank" rel="noopener noreferrer"></a>
             <button type="button" id="share-copy" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h4"/></svg></button>
+        </div>
+          <div id="preview-share-actions" class="exercise-share-actions" role="group" aria-label="Share exercise" hidden>
+
             <button type="button" hidden id="share-native" aria-label="Share" title="Share"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m-4 4 4-4 4 4M8 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-3"/></svg></button>
             <a target="_blank" rel="noopener noreferrer" id="share-whatsapp" aria-label="Share on WhatsApp" title="Share on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.7a8.6 8.6 0 0 1-12.8 7.5L3 20.5l1.3-4.6a8.6 8.6 0 1 1 16.2-4.2Z"/><path d="m8.3 7.3 1.5 2.4-1 1.1a8 8 0 0 0 4.2 4l1-1.1 2.5 1.3c-.4 1.8-1.7 2.2-3.2 1.6-3.9-1.5-6.4-4.4-6.8-7.1-.2-1 .5-2 1.8-2.2Z"/></svg></a>
             <a id="share-email" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
@@ -142,23 +168,11 @@
             <a target="_blank" rel="noopener noreferrer" id="share-facebook" aria-label="Share on Facebook" title="Share on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M14 22v-9h3l.5-3.5H14V7.3c0-1 .3-1.7 1.8-1.7h1.9V2.5a24 24 0 0 0-2.8-.2C12.1 2.3 10 4 10 7v2.5H7V13h3v9Z"/></svg></a>
             <a target="_blank" rel="noopener noreferrer" id="share-linkedin" aria-label="Share on LinkedIn" title="Share on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M5.5 8.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM4 10h3v10H4Zm5.5 0h3v1.4c.5-.9 1.5-1.6 3-1.6 3.1 0 3.5 2 3.5 4.6V20h-3v-5c0-1.2 0-2.7-1.7-2.7s-1.8 1.3-1.8 2.6V20h-3Z"/></svg></a>
           </div>
-          </div>
-        </section>
-      </section>
-
-      <section class="finish" id="finish-step" aria-label="Your activity link" hidden>
-        <p id="activity-summary" class="visually-hidden" aria-live="polite"></p>
-        <div class="actions">
-          <button class="primary-button" id="open-activity" type="submit"><span id="open-activity-label">Self study</span></button>
-          <button class="copy-button" id="copy-link" type="button" aria-labelledby="copy-link-label"><span id="copy-link-label">Create exercise</span><span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite" hidden>Copied</span></button>
-        </div>
-        <label class="visually-hidden" for="activity-link">Shareable activity link</label>
-        <input id="activity-link" class="activity-link" type="text" readonly hidden spellcheck="false" aria-describedby="share-note">
-        <p id="share-note" class="visually-hidden">Fresh questions for each person.</p>
-        <p id="status" class="status" aria-live="polite" role="status"></p>
-      </section>
-      </div>
-    </form>
+        <input id="share-fallback" aria-label="Student exercise link" readonly hidden>
+        <progress id="preview-progress" aria-label="Loading exercise preview"></progress>
+      </header>
+      <div id="preview-player"></div>
+    </section>
     <noscript><p class="noscript">Please enable JavaScript to prepare your activity.</p></noscript>
   </main>
   <div id="share-feedback" class="visually-hidden" role="status"></div>

@@ -1,0 +1,676 @@
+{
+  "assets": [
+    {
+      "file": "art/malibu-hero.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/apps/hero/bardh_website_videothumbnail_allcharacters-en-1568838034.jpg"
+    },
+    {
+      "file": "art/malibu-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_barbie-en-1533759455.png"
+    },
+    {
+      "file": "art/malibu-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://giphy.com/gifs/b05JAvbq44dKKFBcQO",
+      "sourceImage": "https://media.giphy.com/media/b05JAvbq44dKKFBcQO/200.gif"
+    },
+    {
+      "file": "icon.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_barbie-en-1533759455.png"
+    },
+    {
+      "file": "art/brooklyn-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=N50X7CrlMGU",
+      "sourceImage": "https://i.ytimg.com/vi/N50X7CrlMGU/maxresdefault.jpg"
+    },
+    {
+      "file": "art/brooklyn-1.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://giphy.com/gifs/WBdCF4vpzoY7PkMY8u",
+      "sourceImage": "https://media.giphy.com/media/WBdCF4vpzoY7PkMY8u/200.gif"
+    },
+    {
+      "file": "art/brooklyn-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://giphy.com/gifs/1OUBavtWNpnUch4d9s",
+      "sourceImage": "https://media.giphy.com/media/1OUBavtWNpnUch4d9s/200.gif"
+    },
+    {
+      "file": "art/ken-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=dG5osXAgNIg",
+      "sourceImage": "https://i.ytimg.com/vi/dG5osXAgNIg/maxresdefault.jpg"
+    },
+    {
+      "file": "art/ken-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_ken-en-1533759508.png"
+    },
+    {
+      "file": "art/ken-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=dG5osXAgNIg",
+      "sourceImage": "https://i.ytimg.com/vi/dG5osXAgNIg/maxresdefault.jpg"
+    },
+    {
+      "file": "art/nikki-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=sp7pZ7a-OD4",
+      "sourceImage": "https://i.ytimg.com/vi/sp7pZ7a-OD4/maxresdefault.jpg"
+    },
+    {
+      "file": "art/nikki-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_nikki-en-1533759571.png"
+    },
+    {
+      "file": "art/nikki-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=sp7pZ7a-OD4",
+      "sourceImage": "https://i.ytimg.com/vi/sp7pZ7a-OD4/maxresdefault.jpg"
+    },
+    {
+      "file": "art/daisy-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=SsCcw3FtWxo",
+      "sourceImage": "https://i.ytimg.com/vi/SsCcw3FtWxo/maxresdefault.jpg"
+    },
+    {
+      "file": "art/daisy-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_daisy-en-1533759591.png"
+    },
+    {
+      "file": "art/daisy-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=SsCcw3FtWxo",
+      "sourceImage": "https://i.ytimg.com/vi/SsCcw3FtWxo/maxresdefault.jpg"
+    },
+    {
+      "file": "art/renee-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=aMuH_CKE58M",
+      "sourceImage": "https://i.ytimg.com/vi/aMuH_CKE58M/maxresdefault.jpg"
+    },
+    {
+      "file": "art/renee-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_rene-en-1533759620.png"
+    },
+    {
+      "file": "art/renee-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=aMuH_CKE58M",
+      "sourceImage": "https://i.ytimg.com/vi/aMuH_CKE58M/maxresdefault.jpg"
+    },
+    {
+      "file": "art/teresa-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=jEPDrFBfy7c",
+      "sourceImage": "https://i.ytimg.com/vi/jEPDrFBfy7c/maxresdefault.jpg"
+    },
+    {
+      "file": "art/teresa-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_teresa-en-1533759658.png"
+    },
+    {
+      "file": "art/teresa-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=jEPDrFBfy7c",
+      "sourceImage": "https://i.ytimg.com/vi/jEPDrFBfy7c/maxresdefault.jpg"
+    },
+    {
+      "file": "art/skipper-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=Cs_UGYX0KHA",
+      "sourceImage": "https://i.ytimg.com/vi/Cs_UGYX0KHA/maxresdefault.jpg"
+    },
+    {
+      "file": "art/skipper-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_skipper-en-1533759677.png"
+    },
+    {
+      "file": "art/skipper-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=Cs_UGYX0KHA",
+      "sourceImage": "https://i.ytimg.com/vi/Cs_UGYX0KHA/maxresdefault.jpg"
+    },
+    {
+      "file": "art/stacie-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=BESozImIfEA",
+      "sourceImage": "https://i.ytimg.com/vi/BESozImIfEA/maxresdefault.jpg"
+    },
+    {
+      "file": "art/stacie-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_stacie-en-1568905702.png"
+    },
+    {
+      "file": "art/stacie-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=BESozImIfEA",
+      "sourceImage": "https://i.ytimg.com/vi/BESozImIfEA/maxresdefault.jpg"
+    },
+    {
+      "file": "art/chelsea-hero.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://www.youtube.com/watch?v=4HGJYCWgATo",
+      "sourceImage": "https://i.ytimg.com/vi/4HGJYCWgATo/maxresdefault.jpg"
+    },
+    {
+      "file": "art/chelsea-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_chelsea-en-1568905725.png"
+    },
+    {
+      "file": "art/chelsea-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://giphy.com/gifs/RCrpwb9ALSrXnAZEvH",
+      "sourceImage": "https://media.giphy.com/media/RCrpwb9ALSrXnAZEvH/200.gif"
+    },
+    {
+      "file": "art/puppies-hero.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_puppiesb-en-1533760586.png"
+    },
+    {
+      "file": "art/puppies-1.webp",
+      "credit": "Budge Studios · Barbie / Mattel",
+      "source": "https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/",
+      "sourceImage": "https://budgestudios.com/workspace/uploads/game-assets/bardh_character_1200x1200_puppiesb-en-1533760586.png"
+    },
+    {
+      "file": "art/puppies-2.webp",
+      "credit": "Barbie · Mattel",
+      "source": "https://giphy.com/gifs/gV98bnd51bauwTLCUa",
+      "sourceImage": "https://media.giphy.com/media/gV98bnd51bauwTLCUa/200.gif"
+    },
+    {
+      "file": "art/mermaid-barbie-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/62cd4cbf-78c7-4af2-b4f9-635fd38f2c8e.jpg?w=1024"
+    },
+    {
+      "file": "art/mermaid-barbie-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/62cd4cbf-78c7-4af2-b4f9-635fd38f2c8e.jpg?w=1024"
+    },
+    {
+      "file": "art/mattel-ceo-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/75f41101-820d-4eb0-bb62-e8ece9b46043.jpg?w=1024"
+    },
+    {
+      "file": "art/mattel-ceo-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/75f41101-820d-4eb0-bb62-e8ece9b46043.jpg?w=1024"
+    },
+    {
+      "file": "art/gloria-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/2f88c9ed-107b-4510-a963-b820639689f4.jpg?w=1024"
+    },
+    {
+      "file": "art/gloria-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/2f88c9ed-107b-4510-a963-b820639689f4.jpg?w=1024"
+    },
+    {
+      "file": "art/president-barbie-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/138cb926-f33b-4eb6-b67d-5292e5b68561.jpg?w=1024"
+    },
+    {
+      "file": "art/president-barbie-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/138cb926-f33b-4eb6-b67d-5292e5b68561.jpg?w=1024"
+    },
+    {
+      "file": "art/weird-barbie-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/c9764ed6-a764-49e1-8e8f-e5691e08dd3e.jpg?w=1024"
+    },
+    {
+      "file": "art/weird-barbie-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/c9764ed6-a764-49e1-8e8f-e5691e08dd3e.jpg?w=1024"
+    },
+    {
+      "file": "art/the-narrator-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/d7c083d9-1476-47f1-88fc-ce57640ff5db.jpg?w=1024"
+    },
+    {
+      "file": "art/the-narrator-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/d7c083d9-1476-47f1-88fc-ce57640ff5db.jpg?w=1024"
+    },
+    {
+      "file": "art/allan-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/afc999cd-ed90-45f5-bf55-dcac2c1e3531.jpg?w=1024"
+    },
+    {
+      "file": "art/allan-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/afc999cd-ed90-45f5-bf55-dcac2c1e3531.jpg?w=1024"
+    },
+    {
+      "file": "art/physicist-barbie-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/b388edb2-32e5-4db0-98f0-2a0372ec9b32.jpg?w=1024"
+    },
+    {
+      "file": "art/physicist-barbie-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/b388edb2-32e5-4db0-98f0-2a0372ec9b32.jpg?w=1024"
+    },
+    {
+      "file": "art/writer-barbie-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/0f47149a-91c8-409c-a417-b72fa214463a.jpg?w=1024"
+    },
+    {
+      "file": "art/writer-barbie-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/0f47149a-91c8-409c-a417-b72fa214463a.jpg?w=1024"
+    },
+    {
+      "file": "art/doctor-barbie-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/a36f2c1b-6c3c-4384-b634-24c4d8b35a1c.jpg?w=1024"
+    },
+    {
+      "file": "art/doctor-barbie-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/a36f2c1b-6c3c-4384-b634-24c4d8b35a1c.jpg?w=1024"
+    },
+    {
+      "file": "art/sasha-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/685b7a6a-a2cd-4a4a-ba48-b26c0820c1f6.jpg?w=1024"
+    },
+    {
+      "file": "art/sasha-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/685b7a6a-a2cd-4a4a-ba48-b26c0820c1f6.jpg?w=1024"
+    },
+    {
+      "file": "art/midge-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/cc9b38bb-b8a3-4fd4-a3d5-85aead2384fd.jpg?w=1024"
+    },
+    {
+      "file": "art/midge-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/cc9b38bb-b8a3-4fd4-a3d5-85aead2384fd.jpg?w=1024"
+    },
+    {
+      "file": "art/diplomat-barbie-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/f010a706-a108-46ef-ad60-3e5a39850024.jpg?w=1024"
+    },
+    {
+      "file": "art/diplomat-barbie-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/f010a706-a108-46ef-ad60-3e5a39850024.jpg?w=1024"
+    },
+    {
+      "file": "art/journalist-barbie-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/d24ff7a7-3949-48d7-abd6-baec75badf9e.jpg?w=1024"
+    },
+    {
+      "file": "art/journalist-barbie-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/d24ff7a7-3949-48d7-abd6-baec75badf9e.jpg?w=1024"
+    },
+    {
+      "file": "art/mattel-executive-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/ef465849-7116-49d8-bfd7-33c924e10643.jpg?w=1024"
+    },
+    {
+      "file": "art/mattel-executive-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/ef465849-7116-49d8-bfd7-33c924e10643.jpg?w=1024"
+    },
+    {
+      "file": "art/aaron-dinkins-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/5963917b-ca2d-4d90-b30b-9fbddf4bc2fe.jpg?w=1024"
+    },
+    {
+      "file": "art/aaron-dinkins-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/5963917b-ca2d-4d90-b30b-9fbddf4bc2fe.jpg?w=1024"
+    },
+    {
+      "file": "art/supreme-court-barbie-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/1a374fdf-d2be-4c62-9296-c0a2df59d44c.jpg?w=1024"
+    },
+    {
+      "file": "art/supreme-court-barbie-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/1a374fdf-d2be-4c62-9296-c0a2df59d44c.jpg?w=1024"
+    },
+    {
+      "file": "art/lawyer-barbie-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/d7b4d473-3019-47da-8f67-8cb02a6a018c.jpg?w=1024"
+    },
+    {
+      "file": "art/lawyer-barbie-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/d7b4d473-3019-47da-8f67-8cb02a6a018c.jpg?w=1024"
+    },
+    {
+      "file": "art/rival-ken-hero.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/306de865-5f51-438c-a69c-3e8778bb34f1.jpg?w=1024"
+    },
+    {
+      "file": "art/rival-ken-1.webp",
+      "credit": "Warner Bros. Pictures · Barbie / Mattel",
+      "source": "https://comicbook.com/movies/news/barbie-movie-cast-character-posters-margot-robbie-ryan-gosling-barbie-and-ken/",
+      "sourceImage": "https://comicbook.com/wp-content/uploads/sites/4/2023/04/306de865-5f51-438c-a69c-3e8778bb34f1.jpg?w=1024"
+    },
+    {
+      "file": "art/susan-la-flesche-picotte-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Dr. Susan La Flesche Picotte Doll. The published image shows Mattel’s collectible doll made in the likeness of Susan La Flesche Picotte. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-inspiring-women-dr-susan-la-flesche-picotte-doll-jbj30",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/e6jx5j27w7g0m3oqad5v.jpg?width=1000"
+    },
+    {
+      "file": "art/susan-la-flesche-picotte-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Dr. Susan La Flesche Picotte Doll. The published image shows Mattel’s collectible doll made in the likeness of Susan La Flesche Picotte. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-inspiring-women-dr-susan-la-flesche-picotte-doll-jbj30",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/e6jx5j27w7g0m3oqad5v.jpg?width=1000"
+    },
+    {
+      "file": "art/serena-williams-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Barbie Signature Role Models Serena Williams Doll. The published image shows Mattel’s collectible doll made in the likeness of Serena Williams. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-signature-role-models-serena-williams-doll-jjx58",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/rqomt50lj2exxxzf8s9l.jpg?width=1000"
+    },
+    {
+      "file": "art/serena-williams-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Barbie Signature Role Models Serena Williams Doll. The published image shows Mattel’s collectible doll made in the likeness of Serena Williams. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-signature-role-models-serena-williams-doll-jjx58",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/rqomt50lj2exxxzf8s9l.jpg?width=1000"
+    },
+    {
+      "file": "art/opal-lee-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Dr. Opal Lee Doll. The published image shows Mattel’s collectible doll made in the likeness of Opal Lee. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/opal-lee-barbie-inspiring-women-doll-jjx60",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/emtdz5vkl2ptpg0osjx1.jpg?width=1000"
+    },
+    {
+      "file": "art/opal-lee-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Dr. Opal Lee Doll. The published image shows Mattel’s collectible doll made in the likeness of Opal Lee. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/opal-lee-barbie-inspiring-women-doll-jjx60",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/emtdz5vkl2ptpg0osjx1.jpg?width=1000"
+    },
+    {
+      "file": "art/ellen-ochoa-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Ellen Ochoa Doll. The published image shows Mattel’s collectible doll made in the likeness of Ellen Ochoa. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/ellen-ochoa-barbie-inspiring-women-doll-jbj28",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/obnotfwajkwlisa1bmny_b949efd5-8507-4932-8290-86d7e86eed44.jpg?width=1000"
+    },
+    {
+      "file": "art/ellen-ochoa-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Ellen Ochoa Doll. The published image shows Mattel’s collectible doll made in the likeness of Ellen Ochoa. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/ellen-ochoa-barbie-inspiring-women-doll-jbj28",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/obnotfwajkwlisa1bmny_b949efd5-8507-4932-8290-86d7e86eed44.jpg?width=1000"
+    },
+    {
+      "file": "art/venus-williams-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Venus Williams Doll. The published image shows Mattel’s collectible doll made in the likeness of Venus Williams. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/venus-williams-barbie-inspiring-women-doll-hrm49",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/a514yybjyhgzbub3iqki.jpg?width=1000"
+    },
+    {
+      "file": "art/venus-williams-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Venus Williams Doll. The published image shows Mattel’s collectible doll made in the likeness of Venus Williams. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/venus-williams-barbie-inspiring-women-doll-hrm49",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/a514yybjyhgzbub3iqki.jpg?width=1000"
+    },
+    {
+      "file": "art/anna-sui-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Anna Sui Doll. The published image shows Mattel’s collectible doll made in the likeness of Anna Sui. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-inspiring-women-anna-sui-doll-jbj26",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/i30qp13lumm08nrdnsa8_14cd95b7-03a8-4910-bcba-2d789bce5008.jpg?width=1000"
+    },
+    {
+      "file": "art/anna-sui-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Anna Sui Doll. The published image shows Mattel’s collectible doll made in the likeness of Anna Sui. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-inspiring-women-anna-sui-doll-jbj26",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/i30qp13lumm08nrdnsa8_14cd95b7-03a8-4910-bcba-2d789bce5008.jpg?width=1000"
+    },
+    {
+      "file": "art/isabel-allende-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Isabel Allende Doll. The published image shows Mattel’s collectible doll made in the likeness of Isabel Allende. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/inspiring-women-isabel-allende-hrm45",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/iy1q1ehmrkq7yznjt1rk_00410c04-daa8-4fbd-9365-2e716a2c41fb.jpg?width=1000"
+    },
+    {
+      "file": "art/isabel-allende-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Isabel Allende Doll. The published image shows Mattel’s collectible doll made in the likeness of Isabel Allende. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/inspiring-women-isabel-allende-hrm45",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/iy1q1ehmrkq7yznjt1rk_00410c04-daa8-4fbd-9365-2e716a2c41fb.jpg?width=1000"
+    },
+    {
+      "file": "art/sue-bird-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Sue Bird Doll. The published image shows Mattel’s collectible doll made in the likeness of Sue Bird. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-sue-bird-doll-hjw97",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/wxw4kudorfywskn4oxbg_fad543b1-ae80-4081-ad4f-f93fbd331a49.jpg?width=1000"
+    },
+    {
+      "file": "art/sue-bird-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Sue Bird Doll. The published image shows Mattel’s collectible doll made in the likeness of Sue Bird. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-sue-bird-doll-hjw97",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/wxw4kudorfywskn4oxbg_fad543b1-ae80-4081-ad4f-f93fbd331a49.jpg?width=1000"
+    },
+    {
+      "file": "art/kristi-yamaguchi-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Kristi Yamaguchi Doll. The published image shows Mattel’s collectible doll made in the likeness of Kristi Yamaguchi. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-inspiring-women-kristi-yamaguchi-doll-hrm40",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/nvkx83nbwyprjyy5ao8v.jpg?width=1000"
+    },
+    {
+      "file": "art/kristi-yamaguchi-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Kristi Yamaguchi Doll. The published image shows Mattel’s collectible doll made in the likeness of Kristi Yamaguchi. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-inspiring-women-kristi-yamaguchi-doll-hrm40",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/nvkx83nbwyprjyy5ao8v.jpg?width=1000"
+    },
+    {
+      "file": "art/wilma-mankiller-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Principal Chief Wilma Mankiller Doll. The published image shows Mattel’s collectible doll made in the likeness of Wilma Mankiller. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-inspiring-women-principal-chief-wilma-mankiller-doll-hmt92",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/products/iwuhc60cg9c6ryky39wq_89873f03-2017-4383-9a6f-84f4fdc2be14.jpg?width=1000"
+    },
+    {
+      "file": "art/wilma-mankiller-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Principal Chief Wilma Mankiller Doll. The published image shows Mattel’s collectible doll made in the likeness of Wilma Mankiller. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-inspiring-women-principal-chief-wilma-mankiller-doll-hmt92",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/products/iwuhc60cg9c6ryky39wq_89873f03-2017-4383-9a6f-84f4fdc2be14.jpg?width=1000"
+    },
+    {
+      "file": "art/celia-cruz-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Celia Cruz Doll. The published image shows Mattel’s collectible doll made in the likeness of Celia Cruz. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-inspiring-women-celia-cruz-doll-hjx31",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/isesqdhabuxs2zil59tl.jpg?width=1000"
+    },
+    {
+      "file": "art/celia-cruz-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Celia Cruz Doll. The published image shows Mattel’s collectible doll made in the likeness of Celia Cruz. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-inspiring-women-celia-cruz-doll-hjx31",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/isesqdhabuxs2zil59tl.jpg?width=1000"
+    },
+    {
+      "file": "art/anna-may-wong-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Anna May Wong Doll. The published image shows Mattel’s collectible doll made in the likeness of Anna May Wong. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-inspiring-women-anna-may-wong-doll-hmt98",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/ryxnlklzca75xgzbw9ua.jpg?width=1000"
+    },
+    {
+      "file": "art/anna-may-wong-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Anna May Wong Doll. The published image shows Mattel’s collectible doll made in the likeness of Anna May Wong. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-inspiring-women-anna-may-wong-doll-hmt98",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/ryxnlklzca75xgzbw9ua.jpg?width=1000"
+    },
+    {
+      "file": "art/bessie-coleman-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Bessie Coleman Doll. The published image shows Mattel’s collectible doll made in the likeness of Bessie Coleman. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-signature-inspiring-women-doll-hjx37",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/phwsfen6hf36slz1p3bt.jpg?width=1000"
+    },
+    {
+      "file": "art/bessie-coleman-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Barbie Inspiring Women Bessie Coleman Doll. The published image shows Mattel’s collectible doll made in the likeness of Bessie Coleman. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-signature-inspiring-women-doll-hjx37",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/phwsfen6hf36slz1p3bt.jpg?width=1000"
+    },
+    {
+      "file": "art/madam-c-j-walker-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Inspiring Women Madam C.J. Walker Barbie Doll. The published image shows Mattel’s collectible doll made in the likeness of Madam C. J. Walker. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-signature-madam-cj-walker-barbie-inspiring-women-doll-hlm19",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/products/ow6aquz8iussqxs7c94l_608c78bb-d021-41ab-a259-a0f0908d422f.jpg?width=1000"
+    },
+    {
+      "file": "art/madam-c-j-walker-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Inspiring Women Madam C.J. Walker Barbie Doll. The published image shows Mattel’s collectible doll made in the likeness of Madam C. J. Walker. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-signature-madam-cj-walker-barbie-inspiring-women-doll-hlm19",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/products/ow6aquz8iussqxs7c94l_608c78bb-d021-41ab-a259-a0f0908d422f.jpg?width=1000"
+    },
+    {
+      "file": "art/jane-goodall-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Dr. Jane Goodall Barbie Inspiring Women Doll. The published image shows Mattel’s collectible doll made in the likeness of Jane Goodall. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/dr-jane-goodall-barbie-inspiring-women-doll-hcb82",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/products/n7bnob8jvzz3o83s8bza.jpg?width=1000"
+    },
+    {
+      "file": "art/jane-goodall-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Dr. Jane Goodall Barbie Inspiring Women Doll. The published image shows Mattel’s collectible doll made in the likeness of Jane Goodall. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/dr-jane-goodall-barbie-inspiring-women-doll-hcb82",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/products/n7bnob8jvzz3o83s8bza.jpg?width=1000"
+    },
+    {
+      "file": "art/ida-b-wells-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Ida B. Wells Barbie Inspiring Women Doll. The published image shows Mattel’s collectible doll made in the likeness of Ida B. Wells. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-inspiring-women-ida-b-wells-hcb81",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/products/xcnwwn0b2xdlytazoius.png?width=1000"
+    },
+    {
+      "file": "art/ida-b-wells-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Ida B. Wells Barbie Inspiring Women Doll. The published image shows Mattel’s collectible doll made in the likeness of Ida B. Wells. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/barbie-inspiring-women-ida-b-wells-hcb81",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/products/xcnwwn0b2xdlytazoius.png?width=1000"
+    },
+    {
+      "file": "art/billie-jean-king-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Billie Jean King Barbie Inspiring Women Series Doll. The published image shows Mattel’s collectible doll made in the likeness of Billie Jean King. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/billie-jean-king-barbie-inspiring-women-series-doll-ght85",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/f28cl6q9pj7hnk193413.png?width=1000"
+    },
+    {
+      "file": "art/billie-jean-king-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Billie Jean King Barbie Inspiring Women Series Doll. The published image shows Mattel’s collectible doll made in the likeness of Billie Jean King. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/billie-jean-king-barbie-inspiring-women-series-doll-ght85",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/f28cl6q9pj7hnk193413.png?width=1000"
+    },
+    {
+      "file": "art/rosa-parks-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Rosa Parks Barbie Inspiring Women Doll. The published image shows Mattel’s collectible doll made in the likeness of Rosa Parks. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/rosa-parks-barbie-inspiring-women-doll-fxd76",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/k6nasezjzuqbnajcacq9.png?width=1000"
+    },
+    {
+      "file": "art/rosa-parks-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Rosa Parks Barbie Inspiring Women Doll. The published image shows Mattel’s collectible doll made in the likeness of Rosa Parks. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/rosa-parks-barbie-inspiring-women-doll-fxd76",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/k6nasezjzuqbnajcacq9.png?width=1000"
+    },
+    {
+      "file": "art/sally-ride-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Sally Ride Barbie Inspiring Women Doll. The published image shows Mattel’s collectible doll made in the likeness of Sally Ride. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/sally-ride-barbie-inspiring-women-doll-fxd77",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/j3xprgnxbmivljdjhb8y.png?width=1000"
+    },
+    {
+      "file": "art/sally-ride-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Sally Ride Barbie Inspiring Women Doll. The published image shows Mattel’s collectible doll made in the likeness of Sally Ride. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/sally-ride-barbie-inspiring-women-doll-fxd77",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/files/j3xprgnxbmivljdjhb8y.png?width=1000"
+    },
+    {
+      "file": "art/florence-nightingale-doll-hero.webp",
+      "credit": "Mattel Creations product photography for the Florence Nightingale Barbie Inspiring Women Doll. The published image shows Mattel’s collectible doll made in the likeness of Florence Nightingale. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/florence-nightingale-barbie-inspiring-women-doll-ght87",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/products/viamgwqu1cmwecnjvg5r.png?width=1000"
+    },
+    {
+      "file": "art/florence-nightingale-doll-1.webp",
+      "credit": "Mattel Creations product photography for the Florence Nightingale Barbie Inspiring Women Doll. The published image shows Mattel’s collectible doll made in the likeness of Florence Nightingale. It is a photograph of the doll, rather than a portrait photograph of the person.",
+      "source": "https://creations.mattel.com/products/florence-nightingale-barbie-inspiring-women-doll-ght87",
+      "sourceImage": "https://cdn.shopify.com/s/files/1/0568/1132/3597/products/viamgwqu1cmwecnjvg5r.png?width=1000"
+    }
+  ]
+}

@@ -45,7 +45,7 @@ def test_progress_view_is_public_and_write_credentials_are_scoped(portal):
     assert client.get(base+'/manage', headers=first_auth).status_code == 200
     assert client.get(base+f"/students/{first['id']}", headers=second_auth).status_code == 403
     assert client.delete(base+'/manage', headers=second_auth).status_code == 403
-    assert len(client.get(base+'/manage', headers=manage(item)).json()['students']) == 2
+    assert len(client.get(base+'/manage', headers=manage(item)).json()['students']) == 3
     assert client.get(base+f"/students/{second['id']}", headers=second_auth).status_code == 200
 
 
@@ -193,8 +193,8 @@ def test_limits_and_cross_origin_requests(portal):
 def test_max_students_and_management_references_are_not_keys(portal):
     client, _, db = portal
     item = assignment(client)
-    numbers = [student(client, item)[0]['number'] for _ in range(100)]
-    assert set(numbers) == set(range(100))
+    numbers = [student(client, item)[0]['number'] for _ in range(99)]
+    assert set(numbers) == set(range(1,100))
     assert client.post(f"/api/assignments/{item['id']}/join", json={'credential': secrets.token_urlsafe(32)}).status_code == 409
     assert client.patch(f"/api/assignments/{item['id']}/manage", json={'closed':True}, headers={'Authorization': f"Bearer {item['reference']}"}).status_code == 403
 
@@ -242,7 +242,7 @@ def test_assignment_link_and_uuid_find_public_progress_without_identity(portal):
         assert response.status_code==200
         assert response.json()['assignments'][0]['id']==item['id']
     public=client.get(f"/api/assignments/{item['id']}/manage").json()
-    assert public['students'][0]['number']==child['number']
+    assert [s['number'] for s in public['students']]==[0,child['number']]
     assert 'managementToken' not in public and 'teacherNumber' not in public
     assert client.patch(f"/api/assignments/{item['id']}/manage",json={'closed':True}).status_code==403
     assert client.delete(f"/api/assignments/{item['id']}/manage").status_code==403
@@ -295,16 +295,16 @@ def test_student_count_means_allocated_ids_even_without_answers_or_after_complet
     client,_,_=portal
     item=assignment(client)
     path='/api/assignments/'+item['id']
-    assert client.get(path).json()['studentCount']==0
+    assert client.get(path).json()['studentCount']==1
     child,auth=student(client,item,'a'*43)
     assert child['answers']==[]
-    assert client.get(path).json()['studentCount']==1
-    assert student(client,item,'a'*43)[0]['id']==child['id']
-    assert client.get('/api/assignments',params={'ids':item['id']}).json()['assignments'][0]['studentCount']==1
-    client.put(path+'/students/'+child['id'],headers=auth,json={'revision':1,'answers':[],'completed':True})
-    assert client.get('/api/assignments').json()['assignments'][0]['studentCount']==1
-    student(client,item,'b'*43)
     assert client.get(path).json()['studentCount']==2
+    assert student(client,item,'a'*43)[0]['id']==child['id']
+    assert client.get('/api/assignments',params={'ids':item['id']}).json()['assignments'][0]['studentCount']==2
+    client.put(path+'/students/'+child['id'],headers=auth,json={'revision':1,'answers':[],'completed':True})
+    assert client.get('/api/assignments').json()['assignments'][0]['studentCount']==2
+    student(client,item,'b'*43)
+    assert client.get(path).json()['studentCount']==3
 
 
 def test_a_stale_tab_cannot_erase_shared_progress(portal):
@@ -394,3 +394,26 @@ def test_any_order_last_difficulty_does_not_finish_stage_early(portal):
         row = client.put(path, json={**body, 'level': level}, headers=auth).json()['answers'][0]
         assert bool(row['correct']) == (level == 3)
     assert set(row['levels']) == {'2', '3', '4'}
+
+
+def test_creator_zero_is_private_and_tracks_answers(portal):
+    client, _, db = portal
+    item = assignment(client, questionOrder='sequential')
+    creator, auth = student(client, item, item['creatorKey'])
+    assert creator['number'] == 0
+    learner, learner_auth = student(client, item)
+    assert learner['number'] > 0
+    url = '/api/assignments/' + item['id']
+    update = {'revision': 1, 'attemptId': creator['attemptId'], 'answers': [{'index': 3, 'correct': True, 'checks': 1}]}
+    target = url + '/students/' + creator['id']
+    assert client.put(target, json=update, headers=learner_auth).status_code == 403
+    assert client.put(target, json=update, headers=auth).status_code == 200
+    view = client.get(url + '/manage').json()
+    assert view['students'][0]['correct'] == 1
+    assert view['students'][1]['answers'] == []
+    assert view['recipe']['questionOrder'] == 'sequential'
+    assert item['creatorKey'] not in str(view)
+    assert item['creatorKey'] not in client.get(url).text
+    with db.connect() as tx:
+        tx.execute('UPDATE participants SET number=0 WHERE id=?', (learner['id'],))
+    assert client.get(url + '/students/' + learner['id'], headers=learner_auth).json()['number'] == 100

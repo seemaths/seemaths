@@ -1,0 +1,2475 @@
+{
+  "characters": [
+    {
+      "id": "diwali",
+      "name": "Diwali",
+      "description": "Families light diyas and make colourful rangoli during Diwali.",
+      "poses": [
+        "art/diwali-1.webp",
+        "art/diwali-2.webp",
+        "art/diwali-3.webp"
+      ],
+      "hero": "art/diwali-hero.webp",
+      "title": "The Rangoli of Lights",
+      "credit": "Subharnab Majumdar",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Rangoli_of_Lights.jpg",
+      "about": "Diwali is celebrated by Hindu, Jain and Sikh communities, among others, with stories and customs that vary by region and faith. Small oil lamps called diyas brighten homes. Families may draw designs on the ground, visit friends and share festive sweets.\n\nThe word Diwali comes from a term meaning a row of lamps. In parts of northern India, lamps are connected with Rama’s return to Ayodhya; elsewhere other figures and events are central. Jain communities commemorate Mahavira’s liberation at this time. Sikh communities mark Bandi Chhor Divas around the same season. Asking which tradition a family follows helps explain the variety.",
+      "biography": "https://en.wikipedia.org/wiki/Diwali",
+      "references": [
+        {
+          "label": "Wikipedia · Diwali",
+          "url": "https://en.wikipedia.org/wiki/Diwali"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Diwali-Hindu-festival"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “The Rangoli of Lights” and gives the creator credit as Subharnab Majumdar. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "hanukkah",
+      "name": "Hanukkah",
+      "description": "Across eight nights, families light candles and celebrate together.",
+      "poses": [
+        "art/hanukkah-1.webp",
+        "art/hanukkah-2.webp",
+        "art/hanukkah-3.webp"
+      ],
+      "hero": "art/hanukkah-hero.webp",
+      "title": "Hanukkah lights and sufganiyot",
+      "credit": "YB13D",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanukkah_%D7%97%D7%92_%D7%97%D7%A0%D7%95%D7%9B%D7%94.jpg",
+      "about": "Hanukkah remembers the rededication of the ancient Jewish Temple in Jerusalem. A traditional story tells of a small supply of oil lasting eight days. For eight nights families add lights to a special lamp called a hanukkiah, and many share foods cooked in oil.\n\nA hanukkiah has room for eight festival lights and a ninth light called the shamash, which helps kindle the others. Candles and oil are both used. A spinning top called a dreidel appears in a familiar holiday game. Hanukkah begins on the twenty-fifth of Kislev in the Hebrew calendar, so its dates in December or late November change.",
+      "biography": "https://en.wikipedia.org/wiki/Hanukkah",
+      "references": [
+        {
+          "label": "Wikipedia · Hanukkah",
+          "url": "https://en.wikipedia.org/wiki/Hanukkah"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Hanukkah"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Hanukkah lights and sufganiyot” and gives the creator credit as YB13D. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "eid",
+      "name": "Eid al-Fitr",
+      "description": "After Ramadan, families and friends gather for prayers and a shared feast.",
+      "poses": [
+        "art/eid-1.webp",
+        "art/eid-2.webp",
+        "art/eid-3.webp"
+      ],
+      "hero": "art/eid-hero.webp",
+      "title": "Eid al-Fitr prayer in Bandar Torkaman",
+      "credit": "Moein Motlagh",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eid_al-Fitr_prayer,_Bandar_Torkaman_-_26_June_2017_05.jpg",
+      "about": "Eid al-Fitr begins when the fasting month of Ramadan ends. Many Muslim families gather for a special morning prayer, visit relatives and share festive dishes. Giving to people in need is part of the celebration, so more of the community can take part.\n\nThe first day of Shawwal in the Islamic calendar is the beginning of Eid al-Fitr. Since the calendar follows lunar months, Eid moves through the seasons when measured on a solar calendar. Eid dishes differ around the world, from sweet vermicelli in South Asia to small pastries elsewhere. A familiar greeting is “Eid Mubarak,” wishing someone a blessed festival.",
+      "biography": "https://en.wikipedia.org/wiki/Eid_al-Fitr",
+      "references": [
+        {
+          "label": "Wikipedia · Eid al-Fitr",
+          "url": "https://en.wikipedia.org/wiki/Eid_al-Fitr"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Eid-al-Fitr"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Eid al-Fitr prayer in Bandar Torkaman” and gives the creator credit as Moein Motlagh. The source lists the work under CC BY 4.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "vesak",
+      "name": "Vesak",
+      "description": "Buddhist communities celebrate the Buddha’s life with lanterns, offerings and reflection.",
+      "poses": [
+        "art/vesak-1.webp",
+        "art/vesak-2.webp",
+        "art/vesak-3.webp"
+      ],
+      "hero": "art/vesak-hero.webp",
+      "title": "Vesak lanterns",
+      "credit": "Dilanja Manorathna",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lanterns_for_vesak.jpg",
+      "about": "On Vesak, many Buddhists commemorate the Buddha's birth, awakening and passing. Families may visit temples, offer flowers, light lanterns or do something generous for others. The date follows a lunar calendar, and the ways people mark it vary across countries and traditions.\n\nThe name is connected with a month called Vaisakha. The full moon in this part of the calendar holds special importance in many Buddhist traditions. At some temples worshippers pour water over a small image of the infant Buddha. Giving food or supplies to others can be as important to a family’s observance as decorating a temple.",
+      "biography": "https://en.wikipedia.org/wiki/Vesak",
+      "references": [
+        {
+          "label": "Wikipedia · Vesak",
+          "url": "https://en.wikipedia.org/wiki/Vesak"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Wesak"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Vesak lanterns” and gives the creator credit as Dilanja Manorathna. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "christmas",
+      "name": "Christmas",
+      "description": "Christians celebrate the birth of Jesus. Lights and songs bring communities together.",
+      "poses": [
+        "art/christmas-1.webp",
+        "art/christmas-2.webp",
+        "art/christmas-3.webp"
+      ],
+      "hero": "art/christmas-hero.webp",
+      "title": "Christmas market in Frankfurt",
+      "credit": "Dr. Thomas Liptak",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_Frankfurter_Weihnachtsmarkt_(2025)_1.jpg",
+      "about": "Christmas celebrates the birth of Jesus in Christian tradition. Churches and homes may display a Nativity scene that tells the story of his birth in Bethlehem. Carols, special foods and visits with family take different forms in different parts of the world.\n\nAccounts of the Nativity in the Gospels of Matthew and Luke supply different details familiar from Christmas scenes. Luke tells of shepherds who hear the news; Matthew describes visiting wise men. In many Western churches Advent is the season of preparation. Christian communities use different calendars, so their Christmas services do not all fall on the same civil date.",
+      "biography": "https://en.wikipedia.org/wiki/Christmas",
+      "references": [
+        {
+          "label": "Wikipedia · Christmas",
+          "url": "https://en.wikipedia.org/wiki/Christmas"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Christmas"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Christmas market in Frankfurt” and gives the creator credit as Dr. Thomas Liptak. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "gurpurab",
+      "name": "Guru Nanak Gurpurab",
+      "description": "Sikhs celebrate Guru Nanak’s birth with prayers, music and shared meals.",
+      "poses": [
+        "art/gurpurab-1.webp",
+        "art/gurpurab-2.webp",
+        "art/gurpurab-3.webp"
+      ],
+      "hero": "art/gurpurab-hero.webp",
+      "title": "The illuminated Akal Takht in Amritsar",
+      "credit": "Giridhar Appaji Nag Y from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Akal_Takht_illuminated,_in_Harmandir_Sahib_complex,_Amritsar.jpg",
+      "about": "A gurpurab honours a Sikh Guru. On Guru Nanak's birth celebration, communities gather to hear readings from the Guru Granth Sahib and sing hymns. Some hold neighbourhood processions, and volunteers cook and serve langar for everyone who comes.\n\nGurpurab processions often include people singing kirtan, the musical performance of sacred hymns. A celebration may include an akhand path, a continuous reading of the entire scripture shared among readers. Nankana Sahib in present-day Pakistan is closely associated with Guru Nanak’s birth. Sikh communities hold celebrations there and in gurdwaras around the world.",
+      "biography": "https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab",
+      "references": [
+        {
+          "label": "Wikipedia · Guru Nanak Gurpurab",
+          "url": "https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/gurpurab"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “The illuminated Akal Takht in Amritsar” and gives the creator credit as Giridhar Appaji Nag Y from Bangalore, India. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "nowruz",
+      "name": "Nowruz",
+      "description": "Spring arrives with Nowruz. A haft-seen table holds symbols of renewal.",
+      "poses": [
+        "art/nowruz-1.webp",
+        "art/nowruz-2.webp",
+        "art/nowruz-3.webp"
+      ],
+      "hero": "art/nowruz-hero.webp",
+      "title": "Haft-seen for Nowruz",
+      "credit": "Katzenfee50",
+      "license": "CC0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Haft-sin,_Nowruz,_Still-life-3205068.jpg",
+      "about": "Nowruz marks the spring equinox and a new year for people in Iran, Central Asia and other parts of the world. Many Iranian families prepare a haft-seen table with seven objects whose Persian names begin with the same sound. Visits, food and new growth are familiar themes.\n\nFresh green sprouts on an Iranian haft-seen table offer a visible sign of growth. Families may start the seeds before the new year and watch them grow taller each day. Nowruz is celebrated in many languages, and a haft-seen table is one tradition among several. Outdoor gatherings, music and special dishes take different forms across its wide geographical range.",
+      "biography": "https://en.wikipedia.org/wiki/Nowruz",
+      "references": [
+        {
+          "label": "Wikipedia · Nowruz",
+          "url": "https://en.wikipedia.org/wiki/Nowruz"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Noruz"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Haft-seen for Nowruz” and gives the creator credit as Katzenfee50. The file record lists a CC0 public-domain dedication. The creator and original file are identified here so readers can trace the image. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "sukkot",
+      "name": "Sukkot",
+      "description": "During Sukkot, families gather in a sukkah, a shelter with a leafy roof.",
+      "poses": [
+        "art/sukkot-1.webp",
+        "art/sukkot-2.webp",
+        "art/sukkot-3.webp"
+      ],
+      "hero": "art/sukkot-hero.webp",
+      "title": "Decorating a sukkah in Tel Aviv",
+      "credit": "U.S. Embassy Tel Aviv",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_U.S._Embassy_Tel_Aviv_-_Sukkot2011No.075.jpg",
+      "about": "Sukkot is a Jewish harvest festival that also recalls the Israelites' journey through the wilderness. A sukkah is a temporary shelter roofed with cut greenery. Families may decorate one, welcome guests and eat meals under its roof during the festival.\n\nAnother distinctive observance brings together four species of plants, including a citron called an etrog. The others are palm, myrtle and willow. The festival begins on the fifteenth day of the Hebrew month of Tishrei, soon after Yom Kippur. Its shelters and gathered plants connect memories of a journey with the rhythms of an agricultural year.",
+      "biography": "https://en.wikipedia.org/wiki/Sukkot",
+      "references": [
+        {
+          "label": "Wikipedia · Sukkot",
+          "url": "https://en.wikipedia.org/wiki/Sukkot"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Sukkoth-Judaism"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Decorating a sukkah in Tel Aviv” and gives the creator credit as U.S. Embassy Tel Aviv. The source lists the work under CC BY-SA 2.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "holi",
+      "name": "Holi",
+      "description": "People welcome spring with music and clouds of coloured powder.",
+      "about": "During Holi, many communities in India and beyond gather to sing, play and share food. In some places a bonfire the evening before recalls the story of Prahlada and Holika. The festival can look quite different from one town or family to the next.\n\nThe dry colours thrown during play are often called gulal. In the region of Braj, traditions of Krishna and Radha are closely associated with Holi. Music, processions and visits can extend the festivities beyond a single day. Because Holi follows a lunisolar calendar, its spring date moves around on the calendar used for most school timetables.",
+      "biography": "https://en.wikipedia.org/wiki/Holi",
+      "hero": "art/holi-hero.webp",
+      "poses": [
+        "art/holi-card.webp"
+      ],
+      "title": "Children playing Holi in Karnataka, India (2018)",
+      "credit": "S0820A",
+      "source": "https://commons.wikimedia.org/wiki/File:Children_playing_Holi_in_Karnataka,_India_(2018).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Holi",
+          "url": "https://en.wikipedia.org/wiki/Holi"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Holi"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Children playing Holi in Karnataka, India (2018)” and gives the creator credit as S0820A. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "ganesh-chaturthi",
+      "name": "Ganesh Chaturthi",
+      "description": "Families and neighbourhoods welcome images of Ganesha.",
+      "about": "Ganesha is the elephant-headed Hindu deity associated with beginnings and wisdom. For this festival, artists shape and decorate images that people visit with songs, flowers and sweets. Many celebrations end with a procession and the immersion of a clay image in water.\n\nAn image may be welcomed into one household or placed in a large neighbourhood pavilion. Modak, a sweet dumpling, is particularly associated with Ganesha. The festival takes its name from chaturthi, the fourth lunar day. In Maharashtra the public processions have also become important occasions for neighbourhood musicians and artists to work together.",
+      "biography": "https://en.wikipedia.org/wiki/Ganesh_Chaturthi",
+      "hero": "art/ganesh-chaturthi-hero.webp",
+      "poses": [
+        "art/ganesh-chaturthi-card.webp"
+      ],
+      "title": "Ganesh pundal",
+      "credit": "Ketandelhiwala",
+      "source": "https://commons.wikimedia.org/wiki/File:Ganesh_pundal.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Ganesh Chaturthi",
+          "url": "https://en.wikipedia.org/wiki/Ganesh_Chaturthi"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Ganesh-Chaturthi"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Ganesh pundal” and gives the creator credit as Ketandelhiwala. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "durga-puja",
+      "name": "Durga Puja",
+      "description": "Artists build elaborate temporary spaces to welcome the goddess Durga.",
+      "about": "In Kolkata and other communities, teams of makers spend months preparing images, decorations and gathering places called pandals. Families visit them together during the festival. After the celebrations, processions carry the images towards water for immersion.\n\nIn Hindu tradition Durga’s victory over the buffalo demon Mahishasura is one of the stories remembered. Makers model and paint figures, build structures and plan how a visitor will experience them. A pandal might resemble a familiar building or present a new idea through light and colour. Durga Puja in Kolkata is recognised by UNESCO as living cultural heritage.",
+      "biography": "https://en.wikipedia.org/wiki/Durga_Puja",
+      "hero": "art/durga-puja-hero.webp",
+      "poses": [
+        "art/durga-puja-card.webp"
+      ],
+      "title": "বাগবাজার সার্বজনীন দুর্গোৎসব ২০১৮",
+      "credit": "Subhrajyoti07",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A8_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A7%8B%E0%A7%8E%E0%A6%B8%E0%A6%AC_%E0%A7%A8%E0%A7%A6%E0%A7%A7%E0%A7%AE.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Durga Puja",
+          "url": "https://en.wikipedia.org/wiki/Durga_Puja"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Durga-Puja"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “বাগবাজার সার্বজনীন দুর্গোৎসব ২০১৮” and gives the creator credit as Subhrajyoti07. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "pongal-festival",
+      "name": "Pongal",
+      "description": "Tamil families give thanks for the harvest by cooking newly gathered rice.",
+      "about": "The Tamil word pongal refers to boiling over. During the festival, rice cooks in a pot with milk, and its rising foam is a welcome sign of abundance. Different days honour the sun and the cattle that help with farming.\n\nPongal comes near the beginning of the Tamil month of Thai, in January. Kolam designs, often drawn at doorways, can form part of the preparations. Mattu Pongal gives a special place to cattle, reflecting their role in agricultural work. Across the festival, a pot of rice, sunlight and farm animals each tell a different part of the harvest story.",
+      "biography": "https://en.wikipedia.org/wiki/Pongal_(festival)",
+      "hero": "art/pongal-festival-hero.webp",
+      "poses": [
+        "art/pongal-festival-card.webp"
+      ],
+      "title": "Pongal fest",
+      "credit": "Saral Shots",
+      "source": "https://commons.wikimedia.org/wiki/File:Pongal_fest.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Pongal",
+          "url": "https://en.wikipedia.org/wiki/Pongal_(festival)"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Pongal"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Pongal fest” and gives the creator credit as Saral Shots. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "onam",
+      "name": "Onam",
+      "description": "Flower designs and a shared meal help mark Onam in Kerala.",
+      "about": "In a well-loved story, the generous king Mahabali visits his people at Onam. Families may arrange colourful petals in circular designs called pookkalam. An Onam feast, or sadya, brings many dishes together, often served on a banana leaf.\n\nOnam takes place in the Malayalam calendar month of Chingam. In Kerala, boat races, dance and games can accompany the season of gatherings. In the story of Mahabali, the king’s return gives people a reason to welcome a visitor with flowers and a meal. A particular family’s celebration may include only some of these customs.",
+      "biography": "https://en.wikipedia.org/wiki/Onam",
+      "hero": "art/onam-hero.webp",
+      "poses": [
+        "art/onam-card.webp"
+      ],
+      "title": "Onapookkalam",
+      "credit": "Challiyan at Malayalam Wikipedia",
+      "source": "https://commons.wikimedia.org/wiki/File:Onapookkalam.jpg",
+      "license": "CC BY 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+      "references": [
+        {
+          "label": "Wikipedia · Onam",
+          "url": "https://en.wikipedia.org/wiki/Onam"
+        },
+        {
+          "label": "Kerala Tourism · flower designs",
+          "url": "https://www.keralatourism.org/onam/onam-rituals/ona-pookkalam"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Onapookkalam” and gives the creator credit as Challiyan at Malayalam Wikipedia. The source lists the work under CC BY 2.5, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "makar-sankranti",
+      "name": "Makar Sankranti",
+      "description": "This Indian festival follows the sun's passage into Capricorn.",
+      "about": "Around the January harvest season, regions mark Makar Sankranti in different ways. People may fly kites in Gujarat, share sesame sweets in Maharashtra or bathe in rivers. Looking at local customs reveals how one date can hold many different celebrations.\n\nIts name refers to a transition in the sun’s position, which is why the festival stays close to the same January date each year. In contrast, many other festivals move more noticeably against a solar calendar. Sesame seeds and jaggery are combined in several regional sweets. The foods reflect what people harvest, grow and share locally.",
+      "biography": "https://en.wikipedia.org/wiki/Makar_Sankranti",
+      "hero": "art/makar-sankranti-hero.webp",
+      "poses": [
+        "art/makar-sankranti-card.webp"
+      ],
+      "title": "Photo of makar sankranti devootees",
+      "credit": "Abhay12253",
+      "source": "https://commons.wikimedia.org/wiki/File:Photo_of_makar_sankranti_devootees.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Makar Sankranti",
+          "url": "https://en.wikipedia.org/wiki/Makar_Sankranti"
+        },
+        {
+          "label": "Gujarat Tourism · festivals",
+          "url": "https://www.gujarattourism.com/content/dam/gujrattourism/images/ebroucher/Gujarat%20brochures_Festivals.pdf"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Photo of makar sankranti devootees” and gives the creator credit as Abhay12253. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "loy-krathong",
+      "name": "Loy Krathong",
+      "description": "People float small decorated baskets on the water in Thailand.",
+      "about": "A krathong is a small float, traditionally made with plant materials and decorated with flowers and a candle. On a full-moon evening, families gather beside rivers and ponds. For many participants the gesture expresses gratitude for water.\n\nThe date falls in the twelfth lunar month of the traditional Thai calendar. At dusk the reflections of many small lights can make a river or pond look very different from its daytime appearance. In northern Thailand the season also includes Yi Peng, famous for lanterns. The two festivals can coincide while keeping their own local customs.",
+      "biography": "https://en.wikipedia.org/wiki/Loy_Krathong",
+      "hero": "art/loy-krathong-hero.webp",
+      "poses": [
+        "art/loy-krathong-card.webp"
+      ],
+      "title": "Thai people setting their candle-lit krathongs in the Ping river at night during Loy Krathong 2015-10 (22715933524)",
+      "credit": "John Shedrick from Chiang Mai, Thailand",
+      "source": "https://commons.wikimedia.org/wiki/File:Thai_people_setting_their_candle-lit_krathongs_in_the_Ping_river_at_night_during_Loy_Krathong_2015-10_(22715933524).jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "references": [
+        {
+          "label": "Wikipedia · Loy Krathong",
+          "url": "https://en.wikipedia.org/wiki/Loy_Krathong"
+        },
+        {
+          "label": "Tourism Authority of Thailand",
+          "url": "https://www.tatnews.org/2026/11/loi-krathong-2026-lights-up-thailands-rivers-and-historic-cities/"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Thai people setting their candle-lit krathongs in the Ping river at night during Loy Krathong 2015-10 (22715933524)” and gives the creator credit as John Shedrick from Chiang Mai, Thailand. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "songkran-thailand",
+      "name": "Songkran",
+      "description": "Water and family visits mark the traditional Thai New Year.",
+      "about": "In April, families return home, visit temples and pay respect to elders. Gently pouring water over the hands can express a wish for good fortune. The festival is also known for its lively outdoor water celebrations.\n\nThe word Songkran is related to a Sanskrit term for a transition. Images of the Buddha may be bathed with water during New Year observances. Giving food to monks and cleaning homes are other ways of marking a fresh start. These quieter traditions help explain why water has meaning beyond the large street gatherings seen in photographs.",
+      "biography": "https://en.wikipedia.org/wiki/Songkran_(Thailand)",
+      "hero": "art/songkran-thailand-hero.webp",
+      "poses": [
+        "art/songkran-thailand-card.webp"
+      ],
+      "title": "Songkran Day @ Chiangmai Wall",
+      "credit": "Khunmoohan",
+      "source": "https://commons.wikimedia.org/wiki/File:Songkran_Day_@_Chiangmai_Wall.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Songkran",
+          "url": "https://en.wikipedia.org/wiki/Songkran_(Thailand)"
+        },
+        {
+          "label": "UNESCO cultural heritage",
+          "url": "https://ich.unesco.org/en/RL/songkran-in-thailand-traditional-thai-new-year-festival-01719"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Songkran Day @ Chiangmai Wall” and gives the creator credit as Khunmoohan. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "obon",
+      "name": "Obon",
+      "description": "Japanese families remember their ancestors during Obon.",
+      "about": "Families may return to a hometown, visit graves or light lanterns in remembrance. Communities hold Bon Odori dances, often in a circle around a raised platform. Dance steps and songs differ from place to place, and people of many ages join in.\n\nIn some places welcoming and farewell fires mark the beginning and end of the observance. Near Kyoto, large fires on mountainsides are associated with the close of the season. Obon may take place in July or August depending on local calendars and custom. It is both a family occasion and a reason for communities to gather in public spaces.",
+      "biography": "https://en.wikipedia.org/wiki/Obon",
+      "hero": "art/obon-hero.webp",
+      "poses": [
+        "art/obon-card.webp"
+      ],
+      "title": "Bon Dance in Keei, Hawaii",
+      "credit": "Yoshi Canopus",
+      "source": "https://commons.wikimedia.org/wiki/File:Bon_Dance_in_Keei,_Hawaii.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Obon",
+          "url": "https://en.wikipedia.org/wiki/Obon"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Bon-Japanese-festival"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Bon Dance in Keei, Hawaii” and gives the creator credit as Yoshi Canopus. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "lantern-festival",
+      "name": "Lantern Festival",
+      "description": "Lanterns shine on the first full moon of the Chinese lunisolar year.",
+      "about": "The fifteenth day of the first month brings the Chinese New Year season to a close. People gather to look at lanterns and sometimes solve riddles written on them. Round rice dumplings called tangyuan or yuanxiao are traditional foods for the occasion.\n\nLantern makers use frames, paper or fabric and lights to create forms ranging from a simple globe to a large animal. A riddle attached to a lantern gives visitors something to puzzle over as they look. In the lunar calendar the beginning of a month lies near a new moon, so a celebration on the fifteenth comes near a full moon.",
+      "biography": "https://en.wikipedia.org/wiki/Lantern_Festival",
+      "hero": "art/lantern-festival-hero.webp",
+      "poses": [
+        "art/lantern-festival-card.webp"
+      ],
+      "title": "Lantern Festival in Taiwan at night 5",
+      "credit": "-Zest",
+      "source": "https://commons.wikimedia.org/wiki/File:Lantern_Festival_in_Taiwan_at_night_5.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Lantern Festival",
+          "url": "https://en.wikipedia.org/wiki/Lantern_Festival"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Lantern-Festival"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Lantern Festival in Taiwan at night 5” and gives the creator credit as -Zest. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "mid-autumn-festival",
+      "name": "Mid-Autumn Festival",
+      "description": "Families gather to enjoy the full moon and share mooncakes.",
+      "about": "The festival falls on the fifteenth day of the eighth month in the Chinese calendar. Moon watching, lanterns and stories about Chang’e are part of many celebrations. In Vietnam the occasion is especially associated with children, lantern processions and lion dances.\n\nMooncakes may have different fillings, shapes and crusts in different regions. Their round form is often associated with coming together as a family. The eighth lunar month belongs to autumn in the traditional Chinese calendar. The festival travels with communities abroad, so a family in the Southern Hemisphere might celebrate this autumn tradition during its local spring.",
+      "biography": "https://en.wikipedia.org/wiki/Mid-Autumn_Festival",
+      "hero": "art/mid-autumn-festival-hero.webp",
+      "poses": [
+        "art/mid-autumn-festival-card.webp"
+      ],
+      "title": "Mid-Autumn Festival-beijing",
+      "credit": "Shizhao",
+      "source": "https://commons.wikimedia.org/wiki/File:Mid-Autumn_Festival-beijing.jpg",
+      "license": "CC BY-SA 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
+      "references": [
+        {
+          "label": "Wikipedia · Mid-Autumn Festival",
+          "url": "https://en.wikipedia.org/wiki/Mid-Autumn_Festival"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Zhongqiu-Jie"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Mid-Autumn Festival-beijing” and gives the creator credit as Shizhao. The source lists the work under CC BY-SA 2.5. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "dragon-boat-festival",
+      "name": "Dragon Boat Festival",
+      "description": "Teams paddle long boats together to the beat of a drum.",
+      "about": "The festival falls on the fifth day of the fifth month of the Chinese calendar. Many communities remember the poet Qu Yuan, although local traditions tell other stories too. A familiar festival food is zongzi, sticky rice wrapped in leaves.\n\nThe Chinese name Duanwu refers to the festival’s place in the calendar. In a race the drummer helps many paddlers keep time together, so coordination matters as much as strength. Boat shapes, fillings for zongzi and stories remembered at the festival vary from region to region. UNESCO recognises the Dragon Boat festival in China as living cultural heritage.",
+      "biography": "https://en.wikipedia.org/wiki/Dragon_Boat_Festival",
+      "hero": "art/dragon-boat-festival-hero.webp",
+      "poses": [
+        "art/dragon-boat-festival-card.webp"
+      ],
+      "title": "Qing Dynasty Dragon Boat Festival",
+      "credit": "After Wen Jia",
+      "source": "https://commons.wikimedia.org/wiki/File:Qing_Dynasty_Dragon_Boat_Festival.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "references": [
+        {
+          "label": "Wikipedia · Dragon Boat Festival",
+          "url": "https://en.wikipedia.org/wiki/Dragon_Boat_Festival"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Dragon-Boat-festival"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Qing Dynasty Dragon Boat Festival” and gives the creator credit as After Wen Jia. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "purim",
+      "name": "Purim",
+      "description": "Jewish communities read Esther's story and send gifts of food.",
+      "about": "The Book of Esther tells how Esther and Mordecai helped save the Jewish people in ancient Persia. Listeners may make a joyful noise during the reading. Sharing food with friends and giving to people in need are important traditions of the festival.\n\nThe scroll read at Purim is known as the Megillah. Its central characters make difficult choices in the court of a Persian king. Costumes, plays and triangular pastries called hamantaschen are familiar in some communities. The celebration falls in the Hebrew month of Adar, and the reading and gifts have a place alongside the more playful traditions.",
+      "biography": "https://en.wikipedia.org/wiki/Purim",
+      "hero": "art/purim-hero.webp",
+      "poses": [
+        "art/purim-card.webp"
+      ],
+      "title": "Homemade hamantaschen2",
+      "credit": "Yoninah",
+      "source": "https://commons.wikimedia.org/wiki/File:Homemade_hamantaschen2.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "references": [
+        {
+          "label": "Wikipedia · Purim",
+          "url": "https://en.wikipedia.org/wiki/Purim"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Purim"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Homemade hamantaschen2” and gives the creator credit as Yoninah. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "passover",
+      "name": "Passover",
+      "description": "At a seder, Jewish families tell the story of the Exodus.",
+      "about": "The seder is a meal with an order of readings, songs, questions and symbolic foods. Matzah is unleavened bread, and bitter herbs recall the hardship of slavery. Children often ask the Four Questions, inviting everyone at the table to explain what makes the night special.\n\nThe written guide used at the seder is a Haggadah, a word connected with telling. Its pages can contain illustrations, songs and instructions as well as the story. Some families use copies handed down through generations; others choose a new edition. Preparing a seder plate turns parts of the account into objects that guests can see, taste and ask about.",
+      "biography": "https://en.wikipedia.org/wiki/Passover",
+      "hero": "art/passover-hero.webp",
+      "poses": [
+        "art/passover-card.webp"
+      ],
+      "title": "A Seder table setting",
+      "credit": "User:RadRafe~commonswiki",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Seder_table_setting.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "references": [
+        {
+          "label": "Wikipedia · Passover",
+          "url": "https://en.wikipedia.org/wiki/Passover"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Passover"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “A Seder table setting” and gives the creator credit as User:RadRafe~commonswiki. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "rosh-hashanah",
+      "name": "Rosh Hashanah",
+      "description": "The sound of a ram's horn helps welcome the Jewish New Year.",
+      "about": "Rosh Hashanah begins a period of reflection that leads to Yom Kippur. In many communities a shofar is sounded during services. Apples dipped in honey express a hope for a sweet year, and families have their own special foods and greetings.\n\nThe Hebrew name means “head of the year.” It comes at the beginning of the month of Tishrei. A shofar player produces different patterns of notes from a single horn, using breath and lips rather than keys. The days that follow invite people to consider their actions and seek forgiveness as the community approaches Yom Kippur.",
+      "biography": "https://en.wikipedia.org/wiki/Rosh_Hashanah",
+      "hero": "art/rosh-hashanah-hero.webp",
+      "poses": [
+        "art/rosh-hashanah-card.webp"
+      ],
+      "title": "Symbols of Rosh Hashana",
+      "credit": "Gilabrand",
+      "source": "https://commons.wikimedia.org/wiki/File:Symbols_of_Rosh_Hashana.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "references": [
+        {
+          "label": "Wikipedia · Rosh Hashanah",
+          "url": "https://en.wikipedia.org/wiki/Rosh_Hashanah"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Rosh-Hashana"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Symbols of Rosh Hashana” and gives the creator credit as Gilabrand. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "easter",
+      "name": "Easter",
+      "description": "Christians celebrate the resurrection of Jesus at Easter.",
+      "about": "Churches mark Easter with music, prayer and gatherings after Holy Week. Some communities begin with a service at night or at sunrise. Painted eggs are a familiar symbol of new life, and the date of the celebration can differ between Christian calendars.\n\nIn some churches the greeting for Easter is exchanged as a spoken response. Other communities hold a vigil with readings and candles as darkness gives way to morning. The date is calculated using rules tied to spring and the moon in the Northern Hemisphere. Different calendar rules help explain why Eastern and Western celebrations sometimes share a date and sometimes do not.",
+      "biography": "https://en.wikipedia.org/wiki/Easter",
+      "hero": "art/easter-hero.webp",
+      "poses": [
+        "art/easter-card.webp"
+      ],
+      "title": "Chora Anastasis2",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Chora_Anastasis2.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "references": [
+        {
+          "label": "Wikipedia · Easter",
+          "url": "https://en.wikipedia.org/wiki/Easter"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Easter-holiday"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Chora Anastasis2” and gives the creator credit as Unidentified artist. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "saint-lucys-day",
+      "name": "Saint Lucy’s Day",
+      "description": "Candlelit processions and songs mark Saint Lucy's Day.",
+      "about": "The feast of Saint Lucy falls on 13 December. In Sweden, singers in white robes may follow a person wearing a crown of lights. Saffron buns are a familiar treat. The celebrations also connect to Lucia of Syracuse, a Christian saint from Sicily.\n\nThe name Lucia is associated with light, fitting the long December nights in northern Europe. A procession often includes several singers holding individual candles or electric lights. The stories of an early Christian saint travelled far beyond Sicily and became part of Scandinavian winter customs. Local observances can have a different emphasis from a church service honouring the saint.",
+      "biography": "https://en.wikipedia.org/wiki/Saint_Lucy%27s_Day",
+      "hero": "art/saint-lucys-day-hero.webp",
+      "poses": [
+        "art/saint-lucys-day-card.webp"
+      ],
+      "title": "Lucia-13.12.06",
+      "credit": "Claudia Gründer",
+      "source": "https://commons.wikimedia.org/wiki/File:Lucia-13.12.06.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "references": [
+        {
+          "label": "Wikipedia · Saint Lucy’s Day",
+          "url": "https://en.wikipedia.org/wiki/Saint_Lucy%27s_Day"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/St-Lucias-Day"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Lucia-13.12.06” and gives the creator credit as Claudia Gründer. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "timkat",
+      "name": "Timkat",
+      "description": "Ethiopian Orthodox Christians commemorate the baptism of Jesus.",
+      "about": "In Ethiopia, processions bring covered sacred objects called tabots from churches towards water. Communities gather for prayers and singing. The blessing of the water is central to Timkat, and colourful umbrellas shade participants as the procession moves.\n\nA tabot represents the Ark of the Covenant and is carried by clergy wrapped in cloth. The water ceremony recalls the Gospel accounts of Jesus’s baptism in the Jordan River. In the city of Gondar, a historic bathing pool is closely associated with Timkat. Many communities mark the event at a local water source and accompany the procession with chanting.",
+      "biography": "https://en.wikipedia.org/wiki/Timkat",
+      "hero": "art/timkat-hero.webp",
+      "poses": [
+        "art/timkat-card.webp"
+      ],
+      "title": "Gondar Fasiladas Bath Timket",
+      "credit": "Jialiang Gao www.peace-on-earth.org",
+      "source": "https://commons.wikimedia.org/wiki/File:Gondar_Fasiladas_Bath_Timket.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "references": [
+        {
+          "label": "Wikipedia · Timkat",
+          "url": "https://en.wikipedia.org/wiki/Timkat"
+        },
+        {
+          "label": "UNESCO cultural heritage",
+          "url": "https://ich.unesco.org/en/RL/timkat-epiphany-in-ethiopia-01491"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Gondar Fasiladas Bath Timket” and gives the creator credit as Jialiang Gao www.peace-on-earth.org. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "vaisakhi",
+      "name": "Vaisakhi",
+      "description": "Sikhs gather at Vaisakhi to remember the founding of the Khalsa.",
+      "about": "Vaisakhi has deep roots in Punjab's spring harvest season. For Sikhs it also marks Guru Gobind Singh's founding of the Khalsa in 1699. Families may attend a gurdwara, join a procession called a nagar kirtan or help serve a free community meal.\n\nThe Panj Pyare, or Five Beloved Ones, are remembered in accounts of the first Khalsa initiation. In a procession, the Sikh scripture travels with honour as people sing. The same spring season brings harvest fairs in Punjab. For a visitor, a single celebration may therefore bring together farming, religious history, music and volunteer service.",
+      "biography": "https://en.wikipedia.org/wiki/Vaisakhi",
+      "hero": "art/vaisakhi-hero.webp",
+      "poses": [
+        "art/vaisakhi-card.webp"
+      ],
+      "title": "Vaisakhi Sikh festival in Birmingham 2013",
+      "credit": "Guy Evans from Birmingham UK, England",
+      "source": "https://commons.wikimedia.org/wiki/File:Vaisakhi_Sikh_festival_in_Birmingham_2013.jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "references": [
+        {
+          "label": "Wikipedia · Vaisakhi",
+          "url": "https://en.wikipedia.org/wiki/Vaisakhi"
+        },
+        {
+          "label": "BBC Religions · Vaisakhi",
+          "url": "https://www.bbc.co.uk/religion/religions/sikhism/holydays/vaisakhi.shtml"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Vaisakhi Sikh festival in Birmingham 2013” and gives the creator credit as Guy Evans from Birmingham UK, England. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "hola-mohalla",
+      "name": "Hola Mohalla",
+      "description": "Sikh communities gather for demonstrations of skill, music and service.",
+      "about": "Hola Mohalla is strongly associated with Anandpur Sahib in Punjab and with Guru Gobind Singh. Visitors may see horsemanship and gatka, a Sikh martial tradition. Hymn singing and the shared meals of langar are also part of the gathering.\n\nAt Anandpur Sahib the gatherings can extend over several days. Musicians, poets, riders, volunteers and visitors each have a role. The name is often encountered beside Holi because the two occur close together in the spring calendar. A celebration of Hola Mohalla has its own Sikh history and its own programmes of collective practice and worship.",
+      "biography": "https://en.wikipedia.org/wiki/Hola_Mohalla",
+      "hero": "art/hola-mohalla-hero.webp",
+      "poses": [
+        "art/hola-mohalla-card.webp"
+      ],
+      "title": "Still From Hola Mohalla",
+      "credit": "Sanjay Maggo",
+      "source": "https://commons.wikimedia.org/wiki/File:Still_From_Hola_Mohalla.jpg",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "references": [
+        {
+          "label": "Wikipedia · Hola Mohalla",
+          "url": "https://en.wikipedia.org/wiki/Hola_Mohalla"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Hola-Mahalla"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Still From Hola Mohalla” and gives the creator credit as Sanjay Maggo. The source lists the work under CC BY 3.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "losar",
+      "name": "Losar",
+      "description": "Losar welcomes the new year in Tibetan communities.",
+      "about": "Preparations may include cleaning the home, making festival foods and setting up offerings. Families greet one another and visit monasteries. The timing follows the Tibetan calendar, and traditions vary across Tibetan and other Himalayan communities.\n\nThe Tibetan word lo means year and sar means new. Families may prepare fried pastries called khapse ahead of visits and meals. A greeting often heard at the festival is “Tashi delek,” expressing wishes for good fortune. Calendar calculations depend on the tradition, so New Year observances across the Himalayan region need not all fall on one day.",
+      "biography": "https://en.wikipedia.org/wiki/Losar",
+      "hero": "art/losar-hero.webp",
+      "poses": [
+        "art/losar-card.webp"
+      ],
+      "title": "Getting ready for Losar",
+      "credit": "Ailiajameel",
+      "source": "https://commons.wikimedia.org/wiki/File:Getting_ready_for_Losar.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Losar",
+          "url": "https://en.wikipedia.org/wiki/Losar"
+        },
+        {
+          "label": "Rubin Museum · Tibetan New Year",
+          "url": "https://rubinmuseum.org/losar-tibetan-new-year-traditions/"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Getting ready for Losar” and gives the creator credit as Ailiajameel. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "tanabata",
+      "name": "Tanabata",
+      "description": "People write wishes on colourful strips and hang them from bamboo.",
+      "about": "The Japanese star festival draws on a story about Orihime, a weaver, and Hikoboshi, a herder. The Milky Way separates them, and tradition says they meet once a year. Some towns hold Tanabata in July and others in August.\n\nThe yearly meeting of the two figures in the tale is associated with the stars Vega and Altair. Their story reached Japan from China and became linked with Japanese customs of writing and making decorations. The narrow paper strips are called tanzaku. Hanging many of them together turns private wishes into a colourful display shared by a school or neighbourhood.",
+      "biography": "https://en.wikipedia.org/wiki/Tanabata",
+      "hero": "art/tanabata-hero.webp",
+      "poses": [
+        "art/tanabata-card.webp"
+      ],
+      "title": "Fussa Tanabata Festival-Tokyo",
+      "credit": "Hanasakijijii",
+      "source": "https://commons.wikimedia.org/wiki/File:Fussa_Tanabata_Festival-Tokyo.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "references": [
+        {
+          "label": "Wikipedia · Tanabata",
+          "url": "https://en.wikipedia.org/wiki/Tanabata"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Tanabata-Matsuri"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Fussa Tanabata Festival-Tokyo” and gives the creator credit as Hanasakijijii. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "lohri",
+      "name": "Lohri",
+      "description": "A bonfire brings people together for Lohri in the Punjabi winter.",
+      "about": "Lohri is associated with the agricultural year in the Punjab region and is usually celebrated in January. Families and neighbours may sing and dance around a fire, sharing peanuts, popcorn and sweets made with sesame or jaggery. Songs sometimes recall the folk hero Dulla Bhatti. For some families a first Lohri after a marriage or a baby’s birth is a special gathering. The festival is observed on both sides of the India–Pakistan border and among Punjabi communities elsewhere.",
+      "biography": "https://en.wikipedia.org/wiki/Lohri",
+      "hero": "art/lohri-hero.webp",
+      "poses": [
+        "art/lohri-card.webp"
+      ],
+      "title": "Lohri bonfire",
+      "credit": "Ms0801",
+      "source": "https://commons.wikimedia.org/wiki/File:Lohri_bonfire.png",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Lohri",
+          "url": "https://en.wikipedia.org/wiki/Lohri"
+        },
+        {
+          "label": "Ministry of Tourism · Lohri festival",
+          "url": "https://utsav.gov.in/public/view-event/lohri-festival-1"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Lohri bonfire” and gives the creator credit as Ms0801. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "bihu",
+      "name": "Bihu",
+      "description": "Three Bihu festivals follow different stages of Assam’s agricultural year.",
+      "about": "Rongali, or Bohag Bihu, welcomes spring and the Assamese new year. Its dances and songs are among the best-known pictures of Bihu outside Assam. Kongali, or Kati Bihu, comes while the crop is still growing and is often quieter. Bhogali, or Magh Bihu, is associated with the harvest, feasts and fires. People from different religious communities take part. Learning all three names makes clear why one picture of dancers can show only one part of Bihu.",
+      "biography": "https://en.wikipedia.org/wiki/Bihu",
+      "hero": "art/bihu-hero.webp",
+      "poses": [
+        "art/bihu-card.webp"
+      ],
+      "title": "Bihu-Dance-assam",
+      "credit": "Musta firoj ahmed",
+      "source": "https://commons.wikimedia.org/wiki/File:Bihu-Dance-assam.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Bihu",
+          "url": "https://en.wikipedia.org/wiki/Bihu"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Bihu-festival"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Bihu-Dance-assam” and gives the creator credit as Musta firoj ahmed. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "raksha-bandhan",
+      "name": "Raksha Bandhan",
+      "description": "A decorated thread called a rakhi marks a promise of care.",
+      "about": "During Raksha Bandhan a sister traditionally ties a rakhi around her brother’s wrist, and they may exchange sweets or gifts. The custom varies across regions and families; a rakhi can also affirm a chosen bond between people who are not siblings by birth. The occasion falls on a full moon in the Hindu month of Shravana. A rakhi might be a simple thread or an elaborate handmade design. Its significance comes from the relationship between the people sharing it.",
+      "biography": "https://en.wikipedia.org/wiki/Raksha_Bandhan",
+      "hero": "art/raksha-bandhan-hero.webp",
+      "poses": [
+        "art/raksha-bandhan-card.webp"
+      ],
+      "title": "Rakhi 1",
+      "credit": "ସରୋଜ କୁମାର ବେହେରା",
+      "source": "https://commons.wikimedia.org/wiki/File:Rakhi_1.JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Raksha Bandhan",
+          "url": "https://en.wikipedia.org/wiki/Raksha_Bandhan"
+        },
+        {
+          "label": "Incredible India · Raksha Bandhan",
+          "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/rakshabandhan"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Rakhi 1” and gives the creator credit as ସରୋଜ କୁମାର ବେହେରା. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "janmashtami",
+      "name": "Krishna Janmashtami",
+      "description": "Janmashtami celebrates the birth of Krishna in Hindu tradition.",
+      "about": "Worshippers may sing, listen to stories about Krishna’s childhood and gather at a temple around midnight, the traditional time of his birth. Some homes prepare a small cradle for an image of the infant Krishna. Mathura and Vrindavan in northern India are particularly associated with his story. In parts of western India the season includes dahi handi, an event recalling stories of the young Krishna reaching for pots of curds. Customs differ considerably between those regions and other communities.",
+      "biography": "https://en.wikipedia.org/wiki/Krishna_Janmashtami",
+      "hero": "art/janmashtami-hero.webp",
+      "poses": [
+        "art/janmashtami-card.webp"
+      ],
+      "title": "Yesoda-krishna",
+      "credit": "Raja Ravi Varma",
+      "source": "https://commons.wikimedia.org/wiki/File:Yesoda-krishna.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "references": [
+        {
+          "label": "Wikipedia · Krishna Janmashtami",
+          "url": "https://en.wikipedia.org/wiki/Krishna_Janmashtami"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Janmashtami"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Yesoda-krishna” and gives the creator credit as Raja Ravi Varma. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "navaratri",
+      "name": "Navaratri",
+      "description": "Navaratri brings nine nights of celebration honouring the divine feminine.",
+      "about": "The name joins words meaning “nine” and “nights.” The autumn observance is especially widespread, but other Navaratri festivals occur in the Hindu calendar. In Gujarat groups may gather for garba dancing; in parts of southern India families arrange stepped displays of dolls called golu. In Bengal the season includes Durga Puja. These are examples of distinct regional customs rather than a programme everyone follows. Music, storytelling, worship and making things together give the festival many different forms.",
+      "biography": "https://en.wikipedia.org/wiki/Navaratri",
+      "hero": "art/navaratri-hero.webp",
+      "poses": [
+        "art/navaratri-card.webp"
+      ],
+      "title": "Shardiya Navratri Festival in Pune 2020",
+      "credit": "आर्या जोशी",
+      "source": "https://commons.wikimedia.org/wiki/File:Shardiya_Navratri_Festival_in_Pune_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Navaratri",
+          "url": "https://en.wikipedia.org/wiki/Navaratri"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Navratri"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Shardiya Navratri Festival in Pune 2020” and gives the creator credit as आर्या जोशी. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "gudi-padwa",
+      "name": "Gudi Padwa",
+      "description": "A bright standard raised outside a home helps mark Gudi Padwa.",
+      "about": "Marathi Hindu communities celebrate this new year festival on the first day of the month of Chaitra. A gudi is usually built with a pole, decorated cloth and a vessel placed at the top. Families may clean their homes, draw rangoli at the entrance or share a festive meal. Public processions take place in some towns in Maharashtra. Other communities mark their new year on the same day under different names, including Ugadi in parts of southern India.",
+      "biography": "https://en.wikipedia.org/wiki/Gudi_Padwa",
+      "hero": "art/gudi-padwa-hero.webp",
+      "poses": [
+        "art/gudi-padwa-card.webp"
+      ],
+      "title": "A new year procession on Gudi Padwa festival, Dombivli Maharashtra",
+      "credit": "Abhijit Tembhekar from Pune, INDIA",
+      "source": "https://commons.wikimedia.org/wiki/File:A_new_year_procession_on_Gudi_Padwa_festival,_Dombivli_Maharashtra.jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "references": [
+        {
+          "label": "Wikipedia · Gudi Padwa",
+          "url": "https://en.wikipedia.org/wiki/Gudi_Padwa"
+        },
+        {
+          "label": "Maharashtra Department of Tourism",
+          "url": "https://maharashtratourism.gov.in/festivals/gudi-padwa/"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “A new year procession on Gudi Padwa festival, Dombivli Maharashtra” and gives the creator credit as Abhijit Tembhekar from Pune, INDIA. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "chhath",
+      "name": "Chhath",
+      "description": "At Chhath, worshippers gather at water to greet the setting and rising sun.",
+      "about": "The festival is especially associated with Bihar, eastern Uttar Pradesh, Jharkhand and the Terai region of Nepal. Preparations and observances extend across several days. Families prepare offerings of fruit and foods such as thekua, often carried in woven baskets. At the evening and morning gatherings, worshippers stand beside or in water and make offerings to the sun. Chhathi Maiya is also honoured. Relatives and neighbours may help prepare food, carry baskets or organise a shared space beside the water.",
+      "biography": "https://en.wikipedia.org/wiki/Chhath",
+      "hero": "art/chhath-hero.webp",
+      "poses": [
+        "art/chhath-card.webp"
+      ],
+      "title": "JanakpurChhathParvaFestival",
+      "credit": "Steffen Gauger",
+      "source": "https://commons.wikimedia.org/wiki/File:JanakpurChhathParvaFestival.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "references": [
+        {
+          "label": "Wikipedia · Chhath",
+          "url": "https://en.wikipedia.org/wiki/Chhath"
+        },
+        {
+          "label": "Bihar Tourism · Chhath Puja",
+          "url": "https://tourism.bihar.gov.in/en/experiences/festivals-and-fairs/festivals/chhath-puja"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “JanakpurChhathParvaFestival” and gives the creator credit as Steffen Gauger. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "thaipusam",
+      "name": "Thaipusam",
+      "description": "Thaipusam honours Murugan in Tamil Hindu communities.",
+      "about": "The name connects the Tamil month of Thai with the star or lunar mansion called Pusam. A traditional story remembers Murugan receiving a spear, the vel, from his mother. At temples and pilgrimage sites, participants may carry milk pots or a decorated structure called a kavadi as an offering. Music and family support can accompany a procession. Large gatherings take place in Tamil Nadu and at Batu Caves in Malaysia, as well as in other Tamil communities around the world.",
+      "biography": "https://en.wikipedia.org/wiki/Thaipusam",
+      "hero": "art/thaipusam-hero.webp",
+      "poses": [
+        "art/thaipusam-card.webp"
+      ],
+      "title": "Penang thaipusam Kavadi procceession",
+      "credit": "Dassmahen",
+      "source": "https://commons.wikimedia.org/wiki/File:Penang_thaipusam_Kavadi_procceession.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Thaipusam",
+          "url": "https://en.wikipedia.org/wiki/Thaipusam"
+        },
+        {
+          "label": "Kerala Tourism · temple festival",
+          "url": "https://www.keralatourism.org/event/thaipooyam-festival-haippad/46"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Penang thaipusam Kavadi procceession” and gives the creator credit as Dassmahen. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "karthika-deepam",
+      "name": "Karthika Deepam",
+      "description": "Rows of little oil lamps shine during Karthika Deepam.",
+      "about": "This festival is especially important in Tamil-speaking communities. People clean and decorate the entrance to a home, arrange small lamps and light them in the evening. In Tiruvannamalai, a large flame is lit on the hill associated with Shiva and can be seen from the town below. Local traditions also connect the season with Murugan. The gathering on the hill and the lamps on a family doorstep are different scales of observance within the same festival.",
+      "biography": "https://en.wikipedia.org/wiki/Karthika_Deepam",
+      "hero": "art/karthika-deepam-hero.webp",
+      "poses": [
+        "art/karthika-deepam-card.webp"
+      ],
+      "title": "Special Kolam with Agal vilakku (Oil Lamp) for Kaarthigai Deepam",
+      "credit": "ItsShanMani",
+      "source": "https://commons.wikimedia.org/wiki/File:Special_Kolam_with_Agal_vilakku_(Oil_Lamp)_for_Kaarthigai_Deepam.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Karthika Deepam",
+          "url": "https://en.wikipedia.org/wiki/Karthika_Deepam"
+        },
+        {
+          "label": "Ministry of Tourism · Karthigai Deepam",
+          "url": "https://www.utsav.gov.in/view-event/karthigai-deepam-maha-deepam-festival-at-tiruvannamalai-1"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Special Kolam with Agal vilakku (Oil Lamp) for Kaarthigai Deepam” and gives the creator credit as ItsShanMani. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "setsubun",
+      "name": "Setsubun",
+      "description": "Setsubun marks a seasonal boundary before spring in Japan.",
+      "about": "The name means a division between seasons. Today it most often refers to the day before the traditional beginning of spring. In a custom called mamemaki, people scatter roasted soybeans while calling for good fortune to enter and misfortune to leave. Someone in the household may put on an oni mask for the occasion. Temples and shrines sometimes hold larger bean-throwing ceremonies. In some regions people eat a long sushi roll called ehōmaki as another part of the observance.",
+      "biography": "https://en.wikipedia.org/wiki/Setsubun",
+      "hero": "art/setsubun-hero.webp",
+      "poses": [
+        "art/setsubun-card.webp"
+      ],
+      "title": "Kinpusenji Setsubune 2018a",
+      "credit": "8-hachiro",
+      "source": "https://commons.wikimedia.org/wiki/File:Kinpusenji_Setsubune_2018a.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Setsubun",
+          "url": "https://en.wikipedia.org/wiki/Setsubun"
+        },
+        {
+          "label": "Japan National Tourism Organization",
+          "url": "https://www.japan.travel/en/spot/51/"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Kinpusenji Setsubune 2018a” and gives the creator credit as 8-hachiro. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "qingming-festival",
+      "name": "Qingming Festival",
+      "description": "At Qingming, families visit graves and remember their ancestors.",
+      "about": "Qingming is both a festival and one of the traditional Chinese solar terms, so it occurs in early April on the civil calendar. Families may clear weeds, leave flowers or set out food in remembrance. The exact customs differ from place to place and between families. Spring outings are another part of the season, connecting remembrance with a time when plants begin to grow again. Chinese communities outside China observe the festival too, adapting practices to their local surroundings.",
+      "biography": "https://en.wikipedia.org/wiki/Qingming_Festival",
+      "hero": "art/qingming-festival-hero.webp",
+      "poses": [
+        "art/qingming-festival-card.webp"
+      ],
+      "title": "Food offering qingming",
+      "credit": "Ubs6u!d-pongsakorn",
+      "source": "https://commons.wikimedia.org/wiki/File:Food_offering_qingming.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Qingming Festival",
+          "url": "https://en.wikipedia.org/wiki/Qingming_Festival"
+        },
+        {
+          "label": "National Heritage Board · festival guide",
+          "url": "https://www.nhb.gov.sg/~/media/nhb/files/sharedhtml/whos_your_neighbour.pdf#page=39"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Food offering qingming” and gives the creator credit as Ubs6u!d-pongsakorn. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "chuseok",
+      "name": "Chuseok",
+      "description": "Korean families mark Chuseok with harvest foods and visits.",
+      "about": "Chuseok falls on the fifteenth day of the eighth lunar month. A familiar food is songpyeon, small rice cakes shaped around fillings such as beans or sesame. Families may remember their ancestors through a ceremony at home or by visiting and tending graves. Traditional dances and games form part of some public celebrations. The large journeys people make to meet relatives show how much the holiday is associated with family gathering as well as with autumn and the harvest.",
+      "biography": "https://en.wikipedia.org/wiki/Chuseok",
+      "hero": "art/chuseok-hero.webp",
+      "poses": [
+        "art/chuseok-card.webp"
+      ],
+      "title": "Songpyeon",
+      "credit": "wizdata",
+      "source": "https://commons.wikimedia.org/wiki/File:Songpyeon.jpg",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "references": [
+        {
+          "label": "Wikipedia · Chuseok",
+          "url": "https://en.wikipedia.org/wiki/Chuseok"
+        },
+        {
+          "label": "Korea.net · A quick guide to Chuseok",
+          "url": "https://www.korea.net/NewsFocus/HonoraryReporters/view?articleId=175313"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Songpyeon” and gives the creator credit as wizdata. The file record lists a CC0 public-domain dedication. The creator and original file are identified here so readers can trace the image. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "tet",
+      "name": "Tết",
+      "description": "Tết welcomes the lunar new year in Vietnam.",
+      "about": "Before the holiday families may clean the house, prepare special foods and choose flowers for decoration. Peach blossoms are often associated with the north and yellow apricot blossoms with the south, although households make their own choices. Visitors exchange good wishes, and children may receive lucky money in red envelopes. Rice cakes such as bánh chưng or bánh tét take time to prepare and can be a shared family project. Remembering ancestors accompanies the celebrations in many homes.",
+      "biography": "https://en.wikipedia.org/wiki/T%E1%BA%BFt",
+      "hero": "art/tet-hero.webp",
+      "poses": [
+        "art/tet-card.webp"
+      ],
+      "title": "Xuan 2016 Binh Than, duong nguyen hue, phuong ben nghe, Quận 1, TPHCM, Việt Nam - panoramio",
+      "credit": "trungydang",
+      "source": "https://commons.wikimedia.org/wiki/File:Xuan_2016_Binh_Than,_duong_nguyen_hue,_phuong_ben_nghe,_Qu%E1%BA%ADn_1,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "references": [
+        {
+          "label": "Wikipedia · Tết",
+          "url": "https://en.wikipedia.org/wiki/T%E1%BA%BFt"
+        },
+        {
+          "label": "Vietnam Tourism · Tết traditions",
+          "url": "https://vietnam.travel/things-to-do/tet-tradition-reunion-taste/"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Xuan 2016 Binh Than, duong nguyen hue, phuong ben nghe, Quận 1, TPHCM, Việt Nam - panoramio” and gives the creator credit as trungydang. The source lists the work under CC BY 3.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "esala-perahera",
+      "name": "Esala Perahera",
+      "description": "Kandy’s Esala Perahera fills the streets with drumming and processions.",
+      "about": "In the Sri Lankan city of Kandy, the festival is closely associated with the Temple of the Sacred Tooth Relic. During the processions an elaborately dressed elephant carries a ceremonial casket connected with the relic; the sacred tooth itself is kept at the temple. Drummers, dancers and other performers take part, and processions from other shrines join the event. The ceremonies unfold over several days and culminate in a traditional water-cutting ritual near the Mahaweli River.",
+      "biography": "https://en.wikipedia.org/wiki/Kandy_Esala_Perahera",
+      "hero": "art/esala-perahera-hero.webp",
+      "poses": [
+        "art/esala-perahera-card.webp"
+      ],
+      "title": "Perahara2",
+      "credit": "Ashan96",
+      "source": "https://commons.wikimedia.org/wiki/File:Perahara2.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Esala Perahera",
+          "url": "https://en.wikipedia.org/wiki/Kandy_Esala_Perahera"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Esala-Perahera"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Perahara2” and gives the creator credit as Ashan96. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "asalha-puja",
+      "name": "Asalha Puja",
+      "description": "Asalha Puja recalls the Buddha’s first teaching in Buddhist tradition.",
+      "about": "Observed on a full moon, this occasion is important in several Theravada Buddhist communities. The traditional account places the teaching at the Deer Park near what is now Sarnath in India. It is often described as setting the wheel of the teachings in motion. During the observance people may visit a temple, listen to a talk or join a candlelit walk around a shrine. In Thailand the festival comes just before the beginning of the monastic rains retreat.",
+      "biography": "https://en.wikipedia.org/wiki/Asalha_Puja",
+      "hero": "art/asalha-puja-hero.webp",
+      "poses": [
+        "art/asalha-puja-card.webp"
+      ],
+      "title": "Asalha Puja 2026 at Wat Chedi Luang, Chiang Mai - IMG 10",
+      "credit": "Chainwit.",
+      "source": "https://commons.wikimedia.org/wiki/File:Asalha_Puja_2026_at_Wat_Chedi_Luang,_Chiang_Mai_-_IMG_10.jpg",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Asalha Puja",
+          "url": "https://en.wikipedia.org/wiki/Asalha_Puja"
+        },
+        {
+          "label": "BuddhaNet · the first teaching",
+          "url": "https://www.buddhanet.net/e-learning/buddhism/lifebuddha/2_2lbud/"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Asalha Puja 2026 at Wat Chedi Luang, Chiang Mai - IMG 10” and gives the creator credit as Chainwit.. The source lists the work under CC BY 4.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "shavuot",
+      "name": "Shavuot",
+      "description": "Shavuot connects a harvest season with the giving of the Torah.",
+      "about": "The Hebrew name means “weeks.” Seven weeks are counted between Passover and Shavuot. In ancient Israel the festival was associated with bringing first fruits and with the wheat harvest. In Jewish religious tradition it also commemorates the giving of the Torah at Mount Sinai. Reading the Book of Ruth, studying through the night and eating dairy foods are customs in many communities. The harvest scenes in Ruth help connect a story about family and belonging with the agricultural season.",
+      "biography": "https://en.wikipedia.org/wiki/Shavuot",
+      "hero": "art/shavuot-hero.webp",
+      "poses": [
+        "art/shavuot-card.webp"
+      ],
+      "title": "Moritz Daniel Oppenheim - Shavuot (Pentecost) (Das Wochen- oder Pfingst-Fest) - Google Art Project",
+      "credit": "Moritz Daniel Oppenheim",
+      "source": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Shavuot_(Pentecost)_(Das_Wochen-_oder_Pfingst-Fest)_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "references": [
+        {
+          "label": "Wikipedia · Shavuot",
+          "url": "https://en.wikipedia.org/wiki/Shavuot"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Shavuot"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Moritz Daniel Oppenheim - Shavuot (Pentecost) (Das Wochen- oder Pfingst-Fest) - Google Art Project” and gives the creator credit as Moritz Daniel Oppenheim. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "tu-bishvat",
+      "name": "Tu BiShvat",
+      "description": "Tu BiShvat is known as the new year for trees.",
+      "about": "Its name gives a date: the fifteenth of the Hebrew month of Shevat. The date traditionally helped determine which year a tree’s fruit belonged to for agricultural laws. In later centuries some Jewish communities developed a seder for the occasion, sharing fruits and blessings in a particular order. Today people may eat dates, figs or other fruits, plant trees or learn about the environment. The holiday therefore connects an old way of counting agricultural years with newer practices.",
+      "biography": "https://en.wikipedia.org/wiki/Tu_BiShvat",
+      "hero": "art/tu-bishvat-hero.webp",
+      "poses": [
+        "art/tu-bishvat-card.webp"
+      ],
+      "title": "DriedfruitS",
+      "credit": "Gilabrand",
+      "source": "https://commons.wikimedia.org/wiki/File:DriedfruitS.jpg",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "references": [
+        {
+          "label": "Wikipedia · Tu BiShvat",
+          "url": "https://en.wikipedia.org/wiki/Tu_BiShvat"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Tu-bi-Shevat"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “DriedfruitS” and gives the creator credit as Gilabrand. The source lists the work under CC BY 3.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "epiphany-holiday",
+      "name": "Epiphany",
+      "description": "Epiphany celebrates the revealing of Jesus in Christian tradition.",
+      "about": "Many Western churches remember the visit of the Magi, or wise men, described in the Gospel of Matthew. Gifts, star-shaped decorations and Three Kings processions are among the customs associated with that story. In many Eastern Christian churches the emphasis is on the baptism of Jesus, and the occasion is also called Theophany. The blessing of water has an important place in those observances. These different emphases help explain why two Epiphany pictures can show very different scenes.",
+      "biography": "https://en.wikipedia.org/wiki/Epiphany_(holiday)",
+      "hero": "art/epiphany-holiday-hero.webp",
+      "poses": [
+        "art/epiphany-holiday-card.webp"
+      ],
+      "title": "Edward Burne-Jones - The Adoration of the Magi - Google Art Project",
+      "credit": "Edward Burne-Jones",
+      "source": "https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_The_Adoration_of_the_Magi_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "references": [
+        {
+          "label": "Wikipedia · Epiphany",
+          "url": "https://en.wikipedia.org/wiki/Epiphany_(holiday)"
+        },
+        {
+          "label": "Encyclopædia Britannica",
+          "url": "https://www.britannica.com/topic/Epiphany"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Edward Burne-Jones - The Adoration of the Magi - Google Art Project” and gives the creator credit as Edward Burne-Jones. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "saint-nicholas-day",
+      "name": "Saint Nicholas Day",
+      "description": "Saint Nicholas Day remembers a bishop associated with generosity.",
+      "about": "Nicholas was bishop of Myra, a city in what is now Türkiye. Stories about secret gifts helped shape later customs connected with his feast. In some European communities children leave out shoes to receive small treats; in the Netherlands the Sinterklaas season includes gift-giving on the evening before the feast. Many churches observe the day on 6 December, with differences arising from calendar use. The early bishop and later winter gift-bringing figures have related but distinct histories.",
+      "biography": "https://en.wikipedia.org/wiki/Saint_Nicholas_Day",
+      "hero": "art/saint-nicholas-day-hero.webp",
+      "poses": [
+        "art/saint-nicholas-day-card.webp"
+      ],
+      "title": "Presov Slovakia 2048",
+      "credit": "Ing.Mgr. Jozef Kotulič",
+      "source": "https://commons.wikimedia.org/wiki/File:Presov_Slovakia_2048.JPG",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "references": [
+        {
+          "label": "Wikipedia · Saint Nicholas Day",
+          "url": "https://en.wikipedia.org/wiki/Saint_Nicholas_Day"
+        },
+        {
+          "label": "St. Nicholas Center · festival traditions",
+          "url": "https://www.stnicholascenter.org/around-the-world/festivals"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Presov Slovakia 2048” and gives the creator credit as Ing.Mgr. Jozef Kotulič. The source lists the work under CC BY 3.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    },
+    {
+      "id": "meskel",
+      "name": "Meskel",
+      "description": "Meskel brings Ethiopian and Eritrean Christian communities together around a bonfire.",
+      "about": "The feast recalls a Christian tradition about Helena, mother of Emperor Constantine, finding the cross of Jesus. A large decorated bonfire called a demera is a familiar part of the celebration in Ethiopia. People gather for prayers, songs and processions, and smaller celebrations also take place near homes. In Addis Ababa a major public gathering is held in Meskel Square. UNESCO recognises the Ethiopian commemoration as living cultural heritage, celebrating the community practices passed from one generation to the next.",
+      "biography": "https://en.wikipedia.org/wiki/Meskel",
+      "hero": "art/meskel-hero.webp",
+      "poses": [
+        "art/meskel-card.webp"
+      ],
+      "title": "Meskel Celebration",
+      "credit": "DanielGirmaTsige",
+      "source": "https://commons.wikimedia.org/wiki/File:Meskel_Celebration.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "references": [
+        {
+          "label": "Wikipedia · Meskel",
+          "url": "https://en.wikipedia.org/wiki/Meskel"
+        },
+        {
+          "label": "UNESCO cultural heritage",
+          "url": "https://ich.unesco.org/en/RL/commemoration-feast-of-the-finding-of-the-true-holy-cross-of-christ-00858"
+        }
+      ],
+      "creditDetails": "Wikimedia Commons identifies the image as “Meskel Celebration” and gives the creator credit as DanielGirmaTsige. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP.",
+      "changes": "Resized and converted to WebP."
+    }
+  ],
+  "artworkCredits": {
+    "art/diwali-hero.webp": {
+      "title": "The Rangoli of Lights",
+      "credit": "Subharnab Majumdar",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Rangoli_of_Lights.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “The Rangoli of Lights” and gives the creator credit as Subharnab Majumdar. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP."
+    },
+    "icon.webp": {
+      "title": "The Rangoli of Lights",
+      "credit": "Subharnab Majumdar",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Rangoli_of_Lights.jpg",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “The Rangoli of Lights” and gives the creator credit as Subharnab Majumdar. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/diwali-1.webp": {
+      "title": "The Rangoli of Lights",
+      "credit": "Subharnab Majumdar",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Rangoli_of_Lights.jpg",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “The Rangoli of Lights” and gives the creator credit as Subharnab Majumdar. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/diwali-2.webp": {
+      "title": "Lighting candles in West Bengal",
+      "credit": "Original: AjoyDutta1997 Derivative work: Aristeas",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Woman_lighting_the_candles_for_the_Festival_of_Lights_in_India_(cropped).jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Lighting candles in West Bengal” and gives the creator credit as Original: AjoyDutta1997 Derivative work: Aristeas. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/diwali-3.webp": {
+      "title": "Diwali, Feast of Lamps, 1867",
+      "credit": "Simpson, William (1823-1899)",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:1867_CE_chromolithograph,_Diwali,_feast_of_lamps,_by_William_Simpson.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Diwali, Feast of Lamps, 1867” and gives the creator credit as Simpson, William (1823-1899). The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: resized and converted to WebP."
+    },
+    "art/hanukkah-hero.webp": {
+      "title": "Hanukkah lights and sufganiyot",
+      "credit": "YB13D",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanukkah_%D7%97%D7%92_%D7%97%D7%A0%D7%95%D7%9B%D7%94.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Hanukkah lights and sufganiyot” and gives the creator credit as YB13D. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/hanukkah-1.webp": {
+      "title": "Hanukkah lights and sufganiyot",
+      "credit": "YB13D",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanukkah_%D7%97%D7%92_%D7%97%D7%A0%D7%95%D7%9B%D7%94.jpg",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Hanukkah lights and sufganiyot” and gives the creator credit as YB13D. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/hanukkah-2.webp": {
+      "title": "Colourful dreidels at a market",
+      "credit": "Adiel lo",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Colorful_dreidels2.JPG",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Colourful dreidels at a market” and gives the creator credit as Adiel lo. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/hanukkah-3.webp": {
+      "title": "Hanukkah at the Brandenburg Gate",
+      "credit": "Olga Ernst",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanukkah,_Brandenburg_Gate_(Berlin).jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Hanukkah at the Brandenburg Gate” and gives the creator credit as Olga Ernst. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/eid-hero.webp": {
+      "title": "Eid al-Fitr prayer in Bandar Torkaman",
+      "credit": "Moein Motlagh",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eid_al-Fitr_prayer,_Bandar_Torkaman_-_26_June_2017_05.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Eid al-Fitr prayer in Bandar Torkaman” and gives the creator credit as Moein Motlagh. The source lists the work under CC BY 4.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP."
+    },
+    "art/eid-1.webp": {
+      "title": "Eid al-Fitr prayer in Bandar Torkaman",
+      "credit": "Moein Motlagh",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eid_al-Fitr_prayer,_Bandar_Torkaman_-_26_June_2017_05.jpg",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Eid al-Fitr prayer in Bandar Torkaman” and gives the creator credit as Moein Motlagh. The source lists the work under CC BY 4.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/eid-2.webp": {
+      "title": "Hari Raya lights in Geylang Serai",
+      "credit": "Jnzl's Photos",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Geylang_Serai_light_up.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Hari Raya lights in Geylang Serai” and gives the creator credit as Jnzl's Photos. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP."
+    },
+    "art/eid-3.webp": {
+      "title": "A Lebaran feast in Indonesia",
+      "credit": "Gunawan Kartapranata",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hidangan_Lebaran.JPG",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “A Lebaran feast in Indonesia” and gives the creator credit as Gunawan Kartapranata. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/vesak-hero.webp": {
+      "title": "Vesak lanterns",
+      "credit": "Dilanja Manorathna",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lanterns_for_vesak.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Vesak lanterns” and gives the creator credit as Dilanja Manorathna. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/vesak-1.webp": {
+      "title": "Vesak lanterns",
+      "credit": "Dilanja Manorathna",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lanterns_for_vesak.jpg",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Vesak lanterns” and gives the creator credit as Dilanja Manorathna. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/vesak-2.webp": {
+      "title": "Vesak at Borobudur",
+      "credit": "pwbaker",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Borobudur_on_Vesak_Day_2011.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Vesak at Borobudur” and gives the creator credit as pwbaker. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP."
+    },
+    "art/vesak-3.webp": {
+      "title": "Vesak in Thailand",
+      "credit": "เทวประภาส มากคล้าย",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1_Wesak_Day_(in_Thailand)_2007.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Vesak in Thailand” and gives the creator credit as เทวประภาส มากคล้าย. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/christmas-hero.webp": {
+      "title": "Christmas market in Frankfurt",
+      "credit": "Dr. Thomas Liptak",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_Frankfurter_Weihnachtsmarkt_(2025)_1.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Christmas market in Frankfurt” and gives the creator credit as Dr. Thomas Liptak. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/christmas-1.webp": {
+      "title": "Christmas market in Frankfurt",
+      "credit": "Dr. Thomas Liptak",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_Frankfurter_Weihnachtsmarkt_(2025)_1.jpg",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Christmas market in Frankfurt” and gives the creator credit as Dr. Thomas Liptak. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/christmas-2.webp": {
+      "title": "A Nativity made of lights",
+      "credit": "Wikimedia Commons, edited by Crumpled Fire",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:NativityChristmasLights2.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “A Nativity made of lights” and gives the creator credit as Wikimedia Commons, edited by Crumpled Fire. The source lists the work under CC BY-SA 2.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/christmas-3.webp": {
+      "title": "Adoration of the Shepherds",
+      "credit": "Gerard van Honthorst",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Gerard_van_Honthorst_-_Adoration_of_the_Shepherds_(1622).jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Adoration of the Shepherds” and gives the creator credit as Gerard van Honthorst. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: resized and converted to WebP."
+    },
+    "art/gurpurab-hero.webp": {
+      "title": "The illuminated Akal Takht in Amritsar",
+      "credit": "Giridhar Appaji Nag Y from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Akal_Takht_illuminated,_in_Harmandir_Sahib_complex,_Amritsar.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “The illuminated Akal Takht in Amritsar” and gives the creator credit as Giridhar Appaji Nag Y from Bangalore, India. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP."
+    },
+    "art/gurpurab-1.webp": {
+      "title": "The illuminated Akal Takht in Amritsar",
+      "credit": "Giridhar Appaji Nag Y from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Akal_Takht_illuminated,_in_Harmandir_Sahib_complex,_Amritsar.jpg",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “The illuminated Akal Takht in Amritsar” and gives the creator credit as Giridhar Appaji Nag Y from Bangalore, India. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/gurpurab-2.webp": {
+      "title": "A decorated palki",
+      "credit": "TheyCallMeHeartbreaker",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Palki.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “A decorated palki” and gives the creator credit as TheyCallMeHeartbreaker. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/gurpurab-3.webp": {
+      "title": "Gurdwara Janam Asthan at Nankana Sahib",
+      "credit": "Jeev at English Wikipedia",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Nankana_Sahib.JPG",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Gurdwara Janam Asthan at Nankana Sahib” and gives the creator credit as Jeev at English Wikipedia. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: resized and converted to WebP."
+    },
+    "art/nowruz-hero.webp": {
+      "title": "Haft-seen for Nowruz",
+      "credit": "Katzenfee50",
+      "license": "CC0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Haft-sin,_Nowruz,_Still-life-3205068.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Haft-seen for Nowruz” and gives the creator credit as Katzenfee50. The file record lists a CC0 public-domain dedication. The creator and original file are identified here so readers can trace the image. Preparation for this player: resized and converted to WebP."
+    },
+    "art/nowruz-1.webp": {
+      "title": "Haft-seen for Nowruz",
+      "credit": "Katzenfee50",
+      "license": "CC0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Haft-sin,_Nowruz,_Still-life-3205068.jpg",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Haft-seen for Nowruz” and gives the creator credit as Katzenfee50. The file record lists a CC0 public-domain dedication. The creator and original file are identified here so readers can trace the image. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/nowruz-2.webp": {
+      "title": "Traditional costumes at a Nowruz celebration",
+      "credit": "Stomac",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Traditional_costume_for_Nowruz.JPG",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Traditional costumes at a Nowruz celebration” and gives the creator credit as Stomac. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/nowruz-3.webp": {
+      "title": "A haft-seen table in Tehran",
+      "credit": "Firoozg [creator:Safoura_Zoroofchi]",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:7SEEN_89.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “A haft-seen table in Tehran” and gives the creator credit as Firoozg [creator:Safoura_Zoroofchi]. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/sukkot-hero.webp": {
+      "title": "Decorating a sukkah in Tel Aviv",
+      "credit": "U.S. Embassy Tel Aviv",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_U.S._Embassy_Tel_Aviv_-_Sukkot2011No.075.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Decorating a sukkah in Tel Aviv” and gives the creator credit as U.S. Embassy Tel Aviv. The source lists the work under CC BY-SA 2.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/sukkot-1.webp": {
+      "title": "Decorating a sukkah in Tel Aviv",
+      "credit": "U.S. Embassy Tel Aviv",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_U.S._Embassy_Tel_Aviv_-_Sukkot2011No.075.jpg",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Decorating a sukkah in Tel Aviv” and gives the creator credit as U.S. Embassy Tel Aviv. The source lists the work under CC BY-SA 2.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/sukkot-2.webp": {
+      "title": "A sukkah in Kfar Etzyon",
+      "credit": "Zachi Evenor",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sukkoth_-_IZE10160.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “A sukkah in Kfar Etzyon” and gives the creator credit as Zachi Evenor. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP."
+    },
+    "art/sukkot-3.webp": {
+      "title": "An etrog and lulav for Sukkot",
+      "credit": "Gilabrand",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:EtrogC.jpg",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “An etrog and lulav for Sukkot” and gives the creator credit as Gilabrand. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/holi-hero.webp": {
+      "title": "Children playing Holi in Karnataka, India (2018)",
+      "credit": "S0820A",
+      "source": "https://commons.wikimedia.org/wiki/File:Children_playing_Holi_in_Karnataka,_India_(2018).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Children playing Holi in Karnataka, India (2018)” and gives the creator credit as S0820A. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/holi-card.webp": {
+      "title": "Children playing Holi in Karnataka, India (2018)",
+      "credit": "S0820A",
+      "source": "https://commons.wikimedia.org/wiki/File:Children_playing_Holi_in_Karnataka,_India_(2018).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Children playing Holi in Karnataka, India (2018)” and gives the creator credit as S0820A. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/ganesh-chaturthi-hero.webp": {
+      "title": "Ganesh pundal",
+      "credit": "Ketandelhiwala",
+      "source": "https://commons.wikimedia.org/wiki/File:Ganesh_pundal.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Ganesh pundal” and gives the creator credit as Ketandelhiwala. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/ganesh-chaturthi-card.webp": {
+      "title": "Ganesh pundal",
+      "credit": "Ketandelhiwala",
+      "source": "https://commons.wikimedia.org/wiki/File:Ganesh_pundal.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Ganesh pundal” and gives the creator credit as Ketandelhiwala. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/durga-puja-hero.webp": {
+      "title": "বাগবাজার সার্বজনীন দুর্গোৎসব ২০১৮",
+      "credit": "Subhrajyoti07",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A8_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A7%8B%E0%A7%8E%E0%A6%B8%E0%A6%AC_%E0%A7%A8%E0%A7%A6%E0%A7%A7%E0%A7%AE.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “বাগবাজার সার্বজনীন দুর্গোৎসব ২০১৮” and gives the creator credit as Subhrajyoti07. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/durga-puja-card.webp": {
+      "title": "বাগবাজার সার্বজনীন দুর্গোৎসব ২০১৮",
+      "credit": "Subhrajyoti07",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A8_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A7%8B%E0%A7%8E%E0%A6%B8%E0%A6%AC_%E0%A7%A8%E0%A7%A6%E0%A7%A7%E0%A7%AE.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “বাগবাজার সার্বজনীন দুর্গোৎসব ২০১৮” and gives the creator credit as Subhrajyoti07. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/pongal-festival-hero.webp": {
+      "title": "Pongal fest",
+      "credit": "Saral Shots",
+      "source": "https://commons.wikimedia.org/wiki/File:Pongal_fest.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Pongal fest” and gives the creator credit as Saral Shots. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/pongal-festival-card.webp": {
+      "title": "Pongal fest",
+      "credit": "Saral Shots",
+      "source": "https://commons.wikimedia.org/wiki/File:Pongal_fest.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Pongal fest” and gives the creator credit as Saral Shots. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/onam-hero.webp": {
+      "title": "Onapookkalam",
+      "credit": "Challiyan at Malayalam Wikipedia",
+      "source": "https://commons.wikimedia.org/wiki/File:Onapookkalam.jpg",
+      "license": "CC BY 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Onapookkalam” and gives the creator credit as Challiyan at Malayalam Wikipedia. The source lists the work under CC BY 2.5, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP."
+    },
+    "art/onam-card.webp": {
+      "title": "Onapookkalam",
+      "credit": "Challiyan at Malayalam Wikipedia",
+      "source": "https://commons.wikimedia.org/wiki/File:Onapookkalam.jpg",
+      "license": "CC BY 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Onapookkalam” and gives the creator credit as Challiyan at Malayalam Wikipedia. The source lists the work under CC BY 2.5, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/makar-sankranti-hero.webp": {
+      "title": "Photo of makar sankranti devootees",
+      "credit": "Abhay12253",
+      "source": "https://commons.wikimedia.org/wiki/File:Photo_of_makar_sankranti_devootees.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Photo of makar sankranti devootees” and gives the creator credit as Abhay12253. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/makar-sankranti-card.webp": {
+      "title": "Photo of makar sankranti devootees",
+      "credit": "Abhay12253",
+      "source": "https://commons.wikimedia.org/wiki/File:Photo_of_makar_sankranti_devootees.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Photo of makar sankranti devootees” and gives the creator credit as Abhay12253. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/loy-krathong-hero.webp": {
+      "title": "Thai people setting their candle-lit krathongs in the Ping river at night during Loy Krathong 2015-10 (22715933524)",
+      "credit": "John Shedrick from Chiang Mai, Thailand",
+      "source": "https://commons.wikimedia.org/wiki/File:Thai_people_setting_their_candle-lit_krathongs_in_the_Ping_river_at_night_during_Loy_Krathong_2015-10_(22715933524).jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Thai people setting their candle-lit krathongs in the Ping river at night during Loy Krathong 2015-10 (22715933524)” and gives the creator credit as John Shedrick from Chiang Mai, Thailand. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP."
+    },
+    "art/loy-krathong-card.webp": {
+      "title": "Thai people setting their candle-lit krathongs in the Ping river at night during Loy Krathong 2015-10 (22715933524)",
+      "credit": "John Shedrick from Chiang Mai, Thailand",
+      "source": "https://commons.wikimedia.org/wiki/File:Thai_people_setting_their_candle-lit_krathongs_in_the_Ping_river_at_night_during_Loy_Krathong_2015-10_(22715933524).jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Thai people setting their candle-lit krathongs in the Ping river at night during Loy Krathong 2015-10 (22715933524)” and gives the creator credit as John Shedrick from Chiang Mai, Thailand. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/songkran-thailand-hero.webp": {
+      "title": "Songkran Day @ Chiangmai Wall",
+      "credit": "Khunmoohan",
+      "source": "https://commons.wikimedia.org/wiki/File:Songkran_Day_@_Chiangmai_Wall.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Songkran Day @ Chiangmai Wall” and gives the creator credit as Khunmoohan. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/songkran-thailand-card.webp": {
+      "title": "Songkran Day @ Chiangmai Wall",
+      "credit": "Khunmoohan",
+      "source": "https://commons.wikimedia.org/wiki/File:Songkran_Day_@_Chiangmai_Wall.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Songkran Day @ Chiangmai Wall” and gives the creator credit as Khunmoohan. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/obon-hero.webp": {
+      "title": "Bon Dance in Keei, Hawaii",
+      "credit": "Yoshi Canopus",
+      "source": "https://commons.wikimedia.org/wiki/File:Bon_Dance_in_Keei,_Hawaii.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Bon Dance in Keei, Hawaii” and gives the creator credit as Yoshi Canopus. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/obon-card.webp": {
+      "title": "Bon Dance in Keei, Hawaii",
+      "credit": "Yoshi Canopus",
+      "source": "https://commons.wikimedia.org/wiki/File:Bon_Dance_in_Keei,_Hawaii.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Bon Dance in Keei, Hawaii” and gives the creator credit as Yoshi Canopus. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/lantern-festival-hero.webp": {
+      "title": "Lantern Festival in Taiwan at night 5",
+      "credit": "-Zest",
+      "source": "https://commons.wikimedia.org/wiki/File:Lantern_Festival_in_Taiwan_at_night_5.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Lantern Festival in Taiwan at night 5” and gives the creator credit as -Zest. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/lantern-festival-card.webp": {
+      "title": "Lantern Festival in Taiwan at night 5",
+      "credit": "-Zest",
+      "source": "https://commons.wikimedia.org/wiki/File:Lantern_Festival_in_Taiwan_at_night_5.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Lantern Festival in Taiwan at night 5” and gives the creator credit as -Zest. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/mid-autumn-festival-hero.webp": {
+      "title": "Mid-Autumn Festival-beijing",
+      "credit": "Shizhao",
+      "source": "https://commons.wikimedia.org/wiki/File:Mid-Autumn_Festival-beijing.jpg",
+      "license": "CC BY-SA 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Mid-Autumn Festival-beijing” and gives the creator credit as Shizhao. The source lists the work under CC BY-SA 2.5. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/mid-autumn-festival-card.webp": {
+      "title": "Mid-Autumn Festival-beijing",
+      "credit": "Shizhao",
+      "source": "https://commons.wikimedia.org/wiki/File:Mid-Autumn_Festival-beijing.jpg",
+      "license": "CC BY-SA 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Mid-Autumn Festival-beijing” and gives the creator credit as Shizhao. The source lists the work under CC BY-SA 2.5. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/dragon-boat-festival-hero.webp": {
+      "title": "Qing Dynasty Dragon Boat Festival",
+      "credit": "After Wen Jia",
+      "source": "https://commons.wikimedia.org/wiki/File:Qing_Dynasty_Dragon_Boat_Festival.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Qing Dynasty Dragon Boat Festival” and gives the creator credit as After Wen Jia. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: resized and converted to WebP."
+    },
+    "art/dragon-boat-festival-card.webp": {
+      "title": "Qing Dynasty Dragon Boat Festival",
+      "credit": "After Wen Jia",
+      "source": "https://commons.wikimedia.org/wiki/File:Qing_Dynasty_Dragon_Boat_Festival.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Qing Dynasty Dragon Boat Festival” and gives the creator credit as After Wen Jia. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/purim-hero.webp": {
+      "title": "Homemade hamantaschen2",
+      "credit": "Yoninah",
+      "source": "https://commons.wikimedia.org/wiki/File:Homemade_hamantaschen2.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Homemade hamantaschen2” and gives the creator credit as Yoninah. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/purim-card.webp": {
+      "title": "Homemade hamantaschen2",
+      "credit": "Yoninah",
+      "source": "https://commons.wikimedia.org/wiki/File:Homemade_hamantaschen2.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Homemade hamantaschen2” and gives the creator credit as Yoninah. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/passover-hero.webp": {
+      "title": "A Seder table setting",
+      "credit": "User:RadRafe~commonswiki",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Seder_table_setting.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “A Seder table setting” and gives the creator credit as User:RadRafe~commonswiki. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: resized and converted to WebP."
+    },
+    "art/passover-card.webp": {
+      "title": "A Seder table setting",
+      "credit": "User:RadRafe~commonswiki",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Seder_table_setting.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “A Seder table setting” and gives the creator credit as User:RadRafe~commonswiki. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/rosh-hashanah-hero.webp": {
+      "title": "Symbols of Rosh Hashana",
+      "credit": "Gilabrand",
+      "source": "https://commons.wikimedia.org/wiki/File:Symbols_of_Rosh_Hashana.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Symbols of Rosh Hashana” and gives the creator credit as Gilabrand. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/rosh-hashanah-card.webp": {
+      "title": "Symbols of Rosh Hashana",
+      "credit": "Gilabrand",
+      "source": "https://commons.wikimedia.org/wiki/File:Symbols_of_Rosh_Hashana.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Symbols of Rosh Hashana” and gives the creator credit as Gilabrand. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/easter-hero.webp": {
+      "title": "Chora Anastasis2",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Chora_Anastasis2.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Chora Anastasis2” and gives the creator credit as Unidentified artist. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: resized and converted to WebP."
+    },
+    "art/easter-card.webp": {
+      "title": "Chora Anastasis2",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Chora_Anastasis2.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Chora Anastasis2” and gives the creator credit as Unidentified artist. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/saint-lucys-day-hero.webp": {
+      "title": "Lucia-13.12.06",
+      "credit": "Claudia Gründer",
+      "source": "https://commons.wikimedia.org/wiki/File:Lucia-13.12.06.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Lucia-13.12.06” and gives the creator credit as Claudia Gründer. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/saint-lucys-day-card.webp": {
+      "title": "Lucia-13.12.06",
+      "credit": "Claudia Gründer",
+      "source": "https://commons.wikimedia.org/wiki/File:Lucia-13.12.06.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Lucia-13.12.06” and gives the creator credit as Claudia Gründer. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/timkat-hero.webp": {
+      "title": "Gondar Fasiladas Bath Timket",
+      "credit": "Jialiang Gao www.peace-on-earth.org",
+      "source": "https://commons.wikimedia.org/wiki/File:Gondar_Fasiladas_Bath_Timket.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Gondar Fasiladas Bath Timket” and gives the creator credit as Jialiang Gao www.peace-on-earth.org. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/timkat-card.webp": {
+      "title": "Gondar Fasiladas Bath Timket",
+      "credit": "Jialiang Gao www.peace-on-earth.org",
+      "source": "https://commons.wikimedia.org/wiki/File:Gondar_Fasiladas_Bath_Timket.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Gondar Fasiladas Bath Timket” and gives the creator credit as Jialiang Gao www.peace-on-earth.org. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/vaisakhi-hero.webp": {
+      "title": "Vaisakhi Sikh festival in Birmingham 2013",
+      "credit": "Guy Evans from Birmingham UK, England",
+      "source": "https://commons.wikimedia.org/wiki/File:Vaisakhi_Sikh_festival_in_Birmingham_2013.jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Vaisakhi Sikh festival in Birmingham 2013” and gives the creator credit as Guy Evans from Birmingham UK, England. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP."
+    },
+    "art/vaisakhi-card.webp": {
+      "title": "Vaisakhi Sikh festival in Birmingham 2013",
+      "credit": "Guy Evans from Birmingham UK, England",
+      "source": "https://commons.wikimedia.org/wiki/File:Vaisakhi_Sikh_festival_in_Birmingham_2013.jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Vaisakhi Sikh festival in Birmingham 2013” and gives the creator credit as Guy Evans from Birmingham UK, England. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/hola-mohalla-hero.webp": {
+      "title": "Still From Hola Mohalla",
+      "credit": "Sanjay Maggo",
+      "source": "https://commons.wikimedia.org/wiki/File:Still_From_Hola_Mohalla.jpg",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Still From Hola Mohalla” and gives the creator credit as Sanjay Maggo. The source lists the work under CC BY 3.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP."
+    },
+    "art/hola-mohalla-card.webp": {
+      "title": "Still From Hola Mohalla",
+      "credit": "Sanjay Maggo",
+      "source": "https://commons.wikimedia.org/wiki/File:Still_From_Hola_Mohalla.jpg",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Still From Hola Mohalla” and gives the creator credit as Sanjay Maggo. The source lists the work under CC BY 3.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/losar-hero.webp": {
+      "title": "Getting ready for Losar",
+      "credit": "Ailiajameel",
+      "source": "https://commons.wikimedia.org/wiki/File:Getting_ready_for_Losar.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Getting ready for Losar” and gives the creator credit as Ailiajameel. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/losar-card.webp": {
+      "title": "Getting ready for Losar",
+      "credit": "Ailiajameel",
+      "source": "https://commons.wikimedia.org/wiki/File:Getting_ready_for_Losar.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Getting ready for Losar” and gives the creator credit as Ailiajameel. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/tanabata-hero.webp": {
+      "title": "Fussa Tanabata Festival-Tokyo",
+      "credit": "Hanasakijijii",
+      "source": "https://commons.wikimedia.org/wiki/File:Fussa_Tanabata_Festival-Tokyo.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Fussa Tanabata Festival-Tokyo” and gives the creator credit as Hanasakijijii. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/tanabata-card.webp": {
+      "title": "Fussa Tanabata Festival-Tokyo",
+      "credit": "Hanasakijijii",
+      "source": "https://commons.wikimedia.org/wiki/File:Fussa_Tanabata_Festival-Tokyo.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Fussa Tanabata Festival-Tokyo” and gives the creator credit as Hanasakijijii. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/lohri-hero.webp": {
+      "title": "Lohri bonfire",
+      "credit": "Ms0801",
+      "source": "https://commons.wikimedia.org/wiki/File:Lohri_bonfire.png",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Lohri bonfire” and gives the creator credit as Ms0801. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/lohri-card.webp": {
+      "title": "Lohri bonfire",
+      "credit": "Ms0801",
+      "source": "https://commons.wikimedia.org/wiki/File:Lohri_bonfire.png",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Lohri bonfire” and gives the creator credit as Ms0801. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/bihu-hero.webp": {
+      "title": "Bihu-Dance-assam",
+      "credit": "Musta firoj ahmed",
+      "source": "https://commons.wikimedia.org/wiki/File:Bihu-Dance-assam.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Bihu-Dance-assam” and gives the creator credit as Musta firoj ahmed. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/bihu-card.webp": {
+      "title": "Bihu-Dance-assam",
+      "credit": "Musta firoj ahmed",
+      "source": "https://commons.wikimedia.org/wiki/File:Bihu-Dance-assam.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Bihu-Dance-assam” and gives the creator credit as Musta firoj ahmed. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/raksha-bandhan-hero.webp": {
+      "title": "Rakhi 1",
+      "credit": "ସରୋଜ କୁମାର ବେହେରା",
+      "source": "https://commons.wikimedia.org/wiki/File:Rakhi_1.JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Rakhi 1” and gives the creator credit as ସରୋଜ କୁମାର ବେହେରା. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/raksha-bandhan-card.webp": {
+      "title": "Rakhi 1",
+      "credit": "ସରୋଜ କୁମାର ବେହେରା",
+      "source": "https://commons.wikimedia.org/wiki/File:Rakhi_1.JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Rakhi 1” and gives the creator credit as ସରୋଜ କୁମାର ବେହେରା. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/janmashtami-hero.webp": {
+      "title": "Yesoda-krishna",
+      "credit": "Raja Ravi Varma",
+      "source": "https://commons.wikimedia.org/wiki/File:Yesoda-krishna.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Yesoda-krishna” and gives the creator credit as Raja Ravi Varma. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: resized and converted to WebP."
+    },
+    "art/janmashtami-card.webp": {
+      "title": "Yesoda-krishna",
+      "credit": "Raja Ravi Varma",
+      "source": "https://commons.wikimedia.org/wiki/File:Yesoda-krishna.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Yesoda-krishna” and gives the creator credit as Raja Ravi Varma. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/navaratri-hero.webp": {
+      "title": "Shardiya Navratri Festival in Pune 2020",
+      "credit": "आर्या जोशी",
+      "source": "https://commons.wikimedia.org/wiki/File:Shardiya_Navratri_Festival_in_Pune_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Shardiya Navratri Festival in Pune 2020” and gives the creator credit as आर्या जोशी. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/navaratri-card.webp": {
+      "title": "Shardiya Navratri Festival in Pune 2020",
+      "credit": "आर्या जोशी",
+      "source": "https://commons.wikimedia.org/wiki/File:Shardiya_Navratri_Festival_in_Pune_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Shardiya Navratri Festival in Pune 2020” and gives the creator credit as आर्या जोशी. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/gudi-padwa-hero.webp": {
+      "title": "A new year procession on Gudi Padwa festival, Dombivli Maharashtra",
+      "credit": "Abhijit Tembhekar from Pune, INDIA",
+      "source": "https://commons.wikimedia.org/wiki/File:A_new_year_procession_on_Gudi_Padwa_festival,_Dombivli_Maharashtra.jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “A new year procession on Gudi Padwa festival, Dombivli Maharashtra” and gives the creator credit as Abhijit Tembhekar from Pune, INDIA. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP."
+    },
+    "art/gudi-padwa-card.webp": {
+      "title": "A new year procession on Gudi Padwa festival, Dombivli Maharashtra",
+      "credit": "Abhijit Tembhekar from Pune, INDIA",
+      "source": "https://commons.wikimedia.org/wiki/File:A_new_year_procession_on_Gudi_Padwa_festival,_Dombivli_Maharashtra.jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “A new year procession on Gudi Padwa festival, Dombivli Maharashtra” and gives the creator credit as Abhijit Tembhekar from Pune, INDIA. The source lists the work under CC BY 2.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/chhath-hero.webp": {
+      "title": "JanakpurChhathParvaFestival",
+      "credit": "Steffen Gauger",
+      "source": "https://commons.wikimedia.org/wiki/File:JanakpurChhathParvaFestival.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “JanakpurChhathParvaFestival” and gives the creator credit as Steffen Gauger. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/chhath-card.webp": {
+      "title": "JanakpurChhathParvaFestival",
+      "credit": "Steffen Gauger",
+      "source": "https://commons.wikimedia.org/wiki/File:JanakpurChhathParvaFestival.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “JanakpurChhathParvaFestival” and gives the creator credit as Steffen Gauger. The source lists the work under CC BY-SA 3.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/thaipusam-hero.webp": {
+      "title": "Penang thaipusam Kavadi procceession",
+      "credit": "Dassmahen",
+      "source": "https://commons.wikimedia.org/wiki/File:Penang_thaipusam_Kavadi_procceession.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Penang thaipusam Kavadi procceession” and gives the creator credit as Dassmahen. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/thaipusam-card.webp": {
+      "title": "Penang thaipusam Kavadi procceession",
+      "credit": "Dassmahen",
+      "source": "https://commons.wikimedia.org/wiki/File:Penang_thaipusam_Kavadi_procceession.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Penang thaipusam Kavadi procceession” and gives the creator credit as Dassmahen. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/karthika-deepam-hero.webp": {
+      "title": "Special Kolam with Agal vilakku (Oil Lamp) for Kaarthigai Deepam",
+      "credit": "ItsShanMani",
+      "source": "https://commons.wikimedia.org/wiki/File:Special_Kolam_with_Agal_vilakku_(Oil_Lamp)_for_Kaarthigai_Deepam.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Special Kolam with Agal vilakku (Oil Lamp) for Kaarthigai Deepam” and gives the creator credit as ItsShanMani. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/karthika-deepam-card.webp": {
+      "title": "Special Kolam with Agal vilakku (Oil Lamp) for Kaarthigai Deepam",
+      "credit": "ItsShanMani",
+      "source": "https://commons.wikimedia.org/wiki/File:Special_Kolam_with_Agal_vilakku_(Oil_Lamp)_for_Kaarthigai_Deepam.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Special Kolam with Agal vilakku (Oil Lamp) for Kaarthigai Deepam” and gives the creator credit as ItsShanMani. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/setsubun-hero.webp": {
+      "title": "Kinpusenji Setsubune 2018a",
+      "credit": "8-hachiro",
+      "source": "https://commons.wikimedia.org/wiki/File:Kinpusenji_Setsubune_2018a.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Kinpusenji Setsubune 2018a” and gives the creator credit as 8-hachiro. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/setsubun-card.webp": {
+      "title": "Kinpusenji Setsubune 2018a",
+      "credit": "8-hachiro",
+      "source": "https://commons.wikimedia.org/wiki/File:Kinpusenji_Setsubune_2018a.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Kinpusenji Setsubune 2018a” and gives the creator credit as 8-hachiro. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/qingming-festival-hero.webp": {
+      "title": "Food offering qingming",
+      "credit": "Ubs6u!d-pongsakorn",
+      "source": "https://commons.wikimedia.org/wiki/File:Food_offering_qingming.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Food offering qingming” and gives the creator credit as Ubs6u!d-pongsakorn. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/qingming-festival-card.webp": {
+      "title": "Food offering qingming",
+      "credit": "Ubs6u!d-pongsakorn",
+      "source": "https://commons.wikimedia.org/wiki/File:Food_offering_qingming.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Food offering qingming” and gives the creator credit as Ubs6u!d-pongsakorn. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/chuseok-hero.webp": {
+      "title": "Songpyeon",
+      "credit": "wizdata",
+      "source": "https://commons.wikimedia.org/wiki/File:Songpyeon.jpg",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Songpyeon” and gives the creator credit as wizdata. The file record lists a CC0 public-domain dedication. The creator and original file are identified here so readers can trace the image. Preparation for this player: resized and converted to WebP."
+    },
+    "art/chuseok-card.webp": {
+      "title": "Songpyeon",
+      "credit": "wizdata",
+      "source": "https://commons.wikimedia.org/wiki/File:Songpyeon.jpg",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Songpyeon” and gives the creator credit as wizdata. The file record lists a CC0 public-domain dedication. The creator and original file are identified here so readers can trace the image. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/tet-hero.webp": {
+      "title": "Xuan 2016 Binh Than, duong nguyen hue, phuong ben nghe, Quận 1, TPHCM, Việt Nam - panoramio",
+      "credit": "trungydang",
+      "source": "https://commons.wikimedia.org/wiki/File:Xuan_2016_Binh_Than,_duong_nguyen_hue,_phuong_ben_nghe,_Qu%E1%BA%ADn_1,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Xuan 2016 Binh Than, duong nguyen hue, phuong ben nghe, Quận 1, TPHCM, Việt Nam - panoramio” and gives the creator credit as trungydang. The source lists the work under CC BY 3.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP."
+    },
+    "art/tet-card.webp": {
+      "title": "Xuan 2016 Binh Than, duong nguyen hue, phuong ben nghe, Quận 1, TPHCM, Việt Nam - panoramio",
+      "credit": "trungydang",
+      "source": "https://commons.wikimedia.org/wiki/File:Xuan_2016_Binh_Than,_duong_nguyen_hue,_phuong_ben_nghe,_Qu%E1%BA%ADn_1,_TPHCM,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Xuan 2016 Binh Than, duong nguyen hue, phuong ben nghe, Quận 1, TPHCM, Việt Nam - panoramio” and gives the creator credit as trungydang. The source lists the work under CC BY 3.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/esala-perahera-hero.webp": {
+      "title": "Perahara2",
+      "credit": "Ashan96",
+      "source": "https://commons.wikimedia.org/wiki/File:Perahara2.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Perahara2” and gives the creator credit as Ashan96. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/esala-perahera-card.webp": {
+      "title": "Perahara2",
+      "credit": "Ashan96",
+      "source": "https://commons.wikimedia.org/wiki/File:Perahara2.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Perahara2” and gives the creator credit as Ashan96. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/asalha-puja-hero.webp": {
+      "title": "Asalha Puja 2026 at Wat Chedi Luang, Chiang Mai - IMG 10",
+      "credit": "Chainwit.",
+      "source": "https://commons.wikimedia.org/wiki/File:Asalha_Puja_2026_at_Wat_Chedi_Luang,_Chiang_Mai_-_IMG_10.jpg",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Asalha Puja 2026 at Wat Chedi Luang, Chiang Mai - IMG 10” and gives the creator credit as Chainwit.. The source lists the work under CC BY 4.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP."
+    },
+    "art/asalha-puja-card.webp": {
+      "title": "Asalha Puja 2026 at Wat Chedi Luang, Chiang Mai - IMG 10",
+      "credit": "Chainwit.",
+      "source": "https://commons.wikimedia.org/wiki/File:Asalha_Puja_2026_at_Wat_Chedi_Luang,_Chiang_Mai_-_IMG_10.jpg",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Asalha Puja 2026 at Wat Chedi Luang, Chiang Mai - IMG 10” and gives the creator credit as Chainwit.. The source lists the work under CC BY 4.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/shavuot-hero.webp": {
+      "title": "Moritz Daniel Oppenheim - Shavuot (Pentecost) (Das Wochen- oder Pfingst-Fest) - Google Art Project",
+      "credit": "Moritz Daniel Oppenheim",
+      "source": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Shavuot_(Pentecost)_(Das_Wochen-_oder_Pfingst-Fest)_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Moritz Daniel Oppenheim - Shavuot (Pentecost) (Das Wochen- oder Pfingst-Fest) - Google Art Project” and gives the creator credit as Moritz Daniel Oppenheim. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: resized and converted to WebP."
+    },
+    "art/shavuot-card.webp": {
+      "title": "Moritz Daniel Oppenheim - Shavuot (Pentecost) (Das Wochen- oder Pfingst-Fest) - Google Art Project",
+      "credit": "Moritz Daniel Oppenheim",
+      "source": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Shavuot_(Pentecost)_(Das_Wochen-_oder_Pfingst-Fest)_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Moritz Daniel Oppenheim - Shavuot (Pentecost) (Das Wochen- oder Pfingst-Fest) - Google Art Project” and gives the creator credit as Moritz Daniel Oppenheim. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/tu-bishvat-hero.webp": {
+      "title": "DriedfruitS",
+      "credit": "Gilabrand",
+      "source": "https://commons.wikimedia.org/wiki/File:DriedfruitS.jpg",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “DriedfruitS” and gives the creator credit as Gilabrand. The source lists the work under CC BY 3.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP."
+    },
+    "art/tu-bishvat-card.webp": {
+      "title": "DriedfruitS",
+      "credit": "Gilabrand",
+      "source": "https://commons.wikimedia.org/wiki/File:DriedfruitS.jpg",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “DriedfruitS” and gives the creator credit as Gilabrand. The source lists the work under CC BY 3.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/epiphany-holiday-hero.webp": {
+      "title": "Edward Burne-Jones - The Adoration of the Magi - Google Art Project",
+      "credit": "Edward Burne-Jones",
+      "source": "https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_The_Adoration_of_the_Magi_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Edward Burne-Jones - The Adoration of the Magi - Google Art Project” and gives the creator credit as Edward Burne-Jones. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: resized and converted to WebP."
+    },
+    "art/epiphany-holiday-card.webp": {
+      "title": "Edward Burne-Jones - The Adoration of the Magi - Google Art Project",
+      "credit": "Edward Burne-Jones",
+      "source": "https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_The_Adoration_of_the_Magi_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Edward Burne-Jones - The Adoration of the Magi - Google Art Project” and gives the creator credit as Edward Burne-Jones. The source lists this image as public domain. Its file record explains the basis of that status for this particular image. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/saint-nicholas-day-hero.webp": {
+      "title": "Presov Slovakia 2048",
+      "credit": "Ing.Mgr. Jozef Kotulič",
+      "source": "https://commons.wikimedia.org/wiki/File:Presov_Slovakia_2048.JPG",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Presov Slovakia 2048” and gives the creator credit as Ing.Mgr. Jozef Kotulič. The source lists the work under CC BY 3.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: resized and converted to WebP."
+    },
+    "art/saint-nicholas-day-card.webp": {
+      "title": "Presov Slovakia 2048",
+      "credit": "Ing.Mgr. Jozef Kotulič",
+      "source": "https://commons.wikimedia.org/wiki/File:Presov_Slovakia_2048.JPG",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Presov Slovakia 2048” and gives the creator credit as Ing.Mgr. Jozef Kotulič. The source lists the work under CC BY 3.0, which calls for attribution, a reference to the licence and an indication of changes. Preparation for this player: square detail crop, resized and converted to WebP."
+    },
+    "art/meskel-hero.webp": {
+      "title": "Meskel Celebration",
+      "credit": "DanielGirmaTsige",
+      "source": "https://commons.wikimedia.org/wiki/File:Meskel_Celebration.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Meskel Celebration” and gives the creator credit as DanielGirmaTsige. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: resized and converted to WebP."
+    },
+    "art/meskel-card.webp": {
+      "title": "Meskel Celebration",
+      "credit": "DanielGirmaTsige",
+      "source": "https://commons.wikimedia.org/wiki/File:Meskel_Celebration.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP.",
+      "creditDetails": "Wikimedia Commons identifies the image as “Meskel Celebration” and gives the creator credit as DanielGirmaTsige. The source lists the work under CC BY-SA 4.0. Credit its creator and identify changes when sharing it; adaptations shared with others must use the same or a compatible licence. Preparation for this player: square detail crop, resized and converted to WebP."
+    }
+  }
+}

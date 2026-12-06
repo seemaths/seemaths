@@ -28,6 +28,35 @@ function installStandardHeading() {
   window.addEventListener('pagehide', () => observer.disconnect(), {once:true});
 }
 
+// Align each new Practice slide once, without pulling the reader back as they scroll.
+function keepPracticeSlideVisible() {
+  const root = document.querySelector('#app');
+  let activeSlide = null;
+  let frame = 0;
+  function checkSlide() {
+    const slide = root.querySelector('.paper-single > .paper-question:not([hidden])');
+    if (slide === activeSlide) return;
+    activeSlide = slide;
+    cancelAnimationFrame(frame);
+    if (!slide) return;
+    frame = requestAnimationFrame(() => {
+      const viewport = window.visualViewport;
+      const bottom = viewport ? viewport.offsetTop + viewport.height : window.innerHeight;
+      const footer = root.querySelector('.paper-footer:not([hidden])');
+      const visibleBottom = Math.min(bottom, footer?.getBoundingClientRect().top ?? bottom);
+      const overflow = slide.getBoundingClientRect().bottom - visibleBottom;
+      if (overflow > 0) window.scrollBy({top:Math.ceil(overflow), behavior:'instant'});
+    });
+  }
+  const observer = new MutationObserver(checkSlide);
+  observer.observe(root, {childList:true, subtree:true, attributes:true, attributeFilter:['hidden']});
+  checkSlide();
+  window.addEventListener('pagehide', () => {
+    observer.disconnect();
+    cancelAnimationFrame(frame);
+  }, {once:true});
+}
+
 // Resolve the participant before the player creates/restores its browser attempt.
 // A temporary reporting outage must never stop the child opening their maths.
 async function start() {
@@ -53,6 +82,7 @@ if ((student?.recipe?.player || new URLSearchParams(location.search).get('player
   await startArcade(student);
 } else {
   installStandardHeading();
+  keepPracticeSlideVisible();
   const {readRecipe} = await import('/runtime/seemaths-player.js');
   watchProgress(student);
   const {planActivity} = await import('/runtime/activity-generation.mjs');

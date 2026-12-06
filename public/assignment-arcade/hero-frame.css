@@ -1,0 +1,17 @@
+/* Keep the hero's geometry independent of the number of characters in the grid. */
+.arena.home-fight-banner,
+.arena.home-fight-banner.choosing-character {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.home-fight-banner > .character-stickers {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  box-sizing: border-box;
+}

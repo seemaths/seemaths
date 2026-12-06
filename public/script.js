@@ -57,22 +57,23 @@
   });
 
   let topic = null;
-  let titleEdited = false;
+  let suggestedTitle = '';
   const selectedTopics = new Set();
   const subjectOrder = ['algebra','arithmetic','geometry','measurement','number','statistics'];
   let mode = null;
-  let designComplete = false, actionComplete = false;
-  function setSetupLocked(locked) {
-    form.classList.toggle('is-locked', locked);
-    $('open-activity').disabled = locked || !topic || !mode;
-    form.querySelectorAll('[data-topic], [data-mode], .settings-grid input, #player-setting input, #order-setting input, #duration-setting input, [data-minutes]').forEach(control => {
-      const coveredByMixed = control.dataset.topic && control.dataset.topic !== 'random' && selectedTopics.has('random');
-      control.disabled = locked || coveredByMixed || Boolean(mode && control.dataset.mode && control.dataset.mode !== mode);
-    });
+  let designComplete = false, generating = false, generatedDesign = '';
+  function currentTitle() {
+    return $('exercise-title').value.trim() || defaultTitle();
   }
-
+  function designKey() {
+    return JSON.stringify([activityUrl(), currentTitle()]);
+  }
   function updateStepper() {
-    const active = !topic ? 0 : !mode ? 1 : !designComplete || !validate() ? 2 : actionComplete ? 4 : 3;
+    $('start-again').hidden = !document.body.classList.contains('builder-started');
+    const valid = validate();
+    const actionComplete = valid && generatedDesign === designKey();
+    $('open-activity').disabled = generating || !valid || actionComplete;
+    const active = !topic ? 0 : !mode ? 1 : !designComplete || !valid ? 2 : actionComplete ? 4 : 3;
     form.dataset.step = ['topic','mode','design','actions','shared'][active];
     document.querySelectorAll('[data-builder-step]').forEach((step, index) => {
       const complete = index < active;
@@ -88,53 +89,17 @@
   }
   // Defaults are valid too: reaching the actions accepts the current design.
   $('settings-step').addEventListener('input', () => {
-    designComplete = true; actionComplete = false; updateStepper();
+    designComplete = true; updateStepper();
   });
   $('settings-step').addEventListener('change', () => {
-    designComplete = true; actionComplete = false; updateStepper();
+    designComplete = true; updateStepper();
   });
   $('settings-step').addEventListener('click', event => {
-    if (event.target.closest('[data-minutes]')) { designComplete = true; actionComplete = false; updateStepper(); }
+    if (event.target.closest('[data-minutes]')) { designComplete = true; updateStepper(); }
   });
   document.querySelector('.actions').addEventListener('focusin', () => {
     designComplete = true; updateStepper();
   });
-  const sharedAssignments = new Map();
-  function updateCopyLabel() {
-    const assignment = topic && mode ? sharedAssignments.get(activityUrl()) : null;
-    $('copy-link-label').textContent = assignment ? `Exercise ${assignment.reference}` : 'Create exercise';
-    updateSharing(assignment);
-  }
-  let sharedURL = '', sharedTitle = '', sharedManagementURL = '';
-  function updateSharing(assignment) {
-    sharedURL = assignment?.studentURL || '';
-    sharedManagementURL = assignment ? '/manage/' + assignment.id : '';
-    const link = $('exercise-share-url');
-    if (sharedManagementURL) link.href = sharedManagementURL;
-    else link.removeAttribute('href');
-    link.title = assignment ? `View exercise ${assignment.reference} progress` : '';
-    $('copy-link').title = assignment ? `View exercise ${assignment.reference} progress` : 'Create exercise';
-    sharedTitle = assignment ? `See Maths · Exercise ${assignment.reference}` : '';
-    $('exercise-share').classList.toggle('is-ready', Boolean(sharedURL));
-    $('exercise-share').inert = !sharedURL;
-    $('exercise-share').setAttribute('aria-hidden', String(!sharedURL));
-    $('share-feedback').textContent = '';
-    $('share-copy').classList.remove('is-copied');
-    $('share-copy').setAttribute('aria-label', 'Copy link');
-    $('share-copy').title = 'Copy link';
-    link.textContent = sharedURL;
-    if (!sharedURL) {
-      for (const action of document.querySelectorAll('.exercise-share-actions a')) action.removeAttribute('href');
-      return;
-    }
-    $('share-native').hidden = typeof navigator.share !== 'function';
-    const message = `${sharedTitle}\n${sharedURL}`;
-    $('share-whatsapp').href = 'https://wa.me/?' + new URLSearchParams({text:message});
-    $('share-email').href = 'mailto:?' + new URLSearchParams({subject:sharedTitle,body:message}).toString().replaceAll('+','%20');
-    $('share-gmail').href = 'https://mail.google.com/mail/?' + new URLSearchParams({view:'cm',fs:'1',su:sharedTitle,body:message});
-    $('share-facebook').href = 'https://www.facebook.com/sharer/sharer.php?' + new URLSearchParams({u:sharedURL});
-    $('share-linkedin').href = 'https://www.linkedin.com/sharing/share-offsite/?' + new URLSearchParams({url:sharedURL});
-  }
   // This identifies the shared question blueprint, never a student's generated values.
   const random = new Uint32Array(2);
   if (globalThis.crypto?.getRandomValues) crypto.getRandomValues(random);
@@ -143,29 +108,33 @@
   function freshHome() {
     cancelAnimationFrame(scrollFrame);
     document.body.classList.remove('builder-started');
+    $('creator-preview').hidden = true;
+    previewObserver?.disconnect();
+    $('preview-player').replaceChildren();
+    $('preview-link-group').hidden = true;
+    $('preview-share-actions').hidden = true;
+    $('share-fallback').hidden = true;
+    $('share-feedback').textContent = '';
+    studentShareURL = '';
     form.reset();
-    titleEdited = false;
+    suggestedTitle = '';
     topic = null;
     mode = null;
     selectedTopics.clear();
-    setSetupLocked(false);
-    designComplete = false; actionComplete = false;
+    generating = false;
+    generatedDesign = '';
+    document.querySelectorAll('[data-topic]').forEach(item => { item.disabled = false; });
+    designComplete = false;
     updateStepper();
     if (globalThis.crypto?.getRandomValues) crypto.getRandomValues(random);
     else { random[0] = Date.now() >>> 0; random[1] = Math.floor(Math.random() * 0xffffffff); }
     blueprint = [...random].map(n => n.toString(36)).join('-');
     document.querySelectorAll('[data-topic],[data-mode]').forEach(button => button.setAttribute('aria-pressed', 'false'));
-    for (const id of ['mode-step','settings-step','finish-step','duration-setting','activity-link']) {
+    for (const id of ['mode-step','settings-step','finish-step','duration-setting']) {
       $(id).hidden = true;
       $(id).classList.remove('revealed');
     }
     $('open-activity').disabled = true;
-    $('copy-link').disabled = true;
-    $('copy-feedback').hidden = true;
-    $('copy-link-label').textContent = 'Create exercise';
-    updateSharing(null);
-    $('open-activity-label').textContent = 'Self study';
-    $('activity-link').value = '';
     $('activity-summary').textContent = '';
     $('status').textContent = '';
     updateCount();
@@ -225,7 +194,7 @@
     });
   }
   form.addEventListener('focusin', event => {
-    if (event.target.matches('input,select')) followSelection(event.target);
+    if (event.target.matches('input:not([name=arcadeSkin]):not([name=player]),select')) followSelection(event.target);
   });
   const keepFocusedVisible = () => {
     if (form.contains(document.activeElement) && document.activeElement.matches('input,select')) followSelection(document.activeElement);
@@ -248,10 +217,11 @@
     }
     return !!topic && !!mode && $('count-range').valueAsNumber > 0;
   }
-  function activityUrl() {
-    const params = new URLSearchParams({topic, mode, count:String(bounded($('count-range'),10)), levelMin:'1', levelMax:'5', blueprint});
+  function activityUrl(seed = blueprint) {
+    const params = new URLSearchParams({topic, mode, count:String(bounded($('count-range'),10)), levelMin:'1', levelMax:'5', blueprint:seed});
     if (mode === 'exam' || mode === 'practice') params.set('questionOrder', form.elements.questionOrder.value);
     params.set('player', mode === 'practice' ? form.elements.player.value : 'standard');
+    if (params.get('player') === 'arcade') params.set('arcadeSkin', form.elements.arcadeSkin.value);
     if (mode === 'exam') params.set('minutes', String(bounded($('exam-minutes'),30)));
     const url = new URL('/play', location.origin);
     url.search = params.toString();
@@ -263,21 +233,38 @@
     $('count-value').value = range.value;
     $('count-value').style.left = `${fraction * 100}%`;
   }
+  const skinCaption = $('skin-name');
+  function centerSkinCaption() {
+    const circle = skinCaption.parentElement.getBoundingClientRect();
+    if (!circle.width) return;
+    const half = skinCaption.offsetWidth / 2;
+    const center = circle.left + circle.width / 2;
+    const viewport = document.documentElement.clientWidth;
+    const safeCenter = Math.max(8 + half, Math.min(viewport - 8 - half, center));
+    skinCaption.style.setProperty('--edge-shift', (safeCenter - center) + 'px');
+  }
+  new ResizeObserver(centerSkinCaption).observe(skinCaption);
+  window.addEventListener('resize', centerSkinCaption);
   function update() {
-    $('copy-feedback').hidden = true;
-    updateCopyLabel();
-    updateStepper();
-    if (!topic || !mode) return;
+    if (!topic || !mode) { updateStepper(); return; }
     $('duration-setting').hidden = mode !== 'exam';
-    $('order-setting').hidden = $('title-setting').hidden = !['practice','exam'].includes(mode);
-    if (!titleEdited) $('exercise-title').value = defaultTitle();
+    $('order-setting').hidden = !['practice','exam'].includes(mode);
+    const title = $('exercise-title');
+    if (!title.value || (!generatedDesign && title.value === suggestedTitle)) {
+      suggestedTitle = defaultTitle();
+      title.value = suggestedTitle;
+    }
+    const skins = $('arcade-skins'), selectedSkin = skins.querySelector('input:checked');
+    const caption = $('skin-name');
+    if (caption.parentElement !== selectedSkin.parentElement) {
+      caption.textContent = selectedSkin.getAttribute('aria-label');
+      selectedSkin.parentElement.append(caption);
+    }
+    skins.inert = mode !== 'practice' || form.elements.player.value !== 'arcade';
+    if (!skins.inert) centerSkinCaption();
     $('player-setting').hidden = mode !== 'practice';
-    $('open-activity-label').textContent = 'Self study';
-    $('activity-link').value = activityUrl();
     const count = bounded($('count-range'),10);
-    const noQuestions = count === 0;
-    $('open-activity').disabled = noQuestions;
-    $('copy-link').disabled = noQuestions;
+    updateStepper();
     updateCount();
     const duration = mode === 'exam' ? ` · ${bounded($('exam-minutes'),30)} minutes` : '';
     $('activity-summary').textContent = `${topic.split(',').map(t => topics[t]).join(', ')} · ${count} ${count === 1 ? 'question' : 'questions'}${duration}`;
@@ -285,7 +272,6 @@
     document.querySelectorAll('[data-minutes]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.minutes) === Number($('exam-minutes').value))));
   }
   document.querySelectorAll('[data-topic]').forEach(button => button.addEventListener('click', () => {
-    actionComplete = false;
     const chosen = button.dataset.topic;
     if (selectedTopics.has(chosen)) selectedTopics.delete(chosen);
     else {
@@ -295,25 +281,24 @@
     document.body.classList.add('builder-started');
     topic = selectedTopics.has('random') || selectedTopics.size === subjectOrder.length ? 'random' : subjectOrder.filter(t => selectedTopics.has(t)).join(',') || null;
     document.querySelectorAll('[data-topic]').forEach(item => item.setAttribute('aria-pressed', String(selectedTopics.has(item.dataset.topic))));
-    setSetupLocked(false);
-    $('copy-link').disabled = !topic;
-    if (!topic) { freshHome(); return; }
+    document.querySelectorAll('[data-topic]').forEach(item => {
+      item.disabled = selectedTopics.has('random') && item.dataset.topic !== 'random';
+    });
+    if (!topic && !generatedDesign && !generating) { freshHome(); return; }
     reveal('mode-step'); update(); followSelection(button, $('mode-step'));
   }));
   document.querySelectorAll('[data-mode]').forEach(button => button.addEventListener('click', () => {
     if (mode !== button.dataset.mode) designComplete = false;
-    actionComplete = false;
     mode = button.dataset.mode;
-    setSetupLocked(false);
     document.querySelectorAll('[data-mode]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
     reveal('settings-step'); reveal('finish-step'); update();
-    if (mode === 'practice' && matchMedia('(max-width:800px)').matches) {
+    if ($('creator-preview').hidden && mode === 'practice' && matchMedia('(max-width:800px)').matches) {
       scrollToPageBottom();
     } else {
       followSelection(button, document.querySelector('.settings-grid > :not([hidden])'));
     }
   }));
-  $('close-activity-panel').addEventListener('click', () => {
+  $('start-again').addEventListener('click', () => {
     freshHome();
     form.querySelector('[data-topic]').focus({preventScroll:true});
   });
@@ -322,113 +307,176 @@
     const next = document.querySelector('.settings-grid fieldset:not([hidden])') || document.querySelector('.actions');
     followSelection($('count-range'), next);
   });
-  $('exercise-title').addEventListener('input', () => { titleEdited = true; });
   $('exercise-title').addEventListener('blur', () => {
     if (!$('exercise-title').value.trim() && topic) {
-      titleEdited = false;
-      $('exercise-title').value = defaultTitle();
+      suggestedTitle = defaultTitle();
+      $('exercise-title').value = suggestedTitle;
+      updateStepper();
     }
   });
   $('exam-minutes').addEventListener('input', update);
+  $('arcade-skins').addEventListener('change', update);
+  $('arcade-skins').addEventListener('change', () => {
+    const frame = $('preview-player').querySelector('iframe');
+    if (!frame) return;
+    if (new URL(frame.src).searchParams.get('player') === 'arcade') {
+      frame.contentWindow.dispatchEvent(new Event('seemaths-skin-change'));
+    } else if (!generating) {
+      form.requestSubmit();
+    }
+  });
   form.querySelectorAll('[name="player"], [name="questionOrder"]').forEach(input => input.addEventListener('change', update));
   $('exam-minutes').addEventListener('change', () => followSelection($('exam-minutes'), document.querySelector('.actions')));
   document.querySelectorAll('[data-minutes]').forEach(button => button.addEventListener('click', () => { $('exam-minutes').value = button.dataset.minutes; update(); followSelection(button, document.querySelector('.actions')); }));
-  $('activity-link').addEventListener('click', event => event.target.select());
-  async function assignmentLink() {
-    const exercise = activityUrl();
-    if (!['practice', 'exam'].includes(mode)) return exercise;
-    const title = $('exercise-title').value.trim() || defaultTitle();
-    let assignment = sharedAssignments.get(exercise);
-    if (!assignment) {
-      const params = new URL(exercise).searchParams;
-      const recipe = Object.fromEntries(params);
-      for (const key of ['count','levelMin','levelMax','minutes']) if (key in recipe) recipe[key] = Number(recipe[key]);
-      if (recipe.player === 'arcade') {
-        const {selectStages} = await import('/assignment-arcade/campaign.js');
-        recipe.stages = await selectStages(recipe);
-      }
-      const response = await fetch('/api/assignments', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({...recipe,title})});
-      const data = await response.json();
-      if (!response.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Could not create the exercise.');
-      assignment = data;
-      const storageKey = 'seemaths.assignments.managed.v1';
-      let existing = [];
-      try { existing = JSON.parse(localStorage.getItem(storageKey) || '[]'); } catch {}
-      localStorage.setItem(storageKey, JSON.stringify([{id:data.id,key:data.managementToken,reference:data.reference,title:data.title,recipe:data.recipe,createdAt:data.createdAt,expiresAt:data.expiresAt}, ...existing.filter(a => a.id !== data.id)]));
-      sharedAssignments.set(exercise, assignment);
-    }
-    const {studentAssignmentURL}=await import('/assignment-links.js?v=2');
-    assignment.studentURL = studentAssignmentURL(assignment);
-    updateCopyLabel();
-    return assignment.studentURL;
+  let studentShareURL = '', noticeTimeout, previewObserver;
+  function configureSharing(url, title) {
+    studentShareURL = url;
+    $('share-fallback').hidden = true;
+    $('preview-student-link').href = url;
+    $('preview-student-link').textContent = url;
+    $('preview-link-group').hidden = false;
+    $('share-native').hidden = typeof navigator.share !== 'function';
+    const message = `${title}\n${studentShareURL}`;
+    $('share-whatsapp').href = 'https://wa.me/?' + new URLSearchParams({text:message});
+    $('share-email').href = 'mailto:?' + new URLSearchParams({subject:title,body:message}).toString().replaceAll('+','%20');
+    $('share-gmail').href = 'https://mail.google.com/mail/?' + new URLSearchParams({view:'cm',fs:'1',su:title,body:message});
+    $('share-facebook').href = 'https://www.facebook.com/sharer/sharer.php?' + new URLSearchParams({u:studentShareURL});
+    $('share-linkedin').href = 'https://www.linkedin.com/sharing/share-offsite/?' + new URLSearchParams({url:studentShareURL});
+    $('preview-share-actions').hidden = false;
   }
-  let copyNoticeTimer;
-  function showMobileCopyNotice() {
-    $('share-feedback').textContent = 'Exercise link copied';
-    clearTimeout(copyNoticeTimer);
-    copyNoticeTimer = setTimeout(() => { $('share-feedback').textContent = ''; }, 4000);
-    scrollToPageBottom();
+  function showShareFallback() {
+    const field = $('share-fallback');
+    field.value = studentShareURL;
+    field.hidden = false;
+    field.focus({preventScroll:true});
+    field.select();
   }
   $('share-copy').addEventListener('click', async () => {
-    if (!sharedURL) return;
-    const copyingURL = sharedURL;
+    const url = studentShareURL;
     try {
-      if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable');
-      await navigator.clipboard.writeText(copyingURL);
-      if (copyingURL !== sharedURL) return;
-      $('share-copy').classList.add('is-copied');
-      $('share-copy').setAttribute('aria-label', 'Link copied'); $('share-copy').title = 'Link copied';
-      if (matchMedia('(max-width:800px)').matches) showMobileCopyNotice();
-      else $('share-feedback').textContent = 'Link copied';
+      await navigator.clipboard.writeText(url);
+      if (url !== studentShareURL) return;
+      $('share-feedback').textContent = 'Exercise link copied';
+      clearTimeout(noticeTimeout);
+      noticeTimeout = setTimeout(() => { $('share-feedback').textContent = ''; }, 4000);
     } catch {
-      if (copyingURL !== sharedURL) return;
-      $('activity-link').value = sharedURL; $('activity-link').hidden = false;
-      $('activity-link').focus(); $('activity-link').select(); $('status').textContent = 'Copy the selected link.';
+      if (url === studentShareURL) showShareFallback();
     }
   });
   $('share-native').addEventListener('click', async () => {
-    if (!sharedURL || !navigator.share) return;
-    try {await navigator.share({title:sharedTitle,text:sharedTitle,url:sharedURL});}
-    catch (error) {if (error.name !== 'AbortError') $('status').textContent = 'Use Copy or choose another sharing option.';}
+    const url = studentShareURL;
+    try { await navigator.share({title:$('preview-title').textContent,url}); }
+    catch (error) { if (error.name !== 'AbortError' && url === studentShareURL) showShareFallback(); }
   });
-  $('copy-link').addEventListener('click', async () => {
-    if (sharedManagementURL) { location.assign(sharedManagementURL); return; }
-    if (!validate(true)) return;
-    const creatingBlueprint = blueprint;
-    const button = $('copy-link'); button.disabled = true;
-    setSetupLocked(true);
-    $('status').textContent = ''; $('copy-feedback').hidden = true;
-    let url;
-    try { url = await assignmentLink(); }
-    catch (error) {
-      if (creatingBlueprint !== blueprint) return;
-      $('status').textContent = error.message; button.disabled = false;
-      setSetupLocked(false);
-      return;
+  function watchPlayerReady(frame) {
+    const doc = frame.contentDocument;
+    if (!doc || !frame.isConnected) return;
+    const check = () => {
+      if (!doc.querySelector('.paper-question:not([hidden]), .journey, #app > h1, #game h1, .exercise-ended-overlay')) return;
+      $('preview-progress').hidden = true;
+      previewObserver.disconnect();
+    };
+    previewObserver?.disconnect();
+    previewObserver = new MutationObserver(check);
+    previewObserver.observe(doc.body, {childList:true, subtree:true});
+    check();
+  }
+  async function assignmentLink(exercise, title) {
+    if (!['practice', 'exam'].includes(mode)) return {previewURL:exercise, studentURL:exercise};
+    const params = new URL(exercise).searchParams;
+    const recipe = Object.fromEntries(params);
+    for (const key of ['count','levelMin','levelMax','minutes']) if (key in recipe) recipe[key] = Number(recipe[key]);
+    if (recipe.player === 'arcade') {
+      const {selectStages} = await import('/assignment-arcade/campaign.js');
+      recipe.stages = await selectStages(recipe);
     }
-    if (creatingBlueprint !== blueprint) return;
-    button.disabled = false;
-    designComplete = true; actionComplete = true; updateStepper();
-    $('activity-link').value = url;
-    try {
-      if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable');
-      await navigator.clipboard.writeText(url);
-      if (creatingBlueprint !== blueprint) return;
-      $('activity-link').hidden = true;
-      $('status').textContent = '';
-      if (matchMedia('(max-width:800px)').matches) showMobileCopyNotice();
-      else $('copy-feedback').hidden = false;
-    } catch {
-      if (creatingBlueprint !== blueprint) return;
-      $('activity-link').hidden = false; $('activity-link').focus(); $('activity-link').select();
-      $('status').textContent = 'Copy the selected link.';
-      followSelection($('activity-link'));
-    }
-  });
-  form.addEventListener('submit', event => {
+    const response = await fetch('/api/assignments', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({...recipe,title})});
+    const data = await response.json();
+    if (!response.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Could not create the exercise.');
+    const storageKey = 'seemaths.assignments.managed.v1';
+    let existing = [];
+    try { existing = JSON.parse(localStorage.getItem(storageKey) || '[]'); } catch {}
+    localStorage.setItem(storageKey, JSON.stringify([{id:data.id,key:data.managementToken,reference:data.reference,title:data.title,recipe:data.recipe,createdAt:data.createdAt,expiresAt:data.expiresAt}, ...existing.filter(a => a.id !== data.id)]));
+    if (!data.creatorKey) throw new Error('Creator preview is unavailable. Please try again later.');
+    sessionStorage.setItem('seemaths.creator.key.' + data.id, data.creatorKey);
+    const preview = new URL(exercise);
+    preview.searchParams.set('assignment', data.id);
+    preview.searchParams.set('creator', '1');
+    const {studentAssignmentURL} = await import('/assignment-links.js?v=2');
+    return {previewURL:preview.href, studentURL:studentAssignmentURL(data)};
+  }
+  function showPreview(title, previewURL, studentURL) {
+    $('preview-title').textContent = title;
+    const frame = document.createElement('iframe');
+    frame.title = title;
+    frame.addEventListener('load', () => watchPlayerReady(frame));
+    frame.src = previewURL;
+    configureSharing(studentURL, frame.title);
+    $('preview-player').replaceChildren(frame);
+  }
+
+  if (window.seeMathsLivePreview) {
+    const draftKey='seemaths.local-preview.draft';
+    window.addEventListener('preview-before-reload', () => {
+      const frame=$('preview-player').querySelector('iframe');
+      const draft={topics:[...selectedTopics], mode, blueprint, generatedDesign, designComplete, suggestedTitle,
+        title:$('exercise-title').value, count:$('count-range').value, minutes:$('exam-minutes').value,
+        player:form.elements.player.value, order:form.elements.questionOrder.value, skin:form.elements.arcadeSkin.value,
+        preview:frame && {url:frame.src,title:frame.title,studentURL:studentShareURL}, scroll:scrollY};
+      sessionStorage.setItem(draftKey,JSON.stringify(draft));
+    });
+    window.addEventListener('pageshow', () => {
+      const draft=JSON.parse(sessionStorage.getItem(draftKey) || 'null');
+      sessionStorage.removeItem(draftKey);
+      if (!draft) return;
+      for (const button of form.querySelectorAll('[data-topic]')) {
+        if (draft.topics.includes(button.dataset.topic)) button.click();
+      }
+      Array.from(form.querySelectorAll('[data-mode]')).find(b=>b.dataset.mode===draft.mode)?.click();
+      blueprint=draft.blueprint; generatedDesign=draft.generatedDesign;
+      designComplete=draft.designComplete; suggestedTitle=draft.suggestedTitle;
+      $('exercise-title').value=draft.title; $('count-range').value=draft.count; $('exam-minutes').value=draft.minutes;
+      form.elements.player.value=draft.player; form.elements.questionOrder.value=draft.order;
+      form.elements.arcadeSkin.value=draft.skin;
+      update();
+      if (draft.preview) {
+        $('creator-preview').hidden=false;
+        showPreview(draft.preview.title,draft.preview.url,draft.preview.studentURL);
+      }
+      cancelAnimationFrame(scrollFrame);
+      window.scrollTo({top:draft.scroll,behavior:'instant'});
+    });
+  }
+  form.addEventListener('submit', async event => {
     event.preventDefault();
-    if (!validate(true)) return;
-    designComplete = true; actionComplete = true; updateStepper();
-    location.assign(activityUrl());
+    if (generating || !validate(true) || generatedDesign === designKey()) return;
+    const generatingBlueprint = blueprint;
+    const submittedDesign = designKey(), title = currentTitle();
+    const exercise = activityUrl();
+    generating = true;
+    updateStepper();
+    $('status').textContent = '';
+    try {
+      if (!generatedDesign) $('preview-title').textContent = title;
+      previewObserver?.disconnect();
+      $('creator-preview').hidden = false;
+      $('preview-progress').hidden = false;
+      cancelAnimationFrame(scrollFrame);
+      $('creator-preview').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+      const {previewURL, studentURL} = await assignmentLink(exercise, title);
+      if (blueprint !== generatingBlueprint) return;
+      generatedDesign = submittedDesign;
+      generating = false;
+      designComplete = true;
+      updateStepper();
+      showPreview(title, previewURL, studentURL);
+    } catch (error) {
+      if (blueprint !== generatingBlueprint) return;
+      $('creator-preview').hidden = !generatedDesign;
+      $('preview-progress').hidden = true;
+      generating = false;
+      updateStepper();
+      $('status').textContent = error.message;
+    }
   });
 })();
