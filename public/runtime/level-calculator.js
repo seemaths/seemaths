@@ -65,14 +65,34 @@ export function createLevelCalculator() {
   const style = document.createElement('link'); style.rel = 'stylesheet';
   style.href = new URL('./level-calculator.css',import.meta.url);
   shadow.innerHTML = `<button class="toggle" aria-label="Calculator" aria-controls="panel" aria-expanded="false" title="Calculator">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M8 6h8v3H8z M8 13h2m2 0h2m2 0h1M8 17h2m2 0h2m2 0h1"/></svg></button>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="2.5" width="17" height="19" rx="3"/><path d="M7 6h10v3H7z M7 13h2m2 0h2m2 0h2M7 17h2m2 0h2m2 0h2"/></svg></button>
     <section id="panel" aria-label="Calculator" hidden><header title="Drag to move"><span class="grip" aria-hidden="true">⠿</span>Calculator<button aria-label="Close calculator">×</button></header>
     <div class="lcd"><span class="pending"></span><output aria-live="polite"></output></div><div class="keys"></div></section>`;
   shadow.prepend(style);
   const find = selector => shadow.querySelector(selector);
   const toggle = find('.toggle'), panel = find('#panel'), output = find('output'), header = find('header');
   const calculate = newCalculation();
-  let stage, position, drag;
+  let stage, position, drag, speakerButton;
+  function mirrorSpeaker() {
+    if (!host.isConnected) return;
+    const speaker = speakerButton?.isConnected ? speakerButton : document.querySelector('.speaker');
+    const rect = speaker?.getBoundingClientRect();
+    const glyph = speaker?.querySelector('svg')?.getBoundingClientRect();
+    const geometry = rect?.width && rect.height ? {
+      left: Math.max(0,document.documentElement.clientWidth - rect.right),
+      bottom: Math.max(0,document.documentElement.clientHeight - rect.bottom),
+      width: rect.width, height: rect.height, glyph: glyph?.width
+    } : {};
+    const paint = rect?.width && rect.height ? getComputedStyle(speaker) : null;
+    for (const [name, property] of [['surface','backgroundColor'],['color','color'],['shadow','boxShadow']]) {
+      if (paint) host.style.setProperty('--calc-'+name,paint[property]);
+      else host.style.removeProperty('--calc-'+name);
+    }
+    for (const name of ['left','bottom','width','height','glyph']) {
+      if (geometry[name] != null) host.style.setProperty('--calc-'+name, geometry[name]+'px');
+      else host.style.removeProperty('--calc-'+name);
+    }
+  }
   function press(key) {
     const {value,pending} = calculate(key);
     output.setAttribute('aria-label',value); output.replaceChildren(digits(value));
@@ -101,7 +121,7 @@ export function createLevelCalculator() {
   };
   header.onpointermove = event => { if (drag) place(event.clientX-drag.x,event.clientY-drag.y); };
   header.onlostpointercapture = () => { drag = null; };
-  window.addEventListener('resize',()=>{if (position && !panel.hidden) place(position.x,position.y);});
+  window.addEventListener('resize',()=>{mirrorSpeaker(); if (position && !panel.hidden) place(position.x,position.y);});
   panel.onkeydown = event => {
     const key = ({'*':'×','/':'÷','-':'−','Backspace':'⌫','Delete':'AC','=':'='})[event.key] || event.key;
     if (event.ctrlKey || event.metaKey || event.altKey) return;
@@ -118,10 +138,7 @@ export function createLevelCalculator() {
     }
     if (!stage) { host.remove(); return; }
     if (!host.isConnected) document.body.append(host);
-    const rect = speaker?.getBoundingClientRect();
-    if (rect?.width && rect.height) {
-      host.style.setProperty('--calc-right',Math.max(4,innerWidth-rect.right+(rect.width-44)/2)+'px');
-      host.style.setProperty('--calc-bottom',Math.max(4,innerHeight-rect.top+8)+'px');
-    } else { host.style.removeProperty('--calc-right'); host.style.removeProperty('--calc-bottom'); }
+    speakerButton = speaker;
+    mirrorSpeaker();
   };
 }

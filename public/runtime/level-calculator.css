@@ -1,11 +1,11 @@
-:host { --ink:var(--player-strip,#292439); --key:var(--player-button,#40394e); --accent:var(--player-current,#b5f5d8); --right:var(--calc-right,max(18px,env(safe-area-inset-right))); --bottom:var(--calc-bottom,max(72px,calc(env(safe-area-inset-bottom) + 68px))); font:600 15px/1.2 Nunito,system-ui,sans-serif;color:white; }
+:host { --ink:var(--player-strip,#292439); --key:var(--player-button,#40394e); --accent:var(--player-current,#b5f5d8); --left:var(--calc-left,max(18px,env(safe-area-inset-left))); --bottom:var(--calc-bottom,max(18px,env(safe-area-inset-bottom))); font:600 15px/1.2 Nunito,system-ui,sans-serif;color:white; }
 * { box-sizing:border-box; }
 button { cursor:pointer; color:inherit; font:inherit; border:0; }
 button:focus-visible { outline:3px solid #edb64b; outline-offset:2px; }
-.toggle { position:fixed; z-index:10001; right:var(--right); bottom:var(--bottom); width:44px; height:44px; display:grid; place-items:center; border-radius:50%; background:var(--ink); color:var(--accent); box-shadow:0 2px 7px #17132b40; }
-.toggle svg { width:24px; }
+.toggle { position:fixed; z-index:10001; left:var(--left); bottom:var(--bottom); width:var(--calc-width,48px); height:var(--calc-height,48px); padding:0; display:grid; place-items:center; border-radius:50%; background:var(--calc-surface,var(--ink)); color:var(--calc-color,var(--accent)); box-shadow:var(--calc-shadow,0 2px 7px #17132b40); }
+.toggle svg { width:var(--calc-glyph,24px); }
 .toggle[aria-expanded=true] { box-shadow:inset 0 0 0 2px var(--accent),0 2px 7px #17132b40; }
-section { position:fixed; right:var(--right); bottom:min(calc(var(--bottom) + 52px),max(4px,100dvh - 324px)); z-index:10002; width:min(234px,calc(100vw - 12px)); max-height:calc(100dvh - 8px); overflow:auto; padding:10px 12px 13px; border:1px solid #ffffff33; border-radius:18px; background:var(--ink); box-shadow:0 8px 24px #11182738; }
+section { position:fixed; left:var(--left); bottom:min(calc(var(--bottom) + var(--calc-height,48px) + 8px),max(4px,100dvh - 324px)); z-index:10002; width:min(234px,calc(100vw - 12px)); max-height:calc(100dvh - 8px); overflow:auto; padding:10px 12px 13px; border:1px solid #ffffff33; border-radius:18px; background:var(--ink); box-shadow:0 8px 24px #11182738; }
 section[style*="left:"] { bottom:auto; right:auto; }
 [hidden] { display:none; }
 header { display:flex; gap:6px; align-items:center; height:29px; margin-bottom:6px; cursor:grab; user-select:none; touch-action:none; }
