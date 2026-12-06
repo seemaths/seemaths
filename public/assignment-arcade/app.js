@@ -7,6 +7,7 @@ import {createQuestionQueue} from './questions.js';
 import {createFlowerCelebration} from '/runtime/flower-celebration.js';
 import {illustratedSkins, illustratedCatalogue, validSkin} from './skins.js';
 import {createCastArt} from './skins/cast-art.js';
+import {characterHero,el,btn} from './character-hero.js';
 import {castPicker} from './skins/cast-picker.js';
 function musicKey(art) {
   return art.skin === 'street-fighter' ? art.animations.selectedCharacter : art.skin;
@@ -58,8 +59,6 @@ if (creator) window.addEventListener('seemaths-skin-change', async () => {
 
 const root=document.querySelector('#game');
 root.dataset.skin=art.skin;
-const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
-const btn=(text,action,cls='button')=>{const n=el('button',cls,text);n.type='button';n.onclick=action;return n;};
 let managedIntegration;
 let state,campaign,store,questions,screen='map',busy=false,feedback,saveChain=Promise.resolve(),sent=new Set(),saved=true;
 const audio=createArcadeAudio(musicKey(art));
@@ -145,81 +144,10 @@ function askParentPin(){
   form.append(label,input,submit,cancel);form.onsubmit=e=>{e.preventDefault();if(input.value==='1978'){dialog.close();parents();}else{input.value='';input.setAttribute('aria-invalid','true');input.setAttribute('aria-label','Incorrect PIN. Try again');input.focus();}};
   dialog.append(form);root.append(dialog);dialog.addEventListener('close',()=>dialog.remove());dialog.showModal();input.focus();
 }
-function creditLink(text, url) {
-  const link=el('a','',text);
-  link.href=url;
-  link.target='_blank';
-  link.rel='noopener noreferrer';
-  return link;
-}
-function homeBanner(){
-  const animations=art.animations, profile=animations.characters[animations.selectedCharacter];
-  const box=el('div','arena home-fight-banner');
-  let asset;
-  if (profile.hero) {
-    const image=el('img','profile-image');
-    image.src=profile.hero;
-    image.alt=profile.name;
-    image.fetchPriority='high';
-    box.append(image);
-  } else {
-    const id=animations.nextHomeBanner(), image=animations.animationImage(id);
-    asset=animations.library[id];
-    box.style.backgroundImage=`url("${animations.bannerPoster(id)}")`;
-    box.style.backgroundSize='contain';
-    box.style.backgroundPosition='center';
-    box.style.backgroundRepeat='no-repeat';
-    image.fetchPriority='high';
-    image.loading='eager';
-    image.addEventListener('load',()=>{box.style.backgroundImage='none';},{once:true});
-    box.append(image);
-  }
-  art.picker.createCharacterPicker(showMap,box);
-  if (art.skin === 'street-fighter') return box;
-
-  const figure=el('figure','profile-feature'), caption=el('figcaption','profile-caption');
-  const title=el('h2','',profile.name), description=el('p','',profile.description);
-  const actions=el('div','profile-actions');
-  let panel;
-  function showDetails(button,heading,content) {
-    panel?.remove();
-    panel=el('section','profile-panel');
-    panel.setAttribute('aria-label',heading);
-    const close=btn('×',dismiss,'profile-close');
-    close.setAttribute('aria-label','Close '+heading);
-    function dismiss(){
-      panel.remove();
-      panel=null;
-      for(const child of box.children) child.inert=false;
-      button.focus({preventScroll:true});
-    }
-    for(const child of box.children) child.inert=true;
-    panel.onkeydown=event=>{
-      if(event.key==='Escape'){event.preventDefault();dismiss();}
-    };
-    panel.append(close,el('h3','',heading),...content);
-    box.append(panel);
-    close.focus({preventScroll:true});
-  }
-  const about=btn('About',()=>showDetails(about,profile.name,[el('p','',profile.about || profile.description)]),'profile-action');
-  about.setAttribute('aria-label','About '+profile.name);
-  const credit=btn('Image credit',()=>{
-    const content=[el('p','',profile.credit || '')];
-    const source=asset?.page || profile.source;
-    if(source) content.push(creditLink('Image source',source));
-    if(profile.license) content.push(profile.licenseURL ? creditLink(profile.license,profile.licenseURL) : el('p','',profile.license));
-    if(profile.changes) content.push(el('p','',profile.changes));
-    showDetails(credit,'Image credit',content);
-  },'profile-action');
-  actions.append(about,credit);
-  caption.append(title,description,actions);
-  figure.append(box,caption);
-  return figure;
-}
 function rewardBadge(module){if(managedBySitNStudy)return null;const prefix=`${campaign.id}:${module}${module==='bonus'?'':':'}`,award=state.rewards.filter(r=>module==='bonus'?r.id===prefix:r.id.startsWith(prefix)).at(-1);if(!award)return null;const badge=el('span','stage-earned',`+${award.coins} ◈`);badge.setAttribute('aria-label',`Last level reward: ${award.coins} coins`);return badge;}
 function glove(){const image=art.animations.frozenPose(art.animations.slots.cleared);image.className='level-glove';return image;}
 function showMap(){runGeneration++;busy=false;screen='map';audio.setCharacter(musicKey(art));audio.setScene('arena');root.dataset.music=audio.scene;const main=shell();
-  main.append(el('h1','sr-only',campaign.title),homeBanner());
+  main.append(el('h1','sr-only',campaign.title),characterHero(art,showMap));
   const current=stageIndex(state),journey=el('section','journey');journey.setAttribute('aria-label','Exercise journey');
   campaign.exercises.forEach((x,i)=>{const e=state.exercises[i],complete=e.cleared===campaign.levels.length,card=el('article',complete?'stage complete':'stage');card.style.setProperty('--accent',x.color);
     const rune=art.animations.animationImage(pose(i),'stage-fighter');rune.setAttribute('aria-hidden','true');card.title=x.skill;

@@ -57,29 +57,29 @@ try {
       assert.deepEqual(await geometry(),before,skin+' dismissed at '+width);
       await picker.click();
       const characters=student.locator('.character-thumbnail');
-      assert((await characters.count())>=30,skin);
+      assert((await characters.count())>=50,skin);
       await characters.locator('img').evaluateAll(imgs=>Promise.all(imgs.map(i=>i.decode())));
       const lastCharacter=await characters.last().getAttribute('aria-label');
       await characters.last().click();
       assert.deepEqual(await geometry(),before,skin+' selected at '+width);
-      if (skin!=='street-fighter') {
-        const profile=student.locator('.profile-feature');
-        const image=profile.locator('.profile-image');
-        if(skin!=='shrek' || await image.count()) {
-          await image.evaluate(node=>node.decode());
-          assert((await image.boundingBox()).height>=250);
-        }
-        assert.equal(await profile.locator('h2').textContent(),lastCharacter);
-        assert((await profile.locator('.profile-caption p').innerText()).trim().length>12);
-        await profile.getByRole('button',{name:'About '+lastCharacter}).click();
-        assert.deepEqual(await geometry(),before,skin+' biography');
-        assert((await profile.locator('.profile-panel p').innerText()).length>60);
-        await profile.getByRole('button',{name:'Close '+lastCharacter}).click();
-        await profile.getByRole('button',{name:'Image credit',exact:true}).click();
-        assert.match(await profile.getByRole('link',{name:'Image source'}).getAttribute('href'),/^https?:/);
-        await student.keyboard.press('Escape');
-        assert.equal(await profile.locator('.profile-panel').count(),0);
+      const profile=student.locator('.profile-feature');
+      const image=profile.locator('.profile-image');
+      if(!['shrek','street-fighter'].includes(skin) || await image.count()) {
+        await image.evaluate(node=>node.decode());
+        assert((await image.boundingBox()).height>=250);
       }
+      assert.equal(await profile.locator('h2').textContent(),lastCharacter);
+      assert((await profile.locator('.profile-caption p').innerText()).trim().length>12);
+      await profile.getByRole('button',{name:'About '+lastCharacter}).click();
+      assert.deepEqual(await geometry(),before,skin+' biography');
+      await profile.locator('.profile-portrait').evaluate(node=>node.decode());
+      assert((await profile.locator('.profile-reading').innerText()).length>250);
+      assert((await profile.locator('.profile-references a').count())>=2);
+      await profile.getByRole('button',{name:'Close '+lastCharacter}).click();
+      await profile.getByRole('button',{name:'Image Credit',exact:true}).click();
+      assert.match(await profile.getByRole('link',{name:'Image source'}).getAttribute('href'),/^https?:/);
+      await student.keyboard.press('Escape');
+      assert.equal(await profile.locator('.profile-panel').count(),0);
     }
     const art=await student.locator('.stage-fighter').evaluateAll(async imgs=>{
       await Promise.all(imgs.map(i=>i.decode()));

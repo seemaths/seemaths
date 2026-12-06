@@ -4,349 +4,699 @@
     "kind": "sprite",
     "character": "shrek",
     "page": "https://giphy.com/gifs/QPAeF2zTrVheTpyIXv",
-    "url": "https://media.giphy.com/media/QPAeF2zTrVheTpyIXv/200.gif"
+    "url": "https://media.giphy.com/media/QPAeF2zTrVheTpyIXv/200.gif",
+    "credit": "Shrek appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation QPAeF2zTrVheTpyIXv; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "shrek-scene": {
     "name": "Shrek · Story scene",
     "kind": "sprite",
     "character": "shrek",
     "page": "https://giphy.com/gifs/MD5z3VrWd7Za8",
-    "url": "https://media.giphy.com/media/MD5z3VrWd7Za8/200.gif"
+    "url": "https://media.giphy.com/media/MD5z3VrWd7Za8/200.gif",
+    "credit": "Shrek appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation MD5z3VrWd7Za8; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "fiona-portrait": {
     "name": "Princess Fiona · Portrait",
     "kind": "sprite",
     "character": "fiona",
     "page": "https://giphy.com/gifs/WQ9wmfmpCt9x37fo1V",
-    "url": "https://media.giphy.com/media/WQ9wmfmpCt9x37fo1V/200.gif"
+    "url": "https://media.giphy.com/media/WQ9wmfmpCt9x37fo1V/200.gif",
+    "credit": "Princess Fiona appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation WQ9wmfmpCt9x37fo1V; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "fiona-scene": {
     "name": "Princess Fiona · Story scene",
     "kind": "sprite",
     "character": "fiona",
     "page": "https://giphy.com/gifs/NvY3pEYYjKQJa",
-    "url": "https://media.giphy.com/media/NvY3pEYYjKQJa/200.gif"
+    "url": "https://media.giphy.com/media/NvY3pEYYjKQJa/200.gif",
+    "credit": "Princess Fiona appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation NvY3pEYYjKQJa; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "donkey-portrait": {
     "name": "Donkey · Portrait",
     "kind": "sprite",
     "character": "donkey",
     "page": "https://giphy.com/gifs/QTrG6mjkHEkpFR3DqX",
-    "url": "https://media.giphy.com/media/QTrG6mjkHEkpFR3DqX/200.gif"
+    "url": "https://media.giphy.com/media/QTrG6mjkHEkpFR3DqX/200.gif",
+    "credit": "Donkey appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation QTrG6mjkHEkpFR3DqX; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "donkey-scene": {
     "name": "Donkey · Story scene",
     "kind": "sprite",
     "character": "donkey",
     "page": "https://giphy.com/gifs/CkuExgcOmraBlFowpQ",
-    "url": "https://media.giphy.com/media/CkuExgcOmraBlFowpQ/200.gif"
+    "url": "https://media.giphy.com/media/CkuExgcOmraBlFowpQ/200.gif",
+    "credit": "Donkey appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation CkuExgcOmraBlFowpQ; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "puss-portrait": {
     "name": "Puss in Boots · Portrait",
     "kind": "sprite",
     "character": "puss",
     "page": "https://giphy.com/gifs/t4lW2qMo119cHlfnNY",
-    "url": "https://media.giphy.com/media/t4lW2qMo119cHlfnNY/200.gif"
+    "url": "https://media.giphy.com/media/t4lW2qMo119cHlfnNY/200.gif",
+    "credit": "Puss in Boots appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation t4lW2qMo119cHlfnNY; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "puss-scene": {
     "name": "Puss in Boots · Story scene",
     "kind": "sprite",
     "character": "puss",
     "page": "https://giphy.com/gifs/yebG4LobgTbgDz989U",
-    "url": "https://media.giphy.com/media/yebG4LobgTbgDz989U/200.gif"
+    "url": "https://media.giphy.com/media/yebG4LobgTbgDz989U/200.gif",
+    "credit": "Puss in Boots appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation yebG4LobgTbgDz989U; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "gingy-portrait": {
     "name": "Gingy · Portrait",
     "kind": "sprite",
     "character": "gingy",
     "page": "https://giphy.com/gifs/KfCDE5QjJHIJTbHBFF",
-    "url": "https://media.giphy.com/media/KfCDE5QjJHIJTbHBFF/200.gif"
+    "url": "https://media.giphy.com/media/KfCDE5QjJHIJTbHBFF/200.gif",
+    "credit": "Gingy appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation KfCDE5QjJHIJTbHBFF; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "gingy-scene": {
     "name": "Gingy · Story scene",
     "kind": "sprite",
     "character": "gingy",
     "page": "https://giphy.com/gifs/OXoNHz4UcVMfC",
-    "url": "https://media.giphy.com/media/OXoNHz4UcVMfC/200.gif"
+    "url": "https://media.giphy.com/media/OXoNHz4UcVMfC/200.gif",
+    "credit": "Gingy appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation OXoNHz4UcVMfC; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "dragon-portrait": {
     "name": "Dragon · Portrait",
     "kind": "sprite",
     "character": "dragon",
     "page": "https://giphy.com/gifs/j603eyZWRPsYjifS7k",
-    "url": "https://media.giphy.com/media/j603eyZWRPsYjifS7k/200.gif"
+    "url": "https://media.giphy.com/media/j603eyZWRPsYjifS7k/200.gif",
+    "credit": "Dragon appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation j603eyZWRPsYjifS7k; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "pigs-portrait": {
     "name": "Three Little Pigs · Portrait",
     "kind": "sprite",
     "character": "pigs",
     "page": "https://giphy.com/gifs/JacwhkrJY2wiVwCfxo",
-    "url": "https://media.giphy.com/media/JacwhkrJY2wiVwCfxo/200.gif"
+    "url": "https://media.giphy.com/media/JacwhkrJY2wiVwCfxo/200.gif",
+    "credit": "Three Little Pigs appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation JacwhkrJY2wiVwCfxo; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "pinocchio-portrait": {
     "name": "Pinocchio · Portrait",
     "kind": "sprite",
     "character": "pinocchio",
     "page": "https://giphy.com/gifs/T3nwQFJq5lxFii50fR",
-    "url": "https://media.giphy.com/media/T3nwQFJq5lxFii50fR/200.gif"
+    "url": "https://media.giphy.com/media/T3nwQFJq5lxFii50fR/200.gif",
+    "credit": "Pinocchio appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation T3nwQFJq5lxFii50fR; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "farquaad-portrait": {
     "name": "Lord Farquaad · Portrait",
     "kind": "sprite",
     "character": "farquaad",
     "page": "https://giphy.com/gifs/gidMR0Kv3ljSivshKJ",
-    "url": "https://media.giphy.com/media/gidMR0Kv3ljSivshKJ/200.gif"
+    "url": "https://media.giphy.com/media/gidMR0Kv3ljSivshKJ/200.gif",
+    "credit": "Lord Farquaad appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation gidMR0Kv3ljSivshKJ; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "charming-hair-flip": {
     "name": "Prince Charming · Hair flip",
     "kind": "sprite",
     "character": "charming",
     "page": "https://giphy.com/gifs/wMqzS9qqe6X2E",
-    "url": "https://media.giphy.com/media/wMqzS9qqe6X2E/200.gif"
+    "url": "https://media.giphy.com/media/wMqzS9qqe6X2E/200.gif",
+    "credit": "Prince Charming appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation wMqzS9qqe6X2E; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "charming-invitation": {
     "name": "Prince Charming · An invitation",
     "kind": "sprite",
     "character": "charming",
     "page": "https://giphy.com/gifs/fJv0eklQfjZX8plZX3",
-    "url": "https://media.giphy.com/media/fJv0eklQfjZX8plZX3/200.gif"
+    "url": "https://media.giphy.com/media/fJv0eklQfjZX8plZX3/200.gif",
+    "credit": "Prince Charming appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation fJv0eklQfjZX8plZX3; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "godmother-performance": {
     "name": "Fairy Godmother · In the spotlight",
     "kind": "sprite",
     "character": "godmother",
     "page": "https://giphy.com/gifs/pHbxuhEkyubBR6fkjU",
-    "url": "https://media.giphy.com/media/pHbxuhEkyubBR6fkjU/200.gif"
+    "url": "https://media.giphy.com/media/pHbxuhEkyubBR6fkjU/200.gif",
+    "credit": "Fairy Godmother appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation pHbxuhEkyubBR6fkjU; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "godmother-wand": {
     "name": "Fairy Godmother · A little magic",
     "kind": "sprite",
     "character": "godmother",
     "page": "https://giphy.com/gifs/mzROmqEf0daFO",
-    "url": "https://media.giphy.com/media/mzROmqEf0daFO/200.gif"
+    "url": "https://media.giphy.com/media/mzROmqEf0daFO/200.gif",
+    "credit": "Fairy Godmother appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation mzROmqEf0daFO; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "harold-banquet": {
     "name": "King Harold · Royal banquet",
     "kind": "sprite",
     "character": "harold",
     "page": "https://giphy.com/gifs/arY9xiL3swIz74VTPn",
-    "url": "https://media.giphy.com/media/arY9xiL3swIz74VTPn/200.gif"
+    "url": "https://media.giphy.com/media/arY9xiL3swIz74VTPn/200.gif",
+    "credit": "King Harold appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation arY9xiL3swIz74VTPn; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "ogre-babies-family": {
     "name": "Ogre Babies · Family hug",
     "kind": "sprite",
     "character": "ogre-babies",
     "page": "https://giphy.com/gifs/3cUV0H5Xakpqm1JggK",
-    "url": "https://media.giphy.com/media/3cUV0H5Xakpqm1JggK/200.gif"
+    "url": "https://media.giphy.com/media/3cUV0H5Xakpqm1JggK/200.gif",
+    "credit": "Ogre Babies appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation 3cUV0H5Xakpqm1JggK; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "ogre-babies-smile": {
     "name": "Ogre Babies · Little smile",
     "kind": "sprite",
     "character": "ogre-babies",
     "page": "https://giphy.com/gifs/e5kKufE6nc5TH4CzdS",
-    "url": "https://media.giphy.com/media/e5kKufE6nc5TH4CzdS/200.gif"
+    "url": "https://media.giphy.com/media/e5kKufE6nc5TH4CzdS/200.gif",
+    "credit": "Ogre Babies appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation e5kKufE6nc5TH4CzdS; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "humpty-desert": {
     "name": "Humpty Dumpty · A desert adventure",
     "kind": "sprite",
     "character": "humpty",
     "page": "https://giphy.com/gifs/Zq8aDGuwVBebS",
-    "url": "https://media.giphy.com/media/Zq8aDGuwVBebS/200.gif"
+    "url": "https://media.giphy.com/media/Zq8aDGuwVBebS/200.gif",
+    "credit": "Humpty Dumpty appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation Zq8aDGuwVBebS; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "cookie-cook": {
     "name": "Cookie · Camp cook",
     "kind": "sprite",
     "character": "cookie",
     "page": "https://giphy.com/gifs/MaGpgpBjcvn7liCWUy",
-    "url": "https://media.giphy.com/media/MaGpgpBjcvn7liCWUy/200.gif"
+    "url": "https://media.giphy.com/media/MaGpgpBjcvn7liCWUy/200.gif",
+    "credit": "Cookie appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation MaGpgpBjcvn7liCWUy; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "butterpants-roar": {
     "name": "Butter Pants · Do the roar",
     "kind": "sprite",
     "character": "butterpants",
     "page": "https://giphy.com/gifs/lTOMryT3y3f1u",
-    "url": "https://media.giphy.com/media/lTOMryT3y3f1u/200.gif"
+    "url": "https://media.giphy.com/media/lTOMryT3y3f1u/200.gif",
+    "credit": "Butter Pants appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation lTOMryT3y3f1u; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "shrek-dance": {
     "name": "Shrek · Swamp dance",
     "kind": "sprite",
     "character": "shrek",
     "page": "https://giphy.com/gifs/V7jkATiqn3mRie2LI2",
-    "url": "https://media.giphy.com/media/V7jkATiqn3mRie2LI2/200.gif"
+    "url": "https://media.giphy.com/media/V7jkATiqn3mRie2LI2/200.gif",
+    "credit": "Shrek appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation V7jkATiqn3mRie2LI2; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "shrek-think": {
     "name": "Shrek · Thinking it over",
     "kind": "sprite",
     "character": "shrek",
     "page": "https://giphy.com/gifs/nOfsSGOc616UnxaiWE",
-    "url": "https://media.giphy.com/media/nOfsSGOc616UnxaiWE/200.gif"
+    "url": "https://media.giphy.com/media/nOfsSGOc616UnxaiWE/200.gif",
+    "credit": "Shrek appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation nOfsSGOc616UnxaiWE; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "shrek-roar": {
     "name": "Shrek · Big roar",
     "kind": "sprite",
     "character": "shrek",
     "page": "https://giphy.com/gifs/qFsHUsuBMQemQ",
-    "url": "https://media.giphy.com/media/qFsHUsuBMQemQ/200.gif"
+    "url": "https://media.giphy.com/media/qFsHUsuBMQemQ/200.gif",
+    "credit": "Shrek appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation qFsHUsuBMQemQ; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "fiona-song": {
     "name": "Princess Fiona · Woodland song",
     "kind": "sprite",
     "character": "fiona",
     "page": "https://giphy.com/gifs/bhnqreJKvwPMA",
-    "url": "https://media.giphy.com/media/bhnqreJKvwPMA/200.gif"
+    "url": "https://media.giphy.com/media/bhnqreJKvwPMA/200.gif",
+    "credit": "Princess Fiona appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation bhnqreJKvwPMA; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "fiona-wake": {
     "name": "Princess Fiona · Waking up",
     "kind": "sprite",
     "character": "fiona",
     "page": "https://giphy.com/gifs/QA5MBGJLNW0oVrYatL",
-    "url": "https://media.giphy.com/media/QA5MBGJLNW0oVrYatL/200.gif"
+    "url": "https://media.giphy.com/media/QA5MBGJLNW0oVrYatL/200.gif",
+    "credit": "Princess Fiona appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation QA5MBGJLNW0oVrYatL; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "donkey-look": {
     "name": "Donkey · Looking up",
     "kind": "sprite",
     "character": "donkey",
     "page": "https://giphy.com/gifs/Sr9NHwRKlsD3unMK43",
-    "url": "https://media.giphy.com/media/Sr9NHwRKlsD3unMK43/200.gif"
+    "url": "https://media.giphy.com/media/Sr9NHwRKlsD3unMK43/200.gif",
+    "credit": "Donkey appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation Sr9NHwRKlsD3unMK43; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "puss-eyes": {
     "name": "Puss in Boots · Big eyes",
     "kind": "sprite",
     "character": "puss",
     "page": "https://giphy.com/gifs/V3TtZ4IWyVZgk",
-    "url": "https://media.giphy.com/media/V3TtZ4IWyVZgk/200.gif"
+    "url": "https://media.giphy.com/media/V3TtZ4IWyVZgk/200.gif",
+    "credit": "Puss in Boots appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation V3TtZ4IWyVZgk; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "puss-dance": {
     "name": "Puss in Boots · Dancing boots",
     "kind": "sprite",
     "character": "puss",
     "page": "https://giphy.com/gifs/LhLxJ8zIQA6TS",
-    "url": "https://media.giphy.com/media/LhLxJ8zIQA6TS/200.gif"
+    "url": "https://media.giphy.com/media/LhLxJ8zIQA6TS/200.gif",
+    "credit": "Puss in Boots appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation LhLxJ8zIQA6TS; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "puss-bow": {
     "name": "Puss in Boots · Sweeping bow",
     "kind": "sprite",
     "character": "puss",
     "page": "https://giphy.com/gifs/yrU2lNHek5IZ0AMybL",
-    "url": "https://media.giphy.com/media/yrU2lNHek5IZ0AMybL/200.gif"
+    "url": "https://media.giphy.com/media/yrU2lNHek5IZ0AMybL/200.gif",
+    "credit": "Puss in Boots appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation yrU2lNHek5IZ0AMybL; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "gingy-muffin": {
     "name": "Gingy · The Muffin Man",
     "kind": "sprite",
     "character": "gingy",
     "page": "https://giphy.com/gifs/seQilU1T7vDva",
-    "url": "https://media.giphy.com/media/seQilU1T7vDva/200.gif"
+    "url": "https://media.giphy.com/media/seQilU1T7vDva/200.gif",
+    "credit": "Gingy appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation seQilU1T7vDva; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "farquaad-feast": {
     "name": "Lord Farquaad · At the table",
     "kind": "sprite",
     "character": "farquaad",
     "page": "https://giphy.com/gifs/3c9ubRSgiHXlS",
-    "url": "https://media.giphy.com/media/3c9ubRSgiHXlS/200.gif"
+    "url": "https://media.giphy.com/media/3c9ubRSgiHXlS/200.gif",
+    "credit": "Lord Farquaad appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation 3c9ubRSgiHXlS; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "farquaad-smile": {
     "name": "Lord Farquaad · Royal smile",
     "kind": "sprite",
     "character": "farquaad",
     "page": "https://giphy.com/gifs/8imkd9pD7RcLxGUHrF",
-    "url": "https://media.giphy.com/media/8imkd9pD7RcLxGUHrF/200.gif"
+    "url": "https://media.giphy.com/media/8imkd9pD7RcLxGUHrF/200.gif",
+    "credit": "Lord Farquaad appears in this DreamWorks Animation character image. The source record identifies the clip as GIPHY animation 8imkd9pD7RcLxGUHrF; the linked page is the distributor’s listing for this particular animation. An individual animator or image uploader has not been independently confirmed.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "The player displays a local GIF for motion and a still PNG derived from it for the character picker."
   },
   "queen-lillian-scene": {
     "name": "Queen Lillian · Film artwork",
     "kind": "sprite",
     "character": "queen-lillian",
     "page": "https://shrek.fandom.com/wiki/File:Queen_Lillian_sitting_at_the_dining_table..jpg",
-    "url": "https://images.wikia.com/shrek/images/0/04/Queen_Lillian_sitting_at_the_dining_table..jpg/revision/latest?cb=20210103093241"
+    "url": "https://images.wikia.com/shrek/images/0/04/Queen_Lillian_sitting_at_the_dining_table..jpg/revision/latest?cb=20210103093241",
+    "credit": "Queen Lillian appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Queen_Lillian_sitting_at_the_dining_table..jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles."
   },
   "arthur-pendragon-scene": {
     "name": "Arthur Pendragon · Film artwork",
     "kind": "sprite",
     "character": "arthur-pendragon",
     "page": "https://shrek.fandom.com/wiki/File:Merlin_and_Arthur.jpg",
-    "url": "https://images.wikia.com/shrek/images/8/88/Merlin_and_Arthur.jpg/revision/latest?cb=20220326222517"
+    "url": "https://images.wikia.com/shrek/images/8/88/Merlin_and_Arthur.jpg/revision/latest?cb=20220326222517",
+    "credit": "Arthur Pendragon appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Merlin_and_Arthur.jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles."
   },
   "merlin-scene": {
     "name": "Merlin · Film artwork",
     "kind": "sprite",
     "character": "merlin",
     "page": "https://shrek.fandom.com/wiki/File:Merlin_at_his_house.jpg",
-    "url": "https://images.wikia.com/shrek/images/f/f1/Merlin_at_his_house.jpg/revision/latest?cb=20140803233248"
+    "url": "https://images.wikia.com/shrek/images/f/f1/Merlin_at_his_house.jpg/revision/latest?cb=20140803233248",
+    "credit": "Merlin appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Merlin_at_his_house.jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles."
   },
   "doris-scene": {
     "name": "Doris · Film artwork",
     "kind": "sprite",
     "character": "doris",
     "page": "https://shrek.fandom.com/wiki/File:Doris_bar_Harold.jpg",
-    "url": "https://images.wikia.com/shrek/images/0/0f/Doris_bar_Harold.jpg/revision/latest?cb=20220326225021"
+    "url": "https://images.wikia.com/shrek/images/0/0f/Doris_bar_Harold.jpg/revision/latest?cb=20220326225021",
+    "credit": "Doris appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Doris_bar_Harold.jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles."
   },
   "big-bad-wolf-scene": {
     "name": "Big Bad Wolf · Film artwork",
     "kind": "sprite",
     "character": "big-bad-wolf",
     "page": "https://shrek.fandom.com/wiki/File:Shrek_wolf_swamp.jpg",
-    "url": "https://images.wikia.com/shrek/images/b/b5/Shrek_wolf_swamp.jpg/revision/latest?cb=20220714052910"
+    "url": "https://images.wikia.com/shrek/images/b/b5/Shrek_wolf_swamp.jpg/revision/latest?cb=20220714052910",
+    "credit": "Big Bad Wolf appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Shrek_wolf_swamp.jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles."
   },
   "magic-mirror-scene": {
     "name": "Magic Mirror · Film artwork",
     "kind": "sprite",
     "character": "magic-mirror",
     "page": "https://shrek.fandom.com/wiki/File:Magic_mirror_introduction.png",
-    "url": "https://images.wikia.com/shrek/images/6/62/Magic_mirror_introduction.png/revision/latest?cb=20210103205308"
+    "url": "https://images.wikia.com/shrek/images/6/62/Magic_mirror_introduction.png/revision/latest?cb=20210103205308",
+    "credit": "Magic Mirror appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Magic_mirror_introduction.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles."
   },
   "rumpelstiltskin-scene": {
     "name": "Rumpelstiltskin · Film artwork",
     "kind": "sprite",
     "character": "rumpelstiltskin",
     "page": "https://shrek.fandom.com/wiki/File:SHREK4_rumple_deal.jpg",
-    "url": "https://images.wikia.com/shrek/images/6/6e/SHREK4_rumple_deal.jpg/revision/latest?cb=20221030141859"
+    "url": "https://images.wikia.com/shrek/images/6/6e/SHREK4_rumple_deal.jpg/revision/latest?cb=20221030141859",
+    "credit": "Rumpelstiltskin appears in this DreamWorks Animation character artwork. WikiShrek provides the image file SHREK4_rumple_deal.jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles."
   },
   "kitty-softpaws-scene": {
     "name": "Kitty Softpaws · Film artwork",
     "kind": "sprite",
     "character": "kitty-softpaws",
     "page": "https://shrek.fandom.com/wiki/File:Puss_in_boots_kitty_softpaws.jpg",
-    "url": "https://images.wikia.com/shrek/images/d/d6/Puss_in_boots_kitty_softpaws.jpg/revision/latest?cb=20110528101440"
+    "url": "https://images.wikia.com/shrek/images/d/d6/Puss_in_boots_kitty_softpaws.jpg/revision/latest?cb=20110528101440",
+    "credit": "Kitty Softpaws appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Puss_in_boots_kitty_softpaws.jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles."
   },
   "perrito-scene": {
     "name": "Perrito · Film artwork",
     "kind": "sprite",
     "character": "perrito",
     "page": "https://shrek.fandom.com/wiki/Perrito",
-    "url": "https://images.wikia.com/shrek/images/9/9c/Perrito.png/revision/latest?cb=20230120052758"
+    "url": "https://images.wikia.com/shrek/images/9/9c/Perrito.png/revision/latest?cb=20230120052758",
+    "credit": "Perrito appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Perrito.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles."
   },
   "goldilocks-scene": {
     "name": "Goldilocks · Film artwork",
     "kind": "sprite",
     "character": "goldilocks",
     "page": "https://shrek.fandom.com/wiki/File:PiBTLW_Mama_Bear_and_Goldi.jpg",
-    "url": "https://images.wikia.com/shrek/images/c/c9/PiBTLW_Mama_Bear_and_Goldi.jpg/revision/latest?cb=20230117171937"
+    "url": "https://images.wikia.com/shrek/images/c/c9/PiBTLW_Mama_Bear_and_Goldi.jpg/revision/latest?cb=20230117171937",
+    "credit": "Goldilocks appears in this DreamWorks Animation character artwork. WikiShrek provides the image file PiBTLW_Mama_Bear_and_Goldi.jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles."
   },
   "mongo-scene": {
     "name": "Mongo · Film artwork",
     "kind": "sprite",
     "character": "mongo",
     "page": "https://shrek.fandom.com/wiki/File:Mongoroaring.JPG",
-    "url": "https://images.wikia.com/shrek/images/a/a0/Mongoroaring.JPG/revision/latest?cb=20200402151500"
+    "url": "https://images.wikia.com/shrek/images/a/a0/Mongoroaring.JPG/revision/latest?cb=20200402151500",
+    "credit": "Mongo appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Mongoroaring.JPG through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles."
   },
   "muffin-man-scene": {
     "name": "Muffin Man · Film artwork",
     "kind": "sprite",
     "character": "muffin-man",
     "page": "https://shrek.fandom.com/wiki/File:Muffin_Man_and_Gingy_Baking_-_Scared_Shrekless.png",
-    "url": "https://images.wikia.com/shrek/images/4/41/Muffin_Man_and_Gingy_Baking_-_Scared_Shrekless.png/revision/latest?cb=20250823053524"
+    "url": "https://images.wikia.com/shrek/images/4/41/Muffin_Man_and_Gingy_Baking_-_Scared_Shrekless.png/revision/latest?cb=20250823053524",
+    "credit": "Muffin Man appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Muffin_Man_and_Gingy_Baking_-_Scared_Shrekless.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles."
   },
   "brogan-scene": {
     "name": "Brogan · Film artwork",
     "kind": "sprite",
     "character": "brogan",
     "page": "https://shrek.fandom.com/wiki/File:Brogan_and_Shrek.jpg",
-    "url": "https://images.wikia.com/shrek/images/3/3f/Brogan_and_Shrek.jpg/revision/latest?cb=20120303073835"
+    "url": "https://images.wikia.com/shrek/images/3/3f/Brogan_and_Shrek.jpg/revision/latest?cb=20120303073835",
+    "credit": "Brogan appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Brogan_and_Shrek.jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles."
   },
   "pied-piper-scene": {
     "name": "Pied Piper · Film artwork",
     "kind": "sprite",
     "character": "pied-piper",
     "page": "https://shrek.fandom.com/wiki/File:Pied_Piper_forever_after_HD_1.jpg",
-    "url": "https://images.wikia.com/shrek/images/f/f9/Pied_Piper_forever_after_HD_1.jpg/revision/latest?cb=20211107200827"
+    "url": "https://images.wikia.com/shrek/images/f/f9/Pied_Piper_forever_after_HD_1.jpg/revision/latest?cb=20211107200827",
+    "credit": "Pied Piper appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Pied_Piper_forever_after_HD_1.jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles."
+  },
+  "snow-white-scene": {
+    "name": "Snow White · Screen artwork",
+    "kind": "sprite",
+    "character": "snow-white",
+    "page": "https://shrek.fandom.com/wiki/File:Snow_White_tea.png",
+    "url": "https://images.wikia.com/shrek/images/a/a1/Snow_White_tea.png/revision/latest?cb=20231229082949",
+    "credit": "Snow White appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Snow_White_tea.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "cinderella-scene": {
+    "name": "Cinderella · Screen artwork",
+    "kind": "sprite",
+    "character": "cinderella",
+    "page": "https://shrek.fandom.com/wiki/File:CinderellaSlipperGrinding.png",
+    "url": "https://images.wikia.com/shrek/images/c/c4/CinderellaSlipperGrinding.png/revision/latest?cb=20231229083353",
+    "credit": "Cinderella appears in this DreamWorks Animation character artwork. WikiShrek provides the image file CinderellaSlipperGrinding.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "sleeping-beauty-scene": {
+    "name": "Sleeping Beauty · Screen artwork",
+    "kind": "sprite",
+    "character": "sleeping-beauty",
+    "page": "https://shrek.fandom.com/wiki/File:Sleeping_beauty_portrait.png",
+    "url": "https://images.wikia.com/shrek/images/3/3a/Sleeping_beauty_portrait.png/revision/latest?cb=20231230190851",
+    "credit": "Sleeping Beauty appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Sleeping_beauty_portrait.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "thelonious-scene": {
+    "name": "Thelonious · Screen artwork",
+    "kind": "sprite",
+    "character": "thelonious",
+    "page": "https://shrek.fandom.com/wiki/File:Thelonius_farquaad_pick_3.png",
+    "url": "https://images.wikia.com/shrek/images/0/05/Thelonius_farquaad_pick_3.png/revision/latest?cb=20231105040626",
+    "credit": "Thelonious appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Thelonius_farquaad_pick_3.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "dronkeys-scene": {
+    "name": "Dronkeys · Screen artwork",
+    "kind": "sprite",
+    "character": "dronkeys",
+    "page": "https://shrek.fandom.com/wiki/File:Dronkeysinthethird.jpg",
+    "url": "https://images.wikia.com/shrek/images/1/12/Dronkeysinthethird.jpg/revision/latest?cb=20140330153538",
+    "credit": "Dronkeys appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Dronkeysinthethird.jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "captain-hook-scene": {
+    "name": "Captain Hook · Screen artwork",
+    "kind": "sprite",
+    "character": "captain-hook",
+    "page": "https://shrek.fandom.com/wiki/File:Captain_Hook_Singing.jpg",
+    "url": "https://images.wikia.com/shrek/images/c/c4/Captain_Hook_Singing.jpg/revision/latest?cb=20120304062946",
+    "credit": "Captain Hook appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Captain_Hook_Singing.jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "jack-horner-scene": {
+    "name": "Jack Horner · Screen artwork",
+    "kind": "sprite",
+    "character": "jack-horner",
+    "page": "https://shrek.fandom.com/wiki/File:Big_Jack_Horner,_Talking_Cricket_and_Phoenix.png",
+    "url": "https://images.wikia.com/shrek/images/f/f9/Big_Jack_Horner%2C_Talking_Cricket_and_Phoenix.png/revision/latest?cb=20221227135511",
+    "credit": "Jack Horner appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Big_Jack_Horner,_Talking_Cricket_and_Phoenix.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "mama-bear-scene": {
+    "name": "Mama Bear · Screen artwork",
+    "kind": "sprite",
+    "character": "mama-bear",
+    "page": "https://shrek.fandom.com/wiki/File:PiBTLW_Happy_Goldi_and_Bears.png",
+    "url": "https://images.wikia.com/shrek/images/0/03/PiBTLW_Happy_Goldi_and_Bears.png/revision/latest?cb=20230117171833",
+    "credit": "Mama Bear appears in this DreamWorks Animation character artwork. WikiShrek provides the image file PiBTLW_Happy_Goldi_and_Bears.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "papa-bear-scene": {
+    "name": "Papa Bear · Screen artwork",
+    "kind": "sprite",
+    "character": "papa-bear",
+    "page": "https://shrek.fandom.com/wiki/File:Papa_Bear_Puss.png",
+    "url": "https://images.wikia.com/shrek/images/b/bb/Papa_Bear_Puss.png/revision/latest?cb=20221215225943",
+    "credit": "Papa Bear appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Papa_Bear_Puss.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "baby-bear-scene": {
+    "name": "Baby Bear · Screen artwork",
+    "kind": "sprite",
+    "character": "baby-bear",
+    "page": "https://shrek.fandom.com/wiki/File:Baby_Bear_Puss.png",
+    "url": "https://images.wikia.com/shrek/images/4/41/Baby_Bear_Puss.png/revision/latest?cb=20221215225928",
+    "credit": "Baby Bear appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Baby_Bear_Puss.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "imelda-scene": {
+    "name": "Imelda · Screen artwork",
+    "kind": "sprite",
+    "character": "imelda",
+    "page": "https://shrek.fandom.com/wiki/File:Mama_Imelda_-_Last_Wish.png",
+    "url": "https://images.wikia.com/shrek/images/8/82/Mama_Imelda_-_Last_Wish.png/revision/latest?cb=20230308190846",
+    "credit": "Imelda appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Mama_Imelda_-_Last_Wish.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "mabel-scene": {
+    "name": "Mabel · Screen artwork",
+    "kind": "sprite",
+    "character": "mabel",
+    "page": "https://shrek.fandom.com/wiki/File:Mabel-0.jpg",
+    "url": "https://images.wikia.com/shrek/images/4/47/Mabel-0.jpg/revision/latest?cb=20170130005830",
+    "credit": "Mabel appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Mabel-0.jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "rapunzel-scene": {
+    "name": "Rapunzel · Screen artwork",
+    "kind": "sprite",
+    "character": "rapunzel",
+    "page": "https://shrek.fandom.com/wiki/File:Rapunzel_portrait.png",
+    "url": "https://images.wikia.com/shrek/images/a/ad/Rapunzel_portrait.png/revision/latest?cb=20231229081646",
+    "credit": "Rapunzel appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Rapunzel_portrait.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "fifi-scene": {
+    "name": "Fifi · Screen artwork",
+    "kind": "sprite",
+    "character": "fifi",
+    "page": "https://shrek.fandom.com/wiki/File:Fifi.png",
+    "url": "https://images.wikia.com/shrek/images/0/01/Fifi.png/revision/latest?cb=20120110230954",
+    "credit": "Fifi appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Fifi.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "ethical-bug-scene": {
+    "name": "Ethical Bug · Screen artwork",
+    "kind": "sprite",
+    "character": "ethical-bug",
+    "page": "https://shrek.fandom.com/wiki/File:Ethical_Bug_-_HQ.png",
+    "url": "https://images.wikia.com/shrek/images/1/14/Ethical_Bug_-_HQ.png/revision/latest?cb=20230903061402",
+    "credit": "Ethical Bug appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Ethical_Bug_-_HQ.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "geppetto-scene": {
+    "name": "Geppetto · Screen artwork",
+    "kind": "sprite",
+    "character": "geppetto",
+    "page": "https://shrek.fandom.com/wiki/File:Geppetto_Shrek_1.png",
+    "url": "https://images.wikia.com/shrek/images/4/4d/Geppetto_Shrek_1.png/revision/latest?cb=20210926015006",
+    "credit": "Geppetto appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Geppetto_Shrek_1.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "headless-horseman-scene": {
+    "name": "Headless Horseman · Screen artwork",
+    "kind": "sprite",
+    "character": "headless-horseman",
+    "page": "https://shrek.fandom.com/wiki/File:HeadlessHorsemanShrek.png",
+    "url": "https://images.wikia.com/shrek/images/e/e4/HeadlessHorsemanShrek.png/revision/latest?cb=20230131072255",
+    "credit": "Headless Horseman appears in this DreamWorks Animation character artwork. WikiShrek provides the image file HeadlessHorsemanShrek.png through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "lancelot-scene": {
+    "name": "Lancelot · Screen artwork",
+    "kind": "sprite",
+    "character": "lancelot",
+    "page": "https://shrek.fandom.com/wiki/File:Close_up_lancelot.jpg",
+    "url": "https://images.wikia.com/shrek/images/3/3d/Close_up_lancelot.jpg/revision/latest?cb=20181124133452",
+    "credit": "Lancelot appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Close_up_lancelot.jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "little-red-riding-hood-scene": {
+    "name": "Little Red Riding Hood · Screen artwork",
+    "kind": "sprite",
+    "character": "little-red-riding-hood",
+    "page": "https://shrek.fandom.com/wiki/File:Little_red_portrait.jpg",
+    "url": "https://images.wikia.com/shrek/images/6/60/Little_red_portrait.jpg/revision/latest?cb=20231221005738",
+    "credit": "Little Red Riding Hood appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Little_red_portrait.jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
+  },
+  "guinevere-scene": {
+    "name": "Guinevere · Screen artwork",
+    "kind": "sprite",
+    "character": "guinevere",
+    "page": "https://shrek.fandom.com/wiki/File:Home-coming_Guin.jpg",
+    "url": "https://images.wikia.com/shrek/images/0/04/Home-coming_Guin.jpg/revision/latest?cb=20240714021449",
+    "credit": "Guinevere appears in this DreamWorks Animation character artwork. WikiShrek provides the image file Home-coming_Guin.jpg through its community archive. The archive is the source of this copy; the individual artist or frame photographer is not identified in the local record.",
+    "changes": "A resized, palette-converted PNG supplies the portrait. The player also stores a smaller GIF version for character tiles.",
+    "license": "Copyrighted screen artwork. A commercial redistribution licence for this copy has not been documented."
   }
 }

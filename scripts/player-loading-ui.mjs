@@ -72,9 +72,25 @@ export async function applyPlayerLoadingUI(output) {
 @keyframes paper-loading-bar { from { transform:translateX(-120%); } to { transform:translateX(385%); } }
 @media(prefers-reduced-motion:reduce) { .loading-spinner::after { animation:none; transform:translateX(95%); } }
 `;
+  await applyArcadeProfiles(output);
   const heroFrame = await readFile(new URL('../public/assignment-arcade/hero-frame.css', import.meta.url), 'utf8');
   for (const file of ['arcade-player/style.css', 'runtime/arcade/style.css']) {
     const name = path.join(output, file);
     await writeFile(name, await readFile(name, 'utf8') + arcadeLoading + heroFrame);
+  }
+}
+
+// Assignments and both standalone entry points use the same character reader.
+export async function applyArcadeProfiles(output) {
+  const css=await readFile(new URL('../public/assignment-arcade/character-hero.css',import.meta.url),'utf8');
+  for(const route of ['arcade-player','runtime/arcade']){
+    const file=path.join(output,route,'app.js');
+    const app=await readFile(file,'utf8');
+    const banner=/function homeBanner\(\)\{[\s\S]*?return createCharacterPicker\(showMap,box\);\}/;
+    if(!banner.test(app)) throw Error('Arcade hero build contract changed: '+route);
+    const imports="import {characterHero} from '/assignment-arcade/character-hero.js';\nimport * as heroArt from './animations.js';\n";
+    await writeFile(file,imports+app.replace(banner,"function homeBanner(){return characterHero({skin:'street-fighter',animations:heroArt,picker:{createCharacterPicker}},showMap);}"));
+    const stylesheet=path.join(output,route,'style.css');
+    await writeFile(stylesheet,await readFile(stylesheet,'utf8')+'\n'+css);
   }
 }
