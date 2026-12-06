@@ -63,10 +63,34 @@ function installBadge(session) {
 function recipeFromURL() {
   return {...(parameters.has('questionOrder') ? {questionOrder:parameters.get('questionOrder')} : {}),topic:parameters.get('topic') || 'random', mode:parameters.get('mode') || 'practice', player:parameters.get('player') || 'standard', count:Number(parameters.get('count') || 10),levelMin:Number(parameters.get('levelMin') || 1),levelMax:Number(parameters.get('levelMax') || 5),minutes:Number(parameters.get('minutes') || 30), ...(parameters.has('blueprint') ? {blueprint:parameters.get('blueprint')} : {})};
 }
+export function draftIsLocal(student) {
+  return student?.draft && !JSON.parse(sessionStorage.getItem('seemaths.draft.'+student.assignmentId) || '{}').published;
+}
+export async function snapshotDraft(id,recipe) {
+  const session = JSON.parse(localStorage.getItem('seemaths.assignments.creator.v1.'+id) || '{}');
+  const attempt = await getAttempt(id);
+  const answers = attempt ? mergeQuestionOutcomes(session.answers,questionOutcomes(attempt,{...session.tracking,...attempt.tracking})) : session.answers || [];
+  const state = recipe.player==='arcade' && JSON.parse(localStorage.getItem('seemaths.arcade:'+id+':'+id) || 'null');
+  return {progress:{answers,attemptId:id,revision:Math.max(1,session.revision||0),activeSeconds:Math.min(604800,Math.floor(session.trackedSeconds||0)),
+    completed:Boolean(attempt?.result || (recipe.player!=='arcade' && recipe.mode==='practice' && answers.length===recipe.count && answers.every(a=>a.correct===true || a.skipped)))},
+    checkpoints:Object.values(state?.checkpoints || {}).map(cp=>({...cp,attemptId:id}))};
+}
 export async function prepareStudent() {
   const reporting = ['practice','exam'].includes(parameters.get('mode') || 'practice');
   if (!reporting && !parameters.has('assignment')) return null;
   let session, assignmentId = parameters.get('assignment');
+  if (creatorPreview && parameters.has('draft')) {
+    const id=parameters.get('draft'), draft=JSON.parse(sessionStorage.getItem('seemaths.draft.'+id) || 'null');
+    if (!draft) throw new Error('Reopen this draft from the exercise builder.');
+    const recipe={...draft.recipe,questionOrder:'any'};
+    const session={revision:0,...read(id),id,assignmentId:id,draft:true,key:draft.key,number:0,sharedAttemptId:id,recipe,title:draft.title,expiresAt:Math.floor(Date.now()/1000)+3*86400};
+    if(recipe.player!=='arcade') await ensureStudentAttempt(id,recipe);
+    const url=new URL(location.href);
+    url.searchParams.set('attempt',id);url.searchParams.set('questionOrder','any');
+    history.replaceState(null,'',url);
+    saveStudentSession(session); installBadge(session);
+    return session;
+  }
   try {
     session = assignmentId ? read(assignmentId) : null;
     const recipe = recipeFromURL();
@@ -218,10 +242,10 @@ export function watchProgress(session) {
     if (stopped) return;
     accrue();
     if (busy) { rerun=true; return; }
-    if (navigator.onLine === false && Date.now()/1000 >= session.expiresAt) { stopped=true;endUnavailableExercise(session,410);return; }
+    if (!draftIsLocal(session) && navigator.onLine === false && Date.now()/1000 >= session.expiresAt) { stopped=true;endUnavailableExercise(session,410);return; }
     busy=true;
     try {
-      if (Date.now()/1000 >= session.expiresAt) {
+      if (!draftIsLocal(session) && Date.now()/1000 >= session.expiresAt) {
         const live=await request('/api/assignments/'+session.assignmentId);
         session.expiresAt=live.expiresAt;
         saveStudentSession(session);
@@ -241,7 +265,7 @@ export function watchProgress(session) {
           session.answers=answers;session.pending={...snapshot,...(timeOnly ? {timeOnly:true} : {}),answers,revision:session.revision};saveStudentSession(session);
         }
       }
-      if(session.pending && navigator.onLine) {
+      if(session.pending && navigator.onLine && !draftIsLocal(session)) {
         const result=await request(`/api/assignments/${session.assignmentId}/students/${session.id}`,{method:'PUT',key:session.key,body:session.pending});
         session.expiresAt=result.expiresAt ?? session.expiresAt;
         session.pending=null;session.answers=mergeQuestionOutcomes(session.answers,result.answers);session.revision=Math.max(session.revision || 0,result.revision || 0);session.updatedAt=result.updatedAt;session.completedAt=result.completedAt;session.activeSeconds=result.activeSeconds;saveStudentSession(session);

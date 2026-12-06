@@ -417,3 +417,32 @@ def test_creator_zero_is_private_and_tracks_answers(portal):
     with db.connect() as tx:
         tx.execute('UPDATE participants SET number=0 WHERE id=?', (learner['id'],))
     assert client.get(url + '/students/' + learner['id'], headers=learner_auth).json()['number'] == 100
+
+
+def test_publish_draft_atomically_with_creator_progress_and_retry(portal):
+    client, _, _ = portal
+    draft = str(uuid4())
+    route = f'/api/assignments/{draft}/publish'
+    headers = {'Authorization': 'Bearer ' + secrets.token_hex(32)}
+    body = {
+        'recipe': {'title': 'Preview', 'count': 1, 'player': 'arcade', 'questionOrder': 'sequential',
+                   'stages': [{'quode': 'arithmetic-relative_quantities', 'title': 'Relative Quantities'}]},
+        'progress': {'answers': [], 'attemptId': draft, 'revision': 4},
+        'checkpoints': [{'index': 1, 'level': 4, 'bonus': False, 'attemptId': draft,
+                         'helped': True, 'seconds': 42, 'activeSeconds': 42}],
+    }
+    body['checkpoints'][0]['index'] = 2
+    assert client.put(route, json=body, headers=headers).status_code == 422
+    assert not client.get('/api/assignments').json()['assignments']
+    body['checkpoints'][0]['index'] = 1
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        first, retry = pool.map(lambda _: client.put(route, json=body, headers=headers), range(2))
+    assert first.status_code == retry.status_code == 200
+    assert first.json()['reference'] == retry.json()['reference']
+    assert first.json()['creatorKey'] == retry.json()['creatorKey']
+    assert client.put(route, json=body, headers={'Authorization': 'Bearer '+secrets.token_hex(32)}).status_code == 403
+    report = client.get(f'/api/assignments/{draft}/manage').json()
+    assert len(report['students']) == 1
+    creator = report['students'][0]
+    assert creator['number'] == 0 and creator['attemptId'] == draft
+    assert creator['answers'][0]['levels']['4'] == {'helped': True, 'seconds': 42}

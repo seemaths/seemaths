@@ -150,7 +150,7 @@ test('a managed save on a legacy exercise uploads the level and retains the over
   const calls=[];
   const context={quodeArcadeManagedScope:'child',seemathsExerciseSearch:true,
     document:{body:{classList:{add(){}}},querySelector:()=>({removeAttribute(){}}),dispatchEvent:()=>false},
-    campaignFromRecipe:()=>({exercises:[]}),localStorage:{setItem(){}},Event,watchProgress(){},saveStudentSession(){},
+    campaignFromRecipe:()=>({exercises:[]}),localStorage:{setItem(){}},Event,draftIsLocal:()=>false,watchProgress(){},saveStudentSession(){},
     levelUploader:(student,key)=>{assert.equal(key(),'seemaths.arcade:assignment:student:child');return state=>calls.push(state.checkpoints);},
     progressAttempt:()=> 'overall',putAttempt:async a=>calls.push(a)};
   const start=runInNewContext(source.slice(source.indexOf('export async function')).replace('export ','').replace("await stylesheet('/arcade-player/style.css');",'').replace("await stylesheet('/assignment-arcade/style.css');",'').split("    await import('./app.js');")[0]+'}catch(e){throw e;}};startArcade',context);

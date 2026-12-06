@@ -1,6 +1,6 @@
 import {installStandardCalculator} from './runtime/standard-calculator.js';
 import {applyPlayerTheme} from './player-theme.js';
-import { prepareStudent, watchProgress } from './student-session.js?v=17';
+import { prepareStudent, watchProgress } from './student-session.js?v=19';
 import { downloadActivity } from './offline-downloads.js?v=6';
 
 // Apply the See Maths header to every render, including restored attempts.
