@@ -1,3 +1,4 @@
+import {installStandardCalculator} from './runtime/standard-calculator.js';
 import {applyPlayerTheme} from './player-theme.js';
 import { prepareStudent, watchProgress } from './student-session.js?v=17';
 import { downloadActivity } from './offline-downloads.js?v=6';
@@ -82,6 +83,7 @@ if ((student?.recipe?.player || new URLSearchParams(location.search).get('player
   await startArcade(student);
 } else {
   installStandardHeading();
+  installStandardCalculator(document.querySelector('#app'));
   keepPracticeSlideVisible();
   const {readRecipe} = await import('/runtime/seemaths-player.js');
   watchProgress(student);
