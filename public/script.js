@@ -109,7 +109,12 @@
     cancelAnimationFrame(scrollFrame);
     document.body.classList.remove('builder-started');
     $('creator-preview').hidden = true;
-    $('creator-preview').replaceChildren();
+    previewObserver?.disconnect();
+    $('preview-player').replaceChildren();
+    $('preview-share-actions').hidden = true;
+    $('share-fallback').hidden = true;
+    $('share-feedback').textContent = '';
+    studentShareURL = '';
     form.reset();
     titleEdited = false;
     topic = null;
@@ -288,9 +293,58 @@
   form.querySelectorAll('[name="player"], [name="questionOrder"]').forEach(input => input.addEventListener('change', update));
   $('exam-minutes').addEventListener('change', () => followSelection($('exam-minutes'), document.querySelector('.actions')));
   document.querySelectorAll('[data-minutes]').forEach(button => button.addEventListener('click', () => { $('exam-minutes').value = button.dataset.minutes; update(); followSelection(button, document.querySelector('.actions')); }));
+  let studentShareURL = '', noticeTimeout, previewObserver;
+  function configureSharing(url, title) {
+    studentShareURL = url;
+    $('share-native').hidden = typeof navigator.share !== 'function';
+    const message = `${title}\n${studentShareURL}`;
+    $('share-whatsapp').href = 'https://wa.me/?' + new URLSearchParams({text:message});
+    $('share-email').href = 'mailto:?' + new URLSearchParams({subject:title,body:message}).toString().replaceAll('+','%20');
+    $('share-gmail').href = 'https://mail.google.com/mail/?' + new URLSearchParams({view:'cm',fs:'1',su:title,body:message});
+    $('share-facebook').href = 'https://www.facebook.com/sharer/sharer.php?' + new URLSearchParams({u:studentShareURL});
+    $('share-linkedin').href = 'https://www.linkedin.com/sharing/share-offsite/?' + new URLSearchParams({url:studentShareURL});
+    $('preview-share-actions').hidden = false;
+  }
+  function showShareFallback() {
+    const field = $('share-fallback');
+    field.value = studentShareURL;
+    field.hidden = false;
+    field.focus({preventScroll:true});
+    field.select();
+  }
+  $('share-copy').addEventListener('click', async () => {
+    const url = studentShareURL;
+    try {
+      await navigator.clipboard.writeText(url);
+      if (url !== studentShareURL) return;
+      $('share-feedback').textContent = 'Exercise link copied';
+      clearTimeout(noticeTimeout);
+      noticeTimeout = setTimeout(() => { $('share-feedback').textContent = ''; }, 4000);
+    } catch {
+      if (url === studentShareURL) showShareFallback();
+    }
+  });
+  $('share-native').addEventListener('click', async () => {
+    const url = studentShareURL;
+    try { await navigator.share({title:$('preview-title').textContent,url}); }
+    catch (error) { if (error.name !== 'AbortError' && url === studentShareURL) showShareFallback(); }
+  });
+  function watchPlayerReady(frame) {
+    const doc = frame.contentDocument;
+    if (!doc || !frame.isConnected) return;
+    const check = () => {
+      if (!doc.querySelector('.paper-question:not([hidden]), .journey, #app > h1, #game h1, .exercise-ended-overlay')) return;
+      $('preview-progress').hidden = true;
+      previewObserver.disconnect();
+    };
+    previewObserver?.disconnect();
+    previewObserver = new MutationObserver(check);
+    previewObserver.observe(doc.body, {childList:true, subtree:true});
+    check();
+  }
   async function assignmentLink() {
     const exercise = activityUrl();
-    if (!['practice', 'exam'].includes(mode)) return exercise;
+    if (!['practice', 'exam'].includes(mode)) return {previewURL:exercise, studentURL:exercise};
     const title = $('exercise-title').value.trim() || defaultTitle();
     let assignment = sharedAssignments.get(exercise);
     if (!assignment) {
@@ -316,7 +370,8 @@
     const preview = new URL(exercise);
     preview.searchParams.set('assignment', assignment.id);
     preview.searchParams.set('creator', '1');
-    return preview.href;
+    const {studentAssignmentURL} = await import('/assignment-links.js?v=2');
+    return {previewURL:preview.href, studentURL:studentAssignmentURL(assignment)};
   }
   form.addEventListener('submit', async event => {
     event.preventDefault();
@@ -325,17 +380,23 @@
     setSetupLocked(true);
     $('status').textContent = '';
     try {
-      const url = await assignmentLink();
+      $('preview-title').textContent = $('title-setting').hidden ? 'Exercise preview' : $('exercise-title').value;
+      $('creator-preview').hidden = false;
+      $('preview-progress').hidden = false;
+      cancelAnimationFrame(scrollFrame);
+      $('creator-preview').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+      const {previewURL, studentURL} = await assignmentLink();
       if (blueprint !== generatingBlueprint) return;
       designComplete = true; actionComplete = true; updateStepper();
       const frame = document.createElement('iframe');
-      frame.title = $('title-setting').hidden ? 'Exercise preview' : $('exercise-title').value;
-      frame.src = url;
-      $('creator-preview').replaceChildren(frame);
-      $('creator-preview').hidden = false;
-      $('creator-preview').scrollIntoView({block:'start', behavior:'instant'});
+      frame.title = $('preview-title').textContent;
+      frame.addEventListener('load', () => watchPlayerReady(frame));
+      frame.src = previewURL;
+      configureSharing(studentURL, frame.title);
+      $('preview-player').replaceChildren(frame);
     } catch (error) {
       if (blueprint !== generatingBlueprint) return;
+      $('creator-preview').hidden = true;
       setSetupLocked(false);
       $('status').textContent = error.message;
     }

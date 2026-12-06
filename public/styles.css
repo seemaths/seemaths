@@ -226,4 +226,12 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
   .activity-controls .actions button{flex:1;padding-inline:8px}
 }
 
-#creator-preview iframe{display:block;width:100%;height:100vh;height:100dvh;border:0;background:white}
+#creator-preview{display:flex;flex-direction:column;height:100vh;height:100dvh;background:white}
+.preview-toolbar{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;padding:8px 12px;border-bottom:1px solid var(--line);background:white}
+#preview-title{font-size:16px;overflow-wrap:anywhere}
+.preview-toolbar .exercise-share-actions{margin:0}
+#preview-progress{width:100%;height:5px;accent-color:var(--teal)}
+#preview-player{flex:1;min-height:0}
+#creator-preview iframe{display:block;width:100%;height:100%;border:0}
+#share-fallback{width:100%;padding:6px}
+@media(min-width:801px){#share-feedback:not(:empty){position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:10;width:auto;height:auto;clip:auto;margin:0;padding:8px 16px;border-radius:8px;background:#196640;color:white}}
