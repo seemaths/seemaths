@@ -4,21 +4,22 @@ import {mkdir,writeFile} from 'node:fs/promises';
 const origin=process.env.PROOF_ORIGIN||'http://127.0.0.1:8801';
 const ids=['geometry-prism_surface_area','geometry-box_net','geometry-compass_directions'];
 const recipe={mode:'practice',player:'arcade',topic:'geometry',count:3,levelMin:1,levelMax:1,minutes:30,stages:ids.map(quode=>({quode,title:quode}))};
-const assignment={id:'00000000-0000-4000-8000-000000000001',recipe,expiresAt:Math.floor(Date.now()/1000)+86400};
+const assignment={reference:'0705',id:'00000000-0000-4000-8000-000000000001',recipe,expiresAt:Math.floor(Date.now()/1000)+86400};
 const browser=await chromium.launch({headless:true,...(process.env.PROOF_CHROMIUM?{executablePath:process.env.PROOF_CHROMIUM}:{})});
 const status=page=>page.evaluate(()=>new Promise(resolve=>{const c=new MessageChannel();c.port1.onmessage=e=>resolve(e.data);navigator.serviceWorker.controller.postMessage({type:'browser-registry-status'},[c.port2]);}));
 try {
  const context=await browser.newContext(),page=await context.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));
- await context.route('**/api/assignments/**',route=>route.fulfill({json:new URL(route.request().url()).pathname.endsWith('/join')?{id:'00000000-0000-4000-8000-000000000002',number:9999,attemptId:'00000000-0000-4000-8000-000000000003'}:assignment}));
- await page.goto(origin+'/play?mode=practice&player=arcade&count=3&levelMin=1&levelMax=1');
+ let online=true;
+ await context.route('**/api/assignments/**',route=>online?route.fulfill({json:new URL(route.request().url()).pathname.endsWith('/join')?{id:'00000000-0000-4000-8000-000000000002',number:9999,attemptId:'00000000-0000-4000-8000-000000000003'}:assignment}):route.abort('internetdisconnected'));
+ await page.goto(origin+'/'+assignment.reference);
  await page.waitForSelector('#game .topbar',{timeout:60000});
  await page.waitForFunction(()=>!!globalThis.quodeArcadeDownloads);
  const openedBeforeDownloadsComplete=await page.evaluate(()=>Promise.race([globalThis.quodeArcadeDownloads.then(()=>false),new Promise(resolve=>setTimeout(()=>resolve(true),0))]));assert.equal(openedBeforeDownloadsComplete,true);
  assert.equal(await page.evaluate(()=>globalThis.quodeArcadeDownloads),true);
  await page.waitForLoadState('networkidle');
  const ready=await status(page);assert.deepEqual(ready.missing,[]);assert.deepEqual(ready.quodes.map(q=>q.id).sort(),ids.sort());
- const saved=page.url();await context.setOffline(true);
+ const saved=page.url();assert.equal(saved,origin+'/'+assignment.reference);online=false;await context.setOffline(true);
  // Enter the first stage from the real map before any test imports the generator.
  await page.locator('.stage-play').first().click();
  await page.locator('.paper-question').first().waitFor();

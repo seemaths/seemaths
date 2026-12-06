@@ -55,8 +55,8 @@ export async function buildBrowserRegistry(output, catalog, overrides = {}) {
     if(/\.m?js$/.test(file) && !/\/(?:katex|mathlive)\/|\.min\.js$/.test(url)) {
       const imports=/(?:^|[;\n])[\t ]*(?:import[\t ]*(?:(?:[\w$*,\s]*\{[^}]*\}|[\w$*,\s]+)\s+from\s*)?|export\s+(?:\{[^}]*\}|\*(?:\s+as\s+[\w$]+)?)\s+from\s*)["']([./][^"'\n]+)["']/g;
       references.push(...[...source.matchAll(imports)].map(m=>m[1]));
-      references.push(...[...source.matchAll(/new\s+URL\(\s*["']([./][^"']+)["']\s*,\s*import\.meta\.url/g)].map(m=>m[1]).filter(value=>/\.css(?:[?#]|$)/.test(value)||catalog.some(q=>url.startsWith('/'+q.id+'/'))));
-      if(catalog.some(q=>url.startsWith('/'+q.id+'/'))) references.push(...[...source.matchAll(/import\s*\(\s*["']([./][^"']+)["']/g)].map(m=>m[1]));
+      references.push(...[...source.matchAll(/new\s+URL\(\s*["']([./][^"']+)["']\s*,\s*(?:import\.meta\.url|location\.origin)/g)].map(m=>m[1]));
+      if(url.startsWith('/runtime/') || catalog.some(q=>url.startsWith('/'+q.id+'/'))) references.push(...[...source.matchAll(/import\s*\(\s*["']([./][^"']+)["']/g)].map(m=>m[1]));
     } else if(/\.css$/.test(file)) {
       source=source.replace(/src\s*:\s*([^;}]+)/gi,(declaration,src)=>{const preferred=[...src.matchAll(/url\(\s*['"]?([^'"\)\s]+)['"]?\s*\)/g)].find(([,name])=>/\.woff2(?:[?#]|$)/i.test(name));return preferred?'src:url("'+preferred[1]+'")':declaration;});
       references.push(...[...source.matchAll(/url\(\s*['"]?([^'"\)\s]+)['"]?\s*\)/g)].map(m=>m[1]));

@@ -61,7 +61,7 @@ function assetPath(url,manifest) {
   if(name==='/api/quode') name='/api/quodes/'+url.searchParams.get('quode');
   if(name==='/favicon.ico') name='/favicon.svg';
   if(name==='/'&&self.location.hostname==='mathspace.seemaths.org') name='/mathspace-player/';
-  if(/^\/[0-9]{4}\/?$/.test(name) && self.location.hostname==='seemaths.org') name='/exercise-player.html';
+  if(/^\/[0-9]{4}\/?$/.test(name) && ['seemaths.org','localhost','127.0.0.1'].includes(self.location.hostname)) name='/exercise-player.html';
   if((name==='/'||/^\/[0-9]{4}\/?$/.test(name))&&['player.seemaths.org','arcade.seemaths.org'].includes(self.location.hostname)) name='/exercise-player.html';
   if(blocked(name)) return null;
   return manifest.assets[name]?name:manifest.assets[name+'/']?name+'/':null;
@@ -170,7 +170,13 @@ self.addEventListener('message',event=>{
       if(type==='cache-page-resources') roots=(event.data.urls||[]).flatMap(value=>{
         try{const url=new URL(value,self.location.origin);const name=url.origin===self.location.origin?assetPath(url,manifest):null;return name?[name]:[];}catch{return [];}
       });
-      if(type!=='browser-registry-status') missing=await saveResources(manifest,roots);
+      if(type!=='browser-registry-status') {
+        missing=await saveResources(manifest,roots);
+        for(const value of event.data.requiredURLs || []) {
+          const url=new URL(value,self.location.origin);
+          if(url.origin!==self.location.origin || !assetPath(url,manifest)) missing.push(url.href);
+        }
+      }
       else {const cache=await caches.open(BLOBS);for(const name of closure(manifest,roots)) if(!await cache.match(key(manifest.assets[name].hash))) missing.push(name);}
       const used=await rootsFor(manifest.release), names=closure(manifest,used);
       event.ports[0]?.postMessage({activityDownloads:1,activeRelease:RELEASE,release:manifest.release,player:manifest.player,quodes:manifest.quodes.filter(q=>names.includes('/'+q.id+'/web/generator.mjs')).map(({id,version,browserVersion,revision})=>({id,version,browserVersion,revision})),missing});

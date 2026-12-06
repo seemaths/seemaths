@@ -1,8 +1,10 @@
 import {illustratedSkins,illustratedCatalogue} from './assignment-arcade/skins.js';
+// Sit-N-Study verifies its native player and generator packages before launching the local app.
+export const installedDesktopPlayer = Boolean(document.querySelector('link[href^="/assignment-runtime/"]'));
 // Download the activity's complete module set after its first question paints.
 // Questions themselves remain lazy: future variations are generated locally.
 export function downloadActivity({readRecipe, planActivity}) {
-  if (!('serviceWorker' in navigator)) return;
+  if (installedDesktopPlayer || !('serviceWorker' in navigator)) return;
   const panel = document.createElement('aside');
   panel.className = 'seemaths-downloads';
   panel.hidden = true;
@@ -55,7 +57,7 @@ export function downloadActivity({readRecipe, planActivity}) {
     }
     return registrationPromise;
   }
-  async function cache(urls) {
+  async function cache(urls, requiredURLs = urls) {
     const registration = await offlineRegistration();
     const worker = navigator.serviceWorker.controller || registration.active;
     if (!worker) throw Error('Offline storage is not ready.');
@@ -79,7 +81,7 @@ export function downloadActivity({readRecipe, planActivity}) {
         }
         else resolve();
       };
-      worker.postMessage({type:'cache-page-resources', urls}, [channel.port2]);
+      worker.postMessage({type:'cache-page-resources', urls, requiredURLs}, [channel.port2]);
     });
   }
   async function upgradeWorker() {
@@ -127,18 +129,18 @@ export function downloadActivity({readRecipe, planActivity}) {
         const response = await fetch('/api/activities/js-catalog');
         if (!response.ok) throw Error('Catalogue unavailable.');
         const {getAttempt} = await import('/runtime/seemaths-attempts.js');
-        const attemptId = new URLSearchParams(location.search).get('attempt');
+        const attemptId = new URLSearchParams(globalThis.seemathsExerciseSearch || location.search).get('attempt');
         const attempt = attemptId ? await getAttempt(attemptId) : null;
         const plan = planActivity(await response.json(), attempt?.recipe || readRecipe());
         ids = [...new Set(plan.slots.map(slot => slot.quode))]; total = ids.length;
-        roots = [location.href, '/play/', '/api/activities/js-catalog',
+        roots = [location.href, '/exercise-player.html', '/student-player.js', '/play/', '/api/activities/js-catalog',
           '/offline-downloads.js', '/runtime/questionnaire.js',
           ...performance.getEntriesByType('resource').map(entry => entry.name)]
           .map(value => new URL(value, location.href).pathname === '/favicon.ico' ? '/favicon.svg?v=division' : value);
       }
       update();
       // Shared rendering, styles and the saved-attempt loader must also be ready.
-      await cache(roots);
+      await cache(roots, ['/exercise-player.html', '/student-player.js', '/play/', '/api/activities/js-catalog', '/offline-downloads.js', '/runtime/questionnaire.js']);
       if (generation !== currentGeneration) return;
       const pending = ids.filter(id => !finished.has(id));
       const consume = async () => {
@@ -216,8 +218,9 @@ export function downloadActivity({readRecipe, planActivity}) {
 
 // Arcade also prepares its whole selected campaign before entering the game.
 // This only downloads the supplied IDs, never the complete catalogue.
-export async function prefetchQuodes(ids, roots = []) {
-  if (!('serviceWorker' in navigator)) return;
+export async function prefetchQuodes(ids, roots = [], requiredRoots = []) {
+  if (installedDesktopPlayer) return;
+  if (!('serviceWorker' in navigator)) throw Error('Offline storage is unavailable in this browser.');
   const registration = await navigator.serviceWorker.register('/sw.js', {scope:'/', updateViaCache:'none'});
   if (navigator.onLine) await registration.update();
   const pending = registration.installing || registration.waiting;
@@ -232,9 +235,9 @@ export async function prefetchQuodes(ids, roots = []) {
   await navigator.serviceWorker.ready;
   const worker=navigator.serviceWorker.controller || registration.active;
   // The catalogue, generator entry point and question header load on first play.
-  const questionResources=['/api/activities/js-catalog','/runtime/exercise-generation.mjs',
+  const questionResources=['/exercise-player.html','/student-player.js','/runtime/questionnaire.js','/api/activities/js-catalog','/runtime/exercise-generation.mjs',
     '/runtime/psat-icon-192.png','/seemaths-logo.svg'];
-  const urls=[...questionResources,...roots,...[...new Set(ids)].flatMap(id=>{
+  const requiredURLs=[...questionResources,...requiredRoots,...[...new Set(ids)].flatMap(id=>{
     if(!/^[a-z0-9][a-z0-9_-]*$/.test(id))throw Error('Invalid exercise question code');
     return [`/${id}/web/generator.mjs`,`/${id}/web/generator-data.json`,`/api/quodes/${id}`];
   })];
@@ -244,7 +247,7 @@ export async function prefetchQuodes(ids, roots = []) {
     channel.port1.onmessage=({data})=>{clearTimeout(timer);channel.port1.close();
       data?.activityDownloads===1&&Array.isArray(data.missing)&&!data.missing.length?resolve():reject(Error('Connect to finish downloading this exercise.'));
     };
-    worker.postMessage({type:'cache-page-resources',urls},[channel.port2]);
+    worker.postMessage({type:'cache-page-resources',urls:[...roots,...requiredURLs],requiredURLs},[channel.port2]);
   });
 }
 
