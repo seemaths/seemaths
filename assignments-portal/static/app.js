@@ -182,9 +182,71 @@ function errorPage(error) {
   root.innerHTML = `<section class="error-page"><p class="eyebrow">See Maths exercises</p><h1>${error.status === 410 ? "Exercise expired" : error.status === 404 ? "Exercise unavailable" : error.status === 403 ? "Private link needed" : "Could not open this page"}</h1><p class="muted">${escape(error.message)}</p><div class="actions"><a class="primary" href="/exercises">Exercises</a><button class="secondary" id="retry">Try again</button></div></section>`;
   document.querySelector("#retry").onclick = () => location.reload();
 }
+const shareIcon = `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m-4 4 4-4 4 4M8 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-3"/></svg>`;
+function shareButton(item) {
+  return `<button class="get-assignment-link" type="button" data-assignment-id="${escape(item.id)}" aria-label="Share exercise ${ref(item.reference)}" aria-expanded="false" aria-controls="exercise-share-options">${shareIcon} Share</button>`;
+}
+function openShare(button, item) {
+  const url = studentAssignmentURL(item);
+  const title = item.title || topicLabel(item.recipe.topic);
+  const message = `${title}\n${url}`;
+  const previous = document.querySelector('#exercise-share-options');
+  const toggling = previous?.anchorButton === button;
+  if (previous) { previous.anchorButton.setAttribute('aria-expanded','false'); previous.hidePopover(); }
+  void copy(url);
+  if (toggling) return;
+  previous?.remove();
+  const panel = document.createElement('div');
+  panel.id = 'exercise-share-options';
+  panel.popover = 'auto';
+  panel.anchorButton = button;
+  panel.setAttribute('role', 'group');
+  panel.setAttribute('aria-label', 'Share exercise');
+  panel.innerHTML = `<button type="button" data-share="copy" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h4"/></svg></button>
+<button type="button" hidden data-share="native" aria-label="Share" title="Share"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m-4 4 4-4 4 4M8 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-3"/></svg></button>
+<a target="_blank" rel="noopener noreferrer" data-share="whatsapp" aria-label="Share on WhatsApp" title="Share on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.7a8.6 8.6 0 0 1-12.8 7.5L3 20.5l1.3-4.6a8.6 8.6 0 1 1 16.2-4.2Z"/><path d="m8.3 7.3 1.5 2.4-1 1.1a8 8 0 0 0 4.2 4l1-1.1 2.5 1.3c-.4 1.8-1.7 2.2-3.2 1.6-3.9-1.5-6.4-4.4-6.8-7.1-.2-1 .5-2 1.8-2.2Z"/></svg></a>
+<a data-share="email" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+<a target="_blank" rel="noopener noreferrer" data-share="gmail" aria-label="Share with Gmail" title="Share with Gmail"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V6l8 6 8-6v13" stroke="#4285f4" stroke-width="3"/><path d="m4 6 8 6 8-6" stroke="#ea4335" stroke-width="3"/><path d="M4 12V6l3 2.3" stroke="#c5221f" stroke-width="3"/><path d="M20 12V6l-3 2.3" stroke="#fbbc04" stroke-width="3"/><path d="M20 12v7" stroke="#34a853" stroke-width="3"/></svg></a>
+<a target="_blank" rel="noopener noreferrer" data-share="facebook" aria-label="Share on Facebook" title="Share on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M14 22v-9h3l.5-3.5H14V7.3c0-1 .3-1.7 1.8-1.7h1.9V2.5a24 24 0 0 0-2.8-.2C12.1 2.3 10 4 10 7v2.5H7V13h3v9Z"/></svg></a>
+<a target="_blank" rel="noopener noreferrer" data-share="linkedin" aria-label="Share on LinkedIn" title="Share on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M5.5 8.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM4 10h3v10H4Zm5.5 0h3v1.4c.5-.9 1.5-1.6 3-1.6 3.1 0 3.5 2 3.5 4.6V20h-3v-5c0-1.2 0-2.7-1.7-2.7s-1.8 1.3-1.8 2.6V20h-3Z"/></svg></a>`;
+  panel.querySelector('[data-share="copy"]').onclick = () => copy(url);
+  const native = panel.querySelector('[data-share="native"]');
+  native.hidden = typeof navigator.share !== 'function';
+  native.onclick = async () => {
+    try { await navigator.share({title, url}); }
+    catch (error) { if (error.name !== 'AbortError') toast('Could not open sharing options'); }
+  };
+  const destinations = {
+    whatsapp: 'https://wa.me/?' + new URLSearchParams({text:message}),
+    email: 'mailto:?' + new URLSearchParams({subject:title,body:message}).toString().replaceAll('+','%20'),
+    gmail: 'https://mail.google.com/mail/?' + new URLSearchParams({view:'cm',fs:'1',su:title,body:message}),
+    facebook: 'https://www.facebook.com/sharer/sharer.php?' + new URLSearchParams({u:url}),
+    linkedin: 'https://www.linkedin.com/sharing/share-offsite/?' + new URLSearchParams({url})
+  };
+  for (const [name, href] of Object.entries(destinations)) panel.querySelector(`[data-share="${name}"]`).href = href;
+  document.body.append(panel);
+  panel.showPopover({source:button});
+  button.setAttribute('aria-expanded','true');
+  function position() {
+    if (!button.isConnected) { panel.hidePopover(); return; }
+    const rect = button.getBoundingClientRect();
+    panel.style.left = Math.max(6, Math.min(rect.right-panel.offsetWidth, document.documentElement.clientWidth-panel.offsetWidth-6))+'px';
+    panel.style.top = (rect.top >= panel.offsetHeight+6 ? rect.top-panel.offsetHeight-6 : rect.bottom+6)+'px';
+  }
+  position();
+  window.addEventListener('resize', position);
+  window.addEventListener('scroll', position, true);
+  panel.addEventListener('toggle', event => {
+    if (event.newState !== 'closed') return;
+    if (document.getElementById(panel.id)?.anchorButton === button || !button.isConnected) button.setAttribute('aria-expanded','false');
+    window.removeEventListener('resize',position);
+    window.removeEventListener('scroll',position,true);
+    panel.remove();
+  });
+}
 function listItem(item) {
   const createdAt=item.createdAt ?? item.expiresAt-(config.lifetimeDays || 7)*86400;
-  return `<article class="assignment-item"><a class="assignment-number reference" href="/manage/${item.id}" aria-label="View exercise ${ref(item.reference)}">${ref(item.reference)}</a><div class="assignment-topic"><span class="student-count" role="img" aria-label="${item.studentCount ?? 0} student IDs created" title="${item.studentCount ?? 0} student IDs created">${item.studentCount ?? 0}</span><h3 title="${escape(item.title || topicLabel(item.recipe.topic))}"><a href="/manage/${item.id}">${escape(item.title || topicLabel(item.recipe.topic))}</a></h3></div><span>${questionCount(item.recipe)}</span><span class="assignment-dates">${assignmentDateLabel(createdAt,item.expiresAt)}</span><button class="get-assignment-link" type="button" data-assignment-id="${item.id}" aria-label="Copy link for exercise ${ref(item.reference)}"><span>Copy link</span><span class="link-copy-icon" aria-hidden="true"><svg class="link-copy-symbol" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h4"/></svg><svg class="link-copied-tick" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span><span class="link-copy-status visually-hidden" role="status" aria-live="polite"></span></button></article>`;
+  return `<article class="assignment-item"><a class="assignment-number reference" href="/manage/${item.id}" aria-label="View exercise ${ref(item.reference)}">${ref(item.reference)}</a><div class="assignment-topic"><span class="student-count" role="img" aria-label="${item.studentCount ?? 0} student IDs created" title="${item.studentCount ?? 0} student IDs created">${item.studentCount ?? 0}</span><h3 title="${escape(item.title || topicLabel(item.recipe.topic))}"><a href="/manage/${item.id}">${escape(item.title || topicLabel(item.recipe.topic))}</a></h3></div><span>${questionCount(item.recipe)}</span><span class="assignment-dates">${assignmentDateLabel(createdAt,item.expiresAt)}</span>${shareButton(item)}</article>`;
 }
 function searchTerm(value) {
   let term=value.trim();
@@ -236,11 +298,9 @@ async function home() {
       } else rows=(await api(`/api/assignments?q=${encodeURIComponent(searchTerm(input.value))}&offset=${offset}`)).assignments;
       if(version!==requestVersion) return;
       target.innerHTML=rows.length?rows.map(a=>listItem(a)).join(''):'<p class="muted">No active exercises found.</p>';
-      target.querySelectorAll('.get-assignment-link').forEach(button=>{button.onclick=async()=>{
-        button.disabled=true;
-        try {const item=rows.find(a=>a.id===button.dataset.assignmentId);if(await copy(studentAssignmentURL(item),null)){button.classList.add('is-copied');button.querySelector('.link-copy-status').textContent='Link copied';}}
-        finally {button.disabled=false;}
-      };});
+      target.querySelectorAll('.get-assignment-link').forEach((button,index) => {
+        button.onclick = () => openShare(button,rows[index]);
+      });
       document.querySelector('#pagination').innerHTML=`${offset?'<button class="secondary" id="previous-page">Previous</button>':''}${rows.length===25?'<button class="secondary" id="next-page">More exercises</button>':''}`;
       document.querySelector('#previous-page')?.addEventListener('click',()=>{offset-=25;search();});
       document.querySelector('#next-page')?.addEventListener('click',()=>{offset+=25;search();});
@@ -264,7 +324,7 @@ async function dashboard(id) {
     toast("Browser storage is unavailable. Save your private management link.");
   history.replaceState(null,"",location.pathname);
   const arcade=assignment.recipe.player==="arcade";
-  root.innerHTML = `<div class="dashboard-heading"><p class="assignment-reference-tag" aria-label="Exercise ${ref(assignment.reference)}">${ref(assignment.reference)}</p><div class="dashboard-topic"><h1>${escape(assignment.title || topicLabel(assignment.recipe.topic))}</h1><button class="secondary" id="copy-student">Copy link</button></div><div class="heading-meta"><span>${questionCount(assignment.recipe)}</span><span>${assignment.recipe.mode === "exam" ? "Exam" : "Practice"}</span><span>Levels ${assignment.recipe.levelMin}–${assignment.recipe.levelMax}</span><span>Expires ${expiryDate(assignment.expiresAt)}</span><button class="quiet refresh-progress" id="refresh" aria-label="Refresh progress" title="Refresh progress">${reloadIcon}</button>${arcade?legend:''}</div></div>
+  root.innerHTML = `<div class="dashboard-heading"><p class="assignment-reference-tag" aria-label="Exercise ${ref(assignment.reference)}">${ref(assignment.reference)}</p><div class="dashboard-topic"><h1>${escape(assignment.title || topicLabel(assignment.recipe.topic))}</h1>${shareButton(assignment)}</div><div class="heading-meta"><span>${questionCount(assignment.recipe)}</span><span>${assignment.recipe.mode === "exam" ? "Exam" : "Practice"}</span><span>Levels ${assignment.recipe.levelMin}–${assignment.recipe.levelMax}</span><span>Expires ${expiryDate(assignment.expiresAt)}</span><button class="quiet refresh-progress" id="refresh" aria-label="Refresh progress" title="Refresh progress">${reloadIcon}</button>${arcade?legend:''}</div></div>
   <section class="panel students-panel${arcade?' arcade-progress':''}" aria-label="Student progress"><div id="students"></div></section>
   <div class="dashboard-footer"><div class="actions"><button class="secondary" id="export-results">Download results</button><button class="danger" id="delete-assignment">Delete</button></div></div><p class="error-text" id="dashboard-error" role="alert"></p>`;
   let latest = assignment,
@@ -344,7 +404,8 @@ async function dashboard(id) {
   if(!key) document.querySelector("#delete-assignment").hidden=true;
 
   document.querySelector("#refresh").onclick = refresh;
-  document.querySelector("#copy-student").onclick = () => copy(studentAssignmentURL(assignment));
+  const share = document.querySelector(".get-assignment-link");
+  share.onclick = () => openShare(share,assignment);
   document.querySelector("#export-results").onclick = () => {
     const rows = [
       [
