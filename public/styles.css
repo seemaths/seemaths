@@ -201,7 +201,11 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 .count-slider .range:focus-visible{outline:2px solid var(--teal-dark);outline-offset:2px}
 .count-scale{position:absolute;inset:50% calc(var(--thumb-size) / 2) auto;pointer-events:none}
 .count-scale output{position:absolute;left:50%;transform:translate(-50%,-50%);color:#fff;font-size:14px;line-height:1;font-variant-numeric:tabular-nums}
-.activity-controls .actions{display:grid;grid-template-columns:minmax(0,1fr);width:min(100%,220px);margin:0 auto}
+.activity-controls .actions{
+  display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:start;
+  width:100%;margin:0;padding-top:20px;gap:12px
+}
+.activity-controls .actions #open-activity{grid-column:3;grid-row:1;justify-self:end;align-self:start;width:min(100%,220px);margin-top:1px}
 .activity-controls .actions :is(.primary-button,.copy-button){width:100%;height:40px;min-height:40px;padding:6px 8px;background:#465981;color:#fff}
 .activity-controls .actions .primary-button{border-radius:12px}
 .activity-controls .actions .copy-button{border-radius:3px 12px 12px 3px}
@@ -243,18 +247,18 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 .builder-stepper{position:relative}
 #start-again{position:absolute;z-index:1;left:0;top:0;padding:7px 10px;border:1px solid #cbd9d6;border-radius:8px;background:white;color:var(--teal-dark);font:inherit;font-size:13px;font-weight:700}
 @media(max-width:850px){#start-again{top:auto;bottom:calc(100% + 2px);padding:3px 7px;font-size:12px}}
-.activity-controls .actions:has(#arcade-skins:not([hidden])){width:fit-content;max-width:100%;grid-template-columns:auto minmax(0,220px);align-items:center}
-#arcade-skins{display:flex;gap:6px;flex-wrap:wrap;min-width:0;border:0;margin:0;padding:0}
-#arcade-skins legend{padding:0 0 6px;width:100%;text-align:center;color:var(--ink);font-size:13px;font-weight:650}
-#arcade-skins[hidden]{display:none}
+#arcade-skins{grid-column:2;grid-row:1;justify-self:center;display:grid;grid-template-columns:repeat(6,42px);gap:24px 6px;min-width:0;border:0;margin:0;padding:0}
+#arcade-skins[inert]{visibility:hidden}
 #arcade-skins label{position:relative;display:grid;place-items:center;cursor:pointer}
 #arcade-skins input{position:absolute;opacity:0}
 #arcade-skins img{width:42px;height:42px;object-fit:cover;object-position:top;border:2px solid #d2dade;border-radius:50%;background:#f4f6f8}
 #arcade-skins input:checked + img{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal)}
 #arcade-skins input:focus-visible + img{outline:2px solid var(--ink);outline-offset:3px}
-
-@media(max-width:600px){
-  .activity-controls .actions:has(#arcade-skins:not([hidden])){grid-template-columns:minmax(0,1fr);justify-items:center;gap:14px;width:100%}
-  #arcade-skins{justify-content:center}
-  .activity-controls .actions:has(#arcade-skins:not([hidden])) .primary-button{max-width:220px}
+#skin-name{position:absolute;bottom:calc(100% + 4px);left:-4px;white-space:nowrap;pointer-events:none;font-size:13px;font-weight:650;line-height:16px;color:var(--ink)}
+@media(max-width:760px){
+  .activity-controls .actions{grid-template-columns:minmax(0,1fr) minmax(125px,28%)}
+  #arcade-skins{grid-column:1}
+  .activity-controls .actions #open-activity{grid-column:2}
 }
+@media(max-width:540px){#arcade-skins{grid-template-columns:repeat(3,42px)}}
+@media(max-width:360px){#arcade-skins{grid-template-columns:repeat(2,42px)}}

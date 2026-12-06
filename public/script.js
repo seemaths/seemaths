@@ -194,7 +194,7 @@
     });
   }
   form.addEventListener('focusin', event => {
-    if (event.target.matches('input,select')) followSelection(event.target);
+    if (event.target.matches('input:not([name=arcadeSkin]):not([name=player]),select')) followSelection(event.target);
   });
   const keepFocusedVisible = () => {
     if (form.contains(document.activeElement) && document.activeElement.matches('input,select')) followSelection(document.activeElement);
@@ -242,8 +242,13 @@
       suggestedTitle = defaultTitle();
       title.value = suggestedTitle;
     }
-    $('skin-name').textContent = $('arcade-skins').querySelector('input:checked').getAttribute('aria-label');
-    $('arcade-skins').hidden = mode !== 'practice' || form.elements.player.value !== 'arcade';
+    const skins = $('arcade-skins'), selectedSkin = skins.querySelector('input:checked');
+    const caption = $('skin-name');
+    if (caption.parentElement !== selectedSkin.parentElement) {
+      caption.textContent = selectedSkin.getAttribute('aria-label');
+      selectedSkin.parentElement.append(caption);
+    }
+    skins.inert = mode !== 'practice' || form.elements.player.value !== 'arcade';
     $('player-setting').hidden = mode !== 'practice';
     const count = bounded($('count-range'),10);
     updateStepper();
