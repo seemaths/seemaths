@@ -1,18 +1,19 @@
 // Use the local Quode JavaScript host so this exercises the production renderer.
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
-import {readFile} from 'node:fs/promises';
+import {readFile,mkdir} from 'node:fs/promises';
 const origin=process.env.QUODE_BROWSER_HOST||'http://127.0.0.1:1989';
+await mkdir('/tmp/quode-arcade-review',{recursive:true});
 const browser=await chromium.launch({channel:'chrome',headless:true});
 try{
  for(const viewport of [{width:1280,height:1000},{width:390,height:844}]){
   const page=await browser.newPage({viewport});const errors=[],missing=[];
   page.on('pageerror',error=>errors.push(String(error)));
   page.on('response',response=>{if(response.status()>=400&&/\/(?:arcade-player|assignment-arcade)\//.test(new URL(response.url()).pathname))missing.push(response.url());});
-  await page.route('**/assignment-arcade/*',async route=>{
-   const name=new URL(route.request().url()).pathname.split('/').at(-1);
-   if(!/^[a-z-]+\.(js|css)$/.test(name))return route.abort();
-   await route.fulfill({body:await readFile(new URL('../public/assignment-arcade/'+name,import.meta.url)),contentType:name.endsWith('.js')?'application/javascript':'text/css'});
+  await page.route('**/assignment-arcade/**',async route=>{
+   const file=new URL(route.request().url()).pathname;
+   const type=file.endsWith('.css')?'text/css':'application/javascript';
+   await route.fulfill({body:await readFile(new URL('../dist'+file,import.meta.url)),contentType:type});
   });
   await page.goto(origin+'/arcade-player/animations.html?character=chun-li');
   await page.setContent('<link rel="stylesheet" href="/arcade-player/style.css"><link rel="stylesheet" href="/assignment-arcade/style.css"><body class="assignment-arcade"><div id="game"></div></body>');

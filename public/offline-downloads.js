@@ -1,3 +1,4 @@
+import {illustratedSkins,illustratedCatalogue} from './assignment-arcade/skins.js';
 // Download the activity's complete module set after its first question paints.
 // Questions themselves remain lazy: future variations are generated locally.
 export function downloadActivity({readRecipe, planActivity}) {
@@ -245,6 +246,10 @@ export async function prefetchQuodes(ids, roots = []) {
 }
 
 export async function arcadeAssetRoots(skin) {
+  if (Object.hasOwn(illustratedSkins,skin)) {
+    const {url,characters}=await illustratedCatalogue(skin);
+    return [url.href,...characters.flatMap(c=>c.poses.map(file=>new URL(file,url).href))];
+  }
   const base=new URL(skin === 'shrek' ? '/assignment-arcade/skins/shrek/' : '/arcade-player/',location.origin);
   const response=await fetch(new URL('assets/manifest.json',base));
   if(!response.ok)throw Error('Connect to finish downloading the Arcade characters.');

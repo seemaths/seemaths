@@ -41,7 +41,7 @@ class Recipe(StrictModel):
     minutes: int = Field(default=30, ge=1, le=180, strict=True)
     blueprint: Optional[str] = Field(default=None, pattern=r'^[a-zA-Z0-9_-]{1,100}$')
     player: Literal['standard', 'arcade'] = 'standard'
-    arcadeSkin: Optional[Literal['street-fighter', 'shrek']] = None
+    arcadeSkin: Optional[Literal['street-fighter', 'shrek', 'paths-of-wisdom', 'festivals-of-light', 'barbie', 'kpop']] = None
     questionOrder: Optional[Literal['sequential', 'any']] = None
     stages: Optional[list[ArcadeStage]] = Field(default=None, min_length=1, max_length=99)
 

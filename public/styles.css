@@ -245,9 +245,16 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 @media(max-width:850px){#start-again{top:auto;bottom:calc(100% + 2px);padding:3px 7px;font-size:12px}}
 .activity-controls .actions:has(#arcade-skins:not([hidden])){width:fit-content;max-width:100%;grid-template-columns:auto minmax(0,220px);align-items:center}
 #arcade-skins{display:flex;gap:6px;flex-wrap:wrap;min-width:0;border:0;margin:0;padding:0}
+#arcade-skins legend{padding:0 0 6px;width:100%;text-align:center;color:var(--ink);font-size:13px;font-weight:650}
 #arcade-skins[hidden]{display:none}
 #arcade-skins label{position:relative;display:grid;place-items:center;cursor:pointer}
 #arcade-skins input{position:absolute;opacity:0}
 #arcade-skins img{width:42px;height:42px;object-fit:cover;object-position:top;border:2px solid #d2dade;border-radius:50%;background:#f4f6f8}
 #arcade-skins input:checked + img{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal)}
 #arcade-skins input:focus-visible + img{outline:2px solid var(--ink);outline-offset:3px}
+
+@media(max-width:600px){
+  .activity-controls .actions:has(#arcade-skins:not([hidden])){grid-template-columns:minmax(0,1fr);justify-items:center;gap:14px;width:100%}
+  #arcade-skins{justify-content:center}
+  .activity-controls .actions:has(#arcade-skins:not([hidden])) .primary-button{max-width:220px}
+}

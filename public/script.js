@@ -242,6 +242,7 @@
       suggestedTitle = defaultTitle();
       title.value = suggestedTitle;
     }
+    $('skin-name').textContent = $('arcade-skins').querySelector('input:checked').getAttribute('aria-label');
     $('arcade-skins').hidden = mode !== 'practice' || form.elements.player.value !== 'arcade';
     $('player-setting').hidden = mode !== 'practice';
     const count = bounded($('count-range'),10);
@@ -296,8 +297,8 @@
     }
   });
   $('exam-minutes').addEventListener('input', update);
+  $('arcade-skins').addEventListener('change', update);
   $('arcade-skins').addEventListener('change', () => {
-    updateStepper();
     const frame = $('preview-player').querySelector('iframe');
     if (!frame) return;
     if (new URL(frame.src).searchParams.get('player') === 'arcade') {

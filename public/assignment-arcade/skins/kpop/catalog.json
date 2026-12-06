@@ -1,0 +1,100 @@
+{
+  "characters": [
+    {
+      "id": "rumi",
+      "name": "Rumi",
+      "poses": [
+        "art/rumi-idol.webp",
+        "art/rumi-golden-stage.webp"
+      ]
+    },
+    {
+      "id": "mira",
+      "name": "Mira",
+      "poses": [
+        "art/mira-idol.webp",
+        "art/mira-choreography.webp"
+      ]
+    },
+    {
+      "id": "zoey",
+      "name": "Zoey",
+      "poses": [
+        "art/zoey-idol.webp",
+        "art/zoey-spotlight.webp"
+      ]
+    },
+    {
+      "id": "jinu",
+      "name": "Jinu",
+      "poses": [
+        "art/jinu-idol.webp",
+        "art/jinu-microphone.webp"
+      ]
+    },
+    {
+      "id": "derpy",
+      "name": "Derpy",
+      "poses": [
+        "art/derpy-grin.webp",
+        "art/derpy-curious.webp"
+      ]
+    },
+    {
+      "id": "sussie",
+      "name": "Sussie",
+      "poses": [
+        "art/sussie-perched.webp",
+        "art/sussie-wings.webp"
+      ]
+    },
+    {
+      "id": "celine",
+      "name": "Celine",
+      "poses": [
+        "art/celine-mentor.webp",
+        "art/celine-rehearsal.webp"
+      ]
+    },
+    {
+      "id": "bobby",
+      "name": "Bobby",
+      "poses": [
+        "art/bobby-manager.webp",
+        "art/bobby-backstage.webp"
+      ]
+    },
+    {
+      "id": "baby",
+      "name": "Baby Saja",
+      "poses": [
+        "art/baby-smile.webp",
+        "art/baby-dance.webp"
+      ]
+    },
+    {
+      "id": "romance",
+      "name": "Romance Saja",
+      "poses": [
+        "art/romance-rose.webp",
+        "art/romance-serenade.webp"
+      ]
+    },
+    {
+      "id": "abby",
+      "name": "Abby Saja",
+      "poses": [
+        "art/abby-spotlight.webp",
+        "art/abby-drums.webp"
+      ]
+    },
+    {
+      "id": "mystery",
+      "name": "Mystery Saja",
+      "poses": [
+        "art/mystery-synthesizer.webp",
+        "art/mystery-singing.webp"
+      ]
+    }
+  ]
+}

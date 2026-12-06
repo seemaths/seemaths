@@ -1,0 +1,76 @@
+{
+  "characters": [
+    {
+      "id": "lotus-teacher",
+      "name": "Gautama Buddha",
+      "poses": [
+        "art/lotus-teacher-portrait.svg",
+        "art/lotus-teacher-journey.svg",
+        "art/lotus-teacher-gathering.svg"
+      ]
+    },
+    {
+      "id": "mary",
+      "name": "Mary of Nazareth",
+      "poses": [
+        "art/mary-portrait.svg",
+        "art/mary-journey.svg",
+        "art/mary-gathering.svg"
+      ]
+    },
+    {
+      "id": "rama",
+      "name": "Rama",
+      "poses": [
+        "art/rama-portrait.svg",
+        "art/rama-journey.svg",
+        "art/rama-gathering.svg"
+      ]
+    },
+    {
+      "id": "confucius",
+      "name": "Confucius",
+      "poses": [
+        "art/confucius-portrait.svg",
+        "art/confucius-journey.svg",
+        "art/confucius-gathering.svg"
+      ]
+    },
+    {
+      "id": "nanak",
+      "name": "Guru Nanak",
+      "poses": [
+        "art/nanak-portrait.svg",
+        "art/nanak-journey.svg",
+        "art/nanak-gathering.svg"
+      ]
+    },
+    {
+      "id": "jesus",
+      "name": "Jesus of Nazareth",
+      "poses": [
+        "art/jesus-portrait.svg",
+        "art/jesus-journey.svg",
+        "art/jesus-gathering.svg"
+      ]
+    },
+    {
+      "id": "maimonides",
+      "name": "Maimonides",
+      "poses": [
+        "art/maimonides-portrait.svg",
+        "art/maimonides-journey.svg",
+        "art/maimonides-gathering.svg"
+      ]
+    },
+    {
+      "id": "al-khwarizmi",
+      "name": "Al-Khwarizmi",
+      "poses": [
+        "art/al-khwarizmi-portrait.svg",
+        "art/al-khwarizmi-journey.svg",
+        "art/al-khwarizmi-gathering.svg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "characters": [
+    {
+      "id": "malibu",
+      "name": "Barbie Malibu",
+      "poses": [
+        "art/malibu-flight-school.webp",
+        "art/malibu-moonwalk.webp"
+      ]
+    },
+    {
+      "id": "brooklyn",
+      "name": "Barbie Brooklyn",
+      "poses": [
+        "art/brooklyn-spotlight.webp",
+        "art/brooklyn-recording-booth.webp"
+      ]
+    },
+    {
+      "id": "teresa",
+      "name": "Teresa",
+      "poses": [
+        "art/teresa-kitten-clinic.webp",
+        "art/teresa-puppy-checkup.webp"
+      ]
+    },
+    {
+      "id": "nikki",
+      "name": "Nikki",
+      "poses": [
+        "art/nikki-designer-studio.webp",
+        "art/nikki-couture.webp"
+      ]
+    },
+    {
+      "id": "midge",
+      "name": "Midge",
+      "poses": [
+        "art/midge-wildlife-photography.webp",
+        "art/midge-filmmaking.webp"
+      ]
+    },
+    {
+      "id": "renee",
+      "name": "Renee",
+      "poses": [
+        "art/renee-race-day.webp",
+        "art/renee-drivers-seat.webp"
+      ]
+    },
+    {
+      "id": "daisy",
+      "name": "Daisy",
+      "poses": [
+        "art/daisy-dj-booth.webp",
+        "art/daisy-keytar.webp"
+      ]
+    },
+    {
+      "id": "ken",
+      "name": "Ken",
+      "poses": [
+        "art/ken-robotics.webp",
+        "art/ken-workbench.webp"
+      ]
+    },
+    {
+      "id": "skipper",
+      "name": "Skipper",
+      "poses": [
+        "art/skipper-coding.webp",
+        "art/skipper-app-demo.webp"
+      ]
+    },
+    {
+      "id": "stacie",
+      "name": "Stacie",
+      "poses": [
+        "art/stacie-soccer.webp",
+        "art/stacie-trophy.webp"
+      ]
+    },
+    {
+      "id": "chelsea",
+      "name": "Chelsea",
+      "poses": [
+        "art/chelsea-little-robot.webp",
+        "art/chelsea-gardening.webp"
+      ]
+    },
+    {
+      "id": "grace",
+      "name": "Grace",
+      "poses": [
+        "art/grace-marine-survey.webp",
+        "art/grace-aquarium.webp"
+      ]
+    }
+  ]
+}

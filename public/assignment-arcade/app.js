@@ -2,39 +2,66 @@ import {createSitNStudyIntegration,resetManagedState} from './sitnstudy.js';
 import {freshState,canPlay,firstOpenLevel,levelDone,currentRuns,currentReportStreak,stageIndex,selectStage,chooseType,present,help,answer,event,localStore,validateState,rewardSettings} from './engine.js';
 import {mountQuestionnaire} from '/runtime/questionnaire.js';
 import {generateExercise} from './campaign.js';
-import {createArcadeAudio} from '/arcade-player/audio.js';
+import {createArcadeAudio} from './audio.js';
 import {createQuestionQueue} from './questions.js';
 import {createFlowerCelebration} from '/runtime/flower-celebration.js';
-const artRoots = {'street-fighter':'/arcade-player', shrek:'/assignment-arcade/skins/shrek'};
+import {illustratedSkins, illustratedCatalogue, validSkin} from './skins.js';
+import {createCastArt} from './skins/cast-art.js';
+import {castPicker} from './skins/cast-picker.js';
+function musicKey(art) {
+  return art.skin === 'street-fighter' ? art.animations.selectedCharacter : art.skin;
+}
 const creator = window.parent !== window && new URLSearchParams(location.search).get('creator') === '1';
 function currentSkin() {
   const draft = creator && window.parent.document.querySelector('#arcade-skins input:checked')?.value;
-  return Object.hasOwn(artRoots, draft || globalThis.seemathsArcadeSkin) ? draft || globalThis.seemathsArcadeSkin : 'street-fighter';
+  return validSkin(draft || globalThis.seemathsArcadeSkin) ? draft || globalThis.seemathsArcadeSkin : 'street-fighter';
 }
 async function loadArt(skin) {
-  const base = artRoots[skin];
+  if (Object.hasOwn(illustratedSkins,skin)) {
+    const {url, characters:cast}=await illustratedCatalogue(skin);
+    const characters={};
+    for (const {id,name,poses:files} of cast) {
+      const assets={}, poses=[];
+      for (const [i,file] of files.entries()) {
+        const key=id+'-'+i, localURL=new URL(file,url).href;
+        assets[key]={name,kind:'sprite',character:id,localURL,poster:localURL};
+        poses.push(key);
+      }
+      characters[id]={name,assets,poses,correct:poses,streak:poses.at(-1),nextLevel:poses[0],cleared:poses.at(-1)};
+    }
+    const animations=createCastArt(characters,url,'quode-arcade-'+skin+'-character');
+    return {skin,animations,picker:{createCharacterPicker:(change,hero)=>castPicker(animations,illustratedSkins[skin],change,hero)}};
+  }
+  const base = skin === 'shrek' ? '/assignment-arcade/skins/shrek' : '/arcade-player';
   const [animations, picker] = await Promise.all([import(base + '/animations.js'), import(base + '/character-picker.js')]);
-  return {animations, picker};
+  return {skin, animations, picker};
 }
 let art = await loadArt(currentSkin());
+while (creator && art.skin !== currentSkin()) art = await loadArt(currentSkin());
 if (creator) window.addEventListener('seemaths-skin-change', async () => {
   const skin = currentSkin();
-  const next = await loadArt(skin);
+  if (skin === art.skin) return;
+  let next;
+  try { next=await loadArt(skin); }
+  catch(error){if(skin===currentSkin()) message(error.message,true);return;}
   if (skin !== currentSkin() || next.animations === art.animations) return;
-  art.animations.clearFighterAnimation();
+  // A pending question celebration completes the answer and advances the game.
+  if (screen === 'map') art.animations.clearFighterAnimation();
   art = next;
-  audio.setCharacter(art.animations.selectedCharacter);
+  root.dataset.skin=art.skin;
+  audio.setCharacter(musicKey(art));
   if (screen === 'map' && state) showMap();
   const hud = root.querySelector('.streak-hud');
   if (hud && state?.active) renderHUD(hud);
 });
 
 const root=document.querySelector('#game');
+root.dataset.skin=art.skin;
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
 const btn=(text,action,cls='button')=>{const n=el('button',cls,text);n.type='button';n.onclick=action;return n;};
 let managedIntegration;
 let state,campaign,store,questions,screen='map',busy=false,feedback,saveChain=Promise.resolve(),sent=new Set(),saved=true;
-const audio=createArcadeAudio(art.animations.selectedCharacter);
+const audio=createArcadeAudio(musicKey(art));
 const celebration=createFlowerCelebration({isMuted:()=>audio.muted});
 let runGeneration=0;
 let closeActiveHelp,renderer;
@@ -120,7 +147,7 @@ function askParentPin(){
 function homeBanner(){const id=art.animations.nextHomeBanner(),box=el('div','arena home-fight-banner'),image=art.animations.animationImage(id);box.style.backgroundImage=`url("${art.animations.bannerPoster(id)}")`;box.style.backgroundSize='contain';box.style.backgroundPosition='center';box.style.backgroundRepeat='no-repeat';image.fetchPriority='high';image.loading='eager';image.addEventListener('load',()=>{box.style.backgroundImage='none';},{once:true});box.append(image);return art.picker.createCharacterPicker(showMap,box);}
 function rewardBadge(module){if(managedBySitNStudy)return null;const prefix=`${campaign.id}:${module}${module==='bonus'?'':':'}`,award=state.rewards.filter(r=>module==='bonus'?r.id===prefix:r.id.startsWith(prefix)).at(-1);if(!award)return null;const badge=el('span','stage-earned',`+${award.coins} ◈`);badge.setAttribute('aria-label',`Last level reward: ${award.coins} coins`);return badge;}
 function glove(){const image=art.animations.frozenPose(art.animations.slots.cleared);image.className='level-glove';return image;}
-function showMap(){runGeneration++;busy=false;screen='map';audio.setCharacter(art.animations.selectedCharacter);audio.setScene('arena');root.dataset.music=audio.scene;const main=shell();
+function showMap(){runGeneration++;busy=false;screen='map';audio.setCharacter(musicKey(art));audio.setScene('arena');root.dataset.music=audio.scene;const main=shell();
   main.append(el('h1','sr-only',campaign.title),homeBanner());
   const current=stageIndex(state),journey=el('section','journey');journey.setAttribute('aria-label','Exercise journey');
   campaign.exercises.forEach((x,i)=>{const e=state.exercises[i],complete=e.cleared===campaign.levels.length,card=el('article',complete?'stage complete':'stage');card.style.setProperty('--accent',x.color);

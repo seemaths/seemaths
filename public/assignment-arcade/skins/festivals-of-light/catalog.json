@@ -1,0 +1,76 @@
+{
+  "characters": [
+    {
+      "id": "diwali",
+      "name": "Diwali lamp maker",
+      "poses": [
+        "art/diwali-portrait.svg",
+        "art/diwali-journey.svg",
+        "art/diwali-gathering.svg"
+      ]
+    },
+    {
+      "id": "hanukkah",
+      "name": "Hanukkah candle lighter",
+      "poses": [
+        "art/hanukkah-portrait.svg",
+        "art/hanukkah-journey.svg",
+        "art/hanukkah-gathering.svg"
+      ]
+    },
+    {
+      "id": "eid",
+      "name": "Eid host",
+      "poses": [
+        "art/eid-portrait.svg",
+        "art/eid-journey.svg",
+        "art/eid-gathering.svg"
+      ]
+    },
+    {
+      "id": "vesak",
+      "name": "Vesak lantern artist",
+      "poses": [
+        "art/vesak-portrait.svg",
+        "art/vesak-journey.svg",
+        "art/vesak-gathering.svg"
+      ]
+    },
+    {
+      "id": "christmas",
+      "name": "Christmas caroller",
+      "poses": [
+        "art/christmas-portrait.svg",
+        "art/christmas-journey.svg",
+        "art/christmas-gathering.svg"
+      ]
+    },
+    {
+      "id": "gurpurab",
+      "name": "Gurpurab kitchen volunteer",
+      "poses": [
+        "art/gurpurab-portrait.svg",
+        "art/gurpurab-journey.svg",
+        "art/gurpurab-gathering.svg"
+      ]
+    },
+    {
+      "id": "nowruz",
+      "name": "Nowruz gardener",
+      "poses": [
+        "art/nowruz-portrait.svg",
+        "art/nowruz-journey.svg",
+        "art/nowruz-gathering.svg"
+      ]
+    },
+    {
+      "id": "sukkot",
+      "name": "Sukkot harvest helper",
+      "poses": [
+        "art/sukkot-portrait.svg",
+        "art/sukkot-journey.svg",
+        "art/sukkot-gathering.svg"
+      ]
+    }
+  ]
+}
