@@ -2,7 +2,7 @@
 * { box-sizing:border-box; }
 button { cursor:pointer; color:inherit; font:inherit; border:0; }
 button:focus-visible { outline:3px solid #edb64b; outline-offset:2px; }
-.toggle { position:fixed; z-index:10001; left:var(--left); bottom:var(--bottom); width:var(--calc-width,48px); height:var(--calc-height,48px); padding:0; display:grid; place-items:center; border-radius:50%; background:var(--ink); color:var(--accent); box-shadow:0 2px 7px #17132b40; }
+.toggle { position:fixed; z-index:10001; left:var(--left); bottom:var(--bottom); width:var(--calc-width,48px); height:var(--calc-height,48px); padding:0; display:grid; place-items:center; border-radius:50%; background:var(--calc-surface,var(--ink)); color:var(--calc-color,var(--accent)); box-shadow:var(--calc-shadow,0 2px 7px #17132b40); }
 .toggle svg { width:var(--calc-glyph,24px); }
 .toggle[aria-expanded=true] { box-shadow:inset 0 0 0 2px var(--accent),0 2px 7px #17132b40; }
 section { position:fixed; left:var(--left); bottom:min(calc(var(--bottom) + var(--calc-height,48px) + 8px),max(4px,100dvh - 324px)); z-index:10002; width:min(234px,calc(100vw - 12px)); max-height:calc(100dvh - 8px); overflow:auto; padding:10px 12px 13px; border:1px solid #ffffff33; border-radius:18px; background:var(--ink); box-shadow:0 8px 24px #11182738; }

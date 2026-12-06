@@ -65,7 +65,7 @@ export function createLevelCalculator() {
   const style = document.createElement('link'); style.rel = 'stylesheet';
   style.href = new URL('./level-calculator.css',import.meta.url);
   shadow.innerHTML = `<button class="toggle" aria-label="Calculator" aria-controls="panel" aria-expanded="false" title="Calculator">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M8 6h8v3H8z M8 13h2m2 0h2m2 0h1M8 17h2m2 0h2m2 0h1"/></svg></button>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="2.5" width="17" height="19" rx="3"/><path d="M7 6h10v3H7z M7 13h2m2 0h2m2 0h2M7 17h2m2 0h2m2 0h2"/></svg></button>
     <section id="panel" aria-label="Calculator" hidden><header title="Drag to move"><span class="grip" aria-hidden="true">⠿</span>Calculator<button aria-label="Close calculator">×</button></header>
     <div class="lcd"><span class="pending"></span><output aria-live="polite"></output></div><div class="keys"></div></section>`;
   shadow.prepend(style);
@@ -83,6 +83,11 @@ export function createLevelCalculator() {
       bottom: Math.max(0,document.documentElement.clientHeight - rect.bottom),
       width: rect.width, height: rect.height, glyph: glyph?.width
     } : {};
+    const paint = rect?.width && rect.height ? getComputedStyle(speaker) : null;
+    for (const [name, property] of [['surface','backgroundColor'],['color','color'],['shadow','boxShadow']]) {
+      if (paint) host.style.setProperty('--calc-'+name,paint[property]);
+      else host.style.removeProperty('--calc-'+name);
+    }
     for (const name of ['left','bottom','width','height','glyph']) {
       if (geometry[name] != null) host.style.setProperty('--calc-'+name, geometry[name]+'px');
       else host.style.removeProperty('--calc-'+name);
