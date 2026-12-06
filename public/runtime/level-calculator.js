@@ -72,7 +72,22 @@ export function createLevelCalculator() {
   const find = selector => shadow.querySelector(selector);
   const toggle = find('.toggle'), panel = find('#panel'), output = find('output'), header = find('header');
   const calculate = newCalculation();
-  let stage, position, drag;
+  let stage, position, drag, speakerButton;
+  function mirrorSpeaker() {
+    if (!host.isConnected) return;
+    const speaker = speakerButton?.isConnected ? speakerButton : document.querySelector('.speaker');
+    const rect = speaker?.getBoundingClientRect();
+    const glyph = speaker?.querySelector('svg')?.getBoundingClientRect();
+    const geometry = rect?.width && rect.height ? {
+      left: Math.max(0,document.documentElement.clientWidth - rect.right),
+      bottom: Math.max(0,document.documentElement.clientHeight - rect.bottom),
+      width: rect.width, height: rect.height, glyph: glyph?.width
+    } : {};
+    for (const name of ['left','bottom','width','height','glyph']) {
+      if (geometry[name] != null) host.style.setProperty('--calc-'+name, geometry[name]+'px');
+      else host.style.removeProperty('--calc-'+name);
+    }
+  }
   function press(key) {
     const {value,pending} = calculate(key);
     output.setAttribute('aria-label',value); output.replaceChildren(digits(value));
@@ -101,7 +116,7 @@ export function createLevelCalculator() {
   };
   header.onpointermove = event => { if (drag) place(event.clientX-drag.x,event.clientY-drag.y); };
   header.onlostpointercapture = () => { drag = null; };
-  window.addEventListener('resize',()=>{if (position && !panel.hidden) place(position.x,position.y);});
+  window.addEventListener('resize',()=>{mirrorSpeaker(); if (position && !panel.hidden) place(position.x,position.y);});
   panel.onkeydown = event => {
     const key = ({'*':'×','/':'÷','-':'−','Backspace':'⌫','Delete':'AC','=':'='})[event.key] || event.key;
     if (event.ctrlKey || event.metaKey || event.altKey) return;
@@ -118,10 +133,7 @@ export function createLevelCalculator() {
     }
     if (!stage) { host.remove(); return; }
     if (!host.isConnected) document.body.append(host);
-    const rect = speaker?.getBoundingClientRect();
-    if (rect?.width && rect.height) {
-      host.style.setProperty('--calc-right',Math.max(4,innerWidth-rect.right+(rect.width-44)/2)+'px');
-      host.style.setProperty('--calc-bottom',Math.max(4,innerHeight-rect.top+8)+'px');
-    } else { host.style.removeProperty('--calc-right'); host.style.removeProperty('--calc-bottom'); }
+    speakerButton = speaker;
+    mirrorSpeaker();
   };
 }
