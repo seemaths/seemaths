@@ -334,6 +334,9 @@
   function configureSharing(url, title) {
     studentShareURL = url;
     $('share-fallback').hidden = true;
+    $('publish-exercise').hidden = true;
+    $('preview-student-link').hidden = false;
+    $('share-copy').hidden = false;
     $('preview-student-link').href = url;
     $('preview-student-link').textContent = url;
     $('preview-link-group').hidden = false;
@@ -405,7 +408,6 @@
   $('publish-exercise').onclick = async () => {
     const button = $('publish-exercise'), frame = $('preview-player').querySelector('iframe');
     if (!frame || button.disabled) return;
-    if (studentShareURL) { configureSharing(studentShareURL,frame.title); $('share-copy').click(); return; }
     const id = new URL(frame.src).searchParams.get('draft');
     const draft = JSON.parse(sessionStorage.getItem('seemaths.draft.'+id));
     button.disabled = true;
@@ -441,9 +443,13 @@
     studentShareURL = studentURL || '';
     $('share-feedback').textContent='';
     $('share-fallback').hidden=true;
-    $('publish-exercise').hidden=!new URL(previewURL).searchParams.has('draft');
-    $('preview-link-group').hidden=true;
-    $('preview-share-actions').hidden=true;
+    const draft = new URL(previewURL).searchParams.has('draft');
+    $('publish-exercise').hidden = !draft;
+    $('preview-student-link').hidden = true;
+    $('share-copy').hidden = true;
+    $('preview-link-group').hidden = !draft;
+    $('preview-share-actions').hidden = !draft;
+    $('share-native').hidden = typeof navigator.share !== 'function';
     if (studentURL) configureSharing(studentURL, frame.title);
     $('preview-player').replaceChildren(frame);
   }
