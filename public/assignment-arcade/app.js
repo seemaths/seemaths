@@ -1,3 +1,4 @@
+import {createLevelCalculator} from '/runtime/level-calculator.js';
 import {createSitNStudyIntegration,resetManagedState} from './sitnstudy.js';
 import {freshState,canPlay,firstOpenLevel,levelDone,currentRuns,currentReportStreak,stageIndex,selectStage,chooseType,present,help,answer,event,localStore,validateState,rewardSettings} from './engine.js';
 import {mountQuestionnaire} from '/runtime/questionnaire.js';
@@ -114,7 +115,9 @@ async function persist(deliver=true){
 }
 function status(){const n=document.querySelector('#save-error');if(n)n.hidden=saved;}
 function message(text,error=false){if(feedback){feedback.textContent=text;feedback.className=error?'feedback error':'feedback';}}
+const updateCalculator = createLevelCalculator();
 function shell(){
+  if (screen !== 'play') updateCalculator(0);
   stopClock();
   closeActiveHelp=null;
   art.animations.clearFighterAnimation();
@@ -257,6 +260,7 @@ function renderHUD(container){
 function renderPlay(){
   art.animations.preloadCelebrations();audio.setScene('piano');root.dataset.music=audio.scene;
   const main=shell(),a=state.active,x=campaign.exercises[a.type],hud=root.querySelector('.streak-hud');
+  updateCalculator(a.bonus ? 0 : campaign.levelNumbers[a.level], a.type, root.querySelector('.speaker'));
   timeQuestion(a);
   main.classList.add('play-main');main.append(el('h1','sr-only',x.name));
   const questionHost=el('section','arcade-question');main.append(questionHost);

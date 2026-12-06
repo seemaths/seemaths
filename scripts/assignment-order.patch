@@ -79,10 +79,13 @@
 +    if(data.recipe)attempt.recipe={...attempt.recipe,...data.recipe};
      const questions=data.questions.map(adaptQuestion);
      for(const [index,question] of questions.entries())attempt.questions[offset+index]=question;
-@@ -153,5 +154,5 @@
+@@ -153,5 +154,8 @@
      renderer=mountQuestionnaire(root,{title:attempt.recipe.mode==='exam'?'Exam':attempt.recipe.mode==='practice'?'Practice':attempt.recipe.mode==='workbook'?'Workbook':'Solutions',shortTitle:'See Maths',questions:attempt.questions,
        search:presentation(attempt.recipe.mode),layoutControls:true,manageURL:false,branding:{name:'See Maths',home:'/',icon:'/seemaths-assets/favicon.svg?v=division'},
 -      initialState:attempt.state,tryAnother,onStateChange:state=>{if(!attempt.result){attempt.state=state;save();queueMicrotask(prefetch);}}});
-+      questionOrder:attempt.recipe.questionOrder,initialState:attempt.state,tryAnother,onStateChange:state=>{if(!attempt.result){attempt.state=state;save();queueMicrotask(prefetch);}}});
++      questionOrder:attempt.recipe.questionOrder,initialState:attempt.state,tryAnother,onStateChange:state=>{
++        root.toggleAttribute('data-practice-complete', attempt.recipe.mode === 'practice' && state.answers.length === attempt.recipe.count && state.answers.every(answer => answer.correct));
++        if(!attempt.result){attempt.state=state;save();queueMicrotask(prefetch);}
++      }});
      await renderer.ready;renderer.restoreState(attempt.state);
      if(attempt.recipe.mode==='exam') {

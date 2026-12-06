@@ -63,6 +63,10 @@ export async function buildQuodes(output) {
       .replace('</head>','<link rel="stylesheet" href="/student-session.css?v=14"><link rel="stylesheet" href="/seemaths-brand.css?v=1"></head>');
     await write('play/index.html',shell);
     execFileSync('patch',['--batch','-p1','-d',output],{input:await readFile(new URL('./assignment-order.patch',import.meta.url))});
+    const questionnaire = await readFile(path.join(output,'runtime/questionnaire.js'),'utf8');
+    const card = "card.dataset.quode = question.portableQuestion?.quode || '';";
+    if (!questionnaire.includes(card)) throw Error('Question level integration changed');
+    await write('runtime/questionnaire.js', questionnaire.replace(card, card + "\n    card.dataset.level = question.level ?? '';"));
     let player = await readFile(path.join(output,'runtime/seemaths-player.js'),'utf8');
     player = player.replace('readRecipe(search = location.search)', 'readRecipe(search = globalThis.seemathsExerciseSearch || location.search)')
       .replace('new URLSearchParams(location.search), id=', 'new URLSearchParams(globalThis.seemathsExerciseSearch || location.search), id=')
@@ -89,7 +93,13 @@ export async function buildQuodes(output) {
       const app=await readFile(path.join(output,target),'utf8');
       const imports=/import \{([^}]+)\} from '\.\/engine\.js';/;
       if(!imports.test(app))throw Error('Missing Arcade engine import in '+target);
-      await write(target,app.replace(imports,(line,names)=>names.split(',').map(n=>n.trim()).includes('COIN_SLIDER')?line:line.replace('} from',',COIN_SLIDER} from')));
+      const play = 'function renderPlay(){';
+      const shell = 'function shell(){';
+      if (!app.includes(play) || !app.includes(shell)) throw Error('Arcade calculator integration changed');
+      const withCalculator = "import {createLevelCalculator} from '/runtime/level-calculator.js';\n" + app
+        .replace(shell, "const updateCalculator = createLevelCalculator();\n" + shell + "\n  if (screen !== 'play') updateCalculator(0);")
+        .replace(play, play + "\n  updateCalculator(state.active.bonus ? 0 : state.active.level + 1, state.active.type, root.querySelector('.speaker'));");
+      await write(target,withCalculator.replace(imports,(line,names)=>names.split(',').map(n=>n.trim()).includes('COIN_SLIDER')?line:line.replace('} from',',COIN_SLIDER} from')));
     }
     execFileSync('patch',['--batch','-p1','-d',output],{input:await readFile(new URL('./preserve-live-arcade.patch',import.meta.url))});
 
