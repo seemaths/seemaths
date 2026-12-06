@@ -85,13 +85,13 @@ test('assignment APIs route to the portal while play receives the student sessio
 test('Arcade and Standard PIN routes serve the local entry shell without upstream requests', async () => {
   const {env,calls}=assets();
   await withFetch(()=>{throw Error('Unexpected upstream');},async()=>{
-    for(const host of ['arcade.seemaths.org','player.seemaths.org'])for(const route of ['/','/0705']){
+    for(const host of ['arcade.seemaths.org','player.seemaths.org','seemaths.org'])for(const route of (host==='seemaths.org'?['/0705']:['/','/0705'])){
       const response=await worker.fetch(new Request(`https://${host}${route}`),env);
       assert.equal(await response.text(),'static asset');
       assert.equal(response.headers.get('Cache-Control'),'no-store');
     }
   });
-  assert.deepEqual(calls.map(request=>new URL(request.url).pathname),Array(4).fill('/exercise-player'));
+  assert.deepEqual(calls.map(request=>new URL(request.url).pathname),Array(5).fill('/exercise-player'));
 });
 
 async function withFetch(mock, action) {

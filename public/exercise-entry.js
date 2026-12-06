@@ -75,21 +75,16 @@ function entry(message = '') {
     checking = true; form.setAttribute('aria-busy','true'); inputs.forEach(input => input.disabled = true);
     const code = inputs.map(input => input.value).join('');
     try {
-      const response = await fetch(`/api/assignments/${code}`, {cache:'no-store', signal:AbortSignal.timeout(12000)});
-      if (!response.ok) {
-        error.textContent = [404,410].includes(response.status) ? 'Exercise Not Found' : 'Could not check the PIN. Try again.';
-        return;
-      }
+      const exercise = await resolvePIN(code);
       const target = new URL(exerciseBase + code, location.origin);
-      if (!location.hostname.endsWith('.seemaths.org')) target.searchParams.set('player', arcade ? 'arcade' : 'standard');
       if (desktopArcade) {
         history.replaceState(null, '', target);
-        await openExercise(code, response);
+        await openExercise(code, exercise);
       } else {
         location.assign(target);
       }
-    } catch {
-      error.textContent = 'Connect to the internet and try again.';
+    } catch (reason) {
+      error.textContent = reason.message;
     } finally {
       checking = false; form.removeAttribute('aria-busy');
       inputs.forEach(input => {input.disabled = false; input.value = '';}); inputs[0].focus();
@@ -100,15 +95,36 @@ function entry(message = '') {
   inputs[0].focus();
 }
 
-async function openExercise(pin, validatedResponse) {
+// Save only the public PIN lookup. Student credentials and expiry checks stay in student-session.
+async function resolvePIN(code) {
+  const key = 'seemaths.pin.' + code;
+  let response;
+  try {
+    response = await fetch('/api/assignments/' + code, {cache:'no-store', signal:AbortSignal.timeout(12000)});
+  } catch { /* Previously opened exercises can resume through an outage. */ }
+  if (response?.ok) {
+    const {id, reference, title, recipe, expiresAt} = await response.json();
+    const exercise = {id, reference, title, recipe, expiresAt};
+    try { localStorage.setItem(key, JSON.stringify(exercise)); } catch {}
+    return exercise;
+  }
+  if (response && response.status < 500) {
+    try { localStorage.removeItem(key); } catch {}
+    throw Error([404,410].includes(response.status) ? 'Exercise Not Found' : 'Could not open this exercise.');
+  }
+  let cached;
+  try { cached = JSON.parse(localStorage.getItem(key)); } catch {}
+  if (cached?.reference === code && cached.expiresAt > Date.now()/1000) return cached;
+  throw Error('Connect to the internet and try again.');
+}
+
+async function openExercise(pin, validatedExercise) {
   root.className = 'questionnaire paper-loading'; root.replaceChildren(createLoadingProgress('Loading exercise'));
   root.setAttribute('aria-busy', 'true');
   try {
-    const response = validatedResponse || await fetch(`/api/assignments/${pin}`, {cache:'no-store', signal:AbortSignal.timeout(12000)});
-    const exercise = await response.json();
-    if (!response.ok) throw new Error([404,410].includes(response.status) ? 'Exercise Not Found' : 'Could not open this exercise. Please try again.');
+    const exercise = validatedExercise || await resolvePIN(pin);
     const expected = exercise.recipe.player === 'arcade' ? 'arcade.seemaths.org' : 'player.seemaths.org';
-    if (location.hostname.endsWith('.seemaths.org') && location.hostname !== expected) {
+    if ((location.hostname === 'seemaths.org' || location.hostname.endsWith('.seemaths.org')) && location.hostname !== expected) {
       location.replace(`https://${expected}/${pin}${location.hash}`); return;
     }
     const url = new URL(location.href);

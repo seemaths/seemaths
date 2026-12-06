@@ -1,4 +1,4 @@
-import {prefetchQuodes,arcadeAssetRoots} from '/offline-downloads.js';
+import {prefetchQuodes,arcadeAssetRoots,installedDesktopPlayer} from '/offline-downloads.js';
 import {campaignFromRecipe, progressAttempt} from './campaign.js';
 import {levelUploader,managedProgressStore} from './checkpoints.js';
 import {putAttempt} from '/runtime/seemaths-attempts.js';
@@ -63,7 +63,29 @@ export async function startArcade(student) {
     };
     if(!document.dispatchEvent(new Event('quode-managed-host-check',{cancelable:true})) || student.number===0)watchProgress(student);
     await import('./app.js');
-    globalThis.quodeArcadeDownloads=prefetchQuodes(campaign.exercises.map(exercise=>exercise.quode||exercise.id),[location.href,'/assignment-arcade/bootstrap.js','/assignment-arcade/app.js',...await arcadeAssetRoots(student.recipe.arcadeSkin),...performance.getEntriesByType('resource').map(entry=>entry.name)]).then(()=>true).catch(error=>{console.warn('Arcade downloads paused; reconnect to retry.',error);return false;});
+    async function download() {
+      document.documentElement.dataset.activityOffline = 'downloading';
+      try {
+        if (!installedDesktopPlayer) {
+          const artwork = await arcadeAssetRoots(student.recipe.arcadeSkin);
+          await prefetchQuodes(campaign.exercises.map(exercise => exercise.quode || exercise.id), [
+            location.href, ...performance.getEntriesByType('resource').map(entry => entry.name),
+          ], ['/assignment-arcade/bootstrap.js', '/assignment-arcade/app.js', ...artwork]);
+        }
+        document.documentElement.dataset.activityOffline = 'ready';
+        return true;
+      } catch (error) {
+        document.documentElement.dataset.activityOffline = 'paused';
+        console.warn('Arcade downloads paused', error);
+        return false;
+      }
+    }
+    const retry = () => {
+      if (document.documentElement.dataset.activityOffline === 'paused') globalThis.quodeArcadeDownloads = download();
+    };
+    window.addEventListener('online', retry);
+    window.addEventListener('pagehide', () => window.removeEventListener('online', retry), {once:true});
+    globalThis.quodeArcadeDownloads = download();
   } catch(error) {
     const message=document.createElement('p');message.textContent=error.message;
     const retry=document.createElement('button');retry.textContent='Try again';retry.onclick=()=>location.reload();

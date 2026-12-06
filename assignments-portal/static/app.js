@@ -1,6 +1,6 @@
 import {stageBars,historyViewControl,legend,createLevelPreview,watchLevels} from './arcade-bars.js?v=6';
 import {assignmentDateLabel,assignmentProgressDot} from '/assignment-display.js?v=3';
-import {studentAssignmentURL} from '/assignment-links.js?v=2';
+import {studentAssignmentURL} from '/assignment-links.js?v=3';
 import '/assignment-library.js?v=2';
 const root = document.querySelector("#app");
 const reloadIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M17.65 6.35A7.95 7.95 0 0 0 12 4a8 8 0 1 0 7.75 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4z"/></svg>';
