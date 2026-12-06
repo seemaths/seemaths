@@ -16,13 +16,15 @@ export async function startArcade(student) {
   try {
     if (!student?.recipe) throw new Error('Connect to the internet to open this Arcade exercise.');
     const campaign=campaignFromRecipe(student.recipe, `assignment-${student.assignmentId}`);
+    if (student.title) campaign.title = student.title;
+    globalThis.seemathsArcadeSkin = student.recipe.arcadeSkin;
     const storageKey=()=>`seemaths.arcade:${student.assignmentId}:${student.id}${globalThis.quodeArcadeManagedScope ? `:${globalThis.quodeArcadeManagedScope}` : ''}`;
     // Keep the existing Arcade artwork/runtime assets and its standalone game intact.
     await stylesheet('/arcade-player/style.css');
     await stylesheet('/assignment-arcade/style.css');
     document.body.classList.add('assignment-arcade');
     root.id='game';root.removeAttribute('aria-label');
-    document.title='Arcade · See Maths';
+    document.title=student.title || 'Arcade · See Maths';
     globalThis.quodeArcadeCampaign=campaign;
     let upload, managedStore;
     function showProgressConflict(){
@@ -59,7 +61,7 @@ export async function startArcade(student) {
     };
     if(!document.dispatchEvent(new Event('quode-managed-host-check',{cancelable:true})) || student.number===0)watchProgress(student);
     await import('./app.js');
-    globalThis.quodeArcadeDownloads=prefetchQuodes(campaign.exercises.map(exercise=>exercise.quode||exercise.id),[location.href,'/assignment-arcade/bootstrap.js','/assignment-arcade/app.js',...await arcadeAssetRoots(),...performance.getEntriesByType('resource').map(entry=>entry.name)]).then(()=>true).catch(error=>{console.warn('Arcade downloads paused; reconnect to retry.',error);return false;});
+    globalThis.quodeArcadeDownloads=prefetchQuodes(campaign.exercises.map(exercise=>exercise.quode||exercise.id),[location.href,'/assignment-arcade/bootstrap.js','/assignment-arcade/app.js',...await arcadeAssetRoots(student.recipe.arcadeSkin),...performance.getEntriesByType('resource').map(entry=>entry.name)]).then(()=>true).catch(error=>{console.warn('Arcade downloads paused; reconnect to retry.',error);return false;});
   } catch(error) {
     const message=document.createElement('p');message.textContent=error.message;
     const retry=document.createElement('button');retry.textContent='Try again';retry.onclick=()=>location.reload();

@@ -105,7 +105,7 @@ export async function prepareStudent() {
       assignment.recipe = {...assignment.recipe, questionOrder:'any'};
       url.searchParams.set('questionOrder','any');
     }
-    session = {...session,...joined,assignmentId,recipe:assignment.recipe,expiresAt:joined.expiresAt ?? assignment.expiresAt};
+    session = {...session,...joined,assignmentId,title:assignment.title,recipe:assignment.recipe,expiresAt:joined.expiresAt ?? assignment.expiresAt};
     // Reserve one local attempt before either tab starts generating questions.
     session.sharedAttemptId=joined.attemptId || identity.attemptId;
     await bindStudentAttempt(identityScope(assignmentId),session.key,session.sharedAttemptId);

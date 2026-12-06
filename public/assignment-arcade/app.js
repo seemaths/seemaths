@@ -1,23 +1,44 @@
 import {createSitNStudyIntegration,resetManagedState} from './sitnstudy.js';
-import {createCharacterPicker} from '/arcade-player/character-picker.js';
 import {freshState,canPlay,firstOpenLevel,levelDone,currentRuns,currentReportStreak,stageIndex,selectStage,chooseType,present,help,answer,event,localStore,validateState,rewardSettings} from './engine.js';
 import {mountQuestionnaire} from '/runtime/questionnaire.js';
 import {generateExercise} from './campaign.js';
 import {createArcadeAudio} from '/arcade-player/audio.js';
 import {createQuestionQueue} from './questions.js';
 import {createFlowerCelebration} from '/runtime/flower-celebration.js';
-import {animationImage,slots,fighterCelebration,clearFighterAnimation,preloadCelebrations,nextHomeBanner,stagePoses,frozenPose,bannerPoster,selectedCharacter} from '/arcade-player/animations.js';
+const artRoots = {'street-fighter':'/arcade-player', shrek:'/assignment-arcade/skins/shrek'};
+const creator = window.parent !== window && new URLSearchParams(location.search).get('creator') === '1';
+function currentSkin() {
+  const draft = creator && window.parent.document.querySelector('#arcade-skins input:checked')?.value;
+  return Object.hasOwn(artRoots, draft || globalThis.seemathsArcadeSkin) ? draft || globalThis.seemathsArcadeSkin : 'street-fighter';
+}
+async function loadArt(skin) {
+  const base = artRoots[skin];
+  const [animations, picker] = await Promise.all([import(base + '/animations.js'), import(base + '/character-picker.js')]);
+  return {animations, picker};
+}
+let art = await loadArt(currentSkin());
+if (creator) window.addEventListener('seemaths-skin-change', async () => {
+  const skin = currentSkin();
+  const next = await loadArt(skin);
+  if (skin !== currentSkin() || next.animations === art.animations) return;
+  art.animations.clearFighterAnimation();
+  art = next;
+  audio.setCharacter(art.animations.selectedCharacter);
+  if (screen === 'map' && state) showMap();
+  const hud = root.querySelector('.streak-hud');
+  if (hud && state?.active) renderHUD(hud);
+});
 
 const root=document.querySelector('#game');
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
 const btn=(text,action,cls='button')=>{const n=el('button',cls,text);n.type='button';n.onclick=action;return n;};
 let managedIntegration;
 let state,campaign,store,questions,screen='map',busy=false,feedback,saveChain=Promise.resolve(),sent=new Set(),saved=true;
-const audio=createArcadeAudio(selectedCharacter);
+const audio=createArcadeAudio(art.animations.selectedCharacter);
 const celebration=createFlowerCelebration({isMuted:()=>audio.muted});
 let runGeneration=0;
 let closeActiveHelp,renderer;
-const pose = index => stagePoses[index % stagePoses.length];
+const pose = index => art.animations.stagePoses[index % art.animations.stagePoses.length];
 async function goHome(){await closeActiveHelp?.();showMap();}
 function clearAnswerFeedback(){celebration.cancel();audio.duckMusic(false);}
 document.addEventListener('click',e=>{const button=e.target.closest('button');if(button&&!button.disabled&&!button.classList.contains('speaker'))audio.click();},true);
@@ -69,7 +90,7 @@ function message(text,error=false){if(feedback){feedback.textContent=text;feedba
 function shell(){
   stopClock();
   closeActiveHelp=null;
-  clearFighterAnimation();
+  art.animations.clearFighterAnimation();
   clearAnswerFeedback();
   renderer?.destroy();renderer=null;root.replaceChildren();
   root.dataset.screen=screen;
@@ -96,14 +117,14 @@ function askParentPin(){
   form.append(label,input,submit,cancel);form.onsubmit=e=>{e.preventDefault();if(input.value==='1978'){dialog.close();parents();}else{input.value='';input.setAttribute('aria-invalid','true');input.setAttribute('aria-label','Incorrect PIN. Try again');input.focus();}};
   dialog.append(form);root.append(dialog);dialog.addEventListener('close',()=>dialog.remove());dialog.showModal();input.focus();
 }
-function homeBanner(){const id=nextHomeBanner(),box=el('div','arena home-fight-banner'),image=animationImage(id);box.style.backgroundImage=`url("${bannerPoster(id)}")`;box.style.backgroundSize='contain';box.style.backgroundPosition='center';box.style.backgroundRepeat='no-repeat';image.fetchPriority='high';image.loading='eager';image.addEventListener('load',()=>{box.style.backgroundImage='none';},{once:true});box.append(image);return createCharacterPicker(showMap,box);}
+function homeBanner(){const id=art.animations.nextHomeBanner(),box=el('div','arena home-fight-banner'),image=art.animations.animationImage(id);box.style.backgroundImage=`url("${art.animations.bannerPoster(id)}")`;box.style.backgroundSize='contain';box.style.backgroundPosition='center';box.style.backgroundRepeat='no-repeat';image.fetchPriority='high';image.loading='eager';image.addEventListener('load',()=>{box.style.backgroundImage='none';},{once:true});box.append(image);return art.picker.createCharacterPicker(showMap,box);}
 function rewardBadge(module){if(managedBySitNStudy)return null;const prefix=`${campaign.id}:${module}${module==='bonus'?'':':'}`,award=state.rewards.filter(r=>module==='bonus'?r.id===prefix:r.id.startsWith(prefix)).at(-1);if(!award)return null;const badge=el('span','stage-earned',`+${award.coins} ◈`);badge.setAttribute('aria-label',`Last level reward: ${award.coins} coins`);return badge;}
-function glove(){const image=frozenPose(slots.cleared);image.className='level-glove';return image;}
-function showMap(){runGeneration++;busy=false;screen='map';audio.setCharacter(selectedCharacter);audio.setScene('arena');root.dataset.music=audio.scene;const main=shell();
+function glove(){const image=art.animations.frozenPose(art.animations.slots.cleared);image.className='level-glove';return image;}
+function showMap(){runGeneration++;busy=false;screen='map';audio.setCharacter(art.animations.selectedCharacter);audio.setScene('arena');root.dataset.music=audio.scene;const main=shell();
   main.append(el('h1','sr-only',campaign.title),homeBanner());
   const current=stageIndex(state),journey=el('section','journey');journey.setAttribute('aria-label','Exercise journey');
   campaign.exercises.forEach((x,i)=>{const e=state.exercises[i],complete=e.cleared===campaign.levels.length,card=el('article',complete?'stage complete':'stage');card.style.setProperty('--accent',x.color);
-    const rune=animationImage(pose(i),'stage-fighter');rune.setAttribute('aria-hidden','true');card.title=x.skill;
+    const rune=art.animations.animationImage(pose(i),'stage-fighter');rune.setAttribute('aria-hidden','true');card.title=x.skill;
     card.append(rune,el('h2','',x.name));const earned=rewardBadge(x.id);if(earned)card.append(earned);
     const path=el('div','level-path');
     for(let level=0;level<campaign.levels.length;level++){
@@ -131,7 +152,7 @@ function showMap(){runGeneration++;busy=false;screen='map';audio.setCharacter(se
     }
     journey.append(card);
   });
-  const bonus=el('article',`stage bonus ${current>=0?'locked':''}`);bonus.append(animationImage(pose(campaign.exercises.length),'bonus-fighter'),el('h2','','Final showdown'));
+  const bonus=el('article',`stage bonus ${current>=0?'locked':''}`);bonus.append(art.animations.animationImage(pose(campaign.exercises.length),'bonus-fighter'),el('h2','','Final showdown'));
   const bonusEarned=rewardBadge('bonus');if(bonusEarned)bonus.append(bonusEarned);
   if(current<0&&!state.bonus.done){const start=btn('▶',()=>play(),'button primary');start.setAttribute('aria-label','Enter bonus');bonus.append(start);}else{const mark=el('span','stage-state',state.bonus.done?'🏆':'🔒');mark.setAttribute('aria-label',state.bonus.done?'Champion · bonus cleared':'Locked');bonus.append(mark);}journey.append(bonus);main.append(journey);
   feedback=el('p','feedback');feedback.setAttribute('role','status');main.append(feedback);
@@ -180,7 +201,7 @@ async function play(stage,requestedLevel){
       if(generation!==runGeneration)return;
       const entryId=`${campaign.exercises[type].id}:${level}:${stageIndex(state)<0}`;
       if((level>0||type>0||stageIndex(state)<0)&&!state.events.some(e=>e.type==='level-entered'&&e.entryId===entryId)){
-        const introduction=fighterCelebration('nextLevel',{duration:1400});
+        const introduction=art.animations.fighterCelebration('nextLevel',{duration:1400});
         if(!await introduction.finished||generation!==runGeneration)return;
         event(state,'level-entered',{entryId});
       }
@@ -200,10 +221,10 @@ async function play(stage,requestedLevel){
 function renderHUD(container){
   container.replaceChildren();const a=state.active,count=a.bonus?state.bonus.streaks[a.type]:levelDone(state.exercises[a.type],a.level)?5:currentReportStreak(state,a);
   container.setAttribute('role','img');container.setAttribute('aria-label',`Streak: ${count} of 5`);
-  for(let i=0;i<5;i++){const figure=el('span',`streak-figure ${i<count?'filled':'shadow'}`);figure.append(frozenPose(pose(a.type)));container.append(figure);}
+  for(let i=0;i<5;i++){const figure=el('span',`streak-figure ${i<count?'filled':'shadow'}`);figure.append(art.animations.frozenPose(pose(a.type)));container.append(figure);}
 }
 function renderPlay(){
-  preloadCelebrations();audio.setScene('piano');root.dataset.music=audio.scene;
+  art.animations.preloadCelebrations();audio.setScene('piano');root.dataset.music=audio.scene;
   const main=shell(),a=state.active,x=campaign.exercises[a.type],hud=root.querySelector('.streak-hud');
   timeQuestion(a);
   main.classList.add('play-main');main.append(el('h1','sr-only',x.name));
@@ -212,11 +233,11 @@ function renderPlay(){
   const finish=async result=>{
     if(!result.correct||!questionHost.isConnected)return;
     renderer?.setLocked(true);questionHost.classList.add('arcade-answer-resolved');busy=true;audio.duckMusic(true);
-    const fight=fighterCelebration('correct',{duration:3000});
+    const fight=art.animations.fighterCelebration('correct',{duration:3000});
     if(!await fight.finished||!questionHost.isConnected)return;
     audio.duckMusic(false);
     if(result.cleared){
-      const finish=fighterCelebration('streak',{duration:2400});
+      const finish=art.animations.fighterCelebration('streak',{duration:2400});
       if(!await finish.finished||!questionHost.isConnected)return;
       state.active=null;await persist();if(!questionHost.isConnected)return;busy=false;showMap();
     }else{state.active=null;await persist();if(!questionHost.isConnected)return;busy=false;await play(a.bonus?undefined:a.type,a.level);}

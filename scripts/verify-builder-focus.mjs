@@ -22,7 +22,7 @@ try {
     const context=await browser.newContext({viewport,reducedMotion:'reduce'});
     const page=await context.newPage();
     await page.goto(origin);
-    const form=page.locator('#activity-form'), close=page.getByRole('button',{name:'Reset exercise builder'});
+    const form=page.locator('#activity-form'), close=page.getByRole('button',{name:'Start Again'});
     const topic=page.locator('[data-topic=algebra]'), mode=page.locator('[data-mode=practice]');
     const brand=page.locator('.brand'), actions=page.locator('#finish-step');
     const geometry=page.locator('[data-topic=geometry]'), other=page.locator('[data-topic=number]');

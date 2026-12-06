@@ -57,18 +57,19 @@
   });
 
   let topic = null;
-  let titleEdited = false;
+  let suggestedTitle = '';
   const selectedTopics = new Set();
   const subjectOrder = ['algebra','arithmetic','geometry','measurement','number','statistics'];
   let mode = null;
   let designComplete = false, generating = false, generatedDesign = '';
   function currentTitle() {
-    return ['practice','exam'].includes(mode) ? $('exercise-title').value.trim() || defaultTitle() : 'Exercise preview';
+    return $('exercise-title').value.trim() || defaultTitle();
   }
   function designKey() {
     return JSON.stringify([activityUrl(), currentTitle()]);
   }
   function updateStepper() {
+    $('start-again').hidden = !document.body.classList.contains('builder-started');
     const valid = validate();
     const actionComplete = valid && generatedDesign === designKey();
     $('open-activity').disabled = generating || !valid || actionComplete;
@@ -116,7 +117,7 @@
     $('share-feedback').textContent = '';
     studentShareURL = '';
     form.reset();
-    titleEdited = false;
+    suggestedTitle = '';
     topic = null;
     mode = null;
     selectedTopics.clear();
@@ -220,6 +221,7 @@
     const params = new URLSearchParams({topic, mode, count:String(bounded($('count-range'),10)), levelMin:'1', levelMax:'5', blueprint:seed});
     if (mode === 'exam' || mode === 'practice') params.set('questionOrder', form.elements.questionOrder.value);
     params.set('player', mode === 'practice' ? form.elements.player.value : 'standard');
+    if (params.get('player') === 'arcade') params.set('arcadeSkin', form.elements.arcadeSkin.value);
     if (mode === 'exam') params.set('minutes', String(bounded($('exam-minutes'),30)));
     const url = new URL('/play', location.origin);
     url.search = params.toString();
@@ -234,8 +236,13 @@
   function update() {
     if (!topic || !mode) { updateStepper(); return; }
     $('duration-setting').hidden = mode !== 'exam';
-    $('order-setting').hidden = $('title-setting').hidden = !['practice','exam'].includes(mode);
-    if (!titleEdited) $('exercise-title').value = defaultTitle();
+    $('order-setting').hidden = !['practice','exam'].includes(mode);
+    const title = $('exercise-title');
+    if (!title.value || (!generatedDesign && title.value === suggestedTitle)) {
+      suggestedTitle = defaultTitle();
+      title.value = suggestedTitle;
+    }
+    $('arcade-skins').hidden = mode !== 'practice' || form.elements.player.value !== 'arcade';
     $('player-setting').hidden = mode !== 'practice';
     const count = bounded($('count-range'),10);
     updateStepper();
@@ -272,7 +279,7 @@
       followSelection(button, document.querySelector('.settings-grid > :not([hidden])'));
     }
   }));
-  $('close-activity-panel').addEventListener('click', () => {
+  $('start-again').addEventListener('click', () => {
     freshHome();
     form.querySelector('[data-topic]').focus({preventScroll:true});
   });
@@ -281,15 +288,24 @@
     const next = document.querySelector('.settings-grid fieldset:not([hidden])') || document.querySelector('.actions');
     followSelection($('count-range'), next);
   });
-  $('exercise-title').addEventListener('input', () => { titleEdited = true; });
   $('exercise-title').addEventListener('blur', () => {
     if (!$('exercise-title').value.trim() && topic) {
-      titleEdited = false;
-      $('exercise-title').value = defaultTitle();
+      suggestedTitle = defaultTitle();
+      $('exercise-title').value = suggestedTitle;
       updateStepper();
     }
   });
   $('exam-minutes').addEventListener('input', update);
+  $('arcade-skins').addEventListener('change', () => {
+    updateStepper();
+    const frame = $('preview-player').querySelector('iframe');
+    if (!frame) return;
+    if (new URL(frame.src).searchParams.get('player') === 'arcade') {
+      frame.contentWindow.dispatchEvent(new Event('seemaths-skin-change'));
+    } else if (!generating) {
+      form.requestSubmit();
+    }
+  });
   form.querySelectorAll('[name="player"], [name="questionOrder"]').forEach(input => input.addEventListener('change', update));
   $('exam-minutes').addEventListener('change', () => followSelection($('exam-minutes'), document.querySelector('.actions')));
   document.querySelectorAll('[data-minutes]').forEach(button => button.addEventListener('click', () => { $('exam-minutes').value = button.dataset.minutes; update(); followSelection(button, document.querySelector('.actions')); }));
@@ -375,7 +391,7 @@
     if (generating || !validate(true) || generatedDesign === designKey()) return;
     const generatingBlueprint = blueprint;
     const submittedDesign = designKey(), title = currentTitle();
-    const exercise = activityUrl(generatedDesign ? crypto.randomUUID() : blueprint);
+    const exercise = activityUrl();
     generating = true;
     updateStepper();
     $('status').textContent = '';

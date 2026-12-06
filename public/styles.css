@@ -151,8 +151,6 @@ body{position:relative;min-height:100svh}
 .activity-controls .actions .primary-button:hover{background:#d9eae6}
 
 .activity-controls{position:relative}
-.close-activity-panel{position:absolute;z-index:5;top:9px;right:9px;display:grid;place-items:center;width:28px;height:28px;padding:5px;border:0;border-radius:50%;background:#e6f1ef;color:var(--teal-dark)}
-.close-activity-panel:hover{background:#d9eae6}.close-activity-panel svg{display:block;width:18px;height:18px}
 
 /* Focus attention on the builder once a topic has been selected. */
 .math-margins{opacity:1;transition:opacity 1.4s ease}
@@ -169,7 +167,6 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 #activity-form[data-step=mode]{display:grid;grid-template-columns:minmax(0,1fr)}
 #activity-form[data-step=mode] :is(.topic-step,.builder-stepper){grid-column:1/-1}
 #activity-form[data-step=mode] #mode-step{grid-area:4/1}
-#activity-form[data-step=mode] .close-activity-panel{grid-area:3/1;position:static;justify-self:end;margin-bottom:6px}
 .modes:has([aria-pressed=true]) .chip[aria-pressed=false]{filter:grayscale(1);opacity:.35}
 .modes:has([aria-pressed=true]) .chip[aria-pressed=false]:enabled:is(:hover,:focus-visible){opacity:.6}
 #activity-form.is-locked button[aria-pressed=true],
@@ -242,3 +239,15 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 #preview-link-group button:hover{background:var(--wash)}
 #preview-link-group svg{width:20px;height:20px}
 @media(max-width:800px){.preview-toolbar #preview-link-group{justify-content:flex-start;flex-basis:100%}}
+
+.builder-stepper{position:relative}
+#start-again{position:absolute;z-index:1;left:0;top:0;padding:7px 10px;border:1px solid #cbd9d6;border-radius:8px;background:white;color:var(--teal-dark);font:inherit;font-size:13px;font-weight:700}
+@media(max-width:850px){#start-again{top:auto;bottom:calc(100% + 2px);padding:3px 7px;font-size:12px}}
+.activity-controls .actions:has(#arcade-skins:not([hidden])){width:fit-content;max-width:100%;grid-template-columns:auto minmax(0,220px);align-items:center}
+#arcade-skins{display:flex;gap:6px;flex-wrap:wrap;min-width:0;border:0;margin:0;padding:0}
+#arcade-skins[hidden]{display:none}
+#arcade-skins label{position:relative;display:grid;place-items:center;cursor:pointer}
+#arcade-skins input{position:absolute;opacity:0}
+#arcade-skins img{width:42px;height:42px;object-fit:cover;object-position:top;border:2px solid #d2dade;border-radius:50%;background:#f4f6f8}
+#arcade-skins input:checked + img{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal)}
+#arcade-skins input:focus-visible + img{outline:2px solid var(--ink);outline-offset:3px}

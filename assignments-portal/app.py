@@ -41,6 +41,7 @@ class Recipe(StrictModel):
     minutes: int = Field(default=30, ge=1, le=180, strict=True)
     blueprint: Optional[str] = Field(default=None, pattern=r'^[a-zA-Z0-9_-]{1,100}$')
     player: Literal['standard', 'arcade'] = 'standard'
+    arcadeSkin: Optional[Literal['street-fighter', 'shrek']] = None
     questionOrder: Optional[Literal['sequential', 'any']] = None
     stages: Optional[list[ArcadeStage]] = Field(default=None, min_length=1, max_length=99)
 
@@ -304,6 +305,8 @@ def create_app(database_url=None, now=None, rate_secret=None):
         # Legacy /play recipe links have no assignment UUID. One recipe/blueprint
         # resolves to one server-allocated assignment, never a teacher credential.
         canonical = recipe.model_dump()
+        if recipe.arcadeSkin is None:
+            canonical.pop('arcadeSkin')
         if recipe.questionOrder is None:
             canonical.pop('questionOrder')
         if recipe.player == 'standard':

@@ -244,12 +244,12 @@ export async function prefetchQuodes(ids, roots = []) {
   });
 }
 
-export async function arcadeAssetRoots() {
-  const base=new URL('/arcade-player/',location.origin);
+export async function arcadeAssetRoots(skin) {
+  const base=new URL(skin === 'shrek' ? '/assignment-arcade/skins/shrek/' : '/arcade-player/',location.origin);
   const response=await fetch(new URL('assets/manifest.json',base));
   if(!response.ok)throw Error('Connect to finish downloading the Arcade characters.');
   const artwork=await response.json();
-  return ['/arcade-player/icon.svg','/arcade-player/assets/manifest.json',...Object.entries(artwork).flatMap(([id,asset])=>asset.bytesAfter
+  return ['/arcade-player/icon.svg',new URL('assets/manifest.json',base).href,...Object.entries(artwork).flatMap(([id,asset])=>asset.bytesAfter
     ? [`assets/banners/${id}.webp`,`assets/banners/${id}-poster.webp`]
     : [`assets/sprites/${id}.gif`,`assets/poses/${id}.png`]).map(path=>new URL(path,base).href)];
 }

@@ -66,6 +66,7 @@
       </fieldset>
 
       <nav class="builder-stepper" aria-label="Question-set progress">
+        <button type="button" id="start-again" hidden>Start Again</button>
         <ol>
           <li data-builder-step="0" aria-current="step"><span class="stepper-icon" aria-hidden="true">1</span><span>Choose a topic</span></li>
           <li data-builder-step="1"><span class="stepper-icon" aria-hidden="true">2</span><span>Choose a type</span></li>
@@ -86,7 +87,6 @@
       </fieldset>
 
       <div class="activity-controls">
-      <button id="close-activity-panel" class="close-activity-panel" type="button" aria-label="Reset exercise builder" title="Reset exercise builder"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m7 7 10 10M17 7 7 17"/></svg></button>
       <section class="step preferences" id="settings-step" aria-labelledby="settings-title" hidden>
         <h2 id="settings-title" class="visually-hidden">Settings</h2>
         <div class="settings-grid">
@@ -135,6 +135,11 @@
       <section class="finish" id="finish-step" aria-label="Generate exercise" hidden>
         <p id="activity-summary" class="visually-hidden" aria-live="polite"></p>
         <div class="actions">
+          <fieldset id="arcade-skins" hidden>
+            <legend class="visually-hidden">Arcade skin</legend>
+            <label title="Street Fighter"><input type="radio" name="arcadeSkin" value="street-fighter" aria-label="Street Fighter" checked><img src="/arcade-player/assets/poses/stance.png" alt=""></label>
+            <label title="Shrek"><input type="radio" name="arcadeSkin" value="shrek" aria-label="Shrek"><img src="/assignment-arcade/skins/shrek/assets/poses/shrek-portrait.png" alt=""></label>
+          </fieldset>
           <button class="primary-button" id="open-activity" type="submit">Generate Exercise</button>
         </div>
         <p id="status" class="status" aria-live="polite" role="status"></p>

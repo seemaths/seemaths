@@ -1,0 +1,100 @@
+{
+  "shrek-portrait": {
+    "name": "Shrek \u00b7 Portrait",
+    "kind": "sprite",
+    "character": "shrek",
+    "page": "https://giphy.com/gifs/QPAeF2zTrVheTpyIXv",
+    "url": "https://media.giphy.com/media/QPAeF2zTrVheTpyIXv/200.gif"
+  },
+  "shrek-scene": {
+    "name": "Shrek \u00b7 Story scene",
+    "kind": "sprite",
+    "character": "shrek",
+    "page": "https://giphy.com/gifs/MD5z3VrWd7Za8",
+    "url": "https://media.giphy.com/media/MD5z3VrWd7Za8/200.gif"
+  },
+  "fiona-portrait": {
+    "name": "Princess Fiona \u00b7 Portrait",
+    "kind": "sprite",
+    "character": "fiona",
+    "page": "https://giphy.com/gifs/WQ9wmfmpCt9x37fo1V",
+    "url": "https://media.giphy.com/media/WQ9wmfmpCt9x37fo1V/200.gif"
+  },
+  "fiona-scene": {
+    "name": "Princess Fiona \u00b7 Story scene",
+    "kind": "sprite",
+    "character": "fiona",
+    "page": "https://giphy.com/gifs/NvY3pEYYjKQJa",
+    "url": "https://media.giphy.com/media/NvY3pEYYjKQJa/200.gif"
+  },
+  "donkey-portrait": {
+    "name": "Donkey \u00b7 Portrait",
+    "kind": "sprite",
+    "character": "donkey",
+    "page": "https://giphy.com/gifs/QTrG6mjkHEkpFR3DqX",
+    "url": "https://media.giphy.com/media/QTrG6mjkHEkpFR3DqX/200.gif"
+  },
+  "donkey-scene": {
+    "name": "Donkey \u00b7 Story scene",
+    "kind": "sprite",
+    "character": "donkey",
+    "page": "https://giphy.com/gifs/CkuExgcOmraBlFowpQ",
+    "url": "https://media.giphy.com/media/CkuExgcOmraBlFowpQ/200.gif"
+  },
+  "puss-portrait": {
+    "name": "Puss in Boots \u00b7 Portrait",
+    "kind": "sprite",
+    "character": "puss",
+    "page": "https://giphy.com/gifs/t4lW2qMo119cHlfnNY",
+    "url": "https://media.giphy.com/media/t4lW2qMo119cHlfnNY/200.gif"
+  },
+  "puss-scene": {
+    "name": "Puss in Boots \u00b7 Story scene",
+    "kind": "sprite",
+    "character": "puss",
+    "page": "https://giphy.com/gifs/yebG4LobgTbgDz989U",
+    "url": "https://media.giphy.com/media/yebG4LobgTbgDz989U/200.gif"
+  },
+  "gingy-portrait": {
+    "name": "Gingy \u00b7 Portrait",
+    "kind": "sprite",
+    "character": "gingy",
+    "page": "https://giphy.com/gifs/KfCDE5QjJHIJTbHBFF",
+    "url": "https://media.giphy.com/media/KfCDE5QjJHIJTbHBFF/200.gif"
+  },
+  "gingy-scene": {
+    "name": "Gingy \u00b7 Story scene",
+    "kind": "sprite",
+    "character": "gingy",
+    "page": "https://giphy.com/gifs/OXoNHz4UcVMfC",
+    "url": "https://media.giphy.com/media/OXoNHz4UcVMfC/200.gif"
+  },
+  "dragon-portrait": {
+    "name": "Dragon \u00b7 Portrait",
+    "kind": "sprite",
+    "character": "dragon",
+    "page": "https://giphy.com/gifs/j603eyZWRPsYjifS7k",
+    "url": "https://media.giphy.com/media/j603eyZWRPsYjifS7k/200.gif"
+  },
+  "pigs-portrait": {
+    "name": "Three Little Pigs \u00b7 Portrait",
+    "kind": "sprite",
+    "character": "pigs",
+    "page": "https://giphy.com/gifs/JacwhkrJY2wiVwCfxo",
+    "url": "https://media.giphy.com/media/JacwhkrJY2wiVwCfxo/200.gif"
+  },
+  "pinocchio-portrait": {
+    "name": "Pinocchio \u00b7 Portrait",
+    "kind": "sprite",
+    "character": "pinocchio",
+    "page": "https://giphy.com/gifs/T3nwQFJq5lxFii50fR",
+    "url": "https://media.giphy.com/media/T3nwQFJq5lxFii50fR/200.gif"
+  },
+  "farquaad-portrait": {
+    "name": "Lord Farquaad \u00b7 Portrait",
+    "kind": "sprite",
+    "character": "farquaad",
+    "page": "https://giphy.com/gifs/gidMR0Kv3ljSivshKJ",
+    "url": "https://media.giphy.com/media/gidMR0Kv3ljSivshKJ/200.gif"
+  }
+}
