@@ -155,29 +155,66 @@ function creditLink(text, url) {
 function homeBanner(){
   const animations=art.animations, profile=animations.characters[animations.selectedCharacter];
   const box=el('div','arena home-fight-banner');
+  let asset;
   if (profile.hero) {
-    const figure=el('figure','profile-feature');
     const image=el('img','profile-image');
-    image.src=profile.hero;image.alt=profile.name;image.fetchPriority='high';
+    image.src=profile.hero;
+    image.alt=profile.name;
+    image.fetchPriority='high';
     box.append(image);
-    const caption=el('figcaption','profile-caption');
-    caption.append(el('h2','',profile.name),el('p','',profile.description));
-    const credit=el('details','profile-credit');
-    credit.append(el('summary','','Image credit'),el('span','',profile.credit || ''),creditLink('Image source',profile.source));
-    if(profile.license)credit.append(profile.licenseURL ? creditLink(profile.license,profile.licenseURL) : el('span','',profile.license));
-    if(profile.changes)credit.append(el('span','',profile.changes));
-    if (profile.biography) caption.append(creditLink('About '+profile.name,profile.biography));
-    caption.append(credit);
-    figure.append(art.picker.createCharacterPicker(showMap,box),caption);
-    return figure;
+  } else {
+    const id=animations.nextHomeBanner(), image=animations.animationImage(id);
+    asset=animations.library[id];
+    box.style.backgroundImage=`url("${animations.bannerPoster(id)}")`;
+    box.style.backgroundSize='contain';
+    box.style.backgroundPosition='center';
+    box.style.backgroundRepeat='no-repeat';
+    image.fetchPriority='high';
+    image.loading='eager';
+    image.addEventListener('load',()=>{box.style.backgroundImage='none';},{once:true});
+    box.append(image);
   }
-  const id=animations.nextHomeBanner(),image=animations.animationImage(id);
-  box.style.backgroundImage=`url("${animations.bannerPoster(id)}")`;
-  box.style.backgroundSize='contain';box.style.backgroundPosition='center';box.style.backgroundRepeat='no-repeat';
-  image.fetchPriority='high';image.loading='eager';
-  image.addEventListener('load',()=>{box.style.backgroundImage='none';},{once:true});
-  box.append(image);
-  return art.picker.createCharacterPicker(showMap,box);
+  art.picker.createCharacterPicker(showMap,box);
+  if (art.skin === 'street-fighter') return box;
+
+  const figure=el('figure','profile-feature'), caption=el('figcaption','profile-caption');
+  const title=el('h2','',profile.name), description=el('p','',profile.description);
+  const actions=el('div','profile-actions');
+  let panel;
+  function showDetails(button,heading,content) {
+    panel?.remove();
+    panel=el('section','profile-panel');
+    panel.setAttribute('aria-label',heading);
+    const close=btn('×',dismiss,'profile-close');
+    close.setAttribute('aria-label','Close '+heading);
+    function dismiss(){
+      panel.remove();
+      panel=null;
+      for(const child of box.children) child.inert=false;
+      button.focus({preventScroll:true});
+    }
+    for(const child of box.children) child.inert=true;
+    panel.onkeydown=event=>{
+      if(event.key==='Escape'){event.preventDefault();dismiss();}
+    };
+    panel.append(close,el('h3','',heading),...content);
+    box.append(panel);
+    close.focus({preventScroll:true});
+  }
+  const about=btn('About',()=>showDetails(about,profile.name,[el('p','',profile.about || profile.description)]),'profile-action');
+  about.setAttribute('aria-label','About '+profile.name);
+  const credit=btn('Image credit',()=>{
+    const content=[el('p','',profile.credit || '')];
+    const source=asset?.page || profile.source;
+    if(source) content.push(creditLink('Image source',source));
+    if(profile.license) content.push(profile.licenseURL ? creditLink(profile.license,profile.licenseURL) : el('p','',profile.license));
+    if(profile.changes) content.push(el('p','',profile.changes));
+    showDetails(credit,'Image credit',content);
+  },'profile-action');
+  actions.append(about,credit);
+  caption.append(title,description,actions);
+  figure.append(box,caption);
+  return figure;
 }
 function rewardBadge(module){if(managedBySitNStudy)return null;const prefix=`${campaign.id}:${module}${module==='bonus'?'':':'}`,award=state.rewards.filter(r=>module==='bonus'?r.id===prefix:r.id.startsWith(prefix)).at(-1);if(!award)return null;const badge=el('span','stage-earned',`+${award.coins} ◈`);badge.setAttribute('aria-label',`Last level reward: ${award.coins} coins`);return badge;}
 function glove(){const image=art.animations.frozenPose(art.animations.slots.cleared);image.className='level-glove';return image;}

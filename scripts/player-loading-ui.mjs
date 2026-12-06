@@ -72,8 +72,9 @@ export async function applyPlayerLoadingUI(output) {
 @keyframes paper-loading-bar { from { transform:translateX(-120%); } to { transform:translateX(385%); } }
 @media(prefers-reduced-motion:reduce) { .loading-spinner::after { animation:none; transform:translateX(95%); } }
 `;
+  const heroFrame = await readFile(new URL('../public/assignment-arcade/hero-frame.css', import.meta.url), 'utf8');
   for (const file of ['arcade-player/style.css', 'runtime/arcade/style.css']) {
     const name = path.join(output, file);
-    await writeFile(name, await readFile(name, 'utf8') + arcadeLoading);
+    await writeFile(name, await readFile(name, 'utf8') + arcadeLoading + heroFrame);
   }
 }

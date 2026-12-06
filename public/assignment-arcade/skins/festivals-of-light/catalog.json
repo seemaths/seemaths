@@ -14,7 +14,9 @@
       "credit": "Subharnab Majumdar",
       "license": "CC BY 2.0",
       "licenseURL": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:The_Rangoli_of_Lights.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:The_Rangoli_of_Lights.jpg",
+      "about": "Diwali is celebrated by Hindu, Jain and Sikh communities, among others, with stories and customs that vary by region and faith. Small oil lamps called diyas brighten homes. Families may draw designs on the ground, visit friends and share festive sweets.",
+      "biography": "https://en.wikipedia.org/wiki/Diwali"
     },
     {
       "id": "hanukkah",
@@ -30,7 +32,9 @@
       "credit": "YB13D",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Hanukkah_%D7%97%D7%92_%D7%97%D7%A0%D7%95%D7%9B%D7%94.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Hanukkah_%D7%97%D7%92_%D7%97%D7%A0%D7%95%D7%9B%D7%94.jpg",
+      "about": "Hanukkah remembers the rededication of the ancient Jewish Temple in Jerusalem. A traditional story tells of a small supply of oil lasting eight days. For eight nights families add lights to a special lamp called a hanukkiah, and many share foods cooked in oil.",
+      "biography": "https://en.wikipedia.org/wiki/Hanukkah"
     },
     {
       "id": "eid",
@@ -46,7 +50,9 @@
       "credit": "Moein Motlagh",
       "license": "CC BY 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Eid_al-Fitr_prayer,_Bandar_Torkaman_-_26_June_2017_05.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Eid_al-Fitr_prayer,_Bandar_Torkaman_-_26_June_2017_05.jpg",
+      "about": "Eid al-Fitr begins when the fasting month of Ramadan ends. Many Muslim families gather for a special morning prayer, visit relatives and share festive dishes. Giving to people in need is part of the celebration, so more of the community can take part.",
+      "biography": "https://en.wikipedia.org/wiki/Eid_al-Fitr"
     },
     {
       "id": "vesak",
@@ -62,7 +68,9 @@
       "credit": "Dilanja Manorathna",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Lanterns_for_vesak.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Lanterns_for_vesak.jpg",
+      "about": "On Vesak, many Buddhists commemorate the Buddha's birth, awakening and passing. Families may visit temples, offer flowers, light lanterns or do something generous for others. The date follows a lunar calendar, and the ways people mark it vary across countries and traditions.",
+      "biography": "https://en.wikipedia.org/wiki/Vesak"
     },
     {
       "id": "christmas",
@@ -78,7 +86,9 @@
       "credit": "Dr. Thomas Liptak",
       "license": "CC BY-SA 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_Frankfurter_Weihnachtsmarkt_(2025)_1.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_Frankfurter_Weihnachtsmarkt_(2025)_1.jpg",
+      "about": "Christmas celebrates the birth of Jesus in Christian tradition. Churches and homes may display a Nativity scene that tells the story of his birth in Bethlehem. Carols, special foods and visits with family take different forms in different parts of the world.",
+      "biography": "https://en.wikipedia.org/wiki/Christmas"
     },
     {
       "id": "gurpurab",
@@ -94,7 +104,9 @@
       "credit": "Giridhar Appaji Nag Y from Bangalore, India",
       "license": "CC BY 2.0",
       "licenseURL": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Akal_Takht_illuminated,_in_Harmandir_Sahib_complex,_Amritsar.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Akal_Takht_illuminated,_in_Harmandir_Sahib_complex,_Amritsar.jpg",
+      "about": "A gurpurab honours a Sikh Guru. On Guru Nanak's birth celebration, communities gather to hear readings from the Guru Granth Sahib and sing hymns. Some hold neighbourhood processions, and volunteers cook and serve langar for everyone who comes.",
+      "biography": "https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab"
     },
     {
       "id": "nowruz",
@@ -110,7 +122,9 @@
       "credit": "Katzenfee50",
       "license": "CC0",
       "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source": "https://commons.wikimedia.org/wiki/File:Haft-sin,_Nowruz,_Still-life-3205068.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Haft-sin,_Nowruz,_Still-life-3205068.jpg",
+      "about": "Nowruz marks the spring equinox and a new year for people in Iran, Central Asia and other parts of the world. Many Iranian families prepare a haft-seen table with seven objects whose Persian names begin with the same sound. Visits, food and new growth are familiar themes.",
+      "biography": "https://en.wikipedia.org/wiki/Nowruz"
     },
     {
       "id": "sukkot",
@@ -126,7 +140,361 @@
       "credit": "U.S. Embassy Tel Aviv",
       "license": "CC BY-SA 2.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_U.S._Embassy_Tel_Aviv_-_Sukkot2011No.075.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_U.S._Embassy_Tel_Aviv_-_Sukkot2011No.075.jpg",
+      "about": "Sukkot is a Jewish harvest festival that also recalls the Israelites' journey through the wilderness. A sukkah is a temporary shelter roofed with cut greenery. Families may decorate one, welcome guests and eat meals under its roof during the festival.",
+      "biography": "https://en.wikipedia.org/wiki/Sukkot"
+    },
+    {
+      "id": "holi",
+      "name": "Holi",
+      "description": "People welcome spring with music and clouds of coloured powder.",
+      "about": "During Holi, many communities in India and beyond gather to sing, play and share food. In some places a bonfire the evening before recalls the story of Prahlada and Holika. The festival can look quite different from one town or family to the next.",
+      "biography": "https://en.wikipedia.org/wiki/Holi",
+      "hero": "art/holi-hero.webp",
+      "poses": [
+        "art/holi-card.webp"
+      ],
+      "title": "Children playing Holi in Karnataka, India (2018)",
+      "credit": "S0820A",
+      "source": "https://commons.wikimedia.org/wiki/File:Children_playing_Holi_in_Karnataka,_India_(2018).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "ganesh-chaturthi",
+      "name": "Ganesh Chaturthi",
+      "description": "Families and neighbourhoods welcome images of Ganesha.",
+      "about": "Ganesha is the elephant-headed Hindu deity associated with beginnings and wisdom. For this festival, artists shape and decorate images that people visit with songs, flowers and sweets. Many celebrations end with a procession and the immersion of a clay image in water.",
+      "biography": "https://en.wikipedia.org/wiki/Ganesh_Chaturthi",
+      "hero": "art/ganesh-chaturthi-hero.webp",
+      "poses": [
+        "art/ganesh-chaturthi-card.webp"
+      ],
+      "title": "Ganesh pundal",
+      "credit": "Ketandelhiwala",
+      "source": "https://commons.wikimedia.org/wiki/File:Ganesh_pundal.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "durga-puja",
+      "name": "Durga Puja",
+      "description": "Artists build elaborate temporary spaces to welcome the goddess Durga.",
+      "about": "In Kolkata and other communities, teams of makers spend months preparing images, decorations and gathering places called pandals. Families visit them together during the festival. After the celebrations, processions carry the images towards water for immersion.",
+      "biography": "https://en.wikipedia.org/wiki/Durga_Puja",
+      "hero": "art/durga-puja-hero.webp",
+      "poses": [
+        "art/durga-puja-card.webp"
+      ],
+      "title": "বাগবাজার সার্বজনীন দুর্গোৎসব ২০১৮",
+      "credit": "Subhrajyoti07",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A8_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A7%8B%E0%A7%8E%E0%A6%B8%E0%A6%AC_%E0%A7%A8%E0%A7%A6%E0%A7%A7%E0%A7%AE.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "pongal-festival",
+      "name": "Pongal",
+      "description": "Tamil families give thanks for the harvest by cooking newly gathered rice.",
+      "about": "The Tamil word pongal refers to boiling over. During the festival, rice cooks in a pot with milk, and its rising foam is a welcome sign of abundance. Different days honour the sun and the cattle that help with farming.",
+      "biography": "https://en.wikipedia.org/wiki/Pongal_(festival)",
+      "hero": "art/pongal-festival-hero.webp",
+      "poses": [
+        "art/pongal-festival-card.webp"
+      ],
+      "title": "Pongal fest",
+      "credit": "Saral Shots",
+      "source": "https://commons.wikimedia.org/wiki/File:Pongal_fest.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "onam",
+      "name": "Onam",
+      "description": "Flower designs and a shared meal help mark Onam in Kerala.",
+      "about": "In a well-loved story, the generous king Mahabali visits his people at Onam. Families may arrange colourful petals in circular designs called pookkalam. An Onam feast, or sadya, brings many dishes together, often served on a banana leaf.",
+      "biography": "https://en.wikipedia.org/wiki/Onam",
+      "hero": "art/onam-hero.webp",
+      "poses": [
+        "art/onam-card.webp"
+      ],
+      "title": "Onapookkalam",
+      "credit": "Challiyan at Malayalam Wikipedia",
+      "source": "https://commons.wikimedia.org/wiki/File:Onapookkalam.jpg",
+      "license": "CC BY 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.5"
+    },
+    {
+      "id": "makar-sankranti",
+      "name": "Makar Sankranti",
+      "description": "This Indian festival follows the sun's passage into Capricorn.",
+      "about": "Around the January harvest season, regions mark Makar Sankranti in different ways. People may fly kites in Gujarat, share sesame sweets in Maharashtra or bathe in rivers. Looking at local customs reveals how one date can hold many different celebrations.",
+      "biography": "https://en.wikipedia.org/wiki/Makar_Sankranti",
+      "hero": "art/makar-sankranti-hero.webp",
+      "poses": [
+        "art/makar-sankranti-card.webp"
+      ],
+      "title": "Photo of makar sankranti devootees",
+      "credit": "Abhay12253",
+      "source": "https://commons.wikimedia.org/wiki/File:Photo_of_makar_sankranti_devootees.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "loy-krathong",
+      "name": "Loy Krathong",
+      "description": "People float small decorated baskets on the water in Thailand.",
+      "about": "A krathong is a small float, traditionally made with plant materials and decorated with flowers and a candle. On a full-moon evening, families gather beside rivers and ponds. For many participants the gesture expresses gratitude for water.",
+      "biography": "https://en.wikipedia.org/wiki/Loy_Krathong",
+      "hero": "art/loy-krathong-hero.webp",
+      "poses": [
+        "art/loy-krathong-card.webp"
+      ],
+      "title": "Thai people setting their candle-lit krathongs in the Ping river at night during Loy Krathong 2015-10 (22715933524)",
+      "credit": "John Shedrick from Chiang Mai, Thailand",
+      "source": "https://commons.wikimedia.org/wiki/File:Thai_people_setting_their_candle-lit_krathongs_in_the_Ping_river_at_night_during_Loy_Krathong_2015-10_(22715933524).jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "songkran-thailand",
+      "name": "Songkran",
+      "description": "Water and family visits mark the traditional Thai New Year.",
+      "about": "In April, families return home, visit temples and pay respect to elders. Gently pouring water over the hands can express a wish for good fortune. The festival is also known for its lively outdoor water celebrations.",
+      "biography": "https://en.wikipedia.org/wiki/Songkran_(Thailand)",
+      "hero": "art/songkran-thailand-hero.webp",
+      "poses": [
+        "art/songkran-thailand-card.webp"
+      ],
+      "title": "Songkran Day @ Chiangmai Wall",
+      "credit": "Khunmoohan",
+      "source": "https://commons.wikimedia.org/wiki/File:Songkran_Day_@_Chiangmai_Wall.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "obon",
+      "name": "Obon",
+      "description": "Japanese families remember their ancestors during Obon.",
+      "about": "Families may return to a hometown, visit graves or light lanterns in remembrance. Communities hold Bon Odori dances, often in a circle around a raised platform. Dance steps and songs differ from place to place, and people of many ages join in.",
+      "biography": "https://en.wikipedia.org/wiki/Obon",
+      "hero": "art/obon-hero.webp",
+      "poses": [
+        "art/obon-card.webp"
+      ],
+      "title": "Bon Dance in Keei, Hawaii",
+      "credit": "Yoshi Canopus",
+      "source": "https://commons.wikimedia.org/wiki/File:Bon_Dance_in_Keei,_Hawaii.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "lantern-festival",
+      "name": "Lantern Festival",
+      "description": "Lanterns shine on the first full moon of the Chinese lunisolar year.",
+      "about": "The fifteenth day of the first month brings the Chinese New Year season to a close. People gather to look at lanterns and sometimes solve riddles written on them. Round rice dumplings called tangyuan or yuanxiao are traditional foods for the occasion.",
+      "biography": "https://en.wikipedia.org/wiki/Lantern_Festival",
+      "hero": "art/lantern-festival-hero.webp",
+      "poses": [
+        "art/lantern-festival-card.webp"
+      ],
+      "title": "Lantern Festival in Taiwan at night 5",
+      "credit": "-Zest",
+      "source": "https://commons.wikimedia.org/wiki/File:Lantern_Festival_in_Taiwan_at_night_5.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "mid-autumn-festival",
+      "name": "Mid-Autumn Festival",
+      "description": "Families gather to enjoy the full moon and share mooncakes.",
+      "about": "The festival falls on the fifteenth day of the eighth month in the Chinese calendar. Moon watching, lanterns and stories about Chang’e are part of many celebrations. In Vietnam the occasion is especially associated with children, lantern processions and lion dances.",
+      "biography": "https://en.wikipedia.org/wiki/Mid-Autumn_Festival",
+      "hero": "art/mid-autumn-festival-hero.webp",
+      "poses": [
+        "art/mid-autumn-festival-card.webp"
+      ],
+      "title": "Mid-Autumn Festival-beijing",
+      "credit": "Shizhao",
+      "source": "https://commons.wikimedia.org/wiki/File:Mid-Autumn_Festival-beijing.jpg",
+      "license": "CC BY-SA 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    {
+      "id": "dragon-boat-festival",
+      "name": "Dragon Boat Festival",
+      "description": "Teams paddle long boats together to the beat of a drum.",
+      "about": "The festival falls on the fifth day of the fifth month of the Chinese calendar. Many communities remember the poet Qu Yuan, although local traditions tell other stories too. A familiar festival food is zongzi, sticky rice wrapped in leaves.",
+      "biography": "https://en.wikipedia.org/wiki/Dragon_Boat_Festival",
+      "hero": "art/dragon-boat-festival-hero.webp",
+      "poses": [
+        "art/dragon-boat-festival-card.webp"
+      ],
+      "title": "Qing Dynasty Dragon Boat Festival",
+      "credit": "After Wen Jia",
+      "source": "https://commons.wikimedia.org/wiki/File:Qing_Dynasty_Dragon_Boat_Festival.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "purim",
+      "name": "Purim",
+      "description": "Jewish communities read Esther's story and send gifts of food.",
+      "about": "The Book of Esther tells how Esther and Mordecai helped save the Jewish people in ancient Persia. Listeners may make a joyful noise during the reading. Sharing food with friends and giving to people in need are important traditions of the festival.",
+      "biography": "https://en.wikipedia.org/wiki/Purim",
+      "hero": "art/purim-hero.webp",
+      "poses": [
+        "art/purim-card.webp"
+      ],
+      "title": "Homemade hamantaschen2",
+      "credit": "Yoninah",
+      "source": "https://commons.wikimedia.org/wiki/File:Homemade_hamantaschen2.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "passover",
+      "name": "Passover",
+      "description": "At a seder, Jewish families tell the story of the Exodus.",
+      "about": "The seder is a meal with an order of readings, songs, questions and symbolic foods. Matzah is unleavened bread, and bitter herbs recall the hardship of slavery. Children often ask the Four Questions, inviting everyone at the table to explain what makes the night special.",
+      "biography": "https://en.wikipedia.org/wiki/Passover",
+      "hero": "art/passover-hero.webp",
+      "poses": [
+        "art/passover-card.webp"
+      ],
+      "title": "A Seder table setting",
+      "credit": "User:RadRafe~commonswiki",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Seder_table_setting.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "rosh-hashanah",
+      "name": "Rosh Hashanah",
+      "description": "The sound of a ram's horn helps welcome the Jewish New Year.",
+      "about": "Rosh Hashanah begins a period of reflection that leads to Yom Kippur. In many communities a shofar is sounded during services. Apples dipped in honey express a hope for a sweet year, and families have their own special foods and greetings.",
+      "biography": "https://en.wikipedia.org/wiki/Rosh_Hashanah",
+      "hero": "art/rosh-hashanah-hero.webp",
+      "poses": [
+        "art/rosh-hashanah-card.webp"
+      ],
+      "title": "Symbols of Rosh Hashana",
+      "credit": "Gilabrand",
+      "source": "https://commons.wikimedia.org/wiki/File:Symbols_of_Rosh_Hashana.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "easter",
+      "name": "Easter",
+      "description": "Christians celebrate the resurrection of Jesus at Easter.",
+      "about": "Churches mark Easter with music, prayer and gatherings after Holy Week. Some communities begin with a service at night or at sunrise. Painted eggs are a familiar symbol of new life, and the date of the celebration can differ between Christian calendars.",
+      "biography": "https://en.wikipedia.org/wiki/Easter",
+      "hero": "art/easter-hero.webp",
+      "poses": [
+        "art/easter-card.webp"
+      ],
+      "title": "Chora Anastasis2",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Chora_Anastasis2.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "saint-lucys-day",
+      "name": "Saint Lucy’s Day",
+      "description": "Candlelit processions and songs mark Saint Lucy's Day.",
+      "about": "The feast of Saint Lucy falls on 13 December. In Sweden, singers in white robes may follow a person wearing a crown of lights. Saffron buns are a familiar treat. The celebrations also connect to Lucia of Syracuse, a Christian saint from Sicily.",
+      "biography": "https://en.wikipedia.org/wiki/Saint_Lucy%27s_Day",
+      "hero": "art/saint-lucys-day-hero.webp",
+      "poses": [
+        "art/saint-lucys-day-card.webp"
+      ],
+      "title": "Lucia-13.12.06",
+      "credit": "Claudia Gründer",
+      "source": "https://commons.wikimedia.org/wiki/File:Lucia-13.12.06.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "timkat",
+      "name": "Timkat",
+      "description": "Ethiopian Orthodox Christians commemorate the baptism of Jesus.",
+      "about": "In Ethiopia, processions bring covered sacred objects called tabots from churches towards water. Communities gather for prayers and singing. The blessing of the water is central to Timkat, and colourful umbrellas shade participants as the procession moves.",
+      "biography": "https://en.wikipedia.org/wiki/Timkat",
+      "hero": "art/timkat-hero.webp",
+      "poses": [
+        "art/timkat-card.webp"
+      ],
+      "title": "Gondar Fasiladas Bath Timket",
+      "credit": "Jialiang Gao www.peace-on-earth.org",
+      "source": "https://commons.wikimedia.org/wiki/File:Gondar_Fasiladas_Bath_Timket.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "vaisakhi",
+      "name": "Vaisakhi",
+      "description": "Sikhs gather at Vaisakhi to remember the founding of the Khalsa.",
+      "about": "Vaisakhi has deep roots in Punjab's spring harvest season. For Sikhs it also marks Guru Gobind Singh's founding of the Khalsa in 1699. Families may attend a gurdwara, join a procession called a nagar kirtan or help serve a free community meal.",
+      "biography": "https://en.wikipedia.org/wiki/Vaisakhi",
+      "hero": "art/vaisakhi-hero.webp",
+      "poses": [
+        "art/vaisakhi-card.webp"
+      ],
+      "title": "Vaisakhi Sikh festival in Birmingham 2013",
+      "credit": "Guy Evans from Birmingham UK, England",
+      "source": "https://commons.wikimedia.org/wiki/File:Vaisakhi_Sikh_festival_in_Birmingham_2013.jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "hola-mohalla",
+      "name": "Hola Mohalla",
+      "description": "Sikh communities gather for demonstrations of skill, music and service.",
+      "about": "Hola Mohalla is strongly associated with Anandpur Sahib in Punjab and with Guru Gobind Singh. Visitors may see horsemanship and gatka, a Sikh martial tradition. Hymn singing and the shared meals of langar are also part of the gathering.",
+      "biography": "https://en.wikipedia.org/wiki/Hola_Mohalla",
+      "hero": "art/hola-mohalla-hero.webp",
+      "poses": [
+        "art/hola-mohalla-card.webp"
+      ],
+      "title": "Still From Hola Mohalla",
+      "credit": "Sanjay Maggo",
+      "source": "https://commons.wikimedia.org/wiki/File:Still_From_Hola_Mohalla.jpg",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "id": "losar",
+      "name": "Losar",
+      "description": "Losar welcomes the new year in Tibetan communities.",
+      "about": "Preparations may include cleaning the home, making festival foods and setting up offerings. Families greet one another and visit monasteries. The timing follows the Tibetan calendar, and traditions vary across Tibetan and other Himalayan communities.",
+      "biography": "https://en.wikipedia.org/wiki/Losar",
+      "hero": "art/losar-hero.webp",
+      "poses": [
+        "art/losar-card.webp"
+      ],
+      "title": "Getting ready for Losar",
+      "credit": "Ailiajameel",
+      "source": "https://commons.wikimedia.org/wiki/File:Getting_ready_for_Losar.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "tanabata",
+      "name": "Tanabata",
+      "description": "People write wishes on colourful strips and hang them from bamboo.",
+      "about": "The Japanese star festival draws on a story about Orihime, a weaver, and Hikoboshi, a herder. The Milky Way separates them, and tradition says they meet once a year. Some towns hold Tanabata in July and others in August.",
+      "biography": "https://en.wikipedia.org/wiki/Tanabata",
+      "hero": "art/tanabata-hero.webp",
+      "poses": [
+        "art/tanabata-card.webp"
+      ],
+      "title": "Fussa Tanabata Festival-Tokyo",
+      "credit": "Hanasakijijii",
+      "source": "https://commons.wikimedia.org/wiki/File:Fussa_Tanabata_Festival-Tokyo.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
     }
   ],
   "artworkCredits": {
@@ -393,6 +761,358 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:EtrogC.jpg",
       "changes": "Resized and converted to WebP."
+    },
+    "art/holi-hero.webp": {
+      "title": "Children playing Holi in Karnataka, India (2018)",
+      "credit": "S0820A",
+      "source": "https://commons.wikimedia.org/wiki/File:Children_playing_Holi_in_Karnataka,_India_(2018).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/holi-card.webp": {
+      "title": "Children playing Holi in Karnataka, India (2018)",
+      "credit": "S0820A",
+      "source": "https://commons.wikimedia.org/wiki/File:Children_playing_Holi_in_Karnataka,_India_(2018).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/ganesh-chaturthi-hero.webp": {
+      "title": "Ganesh pundal",
+      "credit": "Ketandelhiwala",
+      "source": "https://commons.wikimedia.org/wiki/File:Ganesh_pundal.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/ganesh-chaturthi-card.webp": {
+      "title": "Ganesh pundal",
+      "credit": "Ketandelhiwala",
+      "source": "https://commons.wikimedia.org/wiki/File:Ganesh_pundal.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/durga-puja-hero.webp": {
+      "title": "বাগবাজার সার্বজনীন দুর্গোৎসব ২০১৮",
+      "credit": "Subhrajyoti07",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A8_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A7%8B%E0%A7%8E%E0%A6%B8%E0%A6%AC_%E0%A7%A8%E0%A7%A6%E0%A7%A7%E0%A7%AE.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/durga-puja-card.webp": {
+      "title": "বাগবাজার সার্বজনীন দুর্গোৎসব ২০১৮",
+      "credit": "Subhrajyoti07",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%A8_%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A7%8B%E0%A7%8E%E0%A6%B8%E0%A6%AC_%E0%A7%A8%E0%A7%A6%E0%A7%A7%E0%A7%AE.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/pongal-festival-hero.webp": {
+      "title": "Pongal fest",
+      "credit": "Saral Shots",
+      "source": "https://commons.wikimedia.org/wiki/File:Pongal_fest.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/pongal-festival-card.webp": {
+      "title": "Pongal fest",
+      "credit": "Saral Shots",
+      "source": "https://commons.wikimedia.org/wiki/File:Pongal_fest.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/onam-hero.webp": {
+      "title": "Onapookkalam",
+      "credit": "Challiyan at Malayalam Wikipedia",
+      "source": "https://commons.wikimedia.org/wiki/File:Onapookkalam.jpg",
+      "license": "CC BY 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/onam-card.webp": {
+      "title": "Onapookkalam",
+      "credit": "Challiyan at Malayalam Wikipedia",
+      "source": "https://commons.wikimedia.org/wiki/File:Onapookkalam.jpg",
+      "license": "CC BY 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/makar-sankranti-hero.webp": {
+      "title": "Photo of makar sankranti devootees",
+      "credit": "Abhay12253",
+      "source": "https://commons.wikimedia.org/wiki/File:Photo_of_makar_sankranti_devootees.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/makar-sankranti-card.webp": {
+      "title": "Photo of makar sankranti devootees",
+      "credit": "Abhay12253",
+      "source": "https://commons.wikimedia.org/wiki/File:Photo_of_makar_sankranti_devootees.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/loy-krathong-hero.webp": {
+      "title": "Thai people setting their candle-lit krathongs in the Ping river at night during Loy Krathong 2015-10 (22715933524)",
+      "credit": "John Shedrick from Chiang Mai, Thailand",
+      "source": "https://commons.wikimedia.org/wiki/File:Thai_people_setting_their_candle-lit_krathongs_in_the_Ping_river_at_night_during_Loy_Krathong_2015-10_(22715933524).jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/loy-krathong-card.webp": {
+      "title": "Thai people setting their candle-lit krathongs in the Ping river at night during Loy Krathong 2015-10 (22715933524)",
+      "credit": "John Shedrick from Chiang Mai, Thailand",
+      "source": "https://commons.wikimedia.org/wiki/File:Thai_people_setting_their_candle-lit_krathongs_in_the_Ping_river_at_night_during_Loy_Krathong_2015-10_(22715933524).jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/songkran-thailand-hero.webp": {
+      "title": "Songkran Day @ Chiangmai Wall",
+      "credit": "Khunmoohan",
+      "source": "https://commons.wikimedia.org/wiki/File:Songkran_Day_@_Chiangmai_Wall.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/songkran-thailand-card.webp": {
+      "title": "Songkran Day @ Chiangmai Wall",
+      "credit": "Khunmoohan",
+      "source": "https://commons.wikimedia.org/wiki/File:Songkran_Day_@_Chiangmai_Wall.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/obon-hero.webp": {
+      "title": "Bon Dance in Keei, Hawaii",
+      "credit": "Yoshi Canopus",
+      "source": "https://commons.wikimedia.org/wiki/File:Bon_Dance_in_Keei,_Hawaii.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/obon-card.webp": {
+      "title": "Bon Dance in Keei, Hawaii",
+      "credit": "Yoshi Canopus",
+      "source": "https://commons.wikimedia.org/wiki/File:Bon_Dance_in_Keei,_Hawaii.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/lantern-festival-hero.webp": {
+      "title": "Lantern Festival in Taiwan at night 5",
+      "credit": "-Zest",
+      "source": "https://commons.wikimedia.org/wiki/File:Lantern_Festival_in_Taiwan_at_night_5.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/lantern-festival-card.webp": {
+      "title": "Lantern Festival in Taiwan at night 5",
+      "credit": "-Zest",
+      "source": "https://commons.wikimedia.org/wiki/File:Lantern_Festival_in_Taiwan_at_night_5.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/mid-autumn-festival-hero.webp": {
+      "title": "Mid-Autumn Festival-beijing",
+      "credit": "Shizhao",
+      "source": "https://commons.wikimedia.org/wiki/File:Mid-Autumn_Festival-beijing.jpg",
+      "license": "CC BY-SA 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/mid-autumn-festival-card.webp": {
+      "title": "Mid-Autumn Festival-beijing",
+      "credit": "Shizhao",
+      "source": "https://commons.wikimedia.org/wiki/File:Mid-Autumn_Festival-beijing.jpg",
+      "license": "CC BY-SA 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/dragon-boat-festival-hero.webp": {
+      "title": "Qing Dynasty Dragon Boat Festival",
+      "credit": "After Wen Jia",
+      "source": "https://commons.wikimedia.org/wiki/File:Qing_Dynasty_Dragon_Boat_Festival.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/dragon-boat-festival-card.webp": {
+      "title": "Qing Dynasty Dragon Boat Festival",
+      "credit": "After Wen Jia",
+      "source": "https://commons.wikimedia.org/wiki/File:Qing_Dynasty_Dragon_Boat_Festival.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/purim-hero.webp": {
+      "title": "Homemade hamantaschen2",
+      "credit": "Yoninah",
+      "source": "https://commons.wikimedia.org/wiki/File:Homemade_hamantaschen2.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/purim-card.webp": {
+      "title": "Homemade hamantaschen2",
+      "credit": "Yoninah",
+      "source": "https://commons.wikimedia.org/wiki/File:Homemade_hamantaschen2.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/passover-hero.webp": {
+      "title": "A Seder table setting",
+      "credit": "User:RadRafe~commonswiki",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Seder_table_setting.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/passover-card.webp": {
+      "title": "A Seder table setting",
+      "credit": "User:RadRafe~commonswiki",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Seder_table_setting.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/rosh-hashanah-hero.webp": {
+      "title": "Symbols of Rosh Hashana",
+      "credit": "Gilabrand",
+      "source": "https://commons.wikimedia.org/wiki/File:Symbols_of_Rosh_Hashana.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/rosh-hashanah-card.webp": {
+      "title": "Symbols of Rosh Hashana",
+      "credit": "Gilabrand",
+      "source": "https://commons.wikimedia.org/wiki/File:Symbols_of_Rosh_Hashana.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/easter-hero.webp": {
+      "title": "Chora Anastasis2",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Chora_Anastasis2.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/easter-card.webp": {
+      "title": "Chora Anastasis2",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Chora_Anastasis2.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/saint-lucys-day-hero.webp": {
+      "title": "Lucia-13.12.06",
+      "credit": "Claudia Gründer",
+      "source": "https://commons.wikimedia.org/wiki/File:Lucia-13.12.06.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/saint-lucys-day-card.webp": {
+      "title": "Lucia-13.12.06",
+      "credit": "Claudia Gründer",
+      "source": "https://commons.wikimedia.org/wiki/File:Lucia-13.12.06.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/timkat-hero.webp": {
+      "title": "Gondar Fasiladas Bath Timket",
+      "credit": "Jialiang Gao www.peace-on-earth.org",
+      "source": "https://commons.wikimedia.org/wiki/File:Gondar_Fasiladas_Bath_Timket.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/timkat-card.webp": {
+      "title": "Gondar Fasiladas Bath Timket",
+      "credit": "Jialiang Gao www.peace-on-earth.org",
+      "source": "https://commons.wikimedia.org/wiki/File:Gondar_Fasiladas_Bath_Timket.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/vaisakhi-hero.webp": {
+      "title": "Vaisakhi Sikh festival in Birmingham 2013",
+      "credit": "Guy Evans from Birmingham UK, England",
+      "source": "https://commons.wikimedia.org/wiki/File:Vaisakhi_Sikh_festival_in_Birmingham_2013.jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/vaisakhi-card.webp": {
+      "title": "Vaisakhi Sikh festival in Birmingham 2013",
+      "credit": "Guy Evans from Birmingham UK, England",
+      "source": "https://commons.wikimedia.org/wiki/File:Vaisakhi_Sikh_festival_in_Birmingham_2013.jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/hola-mohalla-hero.webp": {
+      "title": "Still From Hola Mohalla",
+      "credit": "Sanjay Maggo",
+      "source": "https://commons.wikimedia.org/wiki/File:Still_From_Hola_Mohalla.jpg",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/hola-mohalla-card.webp": {
+      "title": "Still From Hola Mohalla",
+      "credit": "Sanjay Maggo",
+      "source": "https://commons.wikimedia.org/wiki/File:Still_From_Hola_Mohalla.jpg",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/losar-hero.webp": {
+      "title": "Getting ready for Losar",
+      "credit": "Ailiajameel",
+      "source": "https://commons.wikimedia.org/wiki/File:Getting_ready_for_Losar.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/losar-card.webp": {
+      "title": "Getting ready for Losar",
+      "credit": "Ailiajameel",
+      "source": "https://commons.wikimedia.org/wiki/File:Getting_ready_for_Losar.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/tanabata-hero.webp": {
+      "title": "Fussa Tanabata Festival-Tokyo",
+      "credit": "Hanasakijijii",
+      "source": "https://commons.wikimedia.org/wiki/File:Fussa_Tanabata_Festival-Tokyo.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/tanabata-card.webp": {
+      "title": "Fussa Tanabata Festival-Tokyo",
+      "credit": "Hanasakijijii",
+      "source": "https://commons.wikimedia.org/wiki/File:Fussa_Tanabata_Festival-Tokyo.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Square detail crop, resized and converted to WebP."
     }
   }
 }

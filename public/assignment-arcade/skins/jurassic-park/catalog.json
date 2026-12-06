@@ -14,7 +14,8 @@
       "description": "A T. rex balances its large head with a long, heavy tail.",
       "source": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
       "credit": "Industrial Light & Magic / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "Look at a Tyrannosaurus skull and the thick teeth are hard to miss. Its powerful back legs carried its weight, while its tail balanced the front of its body. In Jurassic Park, ripples spreading through a cup of water give the visitors their first hint that an enormous animal is approaching."
     },
     {
       "id": "blue",
@@ -29,7 +30,8 @@
       "description": "Look for the blue stripe along this Velociraptor’s side. Owen has known her since she was a hatchling.",
       "source": "https://amblin.com/movie/jurassic-world-fallen-kingdom/",
       "credit": "Amblin Entertainment / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "Blue is one of four raptors trained by Owen Grady in Jurassic World. Her name comes from the stripe running along her body. Owen watches her reactions closely because his hand signals depend on a relationship built over time. Later, Blue has a young raptor of her own named Beta."
     },
     {
       "id": "titanosaurus",
@@ -43,7 +45,8 @@
       "description": "These towering plant eaters use their long necks to reach leaves high above the ground.",
       "source": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
       "credit": "Industrial Light & Magic / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "The towering Titanosaurus herd in Jurassic World Rebirth moves through a broad valley. The film draws on a group of real dinosaurs called titanosaurs, four-legged plant eaters with long necks and tails. Members of the group varied enormously in size, and some grew into the largest land animals known."
     },
     {
       "id": "dilophosaurus",
@@ -56,7 +59,8 @@
       "description": "Look above its eyes for two crests. The spreading neck frill is a special feature of the movie creature.",
       "source": "https://amblin.com/movie/jurassic-park/",
       "credit": "Amblin Entertainment / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "Dilophosaurus takes its name from the two crests on its skull. The movie artists added a folding neck frill and the ability to spit venom to create a memorable surprise for Jurassic Park. Fossils tell us about the real animal’s crests, teeth and bones, while those extra effects belong to the film."
     },
     {
       "id": "parasaurolophus",
@@ -69,7 +73,8 @@
       "description": "Its long, hollow head crest may have helped it make calls that other members of the herd could hear.",
       "source": "https://amblin.com/movie/jurassic-world-dominion/",
       "credit": "Amblin Entertainment / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "A long, hollow crest curves back from the head of Parasaurolophus. Air could travel through passages inside it, and scientists have investigated how that shape might have affected its calls. In the Jurassic films, its silhouette helps viewers pick this plant-eating dinosaur out of a moving herd."
     },
     {
       "id": "spinosaurus",
@@ -82,7 +87,8 @@
       "description": "Spot the tall sail along its back and the long, narrow jaws that make this dinosaur easy to recognize.",
       "source": "https://amblin.com/movie/jurassic-park-iii/",
       "credit": "Amblin Entertainment / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "The tall spines along this dinosaur’s back give Spinosaurus its distinctive sail. Its narrow jaws and cone-shaped teeth suited catching slippery prey such as fish. In Jurassic Park III, the filmmakers use the high outline of its back to let the audience recognise it even from a distance."
     },
     {
       "id": "mosasaurus",
@@ -96,7 +102,8 @@
       "description": "This giant swimmer is a marine reptile. Paddles help it steer underwater.",
       "source": "https://www.ilm.com/jurassic-world-rebirth-david-vickery-interview-ilm/",
       "credit": "Industrial Light & Magic / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "Mosasaurus was a marine reptile that breathed air. Paddle-shaped limbs helped it steer through the sea, and a long tail provided propulsion. In Jurassic World a giant movie version lives in a lagoon. Watch how its body moves differently from the large dinosaurs that walk around the park."
     },
     {
       "id": "quetzalcoatlus",
@@ -109,7 +116,8 @@
       "description": "This long-beaked pterosaur glides on enormous wings. Pterosaurs are flying relatives of dinosaurs.",
       "source": "https://www.ilm.com/jurassic-world-rebirth-ilm-vfx-supervisors-interview-oscars/",
       "credit": "Industrial Light & Magic / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "Quetzalcoatlus belonged to a group of flying reptiles called pterosaurs. An extremely long finger supported each wing membrane. Fossils suggest that it could also move about on the ground. Its appearances in the Jurassic films give the characters a reason to watch the skies as well as the forest."
     },
     {
       "id": "stegosaurus",
@@ -122,7 +130,8 @@
       "description": "Rows of tall plates rise along its back, with spikes at the end of its tail.",
       "source": "https://www.ilm.com/vfx/the-lost-world-jurassic-park/",
       "credit": "Industrial Light & Magic / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "Two rows of plates and a tail tipped with spikes make Stegosaurus easy to recognise. Its small head sat low above the plants it ate. In The Lost World, the explorers discover a group with a youngster, and learn how important it is to give a herd plenty of space."
     },
     {
       "id": "triceratops",
@@ -136,7 +145,8 @@
       "description": "Two long horns above its eyes and a smaller horn above its nose give this plant eater its name.",
       "source": "https://amblin.com/movie/jurassic-world/",
       "credit": "Amblin Entertainment / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "Triceratops had two long horns above its eyes and a shorter horn on its nose. A bony frill extended over its neck. In Jurassic Park, Ellie Sattler takes a closer look when the visitors find a sick animal. The scene gives her a chance to think like a plant scientist."
     },
     {
       "id": "apatosaurus",
@@ -149,7 +159,8 @@
       "description": "A long neck and an even longer tail give this plant eater its distinctive shape. Watch it walk alongside the gyrosphere.",
       "source": "https://amblin.com/movie/jurassic-world/",
       "credit": "Amblin Entertainment / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "Apatosaurus was one of the long-necked dinosaurs called sauropods. It walked on four sturdy legs and carried a long tail. The Jurassic World films show these enormous animals sharing a landscape with other species. Comparing their feet and teeth with a predator’s gives clues to their very different ways of life."
     },
     {
       "id": "beta",
@@ -162,7 +173,8 @@
       "description": "Blue’s young Velociraptor stays close as the pair explore the woods in Jurassic World Dominion.",
       "source": "https://amblin.com/movie/jurassic-world-dominion/",
       "credit": "Amblin Entertainment / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "Beta is the young raptor that appears beside Blue in Jurassic World Dominion. She watches her mother and follows her through a snowy landscape. When the two become separated, bringing Beta home becomes part of the adventure for Owen, Claire and Maisie."
     },
     {
       "id": "dolores",
@@ -175,7 +187,8 @@
       "description": "Dolores is the small, beaked Aquilops that befriends Isabella during their island adventure.",
       "source": "https://www.ilm.com/jurassic-world-rebirth-ilm-vfx-supervisors-interview-oscars/",
       "credit": "Industrial Light & Magic / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "Dolores is the small dinosaur that befriends Isabella Delgado in Jurassic World Rebirth. She belongs to a species called Aquilops, an early relative of the much larger horned dinosaurs. Her small body and beaked face offer a different picture of a dinosaur from the towering animals the expedition is seeking."
     },
     {
       "id": "alan-grant",
@@ -189,7 +202,8 @@
       "description": "Alan is a palaeontologist. He pieces together clues from fossils to understand how dinosaurs lived.",
       "source": "https://amblin.com/movie/jurassic-park-iii/",
       "credit": "Amblin Entertainment / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "Alan Grant studies fossil bones to understand how dinosaurs lived and moved. Visiting Jurassic Park gives him the startling chance to compare his ideas with a living animal. As the tour runs into trouble, he uses his knowledge and patience to guide Lex and Tim across the island."
     },
     {
       "id": "ellie-sattler",
@@ -203,7 +217,8 @@
       "description": "Ellie studies ancient plants. Her knowledge helps her notice things that the other park visitors miss.",
       "source": "https://amblin.com/movie/jurassic-park/",
       "credit": "Amblin Entertainment / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "Ellie Sattler is a palaeobotanist, a scientist who studies ancient plant life. From her first visit to Jurassic Park she notices plants that other visitors overlook. Years later, her investigation into unusual crop damage reunites her with Alan Grant and Ian Malcolm."
     },
     {
       "id": "john-hammond",
@@ -217,7 +232,8 @@
       "description": "Hammond invites scientists to visit his dinosaur park. His walking stick holds a piece of amber.",
       "source": "https://amblin.com/movie/jurassic-park/",
       "credit": "Amblin Entertainment / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "John Hammond invites a small group to see the dinosaur park his team has built on Isla Nublar. His excitement is unmistakable, especially when he watches someone see a dinosaur for the first time. As the visit unfolds, he must reconsider what it means to care for the creatures in his park."
     },
     {
       "id": "kayla-watts",
@@ -230,7 +246,8 @@
       "description": "Kayla is a pilot in Jurassic World Dominion. She can navigate a plane through a mountain valley.",
       "source": "https://amblin.com/movie/jurassic-world-dominion/",
       "credit": "Amblin Entertainment / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "Kayla Watts is an experienced cargo pilot who knows the routes used to move dinosaurs. In Jurassic World Dominion she meets Owen and Claire while they are searching for Maisie. Helping them means choosing a difficult flight and trusting her passengers as much as they trust her at the controls."
     },
     {
       "id": "owen-grady",
@@ -245,7 +262,8 @@
       "description": "Owen watches how raptors move and communicate. He uses hand signals when working with Blue.",
       "source": "https://amblin.com/movie/jurassic-world/",
       "credit": "Amblin Entertainment / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "Owen works with Jurassic World’s raptors by observing their movements and building trust through repeated training. He knows each member of the group as an individual. His connection with Blue continues long after the park closes, when both must find ways to live in a much larger world."
     },
     {
       "id": "claire-dearing",
@@ -259,7 +277,151 @@
       "description": "Claire works to protect the dinosaurs after her time managing Jurassic World.",
       "source": "https://amblin.com/movie/jurassic-world/",
       "credit": "Amblin Entertainment / Universal Pictures",
-      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established."
+      "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
+      "about": "Claire begins as the operations manager of Jurassic World, responsible for a park full of visitors. A crisis brings her into close contact with the animals and changes how she sees them. She later helps organise the Dinosaur Protection Group and works alongside Owen to protect dinosaurs in danger."
+    },
+    {
+      "id": "ian-malcolm",
+      "name": "Ian Malcolm",
+      "poses": [
+        "scenes/ian-malcolm-portrait.webp"
+      ],
+      "hero": "scenes/ian-malcolm-portrait.webp",
+      "description": "A mathematician asks the park’s founders how they plan for surprises.",
+      "about": "Ian Malcolm studies chaos, the way small differences can lead to large and unexpected results. He visits Jurassic Park to judge whether its systems can work as promised. Years later, his experience makes him an outspoken voice in debates about the responsibilities that come with bringing dinosaurs back.",
+      "source": "https://jurassicpark.fandom.com/wiki/Ian_Malcolm",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "lex-murphy",
+      "name": "Lex Murphy",
+      "poses": [
+        "scenes/lex-murphy-portrait.webp"
+      ],
+      "hero": "scenes/lex-murphy-portrait.webp",
+      "description": "John Hammond’s granddaughter knows her way around a computer.",
+      "about": "Lex visits her grandfather’s dinosaur park with her younger brother, Tim. During their interrupted tour she stays close to Alan Grant and helps look after Tim. Back at the visitor centre, her familiarity with computers gives the group a much-needed way to operate the building’s security system.",
+      "source": "https://jurassicpark.fandom.com/wiki/Lex_Murphy",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "tim-murphy",
+      "name": "Tim Murphy",
+      "poses": [
+        "scenes/tim-murphy-portrait.webp"
+      ],
+      "hero": "scenes/tim-murphy-portrait.webp",
+      "description": "This young dinosaur enthusiast has plenty of questions for Alan Grant.",
+      "about": "Tim arrives on Isla Nublar already familiar with Grant’s work. A chance to see real dinosaurs seems better than anything in his books. When the tour vehicles stop, his adventure becomes much more demanding and he must rely on his sister Lex and the adults travelling with them.",
+      "source": "https://jurassicpark.fandom.com/wiki/Tim_Murphy",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "henry-wu",
+      "name": "Henry Wu",
+      "poses": [
+        "scenes/henry-wu-portrait.webp"
+      ],
+      "hero": "scenes/henry-wu-portrait.webp",
+      "description": "A geneticist helps develop the science behind the park’s dinosaurs.",
+      "about": "Henry Wu works in the laboratory where the park’s dinosaurs hatch. He explains some of the science to the first visitors, then continues his research as new parks and projects appear. His later choices show how one scientist’s work can affect animals, people and food supplies far beyond a laboratory.",
+      "source": "https://jurassicpark.fandom.com/wiki/Henry_Wu",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "sarah-harding",
+      "name": "Sarah Harding",
+      "poses": [
+        "scenes/sarah-harding-portrait.webp"
+      ],
+      "hero": "scenes/sarah-harding-portrait.webp",
+      "description": "A field scientist studies how dinosaurs behave in their own habitat.",
+      "about": "Sarah Harding travels to Isla Sorna to observe living dinosaurs. She watches families and herds, paying particular attention to behaviour that bones alone could never reveal. Her fieldwork also shows how quickly the presence of an observer can change a situation involving protective adult animals.",
+      "source": "https://jurassicpark.fandom.com/wiki/Sarah_Harding",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "nick-van-owen",
+      "name": "Nick Van Owen",
+      "poses": [
+        "scenes/nick-van-owen-portrait.webp"
+      ],
+      "hero": "scenes/nick-van-owen-portrait.webp",
+      "description": "A photographer joins an expedition to record life on Isla Sorna.",
+      "about": "Nick carries a camera as part of the team sent to document the island’s dinosaurs in The Lost World. A second expedition arrives with a very different purpose. Nick’s choices reflect his concern for the animals and have important consequences for both groups.",
+      "source": "https://jurassicpark.fandom.com/wiki/Nick_Van_Owen",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "eddie-carr",
+      "name": "Eddie Carr",
+      "poses": [
+        "scenes/eddie-carr-portrait.webp"
+      ],
+      "hero": "scenes/eddie-carr-portrait.webp",
+      "description": "A field engineer equips the team travelling to Isla Sorna.",
+      "about": "Eddie prepares the specialised vehicles and equipment used by Ian Malcolm’s team in The Lost World. The island puts his designs through tests no workshop could reproduce. When his friends need him, he brings engineering knowledge, quick decisions and an extraordinary willingness to help.",
+      "source": "https://jurassicpark.fandom.com/wiki/Eddie_Carr",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "simon-masrani",
+      "name": "Simon Masrani",
+      "poses": [
+        "scenes/simon-masrani-portrait.webp"
+      ],
+      "hero": "scenes/simon-masrani-portrait.webp",
+      "description": "The owner of Jurassic World wants visitors to share his sense of wonder.",
+      "about": "Simon Masrani takes an interest in everything from guests’ reactions to the care of the park’s animals. He also enjoys flying helicopters. During his visit to Jurassic World, he discovers how difficult it is to supervise an enormous attraction when an unfamiliar dinosaur behaves in unexpected ways.",
+      "source": "https://jurassicpark.fandom.com/wiki/Simon_Masrani",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "barry-sembene",
+      "name": "Barry Sembène",
+      "poses": [
+        "scenes/barry-sembene-portrait.webp"
+      ],
+      "hero": "scenes/barry-sembene-portrait.webp",
+      "description": "Owen’s fellow raptor trainer keeps a close eye on the pack.",
+      "about": "Barry works beside Owen at the raptor enclosure in Jurassic World. He can recognise individuals and understands the care needed around the pack. In Jurassic World Dominion he meets Owen again far from the old park, where their experience helps them face a different kind of dinosaur problem.",
+      "source": "https://jurassicpark.fandom.com/wiki/Barry_Semb%C3%A8ne",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "zia-rodriguez",
+      "name": "Zia Rodriguez",
+      "poses": [
+        "scenes/zia-rodriguez-portrait.webp"
+      ],
+      "hero": "scenes/zia-rodriguez-portrait.webp",
+      "description": "A member of the Dinosaur Protection Group brings animal-care skills to a rescue.",
+      "about": "Zia joins Claire’s expedition to Isla Nublar when a volcano threatens the dinosaurs. Her most urgent patient is Blue. Treating a raptor during the journey calls for careful observation, teamwork and medical supplies that are much harder to find at sea than in a well-equipped clinic.",
+      "source": "https://jurassicpark.fandom.com/wiki/Zia_Rodriguez",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established."
+    },
+    {
+      "id": "maisie-lockwood",
+      "name": "Maisie Lockwood",
+      "poses": [
+        "scenes/maisie-lockwood-portrait.webp"
+      ],
+      "hero": "scenes/maisie-lockwood-portrait.webp",
+      "description": "A curious young explorer uncovers secrets about her own family.",
+      "about": "Maisie grows up at the Lockwood estate, where the family’s history is linked to the beginnings of Jurassic Park. In Dominion she tries to understand her origins and the work of her mother, Charlotte. Her story also connects with Beta, another youngster separated from her family.",
+      "source": "https://jurassicpark.fandom.com/wiki/Maisie_Lockwood",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established."
     }
   ]
 }

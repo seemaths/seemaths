@@ -14,7 +14,9 @@
       "credit": "พระมหาเทวประภาส วชิรญาณเมธี (เทวประภาส มากคล้าย)",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg",
+      "about": "Siddhartha Gautama lived in South Asia and became known as the Buddha, or Awakened One. Buddhist tradition says that after a long search he reached enlightenment while sitting beneath a tree. He spent the rest of his life teaching, asking listeners to look closely at suffering and practise compassion.",
+      "biography": "https://en.wikipedia.org/wiki/Gautama_Buddha"
     },
     {
       "id": "mary",
@@ -30,7 +32,9 @@
       "credit": "Giovanni Battista Salvi da Sassoferrato",
       "license": "Public domain",
       "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Vierge_en_oraison_(Il_Sassoferrato).jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Vierge_en_oraison_(Il_Sassoferrato).jpg",
+      "about": "Mary of Nazareth is the mother of Jesus in Christian tradition. The Gospel of Luke tells of her journey to Bethlehem and records a song of praise associated with her, called the Magnificat. Mary is also honoured in Islam, where she is called Maryam.",
+      "biography": "https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus"
     },
     {
       "id": "rama",
@@ -46,7 +50,9 @@
       "credit": "Unidentified Chamba artist, Los Angeles County Museum of Art",
       "license": "Public domain",
       "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Rama%27s_Court,_Folio_from_a_Ramayana_(Adventures_of_Rama)_LACMA_AC1999.127.36.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Rama%27s_Court,_Folio_from_a_Ramayana_(Adventures_of_Rama)_LACMA_AC1999.127.36.jpg",
+      "about": "In the Hindu epic the Ramayana, Rama travels into exile with his wife Sita and his brother Lakshmana. The story asks what it means to keep a promise and act with courage. Families across South and Southeast Asia encounter it in different languages, puppet plays, dance and song.",
+      "biography": "https://en.wikipedia.org/wiki/Rama"
     },
     {
       "id": "confucius",
@@ -63,7 +69,9 @@
       "credit": "Unidentified Ming-dynasty artist, Kong Family Mansion, Qufu",
       "license": "Public domain",
       "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Cropped_version_of_Confucius_Portrait,_Kongzi_(Confucius)_Family_Mansion,_Qufu_(13044335945).jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Cropped_version_of_Confucius_Portrait,_Kongzi_(Confucius)_Family_Mansion,_Qufu_(13044335945).jpg",
+      "about": "Confucius lived in ancient China and became known as Kongzi, or Master Kong. He discussed family life, friendship and government with his students. Conversations remembered in the Analects invite readers to think about how learning and small acts of respect can shape a community.",
+      "biography": "https://en.wikipedia.org/wiki/Confucius"
     },
     {
       "id": "nanak",
@@ -80,7 +88,9 @@
       "credit": "Unidentified Punjabi artist, photograph by Ms Sarah Welch",
       "license": "CC0",
       "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source": "https://commons.wikimedia.org/wiki/File:Guru_Nanak_painted_in_1839,_gouache_and_gold_on_paper,_commissioned_by_Kharak_Singh_son_of_Maharaja_Ranjit_Singh_Sikh_Empire.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Guru_Nanak_painted_in_1839,_gouache_and_gold_on_paper,_commissioned_by_Kharak_Singh_son_of_Maharaja_Ranjit_Singh_Sikh_Empire.jpg",
+      "about": "Guru Nanak was born in the Punjab region in 1469 and became the first Sikh Guru. His hymns speak of one God and the equal worth of people. Sikh communities continue to practise the sharing he taught through langar, a free meal that people prepare and eat together.",
+      "biography": "https://en.wikipedia.org/wiki/Guru_Nanak"
     },
     {
       "id": "jesus",
@@ -97,7 +107,9 @@
       "credit": "Unidentified Byzantine artist, Saint Catherine’s Monastery",
       "license": "Public domain",
       "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Spas_vsederzhitel_sinay_(cropped1).jpg"
+      "source": "https://commons.wikimedia.org/wiki/File:Spas_vsederzhitel_sinay_(cropped1).jpg",
+      "about": "Jesus was a Jewish teacher who lived in the eastern Mediterranean around two thousand years ago. The Christian Gospels tell of his parables, short stories about everyday things such as seeds and lost sheep. Christians understand Jesus as central to their faith and remember his life at Christmas and Easter.",
+      "biography": "https://en.wikipedia.org/wiki/Jesus"
     },
     {
       "id": "maimonides",
@@ -113,7 +125,9 @@
       "credit": "From the collection published by Blasio Ugolino",
       "license": "Public domain",
       "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Moses_Maimonides_in_Thesaurus_antiquitatum_sacrarum.tif"
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Moses_Maimonides_in_Thesaurus_antiquitatum_sacrarum.tif",
+      "about": "Moses Maimonides, also called the Rambam, was born in Córdoba and later lived in Egypt. As a doctor he cared for patients, and as a scholar he wrote about Jewish law and philosophy. He often worked in Arabic as well as Hebrew, reaching readers across several communities.",
+      "biography": "https://en.wikipedia.org/wiki/Maimonides"
     },
     {
       "id": "al-khwarizmi",
@@ -129,7 +143,361 @@
       "credit": "Unidentified artist",
       "license": "Public domain",
       "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:1983_CPA_5426_(1).png"
+      "source": "https://commons.wikimedia.org/wiki/File:1983_CPA_5426_(1).png",
+      "about": "Al-Khwarizmi worked in Baghdad in the ninth century. He described ways of solving problems involving an unknown number and illustrated them with examples such as dividing property. The word algebra comes from the title of one of his books, and algorithm grew from a Latin version of his name.",
+      "biography": "https://en.wikipedia.org/wiki/Muhammad_ibn_Musa_al-Khwarizmi"
+    },
+    {
+      "id": "laozi",
+      "name": "Laozi",
+      "description": "Stories remember Laozi as a teacher of the Dao, or Way.",
+      "about": "Tradition connects Laozi with the Dao De Jing, a short Chinese book about living wisely. One of its favourite images is water. Water is soft and takes the shape of its surroundings, yet over time it can wear away stone. Little is known for certain about Laozi’s life.",
+      "biography": "https://en.wikipedia.org/wiki/Laozi",
+      "hero": "art/laozi-hero.webp",
+      "poses": [
+        "art/laozi-card.webp"
+      ],
+      "title": "Zhang Lu-Laozi Riding an Ox",
+      "credit": "Zhang Lu",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhang_Lu-Laozi_Riding_an_Ox.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "zhuang-zhou",
+      "name": "Zhuang Zhou",
+      "description": "Zhuang Zhou explored big ideas through playful stories.",
+      "about": "This Chinese thinker is often called Zhuangzi, also the name of the book associated with him. In one story he dreams that he is a butterfly. When he wakes, he wonders how the world might look from the butterfly’s point of view.",
+      "biography": "https://en.wikipedia.org/wiki/Zhuang_Zhou",
+      "hero": "art/zhuang-zhou-hero.webp",
+      "poses": [
+        "art/zhuang-zhou-card.webp"
+      ],
+      "title": "玄門十子圖 莊子",
+      "credit": "Hua Zili (華祖立)",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%8E%84%E9%96%80%E5%8D%81%E5%AD%90%E5%9C%96_%E8%8E%8A%E5%AD%90.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "mencius",
+      "name": "Mencius",
+      "description": "Mencius compared a person's kindness to a growing sprout.",
+      "about": "Mencius was a Chinese teacher who developed ideas from Confucius. He asked why someone would instinctively want to help a child in danger. He thought that feelings like compassion could grow stronger with care, just as healthy plants grow from small shoots.",
+      "biography": "https://en.wikipedia.org/wiki/Mencius",
+      "hero": "art/mencius-hero.webp",
+      "poses": [
+        "art/mencius-card.webp"
+      ],
+      "title": "Half Portraits of the Great Sage and Virtuous Men of Old - Meng Ke (孟軻)",
+      "credit": "anonymous",
+      "source": "https://commons.wikimedia.org/wiki/File:Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_(%E5%AD%9F%E8%BB%BB).jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "xunzi-philosopher",
+      "name": "Xunzi",
+      "description": "Xunzi taught that habits and education help people grow.",
+      "about": "Xunzi was a Chinese thinker in the Confucian tradition. He compared learning to the work of a craftsperson who shapes and polishes a piece of wood. Teachers, practice and thoughtful choices could help a person become fairer and more considerate.",
+      "biography": "https://en.wikipedia.org/wiki/Xunzi_(philosopher)",
+      "hero": "art/xunzi-philosopher-hero.webp",
+      "poses": [
+        "art/xunzi-philosopher-card.webp"
+      ],
+      "title": "Portrait of Xun Zi",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Xun_Zi.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "mahavira",
+      "name": "Mahavira",
+      "description": "Mahavira taught the Jain principle of care for living things.",
+      "about": "Jains honour Mahavira as the twenty-fourth Tirthankara, a spiritual teacher who shows others a path to freedom. An important part of his teaching is ahimsa, or nonviolence. For many Jains this means thinking carefully about how everyday actions affect even tiny living creatures.",
+      "biography": "https://en.wikipedia.org/wiki/Mahavira",
+      "hero": "art/mahavira-hero.webp",
+      "poses": [
+        "art/mahavira-card.webp"
+      ],
+      "title": "Mahavir",
+      "credit": "Dayodaya",
+      "source": "https://commons.wikimedia.org/wiki/File:Mahavir.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "parshvanatha",
+      "name": "Parshvanatha",
+      "description": "Jain artists often show Parshvanatha beneath a serpent's hood.",
+      "about": "In Jain tradition, Parshvanatha was the twenty-third Tirthankara. His teachings are associated with four vows, including truthfulness and nonviolence. The hood of a many-headed serpent shelters him in works of art and helps visitors recognise him among images of the Tirthankaras.",
+      "biography": "https://en.wikipedia.org/wiki/Parshvanatha",
+      "hero": "art/parshvanatha-hero.webp",
+      "poses": [
+        "art/parshvanatha-card.webp"
+      ],
+      "title": "Jirawala Parshwanath",
+      "credit": "Fawks3107",
+      "source": "https://commons.wikimedia.org/wiki/File:Jirawala_Parshwanath.png",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "adi-shankara",
+      "name": "Adi Shankara",
+      "description": "Shankara travelled and taught about the unity behind experience.",
+      "about": "Shankara was an Indian philosopher and teacher of Advaita Vedanta, a Hindu tradition. He wrote explanations of older sacred texts and invited students to ask who they really are. Advaita means “non-duality,” the idea that what seems separate can have a deeper unity.",
+      "biography": "https://en.wikipedia.org/wiki/Adi_Shankara",
+      "hero": "art/adi-shankara-hero.webp",
+      "poses": [
+        "art/adi-shankara-card.webp"
+      ],
+      "title": "Raja Ravi Varma - Sankaracharya",
+      "credit": "Raja Ravi Varma",
+      "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Sankaracharya.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "ramanuja",
+      "name": "Ramanuja",
+      "description": "Ramanuja taught about devotion and the relationship between people and God.",
+      "about": "Ramanuja was a Hindu philosopher in southern India. He studied earlier sacred texts and explained them for the Sri Vaishnava tradition. He taught that individual souls and the world are real, and that devotion to Vishnu offers a path to spiritual freedom.",
+      "biography": "https://en.wikipedia.org/wiki/Ramanuja",
+      "hero": "art/ramanuja-hero.webp",
+      "poses": [
+        "art/ramanuja-card.webp"
+      ],
+      "title": "Shri Ramanujar pics 2",
+      "credit": "Todayindian",
+      "source": "https://commons.wikimedia.org/wiki/File:Shri_Ramanujar_pics_2.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "mirabai",
+      "name": "Mirabai",
+      "description": "Mirabai is remembered for songs of devotion to Krishna.",
+      "about": "Stories place this poet and singer in Rajasthan in northern India. In songs associated with her, she speaks to Krishna with the closeness of a friend. Generations of singers have carried those poems into temples, family gatherings and concert halls.",
+      "biography": "https://en.wikipedia.org/wiki/Mirabai",
+      "hero": "art/mirabai-hero.webp",
+      "poses": [
+        "art/mirabai-card.webp"
+      ],
+      "title": "Kangra painting of Mirabai, the female Bhakti saint",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Kangra_painting_of_Mirabai,_the_female_Bhakti_saint.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "swami-vivekananda",
+      "name": "Swami Vivekananda",
+      "description": "Vivekananda brought Hindu teachings to audiences across the world.",
+      "about": "A student of Ramakrishna, Vivekananda spoke at the Parliament of the World’s Religions in Chicago in 1893. He later founded the Ramakrishna Mission in India. It brings spiritual study together with practical service, including education and care for people who are ill.",
+      "biography": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+      "hero": "art/swami-vivekananda-hero.webp",
+      "poses": [
+        "art/swami-vivekananda-card.webp"
+      ],
+      "title": "Swami Vivekananda-1893-09-signed",
+      "credit": "The original uploader was Dziewa at English Wikipedia .",
+      "source": "https://commons.wikimedia.org/wiki/File:Swami_Vivekananda-1893-09-signed.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "ramakrishna",
+      "name": "Ramakrishna",
+      "description": "Ramakrishna explored devotion through several religious traditions.",
+      "about": "Ramakrishna served at a temple dedicated to Kali near Kolkata in India. He explored different ways of praying and taught his followers to respect the spiritual experiences of other people. One of his pupils, Vivekananda, shared these ideas with audiences around the world.",
+      "biography": "https://en.wikipedia.org/wiki/Ramakrishna",
+      "hero": "art/ramakrishna-hero.webp",
+      "poses": [
+        "art/ramakrishna-card.webp"
+      ],
+      "title": "Ramakrishna",
+      "credit": "Abinash Chandra Dna",
+      "source": "https://commons.wikimedia.org/wiki/File:Ramakrishna.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "guru-gobind-singh",
+      "name": "Guru Gobind Singh",
+      "description": "The tenth Sikh Guru founded the Khalsa at Anandpur.",
+      "about": "Guru Gobind Singh was a poet and leader. At Vaisakhi in 1699 he established the Khalsa, a Sikh community committed to courage, equality and service. Sikhs remember him as the last of the ten human Gurus and honour the Guru Granth Sahib as their enduring Guru.",
+      "biography": "https://en.wikipedia.org/wiki/Guru_Gobind_Singh",
+      "hero": "art/guru-gobind-singh-hero.webp",
+      "poses": [
+        "art/guru-gobind-singh-card.webp"
+      ],
+      "title": "Painting of Guru Gobind Singh, found within the Anandpuri Hazuri Bir codex of the Dasam Granth, ca.1690's–1700's (detail)",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Painting_of_Guru_Gobind_Singh,_found_within_the_Anandpuri_Hazuri_Bir_codex_of_the_Dasam_Granth,_ca.1690%27s%E2%80%931700%27s_(detail).jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "guru-arjan",
+      "name": "Guru Arjan",
+      "description": "Guru Arjan gathered sacred hymns into the Adi Granth.",
+      "about": "The fifth Sikh Guru brought together hymns by Sikh Gurus and other spiritual poets. In 1604 this collection was installed at the Harmandir Sahib in Amritsar. Many of his own hymns are sung today as kirtan, the Sikh practice of singing sacred verse.",
+      "biography": "https://en.wikipedia.org/wiki/Guru_Arjan",
+      "hero": "art/guru-arjan-hero.webp",
+      "poses": [
+        "art/guru-arjan-card.webp"
+      ],
+      "title": "Guru Arjan",
+      "credit": "Family workshop of Purkhu of Kangra",
+      "source": "https://commons.wikimedia.org/wiki/File:Guru_Arjan.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "guru-tegh-bahadur",
+      "name": "Guru Tegh Bahadur",
+      "description": "The ninth Sikh Guru is remembered for courage and freedom of belief.",
+      "about": "Guru Tegh Bahadur travelled, taught and composed hymns that became part of the Guru Granth Sahib. Sikhs remember his defence of people's freedom to follow their faith. His son, Guru Gobind Singh, became the tenth Sikh Guru.",
+      "biography": "https://en.wikipedia.org/wiki/Guru_Tegh_Bahadur",
+      "hero": "art/guru-tegh-bahadur-hero.webp",
+      "poses": [
+        "art/guru-tegh-bahadur-card.webp"
+      ],
+      "title": "Contemporary painting of Guru Tegh Bahadur by Ahsan, ca.1667–68 (detail)",
+      "credit": "Ahsan",
+      "source": "https://commons.wikimedia.org/wiki/File:Contemporary_painting_of_Guru_Tegh_Bahadur_by_Ahsan,_ca.1667%E2%80%9368_(detail).jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "francis-of-assisi",
+      "name": "Francis of Assisi",
+      "description": "Francis encouraged a simple life and care for the natural world.",
+      "about": "Francis grew up in the Italian town of Assisi and chose to live with few possessions. Friends joined him in caring for others, forming the community later called the Franciscans. His Canticle of the Creatures celebrates the sun, wind, water and other parts of nature.",
+      "biography": "https://en.wikipedia.org/wiki/Francis_of_Assisi",
+      "hero": "art/francis-of-assisi-hero.webp",
+      "poses": [
+        "art/francis-of-assisi-card.webp"
+      ],
+      "title": "StFrancis part",
+      "credit": "Parzi",
+      "source": "https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "teresa-of-avila",
+      "name": "Teresa of Ávila",
+      "description": "Teresa wrote about prayer using the image of a castle.",
+      "about": "Teresa was a Spanish writer and Carmelite nun who helped establish new communities for religious life. In her book The Interior Castle, she imagined a person's inner life as a castle with many rooms. She used everyday images to explain ideas that can be hard to put into words.",
+      "biography": "https://en.wikipedia.org/wiki/Teresa_of_%C3%81vila",
+      "hero": "art/teresa-of-avila-hero.webp",
+      "poses": [
+        "art/teresa-of-avila-card.webp"
+      ],
+      "title": "Santa Teresa de Jesús (Museo del Prado)",
+      "credit": "Eduardo Balaca",
+      "source": "https://commons.wikimedia.org/wiki/File:Santa_Teresa_de_Jes%C3%BAs_(Museo_del_Prado).jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "hildegard-of-bingen",
+      "name": "Hildegard of Bingen",
+      "description": "Hildegard composed music and wrote about nature and religious life.",
+      "about": "Hildegard led a community of nuns in what is now Germany. She wrote letters, described plants and composed songs for women's voices. Musicians still perform her work, including a musical drama in which different virtues speak and sing.",
+      "biography": "https://en.wikipedia.org/wiki/Hildegard_of_Bingen",
+      "hero": "art/hildegard-of-bingen-hero.webp",
+      "poses": [
+        "art/hildegard-of-bingen-card.webp"
+      ],
+      "title": "Hildegard von Bingen",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "rumi",
+      "name": "Rumi",
+      "description": "Rumi told stories in verse about love, learning and spiritual life.",
+      "about": "Rumi was a Persian-language poet and Muslim teacher who lived in Konya, in what is now Türkiye. His long poem the Masnavi weaves short tales into conversations about how people learn. Listeners meet merchants, animals, travellers and teachers as the stories unfold.",
+      "biography": "https://en.wikipedia.org/wiki/Rumi",
+      "hero": "art/rumi-hero.webp",
+      "poses": [
+        "art/rumi-card.webp"
+      ],
+      "title": "Mawlana (\"Rumi\") detail, meeting Shams-i Tabrizi. Cāmiʿü’s-siyer of Muhammed Tahir, Topkapı Palace Museum Library, Istanbul, H. 1230, fol. 121a",
+      "credit": "16th century artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Mawlana_(%22Rumi%22)_detail,_meeting_Shams-i_Tabrizi._C%C4%81mi%CA%BF%C3%BC%E2%80%99s-siyer_of_Muhammed_Tahir,_Topkap%C4%B1_Palace_Museum_Library,_Istanbul,_H._1230,_fol._121a.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "hafez",
+      "name": "Hafez",
+      "description": "Hafez wrote Persian poems known for their musical language.",
+      "about": "Hafez lived in Shiraz, in what is now Iran. He composed short poems called ghazals that explore love, hope and the search for meaning. Many families still read his poems aloud, including at Yalda Night, a celebration of the longest night of the year.",
+      "biography": "https://en.wikipedia.org/wiki/Hafez",
+      "hero": "art/hafez-hero.webp",
+      "poses": [
+        "art/hafez-card.webp"
+      ],
+      "title": "Anselm Feuerbach Hafis vor der Schenke (cropped)",
+      "credit": "Anselm Feuerbach",
+      "source": "https://commons.wikimedia.org/wiki/File:Anselm_Feuerbach_Hafis_vor_der_Schenke_(cropped).jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "moses-mendelssohn",
+      "name": "Moses Mendelssohn",
+      "description": "Moses Mendelssohn wrote about freedom of belief.",
+      "about": "Mendelssohn was a Jewish philosopher who lived in eighteenth-century Berlin. He translated the Torah into German, printed in Hebrew letters, to help readers move between languages. His writing asked how people with different religious beliefs could live together fairly.",
+      "biography": "https://en.wikipedia.org/wiki/Moses_Mendelssohn",
+      "hero": "art/moses-mendelssohn-hero.webp",
+      "poses": [
+        "art/moses-mendelssohn-card.webp"
+      ],
+      "title": "Moses Mendelson P7160073",
+      "credit": "After Anton Graff",
+      "source": "https://commons.wikimedia.org/wiki/File:Moses_Mendelson_P7160073.JPG",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "abraham-joshua-heschel",
+      "name": "Abraham Joshua Heschel",
+      "description": "Rabbi Heschel brought Jewish learning into a movement for civil rights.",
+      "about": "Born in Warsaw, Heschel became a rabbi, teacher and writer in the United States. His book The Sabbath explored what it means to set aside time for rest. In 1965 he walked beside Martin Luther King Jr. in the civil rights march from Selma.",
+      "biography": "https://en.wikipedia.org/wiki/Abraham_Joshua_Heschel",
+      "hero": "art/abraham-joshua-heschel-hero.webp",
+      "poses": [
+        "art/abraham-joshua-heschel-card.webp"
+      ],
+      "title": "Heschel2",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Heschel2.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "thich-nhat-hanh",
+      "name": "Thích Nhất Hạnh",
+      "description": "Thích Nhất Hạnh taught people to notice each breath and step.",
+      "about": "This Vietnamese Buddhist monk wrote poems and books and worked for peace. He helped establish Plum Village, a community in France. A simple practice he taught there was walking meditation, paying attention to breathing and the feeling of each foot meeting the ground.",
+      "biography": "https://en.wikipedia.org/wiki/Th%C3%ADch_Nh%E1%BA%A5t_H%E1%BA%A1nh",
+      "hero": "art/thich-nhat-hanh-hero.webp",
+      "poses": [
+        "art/thich-nhat-hanh-card.webp"
+      ],
+      "title": "Thich Nhat Hanh 12 (cropped)",
+      "credit": "Duc (pixiduc) from Paris, France.",
+      "source": "https://commons.wikimedia.org/wiki/File:Thich_Nhat_Hanh_12_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0"
     }
   ],
   "artworkCredits": {
@@ -420,6 +788,358 @@
       "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Earliest_extant_map_of_the_Nile,_in_al-Khw%C4%81razm%C4%AB%E2%80%99s_Kit%C4%81b_%E1%B9%A3%C5%ABrat_al-_ar%E1%B8%8D.jpg",
       "changes": "Resized and converted to WebP."
+    },
+    "art/laozi-hero.webp": {
+      "title": "Zhang Lu-Laozi Riding an Ox",
+      "credit": "Zhang Lu",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhang_Lu-Laozi_Riding_an_Ox.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/laozi-card.webp": {
+      "title": "Zhang Lu-Laozi Riding an Ox",
+      "credit": "Zhang Lu",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhang_Lu-Laozi_Riding_an_Ox.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/zhuang-zhou-hero.webp": {
+      "title": "玄門十子圖 莊子",
+      "credit": "Hua Zili (華祖立)",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%8E%84%E9%96%80%E5%8D%81%E5%AD%90%E5%9C%96_%E8%8E%8A%E5%AD%90.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/zhuang-zhou-card.webp": {
+      "title": "玄門十子圖 莊子",
+      "credit": "Hua Zili (華祖立)",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%8E%84%E9%96%80%E5%8D%81%E5%AD%90%E5%9C%96_%E8%8E%8A%E5%AD%90.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/mencius-hero.webp": {
+      "title": "Half Portraits of the Great Sage and Virtuous Men of Old - Meng Ke (孟軻)",
+      "credit": "anonymous",
+      "source": "https://commons.wikimedia.org/wiki/File:Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_(%E5%AD%9F%E8%BB%BB).jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/mencius-card.webp": {
+      "title": "Half Portraits of the Great Sage and Virtuous Men of Old - Meng Ke (孟軻)",
+      "credit": "anonymous",
+      "source": "https://commons.wikimedia.org/wiki/File:Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_(%E5%AD%9F%E8%BB%BB).jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/xunzi-philosopher-hero.webp": {
+      "title": "Portrait of Xun Zi",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Xun_Zi.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/xunzi-philosopher-card.webp": {
+      "title": "Portrait of Xun Zi",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Xun_Zi.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/mahavira-hero.webp": {
+      "title": "Mahavir",
+      "credit": "Dayodaya",
+      "source": "https://commons.wikimedia.org/wiki/File:Mahavir.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/mahavira-card.webp": {
+      "title": "Mahavir",
+      "credit": "Dayodaya",
+      "source": "https://commons.wikimedia.org/wiki/File:Mahavir.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/parshvanatha-hero.webp": {
+      "title": "Jirawala Parshwanath",
+      "credit": "Fawks3107",
+      "source": "https://commons.wikimedia.org/wiki/File:Jirawala_Parshwanath.png",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/parshvanatha-card.webp": {
+      "title": "Jirawala Parshwanath",
+      "credit": "Fawks3107",
+      "source": "https://commons.wikimedia.org/wiki/File:Jirawala_Parshwanath.png",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/adi-shankara-hero.webp": {
+      "title": "Raja Ravi Varma - Sankaracharya",
+      "credit": "Raja Ravi Varma",
+      "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Sankaracharya.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/adi-shankara-card.webp": {
+      "title": "Raja Ravi Varma - Sankaracharya",
+      "credit": "Raja Ravi Varma",
+      "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Sankaracharya.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/ramanuja-hero.webp": {
+      "title": "Shri Ramanujar pics 2",
+      "credit": "Todayindian",
+      "source": "https://commons.wikimedia.org/wiki/File:Shri_Ramanujar_pics_2.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/ramanuja-card.webp": {
+      "title": "Shri Ramanujar pics 2",
+      "credit": "Todayindian",
+      "source": "https://commons.wikimedia.org/wiki/File:Shri_Ramanujar_pics_2.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/mirabai-hero.webp": {
+      "title": "Kangra painting of Mirabai, the female Bhakti saint",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Kangra_painting_of_Mirabai,_the_female_Bhakti_saint.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/mirabai-card.webp": {
+      "title": "Kangra painting of Mirabai, the female Bhakti saint",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Kangra_painting_of_Mirabai,_the_female_Bhakti_saint.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/swami-vivekananda-hero.webp": {
+      "title": "Swami Vivekananda-1893-09-signed",
+      "credit": "The original uploader was Dziewa at English Wikipedia .",
+      "source": "https://commons.wikimedia.org/wiki/File:Swami_Vivekananda-1893-09-signed.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/swami-vivekananda-card.webp": {
+      "title": "Swami Vivekananda-1893-09-signed",
+      "credit": "The original uploader was Dziewa at English Wikipedia .",
+      "source": "https://commons.wikimedia.org/wiki/File:Swami_Vivekananda-1893-09-signed.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/ramakrishna-hero.webp": {
+      "title": "Ramakrishna",
+      "credit": "Abinash Chandra Dna",
+      "source": "https://commons.wikimedia.org/wiki/File:Ramakrishna.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/ramakrishna-card.webp": {
+      "title": "Ramakrishna",
+      "credit": "Abinash Chandra Dna",
+      "source": "https://commons.wikimedia.org/wiki/File:Ramakrishna.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/guru-gobind-singh-hero.webp": {
+      "title": "Painting of Guru Gobind Singh, found within the Anandpuri Hazuri Bir codex of the Dasam Granth, ca.1690's–1700's (detail)",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Painting_of_Guru_Gobind_Singh,_found_within_the_Anandpuri_Hazuri_Bir_codex_of_the_Dasam_Granth,_ca.1690%27s%E2%80%931700%27s_(detail).jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/guru-gobind-singh-card.webp": {
+      "title": "Painting of Guru Gobind Singh, found within the Anandpuri Hazuri Bir codex of the Dasam Granth, ca.1690's–1700's (detail)",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Painting_of_Guru_Gobind_Singh,_found_within_the_Anandpuri_Hazuri_Bir_codex_of_the_Dasam_Granth,_ca.1690%27s%E2%80%931700%27s_(detail).jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/guru-arjan-hero.webp": {
+      "title": "Guru Arjan",
+      "credit": "Family workshop of Purkhu of Kangra",
+      "source": "https://commons.wikimedia.org/wiki/File:Guru_Arjan.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/guru-arjan-card.webp": {
+      "title": "Guru Arjan",
+      "credit": "Family workshop of Purkhu of Kangra",
+      "source": "https://commons.wikimedia.org/wiki/File:Guru_Arjan.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/guru-tegh-bahadur-hero.webp": {
+      "title": "Contemporary painting of Guru Tegh Bahadur by Ahsan, ca.1667–68 (detail)",
+      "credit": "Ahsan",
+      "source": "https://commons.wikimedia.org/wiki/File:Contemporary_painting_of_Guru_Tegh_Bahadur_by_Ahsan,_ca.1667%E2%80%9368_(detail).jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/guru-tegh-bahadur-card.webp": {
+      "title": "Contemporary painting of Guru Tegh Bahadur by Ahsan, ca.1667–68 (detail)",
+      "credit": "Ahsan",
+      "source": "https://commons.wikimedia.org/wiki/File:Contemporary_painting_of_Guru_Tegh_Bahadur_by_Ahsan,_ca.1667%E2%80%9368_(detail).jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/francis-of-assisi-hero.webp": {
+      "title": "StFrancis part",
+      "credit": "Parzi",
+      "source": "https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/francis-of-assisi-card.webp": {
+      "title": "StFrancis part",
+      "credit": "Parzi",
+      "source": "https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/teresa-of-avila-hero.webp": {
+      "title": "Santa Teresa de Jesús (Museo del Prado)",
+      "credit": "Eduardo Balaca",
+      "source": "https://commons.wikimedia.org/wiki/File:Santa_Teresa_de_Jes%C3%BAs_(Museo_del_Prado).jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/teresa-of-avila-card.webp": {
+      "title": "Santa Teresa de Jesús (Museo del Prado)",
+      "credit": "Eduardo Balaca",
+      "source": "https://commons.wikimedia.org/wiki/File:Santa_Teresa_de_Jes%C3%BAs_(Museo_del_Prado).jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/hildegard-of-bingen-hero.webp": {
+      "title": "Hildegard von Bingen",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/hildegard-of-bingen-card.webp": {
+      "title": "Hildegard von Bingen",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/rumi-hero.webp": {
+      "title": "Mawlana (\"Rumi\") detail, meeting Shams-i Tabrizi. Cāmiʿü’s-siyer of Muhammed Tahir, Topkapı Palace Museum Library, Istanbul, H. 1230, fol. 121a",
+      "credit": "16th century artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Mawlana_(%22Rumi%22)_detail,_meeting_Shams-i_Tabrizi._C%C4%81mi%CA%BF%C3%BC%E2%80%99s-siyer_of_Muhammed_Tahir,_Topkap%C4%B1_Palace_Museum_Library,_Istanbul,_H._1230,_fol._121a.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/rumi-card.webp": {
+      "title": "Mawlana (\"Rumi\") detail, meeting Shams-i Tabrizi. Cāmiʿü’s-siyer of Muhammed Tahir, Topkapı Palace Museum Library, Istanbul, H. 1230, fol. 121a",
+      "credit": "16th century artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Mawlana_(%22Rumi%22)_detail,_meeting_Shams-i_Tabrizi._C%C4%81mi%CA%BF%C3%BC%E2%80%99s-siyer_of_Muhammed_Tahir,_Topkap%C4%B1_Palace_Museum_Library,_Istanbul,_H._1230,_fol._121a.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/hafez-hero.webp": {
+      "title": "Anselm Feuerbach Hafis vor der Schenke (cropped)",
+      "credit": "Anselm Feuerbach",
+      "source": "https://commons.wikimedia.org/wiki/File:Anselm_Feuerbach_Hafis_vor_der_Schenke_(cropped).jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/hafez-card.webp": {
+      "title": "Anselm Feuerbach Hafis vor der Schenke (cropped)",
+      "credit": "Anselm Feuerbach",
+      "source": "https://commons.wikimedia.org/wiki/File:Anselm_Feuerbach_Hafis_vor_der_Schenke_(cropped).jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/moses-mendelssohn-hero.webp": {
+      "title": "Moses Mendelson P7160073",
+      "credit": "After Anton Graff",
+      "source": "https://commons.wikimedia.org/wiki/File:Moses_Mendelson_P7160073.JPG",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/moses-mendelssohn-card.webp": {
+      "title": "Moses Mendelson P7160073",
+      "credit": "After Anton Graff",
+      "source": "https://commons.wikimedia.org/wiki/File:Moses_Mendelson_P7160073.JPG",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/abraham-joshua-heschel-hero.webp": {
+      "title": "Heschel2",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Heschel2.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/abraham-joshua-heschel-card.webp": {
+      "title": "Heschel2",
+      "credit": "Unidentified artist",
+      "source": "https://commons.wikimedia.org/wiki/File:Heschel2.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Square detail crop, resized and converted to WebP."
+    },
+    "art/thich-nhat-hanh-hero.webp": {
+      "title": "Thich Nhat Hanh 12 (cropped)",
+      "credit": "Duc (pixiduc) from Paris, France.",
+      "source": "https://commons.wikimedia.org/wiki/File:Thich_Nhat_Hanh_12_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "changes": "Resized and converted to WebP."
+    },
+    "art/thich-nhat-hanh-card.webp": {
+      "title": "Thich Nhat Hanh 12 (cropped)",
+      "credit": "Duc (pixiduc) from Paris, France.",
+      "source": "https://commons.wikimedia.org/wiki/File:Thich_Nhat_Hanh_12_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "changes": "Square detail crop, resized and converted to WebP."
     }
   }
 }

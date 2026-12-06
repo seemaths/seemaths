@@ -14,7 +14,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Marie_Curie_c._1920s.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Marie grew up in Warsaw and moved to Paris to study physics. Measuring rays from different minerals, she found that one ore was more active than its known ingredients could explain. She and Pierre Curie traced the mystery to two new elements. Marie named one polonium after Poland, the country where she grew up."
     },
     {
       "id": "albert-einstein",
@@ -30,7 +31,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Albert_Einstein_Head.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Albert liked asking what someone would see if they could travel alongside a beam of light. Following questions like that led him to new ideas about space and time. He also explained why shining light on some metals can knock electrons loose. That discovery earned him a Nobel Prize."
     },
     {
       "id": "katherine-johnson",
@@ -46,7 +48,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Katherine_Johnson_1983.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Katherine loved counting as a child in West Virginia. At NASA she used geometry to work out where spacecraft would travel and where they could land. Before John Glenn orbited Earth, he asked her to check the electronic computer’s results. She later helped plan journeys to the Moon."
     },
     {
       "id": "charles-darwin",
@@ -62,7 +65,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Charles_Darwin_seated_crop.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Charles sailed on HMS Beagle as a young naturalist. On the voyage he collected fossils and watched how animals differed from island to island. Back home he spent years assembling evidence for natural selection, a process that helps explain why living things fit their surroundings."
     },
     {
       "id": "chien-shiung-wu",
@@ -78,7 +82,8 @@
       "license": "No restrictions",
       "licenseURL": "https://www.flickr.com/commons/usage/",
       "original": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chien-shiung_Wu_%281912-1997%29_C.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Chien-Shiung grew up in China and became an experimental physicist in the United States. She helped design an experiment with extremely cold cobalt atoms. The results showed that, for one force of nature, a process and its mirror image can behave differently."
     },
     {
       "id": "george-washington-carver",
@@ -94,7 +99,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/George_Washington_Carver_c1910_-_Restoration.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "George studied plants and soils and taught at Tuskegee Institute in Alabama. Growing cotton year after year had worn out many farmers’ fields. He showed farmers how rotating crops such as peanuts and sweet potatoes could help, and took practical lessons out to rural communities in a travelling classroom."
     },
     {
       "id": "jane-goodall",
@@ -110,7 +116,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/9/98/Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department%27s_Global_Health_Diplomacy_Director_Jordan_in_Washington_%2822365513310%29_%282%29_%28cropped_2%29.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Jane went to Gombe in Tanzania to watch wild chimpanzees. By returning day after day she learned to recognise individuals and their families. She saw a chimpanzee strip leaves from a twig to fish termites from a mound, an important observation of an animal making a tool."
     },
     {
       "id": "c-v-raman",
@@ -126,7 +133,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Sir_CV_Raman.JPG",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Raman studied how light behaves when it passes through different materials. Working in India, he and his colleagues saw that a tiny fraction of scattered light changes colour. Scientists now use that change as a clue to identify the molecules in a sample."
     },
     {
       "id": "alan-turing",
@@ -142,7 +150,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alan_turing_header.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Alan imagined a simple machine that followed instructions one step at a time. This helped mathematicians ask which problems a computer could solve. During the Second World War he worked with a team at Bletchley Park to read coded messages, and later studied patterns in living things."
     },
     {
       "id": "mary-anning",
@@ -158,7 +167,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Mary_Anning_painting.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Mary searched the cliffs near Lyme Regis in England for fossils, often after storms exposed fresh rock. She carefully uncovered the bones of ancient sea reptiles, including a nearly complete plesiosaur. Her finds helped scientists piece together life in seas that existed long before people."
     },
     {
       "id": "srinivasa-ramanujan",
@@ -174,7 +184,8 @@
       "license": "CC BY 4.0",
       "licenseURL": "https://creativecommons.org/licenses/by/4.0",
       "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Ramanujan grew up in India and filled notebooks with patterns he found in numbers. A letter containing some of his formulas brought him into contact with mathematician G. H. Hardy. They worked together on questions such as how many different ways a whole number can be written as a sum."
     },
     {
       "id": "galileo-galilei",
@@ -190,7 +201,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Galileo improved a telescope and pointed it at the night sky. He saw mountains on the Moon and followed four small points of light circling Jupiter. By recording their positions on different nights, he could show that these moons orbited another planet."
     },
     {
       "id": "isaac-newton",
@@ -206,7 +218,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Newton asked whether the force that pulls objects towards Earth could also keep the Moon in orbit. His work linked everyday motion to the motion of planets. He also passed sunlight through glass prisms to investigate how white light separates into colours."
     },
     {
       "id": "ada-lovelace",
@@ -222,7 +235,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Ada studied plans for Charles Babbage’s Analytical Engine, a mechanical computer that was never completed in their lifetimes. Her published notes described a sequence of operations it could perform. She imagined that a machine working with symbols might one day handle music as well as numbers."
     },
     {
       "id": "michael-faraday",
@@ -238,7 +252,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Michael_Faraday_sitting_crop.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Michael was apprenticed to a bookbinder in London and read science books as he bound them. In the laboratory he discovered how a changing magnetic field can produce an electric current. That idea still helps explain how a generator turns movement into electricity."
     },
     {
       "id": "rachel-carson",
@@ -254,7 +269,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Rachel-Carson.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Rachel began her career studying marine life and wrote books that took readers into the ocean. For Silent Spring she investigated what happened when pesticides spread through food chains. Her writing encouraged people to ask how a chemical used in one place could affect wildlife far away."
     },
     {
       "id": "louis-pasteur",
@@ -270,7 +286,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Louis_Pasteur%2C_foto_av_Paul_Nadar%2C_Crisco_edit.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Louis investigated why batches of food and drink sometimes spoiled. He showed how tiny living organisms could cause changes that people had struggled to explain. Heating certain foods for a controlled time to reduce harmful microbes became known as pasteurisation."
     },
     {
       "id": "jocelyn-bell-burnell",
@@ -286,7 +303,8 @@
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
       "original": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Launch_of_IYA_2009%2C_Paris_-_Grygar%2C_Bell_Burnell_cropped.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Jocelyn was a research student helping to build a radio telescope near Cambridge. Reading its long paper charts, she noticed a faint signal that returned at remarkably regular intervals. The discovery helped astronomers recognise pulsars, spinning stars that send beams of radiation through space."
     },
     {
       "id": "lise-meitner",
@@ -302,7 +320,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Lise_Meitner_NatGeo.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Lise was born in Vienna and spent many years investigating atoms. After she fled Nazi Germany, she and her nephew Otto Frisch used experimental results from former colleagues to explain nuclear fission. Their calculations showed why splitting a heavy atomic nucleus could release so much energy."
     },
     {
       "id": "alexander-fleming",
@@ -318,7 +337,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Synthetic_Production_of_Penicillin_TR1468.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Alexander worked with bacteria in a London laboratory. On one culture plate he noticed a clear patch around a spot of mould and investigated why bacteria would not grow there. He named the substance penicillin. Other researchers later worked out how to produce it as a medicine."
     },
     {
       "id": "henrietta-swan-leavitt",
@@ -334,7 +354,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Henrietta_Swan_Leavitt.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Henrietta compared photographs of stars taken on different nights. In one group of stars she found that the brighter ones took longer to brighten and dim again. Astronomers learned to use this relationship to estimate distances far beyond our solar system."
     },
     {
       "id": "annie-jump-cannon",
@@ -350,7 +371,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Annie_Jump_Cannon_1922_Portrait.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Annie studied starlight spread into bands of colour, called spectra. The lines in each spectrum helped her sort stars into groups. At Harvard College Observatory she classified hundreds of thousands of stars, building a reference that astronomers could use to compare their observations."
     },
     {
       "id": "carl-friedrich-gauss",
@@ -366,7 +388,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Carl_Friedrich_Gauss_1840_by_Jensen.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Gauss worked on questions about numbers, shapes and measurement. When astronomers briefly lost sight of the object Ceres, he used a small set of observations to calculate where to look. Astronomers found it again close to his prediction."
     },
     {
       "id": "gregor-mendel",
@@ -382,7 +405,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Gregor_Mendel_2.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Gregor tended a garden of pea plants at a monastery in what is now Czechia. He crossed plants with contrasting traits, such as different seed shapes, and counted the results over several generations. Those careful counts revealed patterns in how traits pass from parent to offspring."
     },
     {
       "id": "emmy-noether",
@@ -398,7 +422,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Emmy_Noether_%283x4_cropped%29.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Emmy studied algebra and mathematical patterns. One of her discoveries connects the rules of physics staying the same over time with energy being conserved. Other scientists could use her theorem to uncover what stays constant in a changing system."
     },
     {
       "id": "dmitri-mendeleev",
@@ -414,7 +439,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/a/af/Dmitri_Mendeleev.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Dmitri looked for a sensible way to organise the chemical elements. Grouping elements that reacted in similar ways revealed gaps in his table. He described properties of some missing elements before anyone had found them, giving other scientists predictions they could test."
     },
     {
       "id": "maria-sibylla-merian",
@@ -430,7 +456,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Bildnis_der_Maria_Sibylla_Merian%2C_1679.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Maria raised caterpillars so she could watch what happened between the caterpillar and butterfly stages. She drew insects alongside the plants they fed on. A journey to Suriname gave her the chance to study and paint species unfamiliar to most European readers."
     },
     {
       "id": "satyendra-nath-bose",
@@ -446,7 +473,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/f/fe/SatyenBose1925.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Bose worked out a way of counting particles of light and sent his paper to Albert Einstein. Einstein recognised its importance and helped it reach other physicists. The idea led to a new way of understanding particles that can share the same quantum state. Such particles are called bosons."
     },
     {
       "id": "grace-hopper",
@@ -462,7 +490,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/9/98/Commodore_Grace_M._Hopper%2C_USN_%28covered%29_head_and_shoulders_crop.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Grace taught mathematics before working on the Harvard Mark I computer. Early computers needed instructions written in very detailed steps. She developed tools to translate more human-readable instructions into machine operations and helped shape the business programming language COBOL."
     },
     {
       "id": "ernest-rutherford",
@@ -478,7 +507,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Ernest grew up in New Zealand and investigated radioactivity. In his laboratory, researchers fired tiny particles at thin gold foil. Most passed straight through, but a few bounced back. Rutherford explained this surprising result by proposing that much of an atom’s mass sits in a small central nucleus."
     },
     {
       "id": "tu-youyou",
@@ -494,7 +524,8 @@
       "license": "CC BY 2.0",
       "licenseURL": "https://creativecommons.org/licenses/by/2.0",
       "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/D810_4987_Tu_Youyou%2C_medicine_%2822945001843%29_%28cropped%29.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Tu studied pharmacy in China. Looking for a treatment for malaria, her team examined traditional descriptions of sweet wormwood. A clue about preparation encouraged her to try extracting its active substance at a lower temperature. The research helped lead to the discovery of artemisinin."
     },
     {
       "id": "barbara-mcclintock",
@@ -510,7 +541,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Barbara_McClintock_%281902-1992%29_shown_in_her_laboratory_in_1947.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Barbara studied the coloured patterns on kernels of maize. Looking closely at chromosomes helped her connect changes in colour with pieces of genetic material moving to new positions. Her discovery changed how biologists think about the behaviour of genes."
     },
     {
       "id": "niels-bohr",
@@ -526,7 +558,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Niels_Bohr.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Niels grew up in Copenhagen and studied how atoms give off light. His model gave electrons particular energy levels. When an electron moves between levels, the atom can absorb or emit a specific amount of energy, helping explain the separate colours in the spectrum of hydrogen."
     },
     {
       "id": "max-planck",
@@ -542,7 +575,8 @@
       "license": "Public domain",
       "licenseURL": "",
       "original": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Max_Planck_%281858-1947%29.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Max wanted to explain the colours of light given off by a hot object. His calculations worked when he treated energy exchanges as happening in small packets. This idea helped launch quantum physics, which explores the behaviour of matter and light at tiny scales."
     },
     {
       "id": "abdus-salam",
@@ -558,7 +592,8 @@
       "license": "CC BY-SA 3.0 nl",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
       "original": "https://upload.wikimedia.org/wikipedia/commons/5/53/Abdus_Salam_1987.jpg",
-      "changes": "Resized for the hero and cropped for the character card."
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Salam grew up in what is now Pakistan and became a theoretical physicist. His work helped connect electromagnetism with the weak force, which is involved in some forms of radioactive decay. He also founded a research centre in Trieste where scientists from many countries could meet and work."
     }
   ]
 }

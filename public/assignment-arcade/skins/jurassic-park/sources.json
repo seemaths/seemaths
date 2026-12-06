@@ -370,6 +370,83 @@
       "credit": "Industrial Light & Magic / Universal Pictures",
       "license": "Copyrighted film publicity image. Commercial reuse permission has not been established.",
       "sourceType": "Detail from a studio-published film still"
+    },
+    "scenes/ian-malcolm-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Ian_Malcolm",
+      "url": "https://images.wikia.com/jurassicpark/images/0/0a/Ian_Malcolm_in_2022_1p.png/revision/latest?cb=20250706044511",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established.",
+      "sourceType": "Film character portrait"
+    },
+    "scenes/lex-murphy-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Lex_Murphy",
+      "url": "https://images.wikia.com/jurassicpark/images/a/a7/Lex1997.png/revision/latest?cb=20240224204654",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established.",
+      "sourceType": "Film character portrait"
+    },
+    "scenes/tim-murphy-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Tim_Murphy",
+      "url": "https://images.wikia.com/jurassicpark/images/1/10/Tim_Murphy_JP_2.png/revision/latest?cb=20250130051816",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established.",
+      "sourceType": "Film character portrait"
+    },
+    "scenes/henry-wu-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Henry_Wu",
+      "url": "https://images.wikia.com/jurassicpark/images/8/83/Henry_Wu_2022_.png/revision/latest?cb=20250131004450",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established.",
+      "sourceType": "Film character portrait"
+    },
+    "scenes/sarah-harding-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Sarah_Harding",
+      "url": "https://images.wikia.com/jurassicpark/images/2/24/Sarah_Harding_JP_II.png/revision/latest?cb=20261001064209",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established.",
+      "sourceType": "Film character portrait"
+    },
+    "scenes/nick-van-owen-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Nick_Van_Owen",
+      "url": "https://images.wikia.com/jurassicpark/images/2/29/Nick_Van_Owen_%28JP_II%29.png/revision/latest?cb=20261002063449",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established.",
+      "sourceType": "Film character portrait"
+    },
+    "scenes/eddie-carr-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Eddie_Carr",
+      "url": "https://images.wikia.com/jurassicpark/images/8/89/Eddie_Carr_JP_II.png/revision/latest?cb=20261001070624",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established.",
+      "sourceType": "Film character portrait"
+    },
+    "scenes/simon-masrani-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Simon_Masrani",
+      "url": "https://images.wikia.com/jurassicpark/images/b/b0/Still015.jpg/revision/latest/scale-to-width-down/628?cb=20150622124907",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established.",
+      "sourceType": "Film character portrait"
+    },
+    "scenes/barry-sembene-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Barry_Semb%C3%A8ne",
+      "url": "https://images.wikia.com/jurassicpark/images/b/b1/Barry_Semb%C3%A8ne_%28JWD%29.png/revision/latest?cb=20250711063113",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established.",
+      "sourceType": "Film character portrait"
+    },
+    "scenes/zia-rodriguez-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Zia_Rodriguez",
+      "url": "https://images.wikia.com/jurassicpark/images/5/5e/ZiaRodriguez%282022%29.png/revision/latest?cb=20240224215242",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established.",
+      "sourceType": "Film character portrait"
+    },
+    "scenes/maisie-lockwood-portrait.webp": {
+      "page": "https://jurassicpark.fandom.com/wiki/Maisie_Lockwood",
+      "url": "https://images.wikia.com/jurassicpark/images/f/fe/Maisie.Dominion.Png/revision/latest/scale-to-width-down/924?cb=20220430200626",
+      "credit": "Universal Pictures / Jurassic Park Wiki",
+      "license": "Copyrighted film artwork. Commercial reuse permission has not been established.",
+      "sourceType": "Film character portrait"
     }
   }
 }

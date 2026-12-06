@@ -34,13 +34,25 @@ body.assignment-arcade{margin:0;background:#14152b;color:#f7f8ff}
 .assignment-arcade .level-choice.cleared{background:var(--accent);color:#171624;opacity:1}
 .assignment-arcade .fighter-gif.still-pose{visibility:visible}
 
-.profile-feature{max-width:900px;margin:0 auto 1.4rem}
-.profile-feature .home-fight-banner:not(.choosing-character){height:clamp(260px,49vh,520px);aspect-ratio:auto;margin:0;background:#111521}
+.profile-feature{max-width:900px;margin:0 auto 1.4rem;container-type:inline-size}
+.profile-feature .home-fight-banner.arena{height:clamp(260px,49svh,520px);aspect-ratio:auto;margin:0;background-color:#111521}
 .profile-image{display:block;width:100%;height:100%;min-height:0;object-fit:contain;image-rendering:auto}
-.profile-caption{padding:12px 4px 0;line-height:1.45}
-.profile-caption h2{margin:0;font-size:1.35rem}
-.profile-caption p{margin:4px 0 6px}
-.profile-caption a,.profile-credit{color:#b9e6ee;font-size:.88rem}
-.profile-credit{margin-top:6px}.profile-credit summary{width:fit-content;cursor:pointer}
-.profile-credit[open]>:not(summary){display:block;margin:.25rem 0}
+.profile-caption{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:2px 12px;padding:8px 4px 0}
+.profile-caption h2,.profile-caption p{margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.profile-caption h2{font-size:1.12rem}
+.profile-caption p{grid-column:1/-1;font-size:.95rem}
+.profile-actions{grid-area:1/2;display:flex;gap:12px;align-items:center}
+@container (min-width:680px){
+  .profile-caption{grid-template-columns:auto minmax(0,1fr) auto}
+  .profile-caption p{grid-column:2}
+  .profile-actions{grid-column:3}
+}
+.profile-action,.profile-panel a{color:#b9e6ee}
+.profile-action{padding:4px 0;background:transparent;text-decoration:underline;font:inherit;font-size:.88rem}
+.profile-panel{position:absolute;inset:0;z-index:3;box-sizing:border-box;overflow:auto;padding:clamp(20px,5%,48px);background:#15182a;color:#fff;text-align:left;line-height:1.55;overscroll-behavior:contain}
+.profile-panel h3{padding-right:46px;margin:0 0 .6rem;font-size:1.45rem}
+.profile-panel p{max-width:65ch;margin:.5em 0}
+.profile-panel a{display:block;width:fit-content}
+.profile-close{position:absolute;right:8px;top:8px;width:40px;height:40px;border-radius:50%;background:#30364e;color:white;font-size:1.5rem}
+@media(prefers-reduced-motion:no-preference){.profile-panel{animation:profile-appear .16s ease-out}@keyframes profile-appear{from{opacity:0}to{opacity:1}}}
 .profile-feature .character-preview img,.profile-feature .character-thumbnail img{image-rendering:auto}

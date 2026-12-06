@@ -1,254 +1,352 @@
 {
   "shrek-portrait": {
-    "name": "Shrek \u00b7 Portrait",
+    "name": "Shrek · Portrait",
     "kind": "sprite",
     "character": "shrek",
     "page": "https://giphy.com/gifs/QPAeF2zTrVheTpyIXv",
     "url": "https://media.giphy.com/media/QPAeF2zTrVheTpyIXv/200.gif"
   },
   "shrek-scene": {
-    "name": "Shrek \u00b7 Story scene",
+    "name": "Shrek · Story scene",
     "kind": "sprite",
     "character": "shrek",
     "page": "https://giphy.com/gifs/MD5z3VrWd7Za8",
     "url": "https://media.giphy.com/media/MD5z3VrWd7Za8/200.gif"
   },
   "fiona-portrait": {
-    "name": "Princess Fiona \u00b7 Portrait",
+    "name": "Princess Fiona · Portrait",
     "kind": "sprite",
     "character": "fiona",
     "page": "https://giphy.com/gifs/WQ9wmfmpCt9x37fo1V",
     "url": "https://media.giphy.com/media/WQ9wmfmpCt9x37fo1V/200.gif"
   },
   "fiona-scene": {
-    "name": "Princess Fiona \u00b7 Story scene",
+    "name": "Princess Fiona · Story scene",
     "kind": "sprite",
     "character": "fiona",
     "page": "https://giphy.com/gifs/NvY3pEYYjKQJa",
     "url": "https://media.giphy.com/media/NvY3pEYYjKQJa/200.gif"
   },
   "donkey-portrait": {
-    "name": "Donkey \u00b7 Portrait",
+    "name": "Donkey · Portrait",
     "kind": "sprite",
     "character": "donkey",
     "page": "https://giphy.com/gifs/QTrG6mjkHEkpFR3DqX",
     "url": "https://media.giphy.com/media/QTrG6mjkHEkpFR3DqX/200.gif"
   },
   "donkey-scene": {
-    "name": "Donkey \u00b7 Story scene",
+    "name": "Donkey · Story scene",
     "kind": "sprite",
     "character": "donkey",
     "page": "https://giphy.com/gifs/CkuExgcOmraBlFowpQ",
     "url": "https://media.giphy.com/media/CkuExgcOmraBlFowpQ/200.gif"
   },
   "puss-portrait": {
-    "name": "Puss in Boots \u00b7 Portrait",
+    "name": "Puss in Boots · Portrait",
     "kind": "sprite",
     "character": "puss",
     "page": "https://giphy.com/gifs/t4lW2qMo119cHlfnNY",
     "url": "https://media.giphy.com/media/t4lW2qMo119cHlfnNY/200.gif"
   },
   "puss-scene": {
-    "name": "Puss in Boots \u00b7 Story scene",
+    "name": "Puss in Boots · Story scene",
     "kind": "sprite",
     "character": "puss",
     "page": "https://giphy.com/gifs/yebG4LobgTbgDz989U",
     "url": "https://media.giphy.com/media/yebG4LobgTbgDz989U/200.gif"
   },
   "gingy-portrait": {
-    "name": "Gingy \u00b7 Portrait",
+    "name": "Gingy · Portrait",
     "kind": "sprite",
     "character": "gingy",
     "page": "https://giphy.com/gifs/KfCDE5QjJHIJTbHBFF",
     "url": "https://media.giphy.com/media/KfCDE5QjJHIJTbHBFF/200.gif"
   },
   "gingy-scene": {
-    "name": "Gingy \u00b7 Story scene",
+    "name": "Gingy · Story scene",
     "kind": "sprite",
     "character": "gingy",
     "page": "https://giphy.com/gifs/OXoNHz4UcVMfC",
     "url": "https://media.giphy.com/media/OXoNHz4UcVMfC/200.gif"
   },
   "dragon-portrait": {
-    "name": "Dragon \u00b7 Portrait",
+    "name": "Dragon · Portrait",
     "kind": "sprite",
     "character": "dragon",
     "page": "https://giphy.com/gifs/j603eyZWRPsYjifS7k",
     "url": "https://media.giphy.com/media/j603eyZWRPsYjifS7k/200.gif"
   },
   "pigs-portrait": {
-    "name": "Three Little Pigs \u00b7 Portrait",
+    "name": "Three Little Pigs · Portrait",
     "kind": "sprite",
     "character": "pigs",
     "page": "https://giphy.com/gifs/JacwhkrJY2wiVwCfxo",
     "url": "https://media.giphy.com/media/JacwhkrJY2wiVwCfxo/200.gif"
   },
   "pinocchio-portrait": {
-    "name": "Pinocchio \u00b7 Portrait",
+    "name": "Pinocchio · Portrait",
     "kind": "sprite",
     "character": "pinocchio",
     "page": "https://giphy.com/gifs/T3nwQFJq5lxFii50fR",
     "url": "https://media.giphy.com/media/T3nwQFJq5lxFii50fR/200.gif"
   },
   "farquaad-portrait": {
-    "name": "Lord Farquaad \u00b7 Portrait",
+    "name": "Lord Farquaad · Portrait",
     "kind": "sprite",
     "character": "farquaad",
     "page": "https://giphy.com/gifs/gidMR0Kv3ljSivshKJ",
     "url": "https://media.giphy.com/media/gidMR0Kv3ljSivshKJ/200.gif"
   },
   "charming-hair-flip": {
-    "name": "Prince Charming \u00b7 Hair flip",
+    "name": "Prince Charming · Hair flip",
     "kind": "sprite",
     "character": "charming",
     "page": "https://giphy.com/gifs/wMqzS9qqe6X2E",
     "url": "https://media.giphy.com/media/wMqzS9qqe6X2E/200.gif"
   },
   "charming-invitation": {
-    "name": "Prince Charming \u00b7 An invitation",
+    "name": "Prince Charming · An invitation",
     "kind": "sprite",
     "character": "charming",
     "page": "https://giphy.com/gifs/fJv0eklQfjZX8plZX3",
     "url": "https://media.giphy.com/media/fJv0eklQfjZX8plZX3/200.gif"
   },
   "godmother-performance": {
-    "name": "Fairy Godmother \u00b7 In the spotlight",
+    "name": "Fairy Godmother · In the spotlight",
     "kind": "sprite",
     "character": "godmother",
     "page": "https://giphy.com/gifs/pHbxuhEkyubBR6fkjU",
     "url": "https://media.giphy.com/media/pHbxuhEkyubBR6fkjU/200.gif"
   },
   "godmother-wand": {
-    "name": "Fairy Godmother \u00b7 A little magic",
+    "name": "Fairy Godmother · A little magic",
     "kind": "sprite",
     "character": "godmother",
     "page": "https://giphy.com/gifs/mzROmqEf0daFO",
     "url": "https://media.giphy.com/media/mzROmqEf0daFO/200.gif"
   },
   "harold-banquet": {
-    "name": "King Harold \u00b7 Royal banquet",
+    "name": "King Harold · Royal banquet",
     "kind": "sprite",
     "character": "harold",
     "page": "https://giphy.com/gifs/arY9xiL3swIz74VTPn",
     "url": "https://media.giphy.com/media/arY9xiL3swIz74VTPn/200.gif"
   },
   "ogre-babies-family": {
-    "name": "Ogre Babies \u00b7 Family hug",
+    "name": "Ogre Babies · Family hug",
     "kind": "sprite",
     "character": "ogre-babies",
     "page": "https://giphy.com/gifs/3cUV0H5Xakpqm1JggK",
     "url": "https://media.giphy.com/media/3cUV0H5Xakpqm1JggK/200.gif"
   },
   "ogre-babies-smile": {
-    "name": "Ogre Babies \u00b7 Little smile",
+    "name": "Ogre Babies · Little smile",
     "kind": "sprite",
     "character": "ogre-babies",
     "page": "https://giphy.com/gifs/e5kKufE6nc5TH4CzdS",
     "url": "https://media.giphy.com/media/e5kKufE6nc5TH4CzdS/200.gif"
   },
   "humpty-desert": {
-    "name": "Humpty Dumpty \u00b7 A desert adventure",
+    "name": "Humpty Dumpty · A desert adventure",
     "kind": "sprite",
     "character": "humpty",
     "page": "https://giphy.com/gifs/Zq8aDGuwVBebS",
     "url": "https://media.giphy.com/media/Zq8aDGuwVBebS/200.gif"
   },
   "cookie-cook": {
-    "name": "Cookie \u00b7 Camp cook",
+    "name": "Cookie · Camp cook",
     "kind": "sprite",
     "character": "cookie",
     "page": "https://giphy.com/gifs/MaGpgpBjcvn7liCWUy",
     "url": "https://media.giphy.com/media/MaGpgpBjcvn7liCWUy/200.gif"
   },
   "butterpants-roar": {
-    "name": "Butter Pants \u00b7 Do the roar",
+    "name": "Butter Pants · Do the roar",
     "kind": "sprite",
     "character": "butterpants",
     "page": "https://giphy.com/gifs/lTOMryT3y3f1u",
     "url": "https://media.giphy.com/media/lTOMryT3y3f1u/200.gif"
   },
   "shrek-dance": {
-    "name": "Shrek \u00b7 Swamp dance",
+    "name": "Shrek · Swamp dance",
     "kind": "sprite",
     "character": "shrek",
     "page": "https://giphy.com/gifs/V7jkATiqn3mRie2LI2",
     "url": "https://media.giphy.com/media/V7jkATiqn3mRie2LI2/200.gif"
   },
   "shrek-think": {
-    "name": "Shrek \u00b7 Thinking it over",
+    "name": "Shrek · Thinking it over",
     "kind": "sprite",
     "character": "shrek",
     "page": "https://giphy.com/gifs/nOfsSGOc616UnxaiWE",
     "url": "https://media.giphy.com/media/nOfsSGOc616UnxaiWE/200.gif"
   },
   "shrek-roar": {
-    "name": "Shrek \u00b7 Big roar",
+    "name": "Shrek · Big roar",
     "kind": "sprite",
     "character": "shrek",
     "page": "https://giphy.com/gifs/qFsHUsuBMQemQ",
     "url": "https://media.giphy.com/media/qFsHUsuBMQemQ/200.gif"
   },
   "fiona-song": {
-    "name": "Princess Fiona \u00b7 Woodland song",
+    "name": "Princess Fiona · Woodland song",
     "kind": "sprite",
     "character": "fiona",
     "page": "https://giphy.com/gifs/bhnqreJKvwPMA",
     "url": "https://media.giphy.com/media/bhnqreJKvwPMA/200.gif"
   },
   "fiona-wake": {
-    "name": "Princess Fiona \u00b7 Waking up",
+    "name": "Princess Fiona · Waking up",
     "kind": "sprite",
     "character": "fiona",
     "page": "https://giphy.com/gifs/QA5MBGJLNW0oVrYatL",
     "url": "https://media.giphy.com/media/QA5MBGJLNW0oVrYatL/200.gif"
   },
   "donkey-look": {
-    "name": "Donkey \u00b7 Looking up",
+    "name": "Donkey · Looking up",
     "kind": "sprite",
     "character": "donkey",
     "page": "https://giphy.com/gifs/Sr9NHwRKlsD3unMK43",
     "url": "https://media.giphy.com/media/Sr9NHwRKlsD3unMK43/200.gif"
   },
   "puss-eyes": {
-    "name": "Puss in Boots \u00b7 Big eyes",
+    "name": "Puss in Boots · Big eyes",
     "kind": "sprite",
     "character": "puss",
     "page": "https://giphy.com/gifs/V3TtZ4IWyVZgk",
     "url": "https://media.giphy.com/media/V3TtZ4IWyVZgk/200.gif"
   },
   "puss-dance": {
-    "name": "Puss in Boots \u00b7 Dancing boots",
+    "name": "Puss in Boots · Dancing boots",
     "kind": "sprite",
     "character": "puss",
     "page": "https://giphy.com/gifs/LhLxJ8zIQA6TS",
     "url": "https://media.giphy.com/media/LhLxJ8zIQA6TS/200.gif"
   },
   "puss-bow": {
-    "name": "Puss in Boots \u00b7 Sweeping bow",
+    "name": "Puss in Boots · Sweeping bow",
     "kind": "sprite",
     "character": "puss",
     "page": "https://giphy.com/gifs/yrU2lNHek5IZ0AMybL",
     "url": "https://media.giphy.com/media/yrU2lNHek5IZ0AMybL/200.gif"
   },
   "gingy-muffin": {
-    "name": "Gingy \u00b7 The Muffin Man",
+    "name": "Gingy · The Muffin Man",
     "kind": "sprite",
     "character": "gingy",
     "page": "https://giphy.com/gifs/seQilU1T7vDva",
     "url": "https://media.giphy.com/media/seQilU1T7vDva/200.gif"
   },
   "farquaad-feast": {
-    "name": "Lord Farquaad \u00b7 At the table",
+    "name": "Lord Farquaad · At the table",
     "kind": "sprite",
     "character": "farquaad",
     "page": "https://giphy.com/gifs/3c9ubRSgiHXlS",
     "url": "https://media.giphy.com/media/3c9ubRSgiHXlS/200.gif"
   },
   "farquaad-smile": {
-    "name": "Lord Farquaad \u00b7 Royal smile",
+    "name": "Lord Farquaad · Royal smile",
     "kind": "sprite",
     "character": "farquaad",
     "page": "https://giphy.com/gifs/8imkd9pD7RcLxGUHrF",
     "url": "https://media.giphy.com/media/8imkd9pD7RcLxGUHrF/200.gif"
+  },
+  "queen-lillian-scene": {
+    "name": "Queen Lillian · Film artwork",
+    "kind": "sprite",
+    "character": "queen-lillian",
+    "page": "https://shrek.fandom.com/wiki/File:Queen_Lillian_sitting_at_the_dining_table..jpg",
+    "url": "https://images.wikia.com/shrek/images/0/04/Queen_Lillian_sitting_at_the_dining_table..jpg/revision/latest?cb=20210103093241"
+  },
+  "arthur-pendragon-scene": {
+    "name": "Arthur Pendragon · Film artwork",
+    "kind": "sprite",
+    "character": "arthur-pendragon",
+    "page": "https://shrek.fandom.com/wiki/File:Merlin_and_Arthur.jpg",
+    "url": "https://images.wikia.com/shrek/images/8/88/Merlin_and_Arthur.jpg/revision/latest?cb=20220326222517"
+  },
+  "merlin-scene": {
+    "name": "Merlin · Film artwork",
+    "kind": "sprite",
+    "character": "merlin",
+    "page": "https://shrek.fandom.com/wiki/File:Merlin_at_his_house.jpg",
+    "url": "https://images.wikia.com/shrek/images/f/f1/Merlin_at_his_house.jpg/revision/latest?cb=20140803233248"
+  },
+  "doris-scene": {
+    "name": "Doris · Film artwork",
+    "kind": "sprite",
+    "character": "doris",
+    "page": "https://shrek.fandom.com/wiki/File:Doris_bar_Harold.jpg",
+    "url": "https://images.wikia.com/shrek/images/0/0f/Doris_bar_Harold.jpg/revision/latest?cb=20220326225021"
+  },
+  "big-bad-wolf-scene": {
+    "name": "Big Bad Wolf · Film artwork",
+    "kind": "sprite",
+    "character": "big-bad-wolf",
+    "page": "https://shrek.fandom.com/wiki/File:Shrek_wolf_swamp.jpg",
+    "url": "https://images.wikia.com/shrek/images/b/b5/Shrek_wolf_swamp.jpg/revision/latest?cb=20220714052910"
+  },
+  "magic-mirror-scene": {
+    "name": "Magic Mirror · Film artwork",
+    "kind": "sprite",
+    "character": "magic-mirror",
+    "page": "https://shrek.fandom.com/wiki/File:Magic_mirror_introduction.png",
+    "url": "https://images.wikia.com/shrek/images/6/62/Magic_mirror_introduction.png/revision/latest?cb=20210103205308"
+  },
+  "rumpelstiltskin-scene": {
+    "name": "Rumpelstiltskin · Film artwork",
+    "kind": "sprite",
+    "character": "rumpelstiltskin",
+    "page": "https://shrek.fandom.com/wiki/File:SHREK4_rumple_deal.jpg",
+    "url": "https://images.wikia.com/shrek/images/6/6e/SHREK4_rumple_deal.jpg/revision/latest?cb=20221030141859"
+  },
+  "kitty-softpaws-scene": {
+    "name": "Kitty Softpaws · Film artwork",
+    "kind": "sprite",
+    "character": "kitty-softpaws",
+    "page": "https://shrek.fandom.com/wiki/File:Puss_in_boots_kitty_softpaws.jpg",
+    "url": "https://images.wikia.com/shrek/images/d/d6/Puss_in_boots_kitty_softpaws.jpg/revision/latest?cb=20110528101440"
+  },
+  "perrito-scene": {
+    "name": "Perrito · Film artwork",
+    "kind": "sprite",
+    "character": "perrito",
+    "page": "https://shrek.fandom.com/wiki/Perrito",
+    "url": "https://images.wikia.com/shrek/images/9/9c/Perrito.png/revision/latest?cb=20230120052758"
+  },
+  "goldilocks-scene": {
+    "name": "Goldilocks · Film artwork",
+    "kind": "sprite",
+    "character": "goldilocks",
+    "page": "https://shrek.fandom.com/wiki/File:PiBTLW_Mama_Bear_and_Goldi.jpg",
+    "url": "https://images.wikia.com/shrek/images/c/c9/PiBTLW_Mama_Bear_and_Goldi.jpg/revision/latest?cb=20230117171937"
+  },
+  "mongo-scene": {
+    "name": "Mongo · Film artwork",
+    "kind": "sprite",
+    "character": "mongo",
+    "page": "https://shrek.fandom.com/wiki/File:Mongoroaring.JPG",
+    "url": "https://images.wikia.com/shrek/images/a/a0/Mongoroaring.JPG/revision/latest?cb=20200402151500"
+  },
+  "muffin-man-scene": {
+    "name": "Muffin Man · Film artwork",
+    "kind": "sprite",
+    "character": "muffin-man",
+    "page": "https://shrek.fandom.com/wiki/File:Muffin_Man_and_Gingy_Baking_-_Scared_Shrekless.png",
+    "url": "https://images.wikia.com/shrek/images/4/41/Muffin_Man_and_Gingy_Baking_-_Scared_Shrekless.png/revision/latest?cb=20250823053524"
+  },
+  "brogan-scene": {
+    "name": "Brogan · Film artwork",
+    "kind": "sprite",
+    "character": "brogan",
+    "page": "https://shrek.fandom.com/wiki/File:Brogan_and_Shrek.jpg",
+    "url": "https://images.wikia.com/shrek/images/3/3f/Brogan_and_Shrek.jpg/revision/latest?cb=20120303073835"
+  },
+  "pied-piper-scene": {
+    "name": "Pied Piper · Film artwork",
+    "kind": "sprite",
+    "character": "pied-piper",
+    "page": "https://shrek.fandom.com/wiki/File:Pied_Piper_forever_after_HD_1.jpg",
+    "url": "https://images.wikia.com/shrek/images/f/f9/Pied_Piper_forever_after_HD_1.jpg/revision/latest?cb=20211107200827"
   }
 }
