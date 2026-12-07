@@ -1,4 +1,5 @@
 import {createLoadingProgress} from '/runtime/loading-progress.js';
+import {lastArcadeSkin} from './assignment-arcade/skins.js';
 const root = document.querySelector('#app');
 const exerciseBase = document.documentElement.dataset.exerciseBase || '/';
 const desktopArcade = document.documentElement.dataset.exercisePlayer === 'arcade';
@@ -26,15 +27,18 @@ function entry(message = '') {
   const wordmark = document.createElement('span'); wordmark.textContent = 'See Maths';
   home.append(mark, wordmark); heading.append(home); root.append(heading);
   if (arcade) {
-    const hero = document.createElement('img');
-    hero.className = 'exercise-hero'; hero.alt = 'See Maths Arcade';
-    // Use the same hero artwork as the Arcade journey.
-    import('/arcade-player/animations.js').then(({nextHomeBanner, animationImage}) => {
-      const image = animationImage(nextHomeBanner());
-      image.className = 'exercise-hero'; image.alt = 'See Maths Arcade';
-      hero.replaceWith(image);
-    }).catch(() => hero.remove());
-    root.append(hero);
+    lastArcadeSkin().then(async skin => {
+      if (!skin || !heading.isConnected) return;
+      const {loadArt} = await import('./assignment-arcade/skin-art.js');
+      const {animations} = await loadArt(skin);
+      const profile = animations.characters[animations.selectedCharacter];
+      const image = profile.hero ? document.createElement('img') : animations.animationImage(animations.nextHomeBanner());
+      if (profile.hero) image.src = profile.hero;
+      image.className = 'exercise-hero';
+      image.alt = '';
+      await image.decode();
+      if (heading.isConnected) heading.after(image);
+    }).catch(() => {});
   }
   const form = document.createElement('form');
   const label = document.createElement('p'); label.id = 'exercise-pin-label'; label.textContent = 'Enter your exercise PIN';

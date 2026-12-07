@@ -6,10 +6,9 @@ import {generateExercise} from './campaign.js';
 import {createArcadeAudio} from './audio.js';
 import {createQuestionQueue} from './questions.js';
 import {createFlowerCelebration} from '/runtime/flower-celebration.js';
-import {illustratedSkins, illustratedCatalogue, validSkin} from './skins.js';
-import {createCastArt} from './skins/cast-art.js';
+import {rememberArcadeSkin, validSkin} from './skins.js';
+import {loadArt} from './skin-art.js';
 import {characterHero,el,btn} from './character-hero.js';
-import {castPicker} from './skins/cast-picker.js';
 function musicKey(art) {
   return art.skin === 'street-fighter' ? art.animations.selectedCharacter : art.skin;
 }
@@ -17,27 +16,6 @@ const creator = window.parent !== window && new URLSearchParams(location.search)
 function currentSkin() {
   const draft = creator && window.parent.document.querySelector('#arcade-skins input:checked')?.value;
   return validSkin(draft || globalThis.seemathsArcadeSkin) ? draft || globalThis.seemathsArcadeSkin : 'street-fighter';
-}
-async function loadArt(skin) {
-  if (Object.hasOwn(illustratedSkins,skin)) {
-    const {url, characters:cast}=await illustratedCatalogue(skin);
-    const characters={};
-    for (const profile of cast) {
-      const {id,name,poses:files}=profile;
-      const assets={}, poses=[];
-      for (const [i,file] of files.entries()) {
-        const key=id+'-'+i, localURL=new URL(file,url).href;
-        assets[key]={name,kind:'sprite',character:id,localURL,poster:localURL};
-        poses.push(key);
-      }
-      characters[id]={...profile,hero:profile.hero && new URL(profile.hero,url).href,assets,poses,correct:poses,streak:poses.at(-1),nextLevel:poses[0],cleared:poses.at(-1)};
-    }
-    const animations=createCastArt(characters,url,'quode-arcade-'+skin+'-character');
-    return {skin,animations,picker:{createCharacterPicker:(change,hero)=>castPicker(animations,illustratedSkins[skin],change,hero)}};
-  }
-  const base = skin === 'shrek' ? '/assignment-arcade/skins/shrek/' : '/arcade-player/';
-  const [animations, picker] = await Promise.all([import(base + 'animations.js'), import(base + 'character-picker.js')]);
-  return {skin, animations, picker};
 }
 let art = await loadArt(currentSkin());
 while (creator && art.skin !== currentSkin()) art = await loadArt(currentSkin());
@@ -415,5 +393,7 @@ try{
   questions=createQuestionQueue({getState:()=>state,campaign,fetchBatch,save:persist});
   // Events retained in the save can be redelivered by a host; stable IDs make delivery idempotent.
   if(!host)sent=new Set(state.events.map(e=>e.id));
-  showMap();managedIntegration?.status();await persist();
+  showMap();
+  if (host && !creator) rememberArcadeSkin(art.skin);
+  managedIntegration?.status();await persist();
 }catch(error){root.replaceChildren(el('main','fatal',error.message));}
