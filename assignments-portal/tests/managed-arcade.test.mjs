@@ -1,13 +1,61 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { campaignFromRecipe } from '../../public/assignment-arcade/campaign.js';
-import { freshState, present, answer } from '../../public/assignment-arcade/engine.js';
+import { freshState, present, answer, validateState, reconcileBonusRewards } from '../../public/assignment-arcade/engine.js';
 import { createSitNStudyIntegration } from '../../public/assignment-arcade/sitnstudy.js';
 
 const scope='a'.repeat(64);
 const campaign=campaignFromRecipe({player:'arcade',mode:'practice',count:1,levelMin:3,levelMax:3,
   stages:[{quode:'number-decimal_order',title:'Decimal order'}]},'assignment-test');
 const settings={version:1,rules:[{key:'assignment',min:5,max:10},{key:'bonus',min:10,max:20}]};
+
+test('bonus topics pay the normal level range independently, including when upgrading a save',async()=>{
+  const recipe={player:'arcade',mode:'practice',count:2,levelMin:5,levelMax:5,
+    stages:[{quode:'number-decimal_order',title:'Decimals'},{quode:'number-powers_of_ten',title:'Powers of ten'}]};
+  const bonusCampaign=campaignFromRecipe(recipe,'bonus-topics');
+  let state=freshState(bonusCampaign);
+  state.exercises.forEach(exercise=>{exercise.cleared=1;});
+  state.bonus.streaks=[5,3];
+  state.bonus.correct=8;
+  state.rewards.push({id:'bonus-topics:number-decimal_order:0:0:run:initial',coins:6});
+  state.coins=6;
+  state=validateState(structuredClone(state),bonusCampaign);
+  const delivered=[];
+  const range={key:'assignment',min:6,max:8};
+  const integration=createSitNStudyIntegration({getState:()=>state,campaign:bonusCampaign,save:async()=>{},onStatus:()=>{}});
+  const adapter={profileScope:scope,settings:{version:1,rules:[range]},emit:async event=>delivered.push(event)};
+  integration.connect(adapter);
+  await integration.flush();
+  assert.equal(integration.isReady(),true);
+  assert.deepEqual(state.bonus.streaks,[5,3]);
+  assert.equal(state.coins,12);
+  assert.equal(delivered.filter(event=>event.type==='reward-earned').length,1);
+  integration.connect(adapter);
+  await integration.flush();
+  assert.equal(state.coins,12);
+  present(state,1,{},'four');answer(state,true,'1');
+  await integration.flush();
+  assert.equal(state.coins,12);
+  present(state,1,{},'five');assert.equal(answer(state,true,'1').cleared,true);
+  await integration.flush();
+  const awards=delivered.filter(event=>event.type==='reward-earned');
+  assert.equal(awards.length,2);
+  assert.equal(new Set(awards.map(award=>award.rewardId)).size,2);
+  assert.ok(awards.every(award=>award.ruleKey==='assignment'&&award.level===5&&award.coins===6));
+  assert.deepEqual(state.bonus.streaks,[5,5]);
+  assert.equal(state.coins,18);
+});
+
+test('a bonus already completed under the old payout keeps its original coins',()=>{
+  const state=freshState(campaign);
+  state.bonus.streaks=[5];
+  state.bonus.done=true;
+  state.coins=10;
+  state.rewards=[{id:'assignment-test:bonus',coins:10}];
+  reconcileBonusRewards(validateState(state,campaign));
+  assert.equal(state.rewards.length,1);
+  assert.equal(state.coins,10);
+});
 
 test('managed assignments use configured ranges and durable, retryable wallet events',async()=>{
   const state=freshState(campaign), delivered=[];
@@ -116,4 +164,21 @@ test('a stale managed window cannot roll back a finished level or a parent reset
   await reopened.save({exercises:[{cleared:0}],managedResetId:'next'});
   await assert.rejects(current.save(completed),/changed in another window/);
   assert.equal(open().load().managedResetId,'next');
+});
+
+test('a stage completes after all selected levels, regardless of order', () => {
+  const assignment = {...campaign, questionOrder:'any', levels:['low','medium'], levelNumbers:[2,4]};
+  const state = freshState(assignment);
+  state.managedRewards = true;
+  for (const levelIndex of [1, 0]) {
+    for (let index = 0; index < 5; index++) {
+      present(state, 0, {}, crypto.randomUUID(), levelIndex);
+      answer(state, true, '2');
+    }
+  }
+  const completions = state.events.filter(entry => entry.type === 'level-completed');
+  assert.deepEqual(completions.map(entry => [entry.level, entry.stageCompleted]), [[4,false],[2,true]]);
+  assert.deepEqual(state.events.filter(entry => entry.type === 'question-answered' && 'stageCompleted' in entry)
+    .map(entry => entry.stageCompleted), [false,true]);
+  assert.equal(state.events.filter(entry => entry.type === 'reward-earned').length, 2);
 });

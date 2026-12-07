@@ -1,6 +1,6 @@
 import {createLevelCalculator} from '/runtime/level-calculator.js';
 import {createSitNStudyIntegration,resetManagedState} from './sitnstudy.js';
-import {freshState,canPlay,firstOpenLevel,levelDone,currentRuns,currentReportStreak,stageIndex,selectStage,chooseType,present,help,answer,event,localStore,validateState,rewardSettings} from './engine.js';
+import {freshState,canPlay,firstOpenLevel,levelDone,currentRuns,currentReportStreak,stageIndex,selectStage,chooseType,present,help,answer,event,localStore,validateState,rewardSettings,reconcileBonusRewards} from './engine.js';
 import {mountQuestionnaire} from '/runtime/questionnaire.js';
 import {generateExercise} from './campaign.js';
 import {createArcadeAudio} from './audio.js';
@@ -146,7 +146,17 @@ function askParentPin(){
   form.append(label,input,submit,cancel);form.onsubmit=e=>{e.preventDefault();if(input.value==='1978'){dialog.close();parents();}else{input.value='';input.setAttribute('aria-invalid','true');input.setAttribute('aria-label','Incorrect PIN. Try again');input.focus();}};
   dialog.append(form);root.append(dialog);dialog.addEventListener('close',()=>dialog.remove());dialog.showModal();input.focus();
 }
-function rewardBadge(module){if(managedBySitNStudy)return null;const prefix=`${campaign.id}:${module}${module==='bonus'?'':':'}`,award=state.rewards.filter(r=>module==='bonus'?r.id===prefix:r.id.startsWith(prefix)).at(-1);if(!award)return null;const badge=el('span','stage-earned',`+${award.coins} ◈`);badge.setAttribute('aria-label',`Last level reward: ${award.coins} coins`);return badge;}
+function rewardBadge(module){
+  if(managedBySitNStudy)return null;
+  const prefix=`${campaign.id}:${module}`;
+  const rewards=state.rewards.filter(reward=>reward.id.startsWith(prefix+':') || reward.id===prefix);
+  const bonus=module==='bonus';
+  const coins=bonus?rewards.reduce((total,reward)=>total+reward.coins,0):rewards.at(-1)?.coins;
+  if(!coins)return null;
+  const badge=el('span','stage-earned',`+${coins} ◈`);
+  badge.setAttribute('aria-label',`${bonus?'Bonus rewards':'Last level reward'}: ${coins} coins`);
+  return badge;
+}
 function glove(){const image=art.animations.frozenPose(art.animations.slots.cleared);image.className='level-glove';return image;}
 function showMap(){runGeneration++;busy=false;screen='map';audio.setCharacter(musicKey(art));audio.setScene('arena');root.dataset.music=audio.scene;const main=shell();
   main.append(el('h1','sr-only',campaign.title),characterHero(art,showMap));
@@ -247,7 +257,31 @@ async function play(stage,requestedLevel){
   }catch(error){if(generation!==runGeneration)return;const main=shell();main.append(el('h1','','The arena is taking a breather'),el('p','',error.message),btn('Try again',()=>play(stage,requestedLevel)));}finally{if(generation===runGeneration)busy=false;}
 }
 function renderHUD(container){
-  container.replaceChildren();const a=state.active,count=a.bonus?state.bonus.streaks[a.type]:levelDone(state.exercises[a.type],a.level)?5:currentReportStreak(state,a);
+  const previousCounts=Array.from(container.children,box=>box.dataset.streak);
+  container.replaceChildren();
+  const a=state.active;
+  container.classList.toggle('bonus-streak-grid',a.bonus);
+  if(a.bonus){
+    container.setAttribute('role','group');
+    container.setAttribute('aria-label','Bonus topic streaks');
+    state.bonus.streaks.forEach((count,type)=>{
+      const complete=count===5;
+      const box=el('div','bonus-streak-box');
+      const label=`${campaign.exercises[type].name}: ${complete?'complete':`${count} of 5`}`;
+      box.dataset.streak=String(count);
+      box.setAttribute('role','img');
+      box.setAttribute('aria-label',label);
+      box.title=label;
+      box.classList.toggle('current',type===a.type);
+      box.classList.toggle('complete',complete);
+      box.classList.toggle('changed',previousCounts[type]!==undefined&&previousCounts[type]!==box.dataset.streak);
+      if(complete)box.append(art.animations.frozenPose(pose(type)));
+      else box.textContent=count;
+      container.append(box);
+    });
+    return;
+  }
+  const count=levelDone(state.exercises[a.type],a.level)?5:currentReportStreak(state,a);
   container.setAttribute('role','img');container.setAttribute('aria-label',`Streak: ${count} of 5`);
   for(let i=0;i<5;i++){
     const figure=el('span',`streak-figure ${i<count?'filled':'shadow'}`);
@@ -322,9 +356,9 @@ function rewardEditor(){
     track.onpointermove=move;track.onpointerup=track.onpointercancel=()=>{dragging=null;};paint();
     form.append(line);fields.push({type,inputs});
   }
-  campaign.exercises.forEach((x,i)=>row(x.name,settings.standard[i],i));row('Final bonus',settings.bonus,-1);
+  campaign.exercises.forEach((x,i)=>row(x.name,settings.standard[i],i));
   const save=el('button','button primary','Save');save.type='submit';const actions=el('div','reward-actions');actions.append(save);form.append(actions);
-  form.onsubmit=async e=>{e.preventDefault();const replacement=structuredClone(settings);for(const field of fields){const [min,max]=field.inputs.map(input=>Number(input.value));const range={min,max};if(field.type<0)replacement.bonus=range;else replacement.standard[field.type]=range;}
+  form.onsubmit=async e=>{e.preventDefault();const replacement=structuredClone(settings);for(const field of fields){const [min,max]=field.inputs.map(input=>Number(input.value));replacement.standard[field.type]={min,max};}
     state.rewardSettings=replacement;if(await persist()){save.textContent='✓';setTimeout(()=>{if(save.isConnected)save.textContent='Save';},1200);}
   };section.append(form);return section;
 }
@@ -377,7 +411,7 @@ try{
     globalThis.quodeArcadeIntegration={connect:managedIntegration.connect};
     managedIntegration.connect(managedAdapter);
     window.dispatchEvent(new Event('quode-arcade-ready'));
-  }
+  }else reconcileBonusRewards(state);
   questions=createQuestionQueue({getState:()=>state,campaign,fetchBatch,save:persist});
   // Events retained in the save can be redelivered by a host; stable IDs make delivery idempotent.
   if(!host)sent=new Set(state.events.map(e=>e.id));

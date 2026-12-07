@@ -33,3 +33,62 @@ body.assignment-arcade{margin:0;background:#14152b;color:#f7f8ff}
 .assignment-arcade .level-choice:disabled{cursor:default;opacity:.42}
 .assignment-arcade .level-choice.cleared{background:var(--accent);color:#171624;opacity:1}
 .assignment-arcade .fighter-gif.still-pose{visibility:visible}
+
+.assignment-arcade .streak-hud.hud.bonus-streak-grid{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  width:100%;
+  max-width:none;
+}
+.assignment-arcade .bonus-streak-box{
+  position:relative;
+  display:grid;
+  place-items:center;
+  width:clamp(24px,4vw,42px);
+  aspect-ratio:1;
+  overflow:hidden;
+  border:1px solid #8b89a5;
+  border-radius:7px;
+  background:#262640;
+  color:#fff;
+  font-size:clamp(14px,2.3vw,20px);
+  font-weight:800;
+  font-variant-numeric:tabular-nums;
+}
+.assignment-arcade .bonus-streak-box.current:not(.complete){
+  border-color:#ffe091;
+  background:#67451d;
+  box-shadow:0 0 9px #ffc7537a,inset 0 0 8px #ffc7533b;
+}
+.assignment-arcade .bonus-streak-box.current::after{
+  content:"";
+  position:absolute;
+  top:3px;
+  right:3px;
+  width:5px;
+  aspect-ratio:1;
+  border-radius:50%;
+  background:#ffeca7;
+  box-shadow:0 0 6px 2px #ffcc51;
+}
+.assignment-arcade .bonus-streak-box.complete{
+  border-color:transparent;
+  background:transparent;
+}
+.assignment-arcade .bonus-streak-box.changed{
+  animation:bonus-streak-flash 950ms ease-out;
+}
+@keyframes bonus-streak-flash{
+  0%,20%{filter:brightness(1.5) drop-shadow(0 0 6px #ffd571)}
+  100%{filter:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .assignment-arcade .bonus-streak-box.changed{animation:none}
+}
+.assignment-arcade .bonus-streak-box img,
+.assignment-arcade .bonus-streak-box canvas{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
