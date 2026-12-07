@@ -90,7 +90,15 @@ export async function buildQuodes(output) {
     // Preserve them explicitly rather than rolling them back during migration.
     // Keep additional engine imports introduced by newer Quode players.
     for (const target of ['runtime/arcade/app.js','arcade-player/app.js']) {
-      const app=await readFile(path.join(output,target),'utf8');
+      // The Quode-sourced standalone player also renders the save icon.
+      const app=(await readFile(path.join(output,target),'utf8'))
+        .replace(',saved=true;', ';')
+        .replace(';saved=false;status();', ';')
+        .replace(';saved=true;status();', ';')
+        .replace('catch(error){saved=false;status();message(', 'catch(error){message(')
+        .replace('Keep this tab open and retry.', 'Keep this tab open.')
+        .replace(/^function status\(\)\{.*#save-error.*\}\n/m, '')
+        .replace(/^  const save=btn\('↻'.*'save-error icon-button'.*return main;$/m, '  return main;');
       const imports=/import \{([^}]+)\} from '\.\/engine\.js';/;
       if(!imports.test(app))throw Error('Missing Arcade engine import in '+target);
       const play = 'function renderPlay(){';
