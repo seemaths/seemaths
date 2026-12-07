@@ -68,6 +68,11 @@ export async function buildQuodes(output) {
     if (!questionnaire.includes(card)) throw Error('Question level integration changed');
     await write('runtime/questionnaire.js', questionnaire.replace(card, card + "\n    card.dataset.level = question.level ?? '';"));
     let player = await readFile(path.join(output,'runtime/seemaths-player.js'),'utf8');
+    const practiceState = 'initialState:attempt.state,tryAnother,onStateChange:state=>{';
+    if (!player.includes(practiceState)) throw Error('Practice state integration changed');
+    const practiceComplete = "root.toggleAttribute('data-practice-complete', attempt.recipe.mode === 'practice' && state.answers.length === attempt.recipe.count && state.answers.every(answer => answer.correct));";
+    player = player.replace(practiceState, 'questionOrder:attempt.recipe.questionOrder,' + practiceState +
+      (player.includes(practiceComplete) ? '' : '\n        ' + practiceComplete + '\n        '));
     player = player.replace('readRecipe(search = location.search)', 'readRecipe(search = globalThis.seemathsExerciseSearch || location.search)')
       .replace('new URLSearchParams(location.search), id=', 'new URLSearchParams(globalThis.seemathsExerciseSearch || location.search), id=')
       .replace('const currentURL=()=>{', 'const currentURL=()=>{if(globalThis.seemathsExercisePath)return;')
