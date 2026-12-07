@@ -150,9 +150,10 @@ export function answer(state,correct,value) {
   }
   const streakRuns=currentRuns(state,a,result.cleared);
   const reportStreak=currentReportStreak(state,a);
-  event(state,'question-answered',{questionId:a.id,module:exercise.id,level:levelNumber(state,a.level),bonus:a.bonus,correct,independent,helped:a.help,streakRuns,currentStreak:reportStreak===5 ? 0 : reportStreak,value});
-  if(result.cleared)event(state,'level-completed',{module:exercise.id,level:levelNumber(state,a.level),bonus:a.bonus,coins:result.reward,streakRuns,currentStreak:0});
-  if(result.cleared&&(a.bonus||exercise.cleared===levelCount(state)))event(state,'exercise-ended',{module:a.bonus?'bonus':exercise.id,completed:true,streakRuns});
+  const stageCompleted=result.cleared&&(a.bonus||exercise.cleared===levelCount(state));
+  event(state,'question-answered',{questionId:a.id,module:exercise.id,level:levelNumber(state,a.level),bonus:a.bonus,...(result.cleared?{stageCompleted}:{}),correct,independent,helped:a.help,streakRuns,currentStreak:reportStreak===5 ? 0 : reportStreak,value});
+  if(result.cleared)event(state,'level-completed',{module:exercise.id,level:levelNumber(state,a.level),bonus:a.bonus,stageCompleted,coins:result.reward,streakRuns,currentStreak:0});
+  if(stageCompleted)event(state,'exercise-ended',{module:a.bonus?'bonus':exercise.id,completed:true,streakRuns});
   return result;
 }
 export function localStore(key) {

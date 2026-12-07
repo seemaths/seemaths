@@ -117,3 +117,20 @@ test('a stale managed window cannot roll back a finished level or a parent reset
   await assert.rejects(current.save(completed),/changed in another window/);
   assert.equal(open().load().managedResetId,'next');
 });
+
+test('a stage completes after all selected levels, regardless of order', () => {
+  const assignment = {...campaign, questionOrder:'any', levels:['low','medium'], levelNumbers:[2,4]};
+  const state = freshState(assignment);
+  state.managedRewards = true;
+  for (const levelIndex of [1, 0]) {
+    for (let index = 0; index < 5; index++) {
+      present(state, 0, {}, crypto.randomUUID(), levelIndex);
+      answer(state, true, '2');
+    }
+  }
+  const completions = state.events.filter(entry => entry.type === 'level-completed');
+  assert.deepEqual(completions.map(entry => [entry.level, entry.stageCompleted]), [[4,false],[2,true]]);
+  assert.deepEqual(state.events.filter(entry => entry.type === 'question-answered' && 'stageCompleted' in entry)
+    .map(entry => entry.stageCompleted), [false,true]);
+  assert.equal(state.events.filter(entry => entry.type === 'reward-earned').length, 2);
+});
