@@ -61,7 +61,7 @@ if (creator) window.addEventListener('seemaths-skin-change', async () => {
 const root=document.querySelector('#game');
 root.dataset.skin=art.skin;
 let managedIntegration;
-let state,campaign,store,questions,screen='map',busy=false,feedback,saveChain=Promise.resolve(),sent=new Set(),saved=true;
+let state,campaign,store,questions,screen='map',busy=false,feedback,saveChain=Promise.resolve(),sent=new Set();
 const audio=createArcadeAudio(musicKey(art));
 const celebration=createFlowerCelebration({isMuted:()=>audio.muted});
 let runGeneration=0;
@@ -106,14 +106,13 @@ function recordClear(a){
 }
 async function persist(deliver=true){
   accrueTime();
-  const snapshot=structuredClone(state);saved=false;status();
+  const snapshot=structuredClone(state);
   const job=saveChain.catch(()=>{}).then(async()=>{
-    await store.save(snapshot);saved=true;status();
+    await store.save(snapshot);
     for(const e of snapshot.events){if(sent.has(e.id))continue;console.info('[QuodeArcade]',JSON.stringify(e));try{await host?.emit?.(e);sent.add(e.id);}catch{ /* The saved event ledger allows host replay and deduplication. */ }}
   });saveChain=job;
-  try{await job;if(deliver)void managedIntegration?.flush();return true;}catch(error){saved=false;status();message(`Progress could not be saved: ${error.message}. Keep this tab open and retry.`,true);return false;}
+  try{await job;if(deliver)void managedIntegration?.flush();return true;}catch(error){message(`Progress could not be saved: ${error.message}. Keep this tab open.`,true);return false;}
 }
-function status(){const n=document.querySelector('#save-error');if(n)n.hidden=saved;}
 function message(text,error=false){if(feedback){feedback.textContent=text;feedback.className=error?'feedback error':'feedback';}}
 const updateCalculator = createLevelCalculator();
 function shell(){
@@ -135,7 +134,7 @@ function shell(){
   root.append(header);
   const main=el('main','main');root.append(main);
   const speaker=btn('',()=>{audio.toggle();if(audio.muted)celebration.silence();updateSpeaker(speaker);if(!audio.muted)audio.click();},'speaker icon-button');updateSpeaker(speaker);root.append(speaker);
-  const save=btn('↻',()=>persist(),'save-error icon-button');save.id='save-error';save.setAttribute('aria-label','Save failed. Retry');save.hidden=saved;root.append(save);return main;
+  return main;
 }
 function updateSpeaker(button){button.setAttribute('aria-label',audio.muted?'Turn sound on':'Turn sound off');button.setAttribute('aria-pressed',String(!audio.muted));button.innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/>${audio.muted?'<path d="m16 9 6 6m0-6-6 6"/>':'<path d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>'}</svg>`;}
 function askParentPin(){
