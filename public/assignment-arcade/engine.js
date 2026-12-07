@@ -59,7 +59,30 @@ export function rewardSettings(state){
   }
   return settings;
 }
-export function rewardRange(state,type,level,bonus=false){const settings=rewardSettings(state);return bonus?settings.bonus:settings.standard[type];}
+export function rewardRange(state,type){return rewardSettings(state).standard[type];}
+function awardLevel(state,active,correctCount){
+  const {type,level,bonus,id:questionId}=active;
+  const exercise=state.exercises[type],range=rewardRange(state,type);
+  const run=state.managedRewards?`:run:${state.managedResetId || 'initial'}`:'';
+  const rewardId=`${state.campaign}:${bonus?'bonus:':''}${exercise.id}:${level}${run}`;
+  if(state.rewards.some(reward=>reward.id===rewardId))return 0;
+  const coins=Math.min(range.max,Math.round(range.min*correctCount/5));
+  state.coins+=coins;
+  state.rewards.push({id:rewardId,coins,at:new Date().toISOString()});
+  event(state,'reward-earned',{rewardId,ruleKey:state.managedRuleKeys?.[type] || exercise.id,coins,questionId,
+    ...(bonus?{bonus:true,module:exercise.id,level:levelNumber(state,level)}:{})});
+  return coins;
+}
+function awardBonusTopic(state,type){
+  const module=state.exercises[type].id;
+  const answers=state.events.filter(entry=>entry.type==='question-answered'&&entry.bonus&&entry.module===module&&entry.independent&&entry.correct);
+  return awardLevel(state,{type,level:levelCount(state)-1,bonus:true,id:answers.at(-1)?.questionId},Math.max(5,answers.length));
+}
+export function reconcileBonusRewards(state){
+  // Completed rounds from older players have already received their finale payout.
+  if(state.bonus.done)return;
+  state.bonus.streaks.forEach((count,type)=>{if(count===5)awardBonusTopic(state,type);});
+}
 export function freshState(campaign) {
   return {schema:1,campaign:campaign.id,questionOrder:campaign.questionOrder,attemptId:uid(),createdAt:Date.now(),levelCount:campaign.levels.length,levelNumbers:campaign.levelNumbers,coins:0,rewards:[],events:[],seen:[],active:null,
     rewardSettings:{defaultsVersion:2,standard:campaign.exercises.map(()=>({min:5,max:10})),bonus:{min:10,max:20}},
@@ -128,30 +151,22 @@ export function answer(state,correct,value) {
   if(correct)a.resolved=true;
   const result={correct,independent,reward:0,cleared:false};
   if(correct&&independent){
-    if(a.bonus&&state.bonus.streaks[a.type]===5)recordRun(state,a,5);
-    if(a.bonus&&state.bonus.streaks.every(n=>n===5)){
-      state.bonus.done=true;result.cleared=true;
-      const range=rewardRange(state,a.type,a.level,true);
-      result.reward=Math.min(range.max,Math.round(range.min*state.bonus.correct/(5*state.exercises.length)));
+    if(a.bonus&&state.bonus.streaks[a.type]===5){
+      recordRun(state,a,5);
+      state.bonus.done=state.bonus.streaks.every(n=>n===5);
+      result.cleared=state.bonus.done;
     }else if(!a.bonus&&progress.streak===5){
       recordRun(state,a,5);
       if(exercise.levels)progress.done=true;
       exercise.cleared++;progress.streak=0;result.cleared=true;
-      const range=rewardRange(state,a.type,a.level);
-      result.reward=Math.min(range.max,Math.round(range.min*exercise.counts[a.level]/5));
-    }
-    if(result.reward){
-      const id=`${state.campaign}:${a.bonus?'bonus':`${exercise.id}:${a.level}`}${state.managedRewards ? `:run:${state.managedResetId || 'initial'}` : ''}`;
-      if(!state.rewards.some(r=>r.id===id)){
-        state.coins+=result.reward;state.rewards.push({id,coins:result.reward,at:new Date().toISOString()});
-        event(state,'reward-earned',{rewardId:id,ruleKey:a.bonus?'bonus':(state.managedRuleKeys?.[a.type] || exercise.id),coins:result.reward,questionId:a.id});
-      }
+      result.reward=awardLevel(state,a,exercise.counts[a.level]);
     }
   }
   const streakRuns=currentRuns(state,a,result.cleared);
   const reportStreak=currentReportStreak(state,a);
   const stageCompleted=result.cleared&&(a.bonus||exercise.cleared===levelCount(state));
   event(state,'question-answered',{questionId:a.id,module:exercise.id,level:levelNumber(state,a.level),bonus:a.bonus,...(result.cleared?{stageCompleted}:{}),correct,independent,helped:a.help,streakRuns,currentStreak:reportStreak===5 ? 0 : reportStreak,value});
+  if(correct&&independent&&a.bonus&&state.bonus.streaks[a.type]===5)result.reward=awardBonusTopic(state,a.type);
   if(result.cleared)event(state,'level-completed',{module:exercise.id,level:levelNumber(state,a.level),bonus:a.bonus,stageCompleted,coins:result.reward,streakRuns,currentStreak:0});
   if(stageCompleted)event(state,'exercise-ended',{module:a.bonus?'bonus':exercise.id,completed:true,streakRuns});
   return result;

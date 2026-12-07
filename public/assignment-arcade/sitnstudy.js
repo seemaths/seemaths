@@ -1,6 +1,6 @@
 // A late-attach bridge lets the separately shipped injection own wallet access.
 // Standalone Arcade never uses this bridge or changes its parent settings.
-import {freshState,currentRuns,currentReportStreak,levelNumber} from './engine.js';
+import {freshState,currentRuns,currentReportStreak,levelNumber,reconcileBonusRewards,rewardSettings} from './engine.js';
 
 export function resetManagedState(state,campaign,resetId){
   const done=new Set(state.snsDeliveredIds||[]),next=freshState(campaign);
@@ -70,7 +70,7 @@ export function createSitNStudyIntegration({getState,campaign,save,onStatus,onRe
     adapter=next;
     const settings=next.settings;
     const rules=Array.isArray(settings?.rules)?settings.rules:[];
-    const ranges=[...campaign.exercises.map(stage=>rules.find(rule=>rule.key===stage.quode) || rules.find(rule=>rule.key==='assignment')),rules.find(rule=>rule.key==='bonus')];
+    const ranges=campaign.exercises.map(stage=>rules.find(rule=>rule.key===stage.quode) || rules.find(rule=>rule.key==='assignment'));
     ready=settings?.version===1&&ranges.every(range=>range&&Number.isInteger(range.min)&&Number.isInteger(range.max)&&range.min>=1&&range.max>=range.min&&range.max<=9999);
     if(ready){
       const resetId=settings.resetId||state.managedResetId||'initial';
@@ -93,9 +93,10 @@ export function createSitNStudyIntegration({getState,campaign,save,onStatus,onRe
     const state=getState();
     state.managedResetId=next.settings.resetId||state.managedResetId||'initial';
     state.managedRewards=true;state.managedRewardScope=next.profileScope;
-    state.managedRuleKeys=ranges.slice(0,-1).map(range=>range.key);
-    state.rewardSettings={defaultsVersion:2,standard:ranges.slice(0,-1).map(({min,max})=>({min,max})),bonus:{min:ranges.at(-1).min,max:ranges.at(-1).max}};
-    ready=true;error='';resumePending=true;notify();void save(false).then(flush);
+    state.managedRuleKeys=ranges.map(range=>range.key);
+    rewardSettings(state).standard=ranges.map(({min,max})=>({min,max}));
+    reconcileBonusRewards(state);
+    ready=true;error='';resumePending=true;notify();void save(false).then(saved=>{if(saved!==false)return flush();});
   }
   return {connect,flush,retry:()=>!ready&&adapter?connect(adapter):flush(),isReady:()=>ready,status:notify};
 }
