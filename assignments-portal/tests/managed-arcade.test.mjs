@@ -3,11 +3,46 @@ import assert from 'node:assert/strict';
 import { campaignFromRecipe } from '../../public/assignment-arcade/campaign.js';
 import { freshState, present, answer, validateState, reconcileBonusRewards } from '../../public/assignment-arcade/engine.js';
 import { createSitNStudyIntegration } from '../../public/assignment-arcade/sitnstudy.js';
+import { recordBonusStreaks } from '../../public/assignment-arcade/checkpoints.js';
+import { stageBars } from '../static/arcade-bars.js';
 
 const scope='a'.repeat(64);
 const campaign=campaignFromRecipe({player:'arcade',mode:'practice',count:1,levelMin:3,levelMax:3,
   stages:[{quode:'number-decimal_order',title:'Decimal order'}]},'assignment-test');
 const settings={version:1,rules:[{key:'assignment',min:5,max:10},{key:'bonus',min:10,max:20}]};
+
+test('each completed bonus streak records its own checkpoint and fills its question box',()=>{
+  const recipe={player:'arcade',mode:'practice',count:10,levelMin:5,levelMax:5,
+    stages:Array.from({length:10},(_,index)=>({quode:'number-decimal_order',title:'Question '+(index+1)}))};
+  const game=campaignFromRecipe(recipe,'bonus-checkpoints');
+  const state=freshState(game);
+  state.activeMillis=85000;
+  state.exercises.forEach(exercise=>{exercise.cleared=1;});
+  state.exercises[6].timing={bonus:{ms:65000,known:true,helped:true}};
+  state.bonus.streaks[6]=4;
+  recordBonusStreaks(state,5);
+  assert.equal(state.checkpoints,undefined);
+  present(state,6,{answer:'1'},'first');
+  answer(state,true,'1');
+  recordBonusStreaks(state,5);
+  assert.equal(state.bonus.done,false);
+  assert.deepEqual(state.checkpoints['bonus-7'],{
+    index:7,level:5,bonus:true,bonusStreak:true,helped:true,seconds:65,activeSeconds:85,
+  });
+  state.bonus.streaks[2]=5;
+  recordBonusStreaks(state,5);
+  assert.equal(state.checkpoints['bonus-3'].seconds,null);
+  assert.equal(Object.keys(state.checkpoints).length,2);
+  const student={id:'child',number:1,answers:recipe.stages.map((_,index)=>{
+    const bonusStreak=state.checkpoints['bonus-'+(index+1)];
+    return {index:index+1,correct:true,...(bonusStreak?{bonusStreak}:{})};
+  })};
+  const bars=stageBars(recipe,student,String);
+  const bonus=bars.slice(bars.indexOf('bonus-stage-item'));
+  assert.equal((bonus.match(/class="bonus-segment/g)||[]).length,10);
+  assert.match(bonus,/bonus-segment assisted"[^>]+title="Bonus streak 7, Question 7\. Used Help Me/);
+  assert.match(bonus,/bonus-segment completed"[^>]+title="Bonus streak 3, Question 3\. Completed/);
+});
 
 test('bonus topics pay the normal level range independently, including when upgrading a save',async()=>{
   const recipe={player:'arcade',mode:'practice',count:2,levelMin:5,levelMax:5,

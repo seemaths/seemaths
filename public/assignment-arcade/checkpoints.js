@@ -1,3 +1,21 @@
+export function recordBonusStreaks(state, level) {
+  state.bonus.streaks.forEach((count, type) => {
+    if (count !== 5) return;
+    const index = type + 1, key = 'bonus-' + index;
+    const checkpoints = state.checkpoints ||= {};
+    if (checkpoints[key]) return;
+    const exercise = state.exercises[type];
+    const timing = exercise.timing?.bonus;
+    const helped = timing?.helped || state.events.some(event =>
+      event.type === 'help-entered' && event.bonus && event.module === exercise.id);
+    checkpoints[key] = {
+      index, level, bonus:true, bonusStreak:true, helped,
+      seconds:timing?.known ? Math.min(604800, Math.floor(timing.ms / 1000)) : null,
+      activeSeconds:Math.min(604800, Math.floor(state.activeMillis / 1000)),
+    };
+  });
+}
+
 // Each cleared level has its own durable outbox entry. Two tabs completing
 // different stages offline cannot overwrite one another's pending uploads.
 export function levelUploader(student, storageKey, endExercise, saveDeadline) {

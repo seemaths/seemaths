@@ -396,6 +396,37 @@ def test_any_order_last_difficulty_does_not_finish_stage_early(portal):
     assert set(row['levels']) == {'2', '3', '4'}
 
 
+def test_bonus_streaks_sync_separately_and_finish_after_the_last_one(portal):
+    client, now, _ = portal
+    count = 10
+    stages = [{'quode': 'geometry-solid_views_2', 'title': f'Views {i}'} for i in range(1, count + 1)]
+    item = assignment(client, player='arcade', count=count, levelMin=5, levelMax=5, stages=stages)
+    learner, auth = student(client, item)
+    base = f"/api/assignments/{item['id']}"
+    path = f"{base}/students/{learner['id']}/level"
+    body = dict(index=7, level=5, seconds=70, activeSeconds=90, helped=True, bonus=True,
+                bonusStreak=True, attemptId=str(uuid4()))
+    assert client.put(path, json={**body, 'bonus': False}, headers=auth).status_code == 422
+    assert client.put(path, json={**body, 'index': 11}, headers=auth).status_code == 422
+    db_state = client.put(path, json=body, headers=auth).json()
+    assert db_state['completedAt'] is None
+    assert db_state['answers'][0]['bonusStreak'] == {'seconds': 70, 'helped': True}
+    assert db_state['answers'][0]['correct'] is None
+    assert client.put(path, json=body, headers=auth).json() == db_state
+    view = client.get(base+'/manage', headers=manage(item)).json()
+    assert view['students'][1]['answers'] == db_state['answers']
+    normal = client.put(path, json={**body, 'bonus': False, 'bonusStreak': False, 'helped': False}, headers=auth).json()
+    assert normal['answers'][0]['levels']['5']['helped'] is False
+    assert normal['answers'][0]['bonusStreak']['helped'] is True
+    others = [i for i in reversed(range(1, count + 1)) if i != 7]
+    for index in others:
+        now[0] += 1
+        saved = client.put(path, json={**body, 'index': index, 'helped': False}, headers=auth).json()
+        assert (saved['completedAt'] is not None) == (index == others[-1])
+    assert len([stage for stage in saved['answers'] if 'bonusStreak' in stage]) == count
+    assert saved['completedAt'] == now[0]
+
+
 def test_creator_zero_is_private_and_tracks_answers(portal):
     client, _, db = portal
     item = assignment(client, questionOrder='sequential')
