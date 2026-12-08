@@ -97,6 +97,7 @@ class LevelCheckpoint(StrictModel):
     activeSeconds: int = Field(ge=0, le=604800, strict=True)
     helped: bool = Field(strict=True)
     bonus: bool = Field(strict=True)
+    bonusStreak: bool = Field(default=False, strict=True)
     attemptId: UUID
 
 
@@ -107,7 +108,37 @@ class Closing(StrictModel):
 class Publication(StrictModel):
     recipe: CreateRecipe
     progress: Progress
-    checkpoints: list[LevelCheckpoint] = Field(default_factory=list, max_length=496)
+    checkpoints: list[LevelCheckpoint] = Field(default_factory=list, max_length=595)
+
+
+def valid_arcade_checkpoint(recipe: dict, point: LevelCheckpoint) -> bool:
+    return (recipe.get('player') == 'arcade' and point.index <= recipe['count']
+            and recipe['levelMin'] <= point.level <= recipe['levelMax']
+            and (not point.bonusStreak or (point.bonus and point.level == recipe['levelMax'])))
+
+
+def record_arcade_checkpoint(answers: dict, point: LevelCheckpoint, recipe: dict, played_at: int) -> bool:
+    stage = answers.setdefault(point.index, Answer(index=point.index).model_dump())
+    record = dict(seconds=point.seconds, helped=point.helped)
+    if point.bonusStreak:
+        if 'bonusStreak' in stage:
+            return False
+        stage['bonusStreak'] = record
+        return True
+    levels = stage.setdefault('levels', {})
+    key = str(point.level)
+    if key in levels:
+        return False
+    levels[key] = record
+    stage['lastPlayedAt'] = max(stage.get('lastPlayedAt') or 0, played_at)
+    stage['helped'] |= point.helped
+    if all(str(level) in levels for level in range(recipe['levelMin'], recipe['levelMax'] + 1)):
+        stage['correct'] = True
+    return True
+
+
+def all_bonus_streaks_complete(answers: dict, count: int) -> bool:
+    return sum('bonusStreak' in stage for stage in answers.values()) == count
 
 
 def digest(value: str) -> str:
@@ -308,20 +339,16 @@ def create_app(database_url=None, now=None, rate_secret=None):
                 answers = {a.index: a.model_dump(exclude_none=False) for a in progress.answers}
                 if len(answers) != len(progress.answers) or any(i > recipe.count for i in answers):
                     raise HTTPException(422, 'Invalid preview question.')
+                recipe_data = recipe.model_dump()
                 for cp in publication.checkpoints:
-                    if recipe.player != 'arcade' or cp.index > recipe.count or not recipe.levelMin <= cp.level <= recipe.levelMax or str(cp.attemptId) != identifier:
+                    if not valid_arcade_checkpoint(recipe_data, cp) or str(cp.attemptId) != identifier:
                         raise HTTPException(422, 'Invalid preview level.')
-                    if cp.bonus:
-                        continue
-                    a = answers.setdefault(cp.index, Answer(index=cp.index).model_dump())
-                    a.setdefault('levels', {})[str(cp.level)] = {'helped': cp.helped, 'seconds': cp.seconds}
-                    a['helped'] |= cp.helped
-                    a['lastPlayedAt'] = max(a.get('lastPlayedAt') or 0, cp.lastPlayedAt or 0)
-                    if len(a['levels']) == recipe.levelMax - recipe.levelMin + 1:
-                        a['correct'] = True
+                    if not cp.bonus or cp.bonusStreak:
+                        record_arcade_checkpoint(answers, cp, recipe_data, cp.lastPlayedAt or 0)
+                completed = progress.completed or all_bonus_streaks_complete(answers, recipe.count)
                 tx.execute('UPDATE participants SET answers=?,revision=?,active_seconds=?,completed_at=? WHERE id=?',
                            (json.dumps(list(answers.values())), progress.revision, progress.activeSeconds,
-                            created if progress.completed else None, identifier))
+                            created if completed else None, identifier))
             result = public(assignment(tx, identifier, count_students=True))
         return {**result, **({'managementToken': credential, 'creatorKey': creator_key} if expose_management else {})}
 
@@ -474,7 +501,7 @@ def create_app(database_url=None, now=None, rate_secret=None):
                     played = answer.get('lastPlayedAt')
                     if played is not None or changed:
                         now_ms = int(clock() * 1000)
-                        merged['lastPlayedAt'] = max(old.get('lastPlayedAt', 0), min(played or now_ms, now_ms))
+                        merged['lastPlayedAt'] = max(old.get('lastPlayedAt') or 0, min(played or now_ms, now_ms))
             answers=[outcomes[index] for index in sorted(outcomes)]
             # A conditional UPDATE also protects against simultaneous requests on PostgreSQL.
             updated = tx.execute('UPDATE participants SET answers=?,revision=?,updated_at=?,completed_at=?,attempt_id=?,active_seconds=CASE WHEN active_seconds>? THEN active_seconds ELSE ? END '
@@ -492,32 +519,25 @@ def create_app(database_url=None, now=None, rate_secret=None):
             row, student = get_student(tx, assignment_id, participant_id, request, lock=True)
             rate(tx, 'level:'+student['id'], 120, 60)
             recipe = json.loads(row['recipe'])
-            if (recipe.get('player') != 'arcade' or body.index > recipe['count']
-                    or not recipe['levelMin'] <= body.level <= recipe['levelMax']):
+            if not valid_arcade_checkpoint(recipe, body):
                 raise HTTPException(422, 'Unknown Arcade stage or level.')
             if student['attempt_id'] and student['attempt_id'] != str(body.attemptId):
                 raise HTTPException(409, 'Continue the original Arcade attempt.')
-            answers = json.loads(student['answers'])
-            stage = next((a for a in answers if a['index'] == body.index), None)
-            if stage is None:
-                stage = dict(index=body.index, correct=None, checks=0, skipped=False, helped=False)
-                answers.append(stage)
-            levels = stage.setdefault('levels', {})
-            key = str(body.level)
+            answers = {a['index']: a for a in json.loads(student['answers'])}
+            completed_at = student['completed_at']
+            legacy_finish = body.bonus and not body.bonusStreak
+            now_ms = int(clock() * 1000)
+            saved = (completed_at is None if legacy_finish else
+                     record_arcade_checkpoint(answers, body, recipe, min(body.lastPlayedAt or now_ms, now_ms)))
+            if completed_at is None and (legacy_finish or
+                                         body.bonusStreak and all_bonus_streaks_complete(answers, recipe['count'])):
+                completed_at = current_time()
             deadline = row['expires_at']
-            if (body.bonus and not student['completed_at']) or (not body.bonus and key not in levels):
-                if not body.bonus:
-                    levels[key] = dict(seconds=body.seconds, helped=body.helped)
-                    now_ms = int(clock() * 1000)
-                    stage['lastPlayedAt'] = max(stage.get('lastPlayedAt', 0), min(body.lastPlayedAt or now_ms, now_ms))
-                    stage['helped'] |= body.helped
-                    if all(str(level) in levels for level in range(recipe['levelMin'], recipe['levelMax'] + 1)):
-                        stage['correct'] = True
+            if saved:
                 tx.execute('UPDATE participants SET answers=?,revision=revision+1,updated_at=?,attempt_id=?,'
                            'active_seconds=?,completed_at=? WHERE id=?',
-                           (json.dumps(answers, separators=(',', ':')), current_time(), str(body.attemptId),
-                            max(student['active_seconds'],body.activeSeconds),
-                            current_time() if body.bonus else student['completed_at'], student['id']))
+                           (json.dumps(list(answers.values()), separators=(',', ':')), current_time(), str(body.attemptId),
+                            max(student['active_seconds'],body.activeSeconds), completed_at, student['id']))
                 deadline = renew(tx, assignment_id)
             return {**participant(tx.execute('SELECT * FROM participants WHERE id=?', (student['id'],)).fetchone()),
                     'expiresAt': deadline}

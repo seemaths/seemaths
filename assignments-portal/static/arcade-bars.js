@@ -40,9 +40,35 @@ export function stageBars(recipe,student,escape,table=false){
     }
     return `<span class="stage-item"><span class="stage-bar" role="group" aria-label="Stage ${i+1}"><span class="level-buttons">${buttons.join('')}</span><span class="stage-minutes" title="Minutes in recorded levels">${minutes}</span></span><span class="stage-title" title="${escape(stage.title)}">${escape(stage.title)}</span></span>`;
   }).join('');
-  if (!table) return rows;
+  let bonus='';
+  const byIndex=new Map(student.answers.map(answer=>[answer.index,answer]));
+  const bonusRecords=recipe.stages.map((_,index)=>byIndex.get(index+1)?.bonusStreak);
+  const bonusStarted=bonusRecords.some(Boolean) || student.completedAt ||
+    recipe.stages.every((_,index)=>byIndex.get(index+1)?.correct===true);
+  if(bonusStarted){
+    const timed=bonusRecords.filter(record=>record?.seconds!=null);
+    const seconds=timed.reduce((sum,record)=>sum+record.seconds,0);
+    const segments=recipe.stages.map((stage,index)=>{
+      const record=bonusRecords[index];
+      const status=record?.helped?'Used Help Me':record?'Completed':'No streak record';
+      const label=escape(`Bonus streak ${index+1}, ${stage.title}. ${status}. ${duration(record?.seconds)}`);
+      const color=record?.helped?'assisted':record?'completed':'';
+      const content=table?(record?.seconds==null?'–':roundedMinutes(record.seconds)):'';
+      return `<span class="bonus-segment ${color}" role="img" title="${label}" aria-label="${label}">${content}</span>`;
+    }).join('');
+    if(table){
+      const missing=bonusRecords.some(record=>record && record.seconds==null);
+      totalSeconds+=seconds;
+      timedLevels+=timed.length;
+      partial ||= missing;
+      bonus=`<tr><th scope="row">Bonus streaks</th><td><div class="stage-bar bonus-stage-bar history-minutes" role="group" aria-label="Bonus streak times in minutes"><span class="level-buttons">${segments}</span></div></td><td>${timed.length?duration(seconds)+(missing?' recorded':''):'–'}</td></tr>`;
+    }else{
+      bonus=`<span class="stage-item bonus-stage-item"><span class="stage-bar bonus-stage-bar" role="group" aria-label="Bonus streaks"><span class="level-buttons">${segments}</span><span class="stage-minutes" title="Minutes in recorded bonus streaks">${timed.length?roundedMinutes(seconds):'–'}</span></span><span class="stage-title">Bonus streaks</span></span>`;
+    }
+  }
+  if (!table) return rows+bonus;
   const total=timedLevels ? duration(totalSeconds)+(partial?' recorded':'') : '–';
-  return `<table class="history-table" aria-label="Student ${student.number} question history"><thead><tr><th scope="col">Question</th><th scope="col">Level times (min)</th><th scope="col">Total time</th></tr></thead><tbody>${rows || '<tr><td colspan="3">No question activity yet</td></tr>'}</tbody><tfoot><tr><th colspan="2" scope="row">Total time</th><td>${total}</td></tr></tfoot></table>`;
+  return `<table class="history-table" aria-label="Student ${student.number} question history"><thead><tr><th scope="col">Question</th><th scope="col">Level times (min)</th><th scope="col">Total time</th></tr></thead><tbody>${rows+bonus || '<tr><td colspan="3">No question activity yet</td></tr>'}</tbody><tfoot><tr><th colspan="2" scope="row">Total time</th><td>${total}</td></tr></tfoot></table>`;
 }
 
 export function historyViewControl(student, table) {

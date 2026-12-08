@@ -1,4 +1,5 @@
 import {createLevelCalculator} from '/runtime/level-calculator.js';
+import {recordBonusStreaks} from './checkpoints.js';
 import {createSitNStudyIntegration,resetManagedState} from './sitnstudy.js';
 import {freshState,canPlay,firstOpenLevel,levelDone,currentRuns,currentReportStreak,stageIndex,selectStage,chooseType,present,help,answer,event,localStore,validateState,rewardSettings,reconcileBonusRewards} from './engine.js';
 import {mountQuestionnaire} from '/runtime/questionnaire.js';
@@ -80,10 +81,11 @@ function recordClear(a){
   const presented=new Set(state.events.filter(e=>e.type==='question-presented' && e.module===state.exercises[a.type].id && e.level===campaign.levelNumbers[a.level] && !e.bonus).map(e=>e.questionId));
   const helped=a.timing.helped || state.events.some(e=>e.type==='help-entered' && presented.has(e.questionId));
   const index=a.type+1,level=campaign.levelNumbers[a.level];
-  (state.checkpoints ||= {})[a.bonus?'bonus':index+'-'+level]={index,level,lastPlayedAt:Date.now(),bonus:a.bonus,helped,seconds:a.timing.known?Math.min(604800,Math.floor(a.timing.ms/1000)):null,activeSeconds:Math.min(604800,Math.floor(state.activeMillis/1000))};
+  (state.checkpoints ||= {})[index+'-'+level]={index,level,lastPlayedAt:Date.now(),bonus:false,helped,seconds:a.timing.known?Math.min(604800,Math.floor(a.timing.ms/1000)):null,activeSeconds:Math.min(604800,Math.floor(state.activeMillis/1000))};
 }
 async function persist(deliver=true){
   accrueTime();
+  if(host)recordBonusStreaks(state,campaign.levelNumbers.at(-1));
   const snapshot=structuredClone(state);
   const job=saveChain.catch(()=>{}).then(async()=>{
     await store.save(snapshot);
@@ -301,7 +303,7 @@ function renderPlay(){
       const checked=Boolean(snapshot.answers[0]?.checked),freshCheck=checked&&!lastChecked;
       lastChecked=checked;
       let result;
-      if(freshCheck){accrueTime();result=answer(state,Boolean(snapshot.answers[0].correct),snapshot.answers[0].value);if(result?.correct)stopClock();if(result?.cleared)recordClear(a);renderHUD(hud);}
+      if(freshCheck){accrueTime();result=answer(state,Boolean(snapshot.answers[0].correct),snapshot.answers[0].value);if(result?.correct)stopClock();if(result?.cleared&&!a.bonus)recordClear(a);renderHUD(hud);}
       persist().then(ok=>{if(ok&&result)finish(result);});
     },
   });
