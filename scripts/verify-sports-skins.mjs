@@ -53,10 +53,10 @@ try {
 
       const stageArt = student.locator('.stage-fighter');
       assert(new Set(await stageArt.evaluateAll(images=>images.map(image=>image.dataset.animation))).size>=5);
-      const rosterButton = student.getByRole('button',{name:'Explore '+title+' athletes'});
+      const rosterButton = student.getByRole('button',{name:'Choose character',exact:true});
       await rosterButton.click();
-      const roster = student.getByRole('region',{name:title+' athletes'});
-      await roster.getByRole('button',{name:'Close',exact:true}).click();
+      const roster = student.getByRole('region',{name:title+' characters'});
+      await student.keyboard.press('Escape');
       assert.equal(await roster.count(),0);
       await rosterButton.click();
       const athletes = roster.locator('.character-thumbnail');
@@ -77,7 +77,7 @@ try {
         await student.keyboard.press('Escape');
         await rosterButton.click();
       }
-      await roster.getByRole('button',{name:'Close',exact:true}).click();
+      await student.keyboard.press('Escape');
       await student.locator('.stage-play').first().click();
       await student.locator('.paper-question').first().waitFor();
       await student.locator('.streak-hud img').evaluateAll(images=>Promise.all(images.map(image=>image.decode())));
