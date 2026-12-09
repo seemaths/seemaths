@@ -23,7 +23,7 @@ export async function loadArt(skin) {
     art.picker={createCharacterPicker:(change,hero)=>castPicker(animations,title,()=>{
       art.athleteSelected=true;
       change();
-    },hero,Boolean(cover))};
+    },hero)};
     return art;
   }
   const base = skin === 'shrek' ? '/assignment-arcade/skins/shrek/' : '/arcade-player/';
