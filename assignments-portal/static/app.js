@@ -326,7 +326,7 @@ async function dashboard(id) {
   const arcade=assignment.recipe.player==="arcade";
   root.innerHTML = `<div class="dashboard-heading"><p class="assignment-reference-tag" aria-label="Exercise ${ref(assignment.reference)}">${ref(assignment.reference)}</p><div class="dashboard-topic"><h1>${escape(assignment.title || topicLabel(assignment.recipe.topic))}</h1>${shareButton(assignment)}</div><div class="heading-meta"><span>${questionCount(assignment.recipe)}</span><span>${assignment.recipe.mode === "exam" ? "Exam" : "Practice"}</span><span>Levels ${assignment.recipe.levelMin}–${assignment.recipe.levelMax}</span><span>Expires ${expiryDate(assignment.expiresAt)}</span><button class="quiet refresh-progress" id="refresh" aria-label="Refresh progress" title="Refresh progress">${reloadIcon}</button>${arcade?legend:''}</div></div>
   <section class="panel students-panel${arcade?' arcade-progress':''}" aria-label="Student progress"><div id="students"></div></section>
-  <fieldset class="panel no-progress-panel" hidden><legend>No progress yet</legend><div id="no-progress-students"></div></fieldset>
+  <fieldset class="panel no-progress-panel" hidden><legend>No progress yet</legend><ul id="no-progress-students" role="list"></ul></fieldset>
   <div class="dashboard-footer"><div class="actions"><button class="secondary" id="export-results">Download results</button><button class="danger" id="delete-assignment">Delete</button></div></div><p class="error-text" id="dashboard-error" role="alert"></p>`;
   let latest = assignment,
     busy = false;
@@ -346,8 +346,8 @@ async function dashboard(id) {
     }
     const noProgressPanel = document.querySelector(".no-progress-panel");
     noProgressPanel.hidden = withoutProgress.length === 0;
-    document.querySelector("#no-progress-students").textContent =
-      withoutProgress.map(student => student.number).join(", ");
+    document.querySelector("#no-progress-students").innerHTML =
+      withoutProgress.map(student => `<li>${escape(student.number)}</li>`).join("");
     const students = document.querySelector("#students");
     students.closest(".students-panel").hidden = data.students.length > 0 && withProgress.length === 0;
     students.innerHTML = withProgress.length
