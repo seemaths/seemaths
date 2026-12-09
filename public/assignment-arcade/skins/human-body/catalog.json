@@ -1,0 +1,917 @@
+{
+  "iconCredit": {
+    "source": "https://commons.wikimedia.org/wiki/File:Human-Skeleton.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Human-Skeleton.jpg",
+    "credit": "Sklmsta",
+    "license": "CC0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized for the theme cover and displayed as a cropped skin icon in the picker."
+  },
+  "characters": [
+    {
+      "id": "brain",
+      "name": "Brain",
+      "poses": [
+        "art/brain-card.webp"
+      ],
+      "hero": "art/brain.webp",
+      "description": "The brain coordinates your senses, thoughts, and movement.",
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0111_BrainLobes.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Blausen_0111_BrainLobes.png",
+      "credit": "BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff (2014). \" Medical gallery of Blausen Medical 2014 \". WikiJournal of Medicine 1 (2). DOI : 10.15347/wjm/2014.010 . ISSN 2002-4436 .",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Human_brain",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Different parts of the brain work together when you catch a ball: you track where it is, decide how to move, and send instructions to your muscles.",
+      "references": [
+        {
+          "label": "Brain · reference",
+          "url": "https://en.wikipedia.org/wiki/Human_brain"
+        },
+        {
+          "label": "OpenStax Anatomy and Physiology",
+          "url": "https://openstax.org/details/books/anatomy-and-physiology-2e"
+        }
+      ]
+    },
+    {
+      "id": "spinal-cord",
+      "name": "Spinal cord",
+      "poses": [
+        "art/spinal-cord-card.webp"
+      ],
+      "hero": "art/spinal-cord.webp",
+      "description": "The spinal cord carries signals between the brain and the body.",
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0822_SpinalCord.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Blausen_0822_SpinalCord.png",
+      "credit": "BruceBlaus",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Spinal_cord",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "It passes through the bones of your backbone. Some fast reactions can be organised through the spinal cord before you become aware of them.",
+      "references": [
+        {
+          "label": "Spinal cord · reference",
+          "url": "https://en.wikipedia.org/wiki/Spinal_cord"
+        }
+      ]
+    },
+    {
+      "id": "nerves",
+      "name": "Nerves",
+      "poses": [
+        "art/nerves-card.webp"
+      ],
+      "hero": "art/nerves.webp",
+      "description": "Nerves carry messages that help you sense and move.",
+      "source": "https://commons.wikimedia.org/wiki/File:1319_Nerve_StructureN.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ac/1319_Nerve_StructureN.jpg",
+      "credit": "OpenStax College",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Nerve",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "When you feel a cold handrail, sensory nerves carry messages inward. Other nerves send instructions outward to muscles.",
+      "references": [
+        {
+          "label": "Nerves · reference",
+          "url": "https://en.wikipedia.org/wiki/Nerve"
+        }
+      ]
+    },
+    {
+      "id": "eye",
+      "name": "Eye",
+      "poses": [
+        "art/eye-card.webp"
+      ],
+      "hero": "art/eye.webp",
+      "description": "The eye focuses light so you can see.",
+      "source": "https://commons.wikimedia.org/wiki/File:Human_eye_with_blood_vessels.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Human_eye_with_blood_vessels.jpg",
+      "credit": "ROTFLOLEB",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Human_eye",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Light enters through the pupil. The lens helps focus it on the retina, whose light-sensitive cells start messages to the brain.",
+      "references": [
+        {
+          "label": "Eye · reference",
+          "url": "https://en.wikipedia.org/wiki/Human_eye"
+        }
+      ]
+    },
+    {
+      "id": "ear",
+      "name": "Ear",
+      "poses": [
+        "art/ear-card.webp"
+      ],
+      "hero": "art/ear.webp",
+      "description": "The ear helps you hear and keep your balance.",
+      "source": "https://commons.wikimedia.org/wiki/File:Human_right_ear_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Human_right_ear_%28cropped%29.jpg",
+      "credit": "Genusfotografen ( genusfotografen.se ) & Wikimedia Sverige ( wikimedia.se )",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Human_ear",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Sound moves the eardrum, and tiny bones pass the vibration onward. There are also parts of the inner ear that detect movement of your head.",
+      "references": [
+        {
+          "label": "Ear · reference",
+          "url": "https://en.wikipedia.org/wiki/Human_ear"
+        }
+      ]
+    },
+    {
+      "id": "nose",
+      "name": "Nose",
+      "poses": [
+        "art/nose-card.webp"
+      ],
+      "hero": "art/nose.webp",
+      "description": "The nose detects smells and helps prepare the air you breathe.",
+      "source": "https://commons.wikimedia.org/wiki/File:Fort_Ross_Elena_wearing_Traditional_Russian_Costume_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Fort_Ross_Elena_wearing_Traditional_Russian_Costume_%28cropped%29.jpg",
+      "credit": "Franco Folini",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Human_nose",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Tiny airborne molecules can reach smell receptors high inside the nose. Your brain uses their signals to recognise scents.",
+      "references": [
+        {
+          "label": "Nose · reference",
+          "url": "https://en.wikipedia.org/wiki/Human_nose"
+        }
+      ]
+    },
+    {
+      "id": "tongue",
+      "name": "Tongue",
+      "poses": [
+        "art/tongue-card.webp"
+      ],
+      "hero": "art/tongue.webp",
+      "description": "The tongue helps you taste, speak, and move food.",
+      "source": "https://commons.wikimedia.org/wiki/File:%D8%B2%D8%A8%D8%A7%D9%86_tongue.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/%D8%B2%D8%A8%D8%A7%D9%86_tongue.jpg",
+      "credit": "Mahdiabbasinv",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Tongue",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "It is made mostly of muscle. It shifts food during chewing and helps make many speech sounds by moving against the teeth or roof of the mouth.",
+      "references": [
+        {
+          "label": "Tongue · reference",
+          "url": "https://en.wikipedia.org/wiki/Tongue"
+        }
+      ]
+    },
+    {
+      "id": "teeth",
+      "name": "Teeth",
+      "poses": [
+        "art/teeth-card.webp"
+      ],
+      "hero": "art/teeth.webp",
+      "description": "Different teeth cut, tear, or grind food.",
+      "source": "https://commons.wikimedia.org/wiki/File:06-10-06smile.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/06-10-06smile.jpg",
+      "credit": "dozenist",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "biography": "https://en.wikipedia.org/wiki/Human_tooth",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Your front teeth are shaped to bite pieces off. The broader surfaces of back teeth crush food into smaller pieces.",
+      "references": [
+        {
+          "label": "Teeth · reference",
+          "url": "https://en.wikipedia.org/wiki/Human_tooth"
+        }
+      ]
+    },
+    {
+      "id": "skin",
+      "name": "Skin",
+      "poses": [
+        "art/skin-card.webp"
+      ],
+      "hero": "art/skin.webp",
+      "description": "Skin protects your body and can sense what touches it.",
+      "source": "https://commons.wikimedia.org/wiki/File:501_Structure_of_the_skin.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4f/501_Structure_of_the_skin.jpg",
+      "credit": "OpenStax College : J. Gordon Betts, Peter Desaix, Eddie Johnson.",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Human_skin",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Nerves in the skin can detect touch, pressure, and temperature. Sweating helps cool the body when the water evaporates.",
+      "references": [
+        {
+          "label": "Skin · reference",
+          "url": "https://en.wikipedia.org/wiki/Human_skin"
+        }
+      ]
+    },
+    {
+      "id": "hair",
+      "name": "Hair",
+      "poses": [
+        "art/hair-card.webp"
+      ],
+      "hero": "art/hair.webp",
+      "description": "Hair grows from small pockets called follicles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Gray945.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Gray945.png",
+      "credit": "Henry Vandyke Carter",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Human_hair",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The part above the skin contains keratin, a tough protein. Eyelashes help catch bits of dust before they can reach the eyes.",
+      "references": [
+        {
+          "label": "Hair · reference",
+          "url": "https://en.wikipedia.org/wiki/Human_hair"
+        }
+      ]
+    },
+    {
+      "id": "heart",
+      "name": "Heart",
+      "poses": [
+        "art/heart-card.webp"
+      ],
+      "hero": "art/heart.webp",
+      "description": "The heart pushes blood around the body.",
+      "source": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_human_heart.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Diagram_of_the_human_heart.svg",
+      "credit": "Wapcaplet, Yaddah",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "biography": "https://en.wikipedia.org/wiki/Human_heart",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The right side sends blood to the lungs to pick up oxygen. The left side pumps that blood out to the rest of the body.",
+      "references": [
+        {
+          "label": "Heart · reference",
+          "url": "https://en.wikipedia.org/wiki/Human_heart"
+        },
+        {
+          "label": "OpenStax Anatomy and Physiology",
+          "url": "https://openstax.org/details/books/anatomy-and-physiology-2e"
+        }
+      ]
+    },
+    {
+      "id": "blood",
+      "name": "Blood",
+      "poses": [
+        "art/blood-card.webp"
+      ],
+      "hero": "art/blood.webp",
+      "description": "Blood carries useful materials and collects some wastes.",
+      "source": "https://commons.wikimedia.org/wiki/File:Venous_and_arterial_blood.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/50/Venous_and_arterial_blood.jpg",
+      "credit": "Wesalius",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Blood",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Blood delivers oxygen and nutrients to tissues. It also carries carbon dioxide toward the lungs, where you breathe it out.",
+      "references": [
+        {
+          "label": "Blood · reference",
+          "url": "https://en.wikipedia.org/wiki/Blood"
+        }
+      ]
+    },
+    {
+      "id": "red-blood-cells",
+      "name": "Red blood cells",
+      "poses": [
+        "art/red-blood-cells-card.webp"
+      ],
+      "hero": "art/red-blood-cells.webp",
+      "description": "Red blood cells carry most of the oxygen in your blood.",
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0761_RedBloodCells.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/39/Blausen_0761_RedBloodCells.png",
+      "credit": "BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff (2014). \" Medical gallery of Blausen Medical 2014 \". WikiJournal of Medicine 1 (2). DOI : 10.15347/wjm/2014.010 . ISSN 2002-4436 .",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Red_blood_cell",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "They contain haemoglobin, a protein that picks up oxygen in the lungs and releases it where tissues need it.",
+      "references": [
+        {
+          "label": "Red blood cells · reference",
+          "url": "https://en.wikipedia.org/wiki/Red_blood_cell"
+        }
+      ]
+    },
+    {
+      "id": "white-blood-cells",
+      "name": "White blood cells",
+      "poses": [
+        "art/white-blood-cells-card.webp"
+      ],
+      "hero": "art/white-blood-cells.webp",
+      "description": "White blood cells are part of your immune system.",
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0909_WhiteBloodCells.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Blausen_0909_WhiteBloodCells.png",
+      "credit": "BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff (2014). \" Medical gallery of Blausen Medical 2014 \". WikiJournal of Medicine 1 (2). DOI : 10.15347/wjm/2014.010 . ISSN 2002-4436 .",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/White_blood_cell",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Different types do different jobs. Some surround and digest invaders, while others help the body recognise specific germs.",
+      "references": [
+        {
+          "label": "White blood cells · reference",
+          "url": "https://en.wikipedia.org/wiki/White_blood_cell"
+        }
+      ]
+    },
+    {
+      "id": "lungs",
+      "name": "Lungs",
+      "poses": [
+        "art/lungs-card.webp"
+      ],
+      "hero": "art/lungs.webp",
+      "description": "The lungs bring oxygen into the blood and remove carbon dioxide.",
+      "source": "https://commons.wikimedia.org/wiki/File:Lungs_diagram_detailed.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Lungs_diagram_detailed.svg",
+      "credit": "Patrick J. Lynch, medical illustrator",
+      "license": "CC BY 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+      "biography": "https://en.wikipedia.org/wiki/Lung",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Inside the lungs, air reaches many tiny sacs. Oxygen moves from those sacs into nearby blood vessels, and carbon dioxide moves the other way.",
+      "references": [
+        {
+          "label": "Lungs · reference",
+          "url": "https://en.wikipedia.org/wiki/Lung"
+        }
+      ]
+    },
+    {
+      "id": "diaphragm",
+      "name": "Diaphragm",
+      "poses": [
+        "art/diaphragm-card.webp"
+      ],
+      "hero": "art/diaphragm.webp",
+      "description": "This sheet of muscle helps you breathe.",
+      "source": "https://commons.wikimedia.org/wiki/File:Respiratory_system.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Respiratory_system.svg",
+      "credit": "Theresa knott",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "biography": "https://en.wikipedia.org/wiki/Thoracic_diaphragm",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "When the diaphragm contracts, it moves downward. That gives the chest more room and helps draw air into the lungs.",
+      "references": [
+        {
+          "label": "Diaphragm · reference",
+          "url": "https://en.wikipedia.org/wiki/Thoracic_diaphragm"
+        }
+      ]
+    },
+    {
+      "id": "windpipe",
+      "name": "Windpipe",
+      "poses": [
+        "art/windpipe-card.webp"
+      ],
+      "hero": "art/windpipe.webp",
+      "description": "The windpipe is the main route for air toward the lungs.",
+      "source": "https://commons.wikimedia.org/wiki/File:Illu_conducting_passages.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Illu_conducting_passages.svg",
+      "credit": "Lord Akryl , Jmarchn",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Trachea",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Rings of firm cartilage help keep the windpipe open. Near the lungs it divides into two main branches.",
+      "references": [
+        {
+          "label": "Windpipe · reference",
+          "url": "https://en.wikipedia.org/wiki/Trachea"
+        }
+      ]
+    },
+    {
+      "id": "oesophagus",
+      "name": "Oesophagus",
+      "poses": [
+        "art/oesophagus-card.webp"
+      ],
+      "hero": "art/oesophagus.webp",
+      "description": "This muscular tube carries swallowed food to the stomach.",
+      "source": "https://commons.wikimedia.org/wiki/File:Tractus_intestinalis_esophagus.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Tractus_intestinalis_esophagus.svg",
+      "credit": "Olek Remesz (wiki-pl: Orem , commons: Orem )",
+      "license": "CC BY-SA 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
+      "biography": "https://en.wikipedia.org/wiki/Esophagus",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Waves of muscle contraction push food along. Gravity helps when you stand, but the swallowing system also works when you lie down.",
+      "references": [
+        {
+          "label": "Oesophagus · reference",
+          "url": "https://en.wikipedia.org/wiki/Esophagus"
+        }
+      ]
+    },
+    {
+      "id": "stomach",
+      "name": "Stomach",
+      "poses": [
+        "art/stomach-card.webp"
+      ],
+      "hero": "art/stomach.webp",
+      "description": "The stomach uses muscle and digestive juices to break up a meal.",
+      "source": "https://commons.wikimedia.org/wiki/File:Gray1046.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/Gray1046.svg",
+      "credit": "Henry Vandyke Carter",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Stomach",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The stomach churns food and mixes it with acid and enzymes. It then sends smaller amounts through to the small intestine.",
+      "references": [
+        {
+          "label": "Stomach · reference",
+          "url": "https://en.wikipedia.org/wiki/Stomach"
+        }
+      ]
+    },
+    {
+      "id": "small-intestine",
+      "name": "Small intestine",
+      "poses": [
+        "art/small-intestine-card.webp"
+      ],
+      "hero": "art/small-intestine.webp",
+      "description": "Most nutrients pass into the body through the small intestine.",
+      "source": "https://commons.wikimedia.org/wiki/File:Tractus_intestinalis_intestinum_tenue.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Tractus_intestinalis_intestinum_tenue.svg",
+      "credit": "Olek Remesz (wiki-pl: Orem , commons: Orem )",
+      "license": "CC BY-SA 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
+      "biography": "https://en.wikipedia.org/wiki/Small_intestine",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The lining has many tiny projections. They give it more surface area for absorbing nutrients from digested food.",
+      "references": [
+        {
+          "label": "Small intestine · reference",
+          "url": "https://en.wikipedia.org/wiki/Small_intestine"
+        }
+      ]
+    },
+    {
+      "id": "large-intestine",
+      "name": "Large intestine",
+      "poses": [
+        "art/large-intestine-card.webp"
+      ],
+      "hero": "art/large-intestine.webp",
+      "description": "The large intestine recovers water and forms stool.",
+      "source": "https://commons.wikimedia.org/wiki/File:Tractus_intestinalis_intestinum_crassum.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Tractus_intestinalis_intestinum_crassum.svg",
+      "credit": "Olek Remesz (wiki-pl: Orem , commons: Orem )",
+      "license": "CC BY-SA 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
+      "biography": "https://en.wikipedia.org/wiki/Large_intestine",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "It receives material left after the small intestine has absorbed most nutrients. Many kinds of helpful bacteria live here.",
+      "references": [
+        {
+          "label": "Large intestine · reference",
+          "url": "https://en.wikipedia.org/wiki/Large_intestine"
+        }
+      ]
+    },
+    {
+      "id": "liver",
+      "name": "Liver",
+      "poses": [
+        "art/liver-card.webp"
+      ],
+      "hero": "art/liver.webp",
+      "description": "The liver processes nutrients and makes bile.",
+      "source": "https://commons.wikimedia.org/wiki/File:Liver.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Liver.svg",
+      "credit": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D.",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Liver",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Bile helps the intestine handle fats. The liver also stores some fuel for later and processes many substances carried in the blood.",
+      "references": [
+        {
+          "label": "Liver · reference",
+          "url": "https://en.wikipedia.org/wiki/Liver"
+        }
+      ]
+    },
+    {
+      "id": "pancreas",
+      "name": "Pancreas",
+      "poses": [
+        "art/pancreas-card.webp"
+      ],
+      "hero": "art/pancreas.webp",
+      "description": "The pancreas makes digestive enzymes and helps manage blood sugar.",
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0699_PancreasAnatomy2.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Blausen_0699_PancreasAnatomy2.png",
+      "credit": "BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff (2014). \" Medical gallery of Blausen Medical 2014 \". WikiJournal of Medicine 1 (2). DOI : 10.15347/wjm/2014.010 . ISSN 2002-4436 .",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Pancreas",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "One part sends digestive juices to the small intestine. Other cells make hormones such as insulin that help control how much sugar is in your blood.",
+      "references": [
+        {
+          "label": "Pancreas · reference",
+          "url": "https://en.wikipedia.org/wiki/Pancreas"
+        }
+      ]
+    },
+    {
+      "id": "kidneys",
+      "name": "Kidneys",
+      "poses": [
+        "art/kidneys-card.webp"
+      ],
+      "hero": "art/kidneys.webp",
+      "description": "Kidneys filter your blood and help balance water and salts.",
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0592_KidneyAnatomy_01.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Blausen_0592_KidneyAnatomy_01.png",
+      "credit": "BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff (2014). \" Medical gallery of Blausen Medical 2014 \". WikiJournal of Medicine 1 (2). DOI : 10.15347/wjm/2014.010 . ISSN 2002-4436 .",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Kidney",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The kidneys remove waste and extra water as urine. They return much of the filtered water and other useful substances to the blood.",
+      "references": [
+        {
+          "label": "Kidneys · reference",
+          "url": "https://en.wikipedia.org/wiki/Kidney"
+        }
+      ]
+    },
+    {
+      "id": "bladder",
+      "name": "Bladder",
+      "poses": [
+        "art/bladder-card.webp"
+      ],
+      "hero": "art/bladder.webp",
+      "description": "The bladder holds urine until it is time to go to the toilet.",
+      "source": "https://commons.wikimedia.org/wiki/File:Urinary_system.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/30/Urinary_system.svg",
+      "credit": "Jordi March i Nogué [1]",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Urinary_bladder",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Urine comes from the kidneys through two tubes. The bladder’s muscular walls stretch as it fills.",
+      "references": [
+        {
+          "label": "Bladder · reference",
+          "url": "https://en.wikipedia.org/wiki/Urinary_bladder"
+        }
+      ]
+    },
+    {
+      "id": "spleen",
+      "name": "Spleen",
+      "poses": [
+        "art/spleen-card.webp"
+      ],
+      "hero": "art/spleen.webp",
+      "description": "The spleen filters blood and helps the immune system.",
+      "source": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_position_of_the_spleen_CRUK_417.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Diagram_showing_the_position_of_the_spleen_CRUK_417.svg",
+      "credit": "Cancer Research UK uploader",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Spleen",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "It helps remove old or damaged blood cells. It is also a meeting place for some of the cells involved in fighting infection.",
+      "references": [
+        {
+          "label": "Spleen · reference",
+          "url": "https://en.wikipedia.org/wiki/Spleen"
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "name": "Skeleton",
+      "poses": [
+        "art/skeleton-card.webp"
+      ],
+      "hero": "art/skeleton.webp",
+      "description": "Bones give your body shape, support, and protection.",
+      "source": "https://commons.wikimedia.org/wiki/File:Human-Skeleton.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Human-Skeleton.jpg",
+      "credit": "Sklmsta",
+      "license": "CC0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Human_skeleton",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The skull protects the brain, and the ribs help shield the heart and lungs. Muscles pull on bones to move you.",
+      "references": [
+        {
+          "label": "Skeleton · reference",
+          "url": "https://en.wikipedia.org/wiki/Human_skeleton"
+        }
+      ]
+    },
+    {
+      "id": "skull",
+      "name": "Skull",
+      "poses": [
+        "art/skull-card.webp"
+      ],
+      "hero": "art/skull.webp",
+      "description": "The skull protects the brain and forms the framework of the face.",
+      "source": "https://commons.wikimedia.org/wiki/File:Human_skull_side_simplified_(bones).svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Human_skull_side_simplified_%28bones%29.svg",
+      "credit": "LadyofHats Mariana Ruiz Villarreal",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Human_skull",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Your skull is made of several bones. The lower jaw moves so you can speak and chew.",
+      "references": [
+        {
+          "label": "Skull · reference",
+          "url": "https://en.wikipedia.org/wiki/Human_skull"
+        }
+      ]
+    },
+    {
+      "id": "backbone",
+      "name": "Backbone",
+      "poses": [
+        "art/backbone-card.webp"
+      ],
+      "hero": "art/backbone.webp",
+      "description": "A row of bones supports your body and protects the spinal cord.",
+      "source": "https://commons.wikimedia.org/wiki/File:Illu_vertebral_column.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/53/Illu_vertebral_column.svg",
+      "credit": "Original: Arcadian Vector: Pixelsquid 🎱",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Vertebral_column",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The individual bones are called vertebrae. Many have cushioning discs between them that let the back bend and twist.",
+      "references": [
+        {
+          "label": "Backbone · reference",
+          "url": "https://en.wikipedia.org/wiki/Vertebral_column"
+        }
+      ]
+    },
+    {
+      "id": "ribs",
+      "name": "Ribs",
+      "poses": [
+        "art/ribs-card.webp"
+      ],
+      "hero": "art/ribs.webp",
+      "description": "Your ribs protect organs and move as you breathe.",
+      "source": "https://commons.wikimedia.org/wiki/File:Gray112.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/88/Gray112.png",
+      "credit": "Henry Vandyke Carter",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Rib_cage",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The ribs form a curved cage around the chest. Muscles between them help raise and lower the cage during breathing.",
+      "references": [
+        {
+          "label": "Ribs · reference",
+          "url": "https://en.wikipedia.org/wiki/Rib_cage"
+        }
+      ]
+    },
+    {
+      "id": "femur",
+      "name": "Femur",
+      "poses": [
+        "art/femur-card.webp"
+      ],
+      "hero": "art/femur.webp",
+      "description": "The thighbone supports weight and helps you move.",
+      "source": "https://commons.wikimedia.org/wiki/File:Femur_-_anterior_view2.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Femur_-_anterior_view2.png",
+      "credit": "Anatomography",
+      "license": "CC BY-SA 2.1 jp",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Femur",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The femur joins the pelvis at the hip and meets bones of the lower leg at the knee. It is the longest bone in the human body.",
+      "references": [
+        {
+          "label": "Femur · reference",
+          "url": "https://en.wikipedia.org/wiki/Femur"
+        }
+      ]
+    },
+    {
+      "id": "kneecap",
+      "name": "Kneecap",
+      "poses": [
+        "art/kneecap-card.webp"
+      ],
+      "hero": "art/kneecap.webp",
+      "description": "The kneecap helps the thigh muscles straighten your leg.",
+      "source": "https://commons.wikimedia.org/wiki/File:Knee_diagram.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Knee_diagram.svg",
+      "credit": "Mysid",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Patella",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "It sits within a tendon at the front of the knee. Its position helps the muscles pull with leverage when you stand up.",
+      "references": [
+        {
+          "label": "Kneecap · reference",
+          "url": "https://en.wikipedia.org/wiki/Patella"
+        }
+      ]
+    },
+    {
+      "id": "muscles",
+      "name": "Muscles",
+      "poses": [
+        "art/muscles-card.webp"
+      ],
+      "hero": "art/muscles.webp",
+      "description": "Skeletal muscles pull on bones to move your body.",
+      "source": "https://commons.wikimedia.org/wiki/File:Blausen_0801_SkeletalMuscle.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Blausen_0801_SkeletalMuscle.png",
+      "credit": "BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff (2014). \" Medical gallery of Blausen Medical 2014 \". WikiJournal of Medicine 1 (2). DOI : 10.15347/wjm/2014.010 . ISSN 2002-4436 .",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Skeletal_muscle",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Muscles pull when they contract. Pairs of muscles can pull in opposite directions to bend and straighten a joint.",
+      "references": [
+        {
+          "label": "Muscles · reference",
+          "url": "https://en.wikipedia.org/wiki/Skeletal_muscle"
+        }
+      ]
+    },
+    {
+      "id": "tendons",
+      "name": "Tendons",
+      "poses": [
+        "art/tendons-card.webp"
+      ],
+      "hero": "art/tendons.webp",
+      "description": "Tendons link muscles to bones.",
+      "source": "https://commons.wikimedia.org/wiki/File:Tendon_-_add_-_high_mag.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Tendon_-_add_-_high_mag.jpg",
+      "credit": "Nephron",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Tendon",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "When a muscle pulls, its tendon passes that force to a bone. The Achilles tendon helps pull on the heel when you stand on your toes.",
+      "references": [
+        {
+          "label": "Tendons · reference",
+          "url": "https://en.wikipedia.org/wiki/Tendon"
+        }
+      ]
+    },
+    {
+      "id": "cartilage",
+      "name": "Cartilage",
+      "poses": [
+        "art/cartilage-card.webp"
+      ],
+      "hero": "art/cartilage.webp",
+      "description": "Cartilage is firm, flexible tissue found in joints and other parts.",
+      "source": "https://commons.wikimedia.org/wiki/File:Hypertrophic_Zone_of_Epiphyseal_Plate.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Hypertrophic_Zone_of_Epiphyseal_Plate.jpg",
+      "credit": "Robert M. Hunt",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Cartilage",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Smooth cartilage covers the ends of many bones in joints. It also helps give shape to the nose and outer ear.",
+      "references": [
+        {
+          "label": "Cartilage · reference",
+          "url": "https://en.wikipedia.org/wiki/Cartilage"
+        }
+      ]
+    },
+    {
+      "id": "bone-marrow",
+      "name": "Bone marrow",
+      "poses": [
+        "art/bone-marrow-card.webp"
+      ],
+      "hero": "art/bone-marrow.webp",
+      "description": "Bone marrow contains cells that make new blood cells.",
+      "source": "https://commons.wikimedia.org/wiki/File:Section_of_bone_marrow_tissue_(Prussian_blue_stain).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Section_of_bone_marrow_tissue_%28Prussian_blue_stain%29.jpg",
+      "credit": "Dr. Gordon D. McLaren",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Bone_marrow",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "In some bones, red marrow makes red blood cells, many white blood cells, and the cell fragments called platelets.",
+      "references": [
+        {
+          "label": "Bone marrow · reference",
+          "url": "https://en.wikipedia.org/wiki/Bone_marrow"
+        }
+      ]
+    },
+    {
+      "id": "olfactory-bulb",
+      "name": "Olfactory bulb",
+      "poses": [
+        "art/olfactory-bulb-card.webp"
+      ],
+      "hero": "art/olfactory-bulb.webp",
+      "description": "The olfactory bulb helps process smell signals.",
+      "source": "https://commons.wikimedia.org/wiki/File:1543,_Andreas_Vesalius%27_Fabrica,_Base_Of_The_Brain.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/1543%2C_Andreas_Vesalius%27_Fabrica%2C_Base_Of_The_Brain.jpg",
+      "credit": "User Ancheta Wis on en.wikipedia",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Olfactory_bulb",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Receptors in the nose send signals to this part near the front of the brain. Other areas interpret combinations of signals as familiar smells.",
+      "references": [
+        {
+          "label": "Olfactory bulb · reference",
+          "url": "https://en.wikipedia.org/wiki/Olfactory_bulb"
+        }
+      ]
+    },
+    {
+      "id": "retina",
+      "name": "Retina",
+      "poses": [
+        "art/retina-card.webp"
+      ],
+      "hero": "art/retina.webp",
+      "description": "The retina contains cells that detect light.",
+      "source": "https://commons.wikimedia.org/wiki/File:Human_eye_cross-sectional_view_grayscale.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Human_eye_cross-sectional_view_grayscale.png",
+      "credit": "NIH National Eye Institute",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Retina",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Rods are helpful in dim light. Cones help you see colour and fine detail when enough light is available.",
+      "references": [
+        {
+          "label": "Retina · reference",
+          "url": "https://en.wikipedia.org/wiki/Retina"
+        }
+      ]
+    },
+    {
+      "id": "cochlea",
+      "name": "Cochlea",
+      "poses": [
+        "art/cochlea-card.webp"
+      ],
+      "hero": "art/cochlea.webp",
+      "description": "The cochlea turns sound vibrations into signals for the brain.",
+      "source": "https://commons.wikimedia.org/wiki/File:Cochlea-crosssection.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cochlea-crosssection.svg",
+      "credit": "Original: Oarih Vector: Fred the Oyster",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "biography": "https://en.wikipedia.org/wiki/Cochlea",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "This spiral-shaped part of the inner ear contains fluid and tiny hair cells. Different places along it respond to different pitches.",
+      "references": [
+        {
+          "label": "Cochlea · reference",
+          "url": "https://en.wikipedia.org/wiki/Cochlea"
+        }
+      ]
+    }
+  ]
+}

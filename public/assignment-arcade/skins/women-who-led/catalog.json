@@ -1,0 +1,1025 @@
+{
+  "iconCredit": {
+    "source": "https://commons.wikimedia.org/wiki/File:Suffragists_Parade_Down_Fifth_Avenue,_1917.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Suffragists_Parade_Down_Fifth_Avenue%2C_1917.JPG",
+    "credit": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseURL": "",
+    "changes": "Resized for the theme cover and displayed as a cropped skin icon in the picker."
+  },
+  "characters": [
+    {
+      "id": "wangari-maathai",
+      "name": "Wangari Maathai",
+      "poses": [
+        "art/wangari-maathai-card.webp"
+      ],
+      "hero": "art/wangari-maathai.webp",
+      "description": "She helped people in Kenya plant trees and restore their environment.",
+      "source": "https://commons.wikimedia.org/wiki/File:Wangari_Maathai_in_2001.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/da/Wangari_Maathai_in_2001.jpg",
+      "credit": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Wangari_Maathai",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Maathai founded the Green Belt Movement. Bringing communities together to plant trees supported both local livelihoods and the land.",
+      "references": [
+        {
+          "label": "Wangari Maathai · reference",
+          "url": "https://en.wikipedia.org/wiki/Wangari_Maathai"
+        },
+        {
+          "label": "Nobel Prize",
+          "url": "https://www.nobelprize.org/laureate/804"
+        }
+      ]
+    },
+    {
+      "id": "malala-yousafzai",
+      "name": "Malala Yousafzai",
+      "poses": [
+        "art/malala-yousafzai-card.webp"
+      ],
+      "hero": "art/malala-yousafzai.webp",
+      "description": "She spoke up for girls’ right to learn.",
+      "source": "https://commons.wikimedia.org/wiki/File:Malala_Yousafzai_2023_portrait_2x3.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/03/Malala_Yousafzai_2023_portrait_2x3.jpg",
+      "credit": "flowcomm",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Malala_Yousafzai",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "As a young student in Pakistan, Malala spoke about the importance of school. She later helped establish an organisation that supports girls’ education around the world.",
+      "references": [
+        {
+          "label": "Malala Yousafzai · reference",
+          "url": "https://en.wikipedia.org/wiki/Malala_Yousafzai"
+        },
+        {
+          "label": "Nobel Prize",
+          "url": "https://www.nobelprize.org/laureate/914"
+        }
+      ]
+    },
+    {
+      "id": "jacinda-ardern",
+      "name": "Jacinda Ardern",
+      "poses": [
+        "art/jacinda-ardern-card.webp"
+      ],
+      "hero": "art/jacinda-ardern.webp",
+      "description": "She led the government of Aotearoa New Zealand as prime minister.",
+      "source": "https://commons.wikimedia.org/wiki/File:New_Zealand_Prime_Minister_Jacinda_Ardern_in_2018.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/New_Zealand_Prime_Minister_Jacinda_Ardern_in_2018.jpg",
+      "credit": "Newzild",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Jacinda_Ardern",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Ardern served as prime minister from 2017 to 2023. In that role she led the cabinet, whose ministers make decisions about how the country is governed.",
+      "references": [
+        {
+          "label": "Jacinda Ardern · reference",
+          "url": "https://en.wikipedia.org/wiki/Jacinda_Ardern"
+        }
+      ]
+    },
+    {
+      "id": "julia-gillard",
+      "name": "Julia Gillard",
+      "poses": [
+        "art/julia-gillard-card.webp"
+      ],
+      "hero": "art/julia-gillard.webp",
+      "description": "She became Australia’s first woman prime minister.",
+      "source": "https://commons.wikimedia.org/wiki/File:Julia-gillard-official-portrait-pmc.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/97/Julia-gillard-official-portrait-pmc.jpg",
+      "credit": "© Commonwealth of Australia (National Archives of Australia) 2019.",
+      "license": "CC BY 3.0 au",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/au/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Julia_Gillard",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Gillard took office in 2010. She later chaired the Global Partnership for Education, which supports education systems in lower-income countries.",
+      "references": [
+        {
+          "label": "Julia Gillard · reference",
+          "url": "https://en.wikipedia.org/wiki/Julia_Gillard"
+        }
+      ]
+    },
+    {
+      "id": "quentin-bryce",
+      "name": "Quentin Bryce",
+      "poses": [
+        "art/quentin-bryce-card.webp"
+      ],
+      "hero": "art/quentin-bryce.webp",
+      "description": "She became Australia’s first woman governor-general.",
+      "source": "https://commons.wikimedia.org/wiki/File:Estonian_Ambassador_H.E._Mr_Andres_Unga_presents_his_credentials_to_the_Governor-General_of_Australia_H.E._Ms_Quentin_Alice_Louise_Bryce._28.03.2013_(8596664099)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Estonian_Ambassador_H.E._Mr_Andres_Unga_presents_his_credentials_to_the_Governor-General_of_Australia_H.E._Ms_Quentin_Alice_Louise_Bryce._28.03.2013_%288596664099%29_%28cropped%29.jpg",
+      "credit": "Estonian Foreign Ministry",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Quentin_Bryce",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Before taking that role, Bryce worked on equality and human rights. The governor-general carries out ceremonial and constitutional responsibilities.",
+      "references": [
+        {
+          "label": "Quentin Bryce · reference",
+          "url": "https://en.wikipedia.org/wiki/Quentin_Bryce"
+        }
+      ]
+    },
+    {
+      "id": "lowitja-odonoghue",
+      "name": "Lowitja O’Donoghue",
+      "poses": [
+        "art/lowitja-odonoghue-card.webp"
+      ],
+      "hero": "art/lowitja-odonoghue.webp",
+      "description": "She worked to improve health and opportunity for Aboriginal and Torres Strait Islander peoples.",
+      "source": "https://commons.wikimedia.org/wiki/File:Lowitja.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Lowitja.jpg",
+      "credit": "Bahudhara",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Lowitja_O%27Donoghue",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "A Yankunytjatjara woman and trained nurse, O’Donoghue held major leadership roles in Indigenous affairs and helped advance recognition and representation.",
+      "references": [
+        {
+          "label": "Lowitja O’Donoghue · reference",
+          "url": "https://en.wikipedia.org/wiki/Lowitja_O%27Donoghue"
+        }
+      ]
+    },
+    {
+      "id": "pat-oshane",
+      "name": "Pat O’Shane",
+      "poses": [
+        "art/pat-oshane-card.webp"
+      ],
+      "hero": "art/pat-oshane.webp",
+      "description": "She was the first Aboriginal magistrate in Australia.",
+      "source": "https://commons.wikimedia.org/wiki/File:Pat_O%27Shane.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Pat_O%27Shane.png",
+      "credit": "Green Left",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Pat_O%27Shane",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "O’Shane was a teacher, lawyer, and magistrate. She also became the first Aboriginal person to lead an Australian government department.",
+      "references": [
+        {
+          "label": "Pat O’Shane · reference",
+          "url": "https://en.wikipedia.org/wiki/Pat_O%27Shane"
+        }
+      ]
+    },
+    {
+      "id": "faith-bandler",
+      "name": "Faith Bandler",
+      "poses": [
+        "art/faith-bandler-card.webp"
+      ],
+      "hero": "art/faith-bandler.webp",
+      "description": "She campaigned for a landmark Australian referendum.",
+      "source": "https://commons.wikimedia.org/wiki/File:Bryant,_Bandler,_and_Holt.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/91/Bryant%2C_Bandler%2C_and_Holt.jpg",
+      "credit": "National Archives of Australia",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Faith_Bandler",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Bandler helped build support for the 1967 referendum on constitutional changes affecting Aboriginal people. She also advocated for Australian South Sea Islanders.",
+      "references": [
+        {
+          "label": "Faith Bandler · reference",
+          "url": "https://en.wikipedia.org/wiki/Faith_Bandler"
+        }
+      ]
+    },
+    {
+      "id": "rosie-batty",
+      "name": "Rosie Batty",
+      "poses": [
+        "art/rosie-batty-card.webp"
+      ],
+      "hero": "art/rosie-batty.webp",
+      "description": "She pushed for better responses to family violence in Australia.",
+      "source": "https://commons.wikimedia.org/wiki/File:Rosie_Batty_2015_ACTU_Congress.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Rosie_Batty_2015_ACTU_Congress.jpg",
+      "credit": "Photo credit ACTU Jorge de Araujo.",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Rosie_Batty",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Batty used her platform as Australian of the Year to call for changes in how services support people affected by family violence.",
+      "references": [
+        {
+          "label": "Rosie Batty · reference",
+          "url": "https://en.wikipedia.org/wiki/Rosie_Batty"
+        }
+      ]
+    },
+    {
+      "id": "cathy-freeman",
+      "name": "Cathy Freeman",
+      "poses": [
+        "art/cathy-freeman-card.webp"
+      ],
+      "hero": "art/cathy-freeman.webp",
+      "description": "She used her platform to support education for Indigenous children.",
+      "source": "https://commons.wikimedia.org/wiki/File:Cathy_Freeman_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Cathy_Freeman_%28cropped%29.jpg",
+      "credit": "Jason Pini/AusAID",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Cathy_Freeman",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Freeman lit the Olympic cauldron in Sydney in 2000 and won gold in the 400 metres. Her foundation later supported learning opportunities for First Nations children.",
+      "references": [
+        {
+          "label": "Cathy Freeman · reference",
+          "url": "https://en.wikipedia.org/wiki/Cathy_Freeman"
+        }
+      ]
+    },
+    {
+      "id": "eleanor-roosevelt",
+      "name": "Eleanor Roosevelt",
+      "poses": [
+        "art/eleanor-roosevelt-card.webp"
+      ],
+      "hero": "art/eleanor-roosevelt.webp",
+      "description": "She helped lead the work behind the Universal Declaration of Human Rights.",
+      "source": "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_at_the_United_Nations,_circa_1946-1947_(3x4_cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Eleanor_Roosevelt_at_the_United_Nations%2C_circa_1946-1947_%283x4_cropped%29.jpg",
+      "credit": "FDR Presidential Library & Museum",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "As chair of the United Nations Human Rights Commission, Roosevelt worked with delegates from around the world. The United Nations adopted the declaration in 1948.",
+      "references": [
+        {
+          "label": "Eleanor Roosevelt · reference",
+          "url": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt"
+        }
+      ]
+    },
+    {
+      "id": "rosa-parks",
+      "name": "Rosa Parks",
+      "poses": [
+        "art/rosa-parks-card.webp"
+      ],
+      "hero": "art/rosa-parks.webp",
+      "description": "Her refusal to give up a bus seat helped spark a major protest.",
+      "source": "https://commons.wikimedia.org/wiki/File:Rosa_Parks,_November_1956_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Rosa_Parks%2C_November_1956_%28cropped%29.jpg",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Rosa_Parks",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "In Montgomery, people organised a bus boycott to challenge racial segregation. Parks had already spent years working for civil rights.",
+      "references": [
+        {
+          "label": "Rosa Parks · reference",
+          "url": "https://en.wikipedia.org/wiki/Rosa_Parks"
+        }
+      ]
+    },
+    {
+      "id": "harriet-tubman",
+      "name": "Harriet Tubman",
+      "poses": [
+        "art/harriet-tubman-card.webp"
+      ],
+      "hero": "art/harriet-tubman.webp",
+      "description": "She guided people escaping slavery to places of safety.",
+      "source": "https://commons.wikimedia.org/wiki/File:Carte-de-visite_portrait_of_Harriet_Tubman_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Carte-de-visite_portrait_of_Harriet_Tubman_%28cropped%29.jpg",
+      "credit": "Powelson, Benjamin F. 1823 - 1885",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Tubman returned repeatedly to guide others along routes known as the Underground Railroad. She later also worked for women’s voting rights.",
+      "references": [
+        {
+          "label": "Harriet Tubman · reference",
+          "url": "https://en.wikipedia.org/wiki/Harriet_Tubman"
+        }
+      ]
+    },
+    {
+      "id": "sojourner-truth",
+      "name": "Sojourner Truth",
+      "poses": [
+        "art/sojourner-truth-card.webp"
+      ],
+      "hero": "art/sojourner-truth.webp",
+      "description": "She spoke publicly against slavery and for women’s rights.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sojourner_Truth,_1870_(cropped,_restored).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/54/Sojourner_Truth%2C_1870_%28cropped%2C_restored%29.jpg",
+      "credit": "Randall Studio",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Sojourner_Truth",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "After escaping slavery, Truth became a public speaker and organiser. Her speeches challenged audiences to include Black women in their calls for equality.",
+      "references": [
+        {
+          "label": "Sojourner Truth · reference",
+          "url": "https://en.wikipedia.org/wiki/Sojourner_Truth"
+        }
+      ]
+    },
+    {
+      "id": "ida-b-wells",
+      "name": "Ida B. Wells",
+      "poses": [
+        "art/ida-b-wells-card.webp"
+      ],
+      "hero": "art/ida-b-wells.webp",
+      "description": "She used investigative journalism to challenge racist violence.",
+      "source": "https://commons.wikimedia.org/wiki/File:Mary_Garrity_-_Ida_B._Wells-Barnett_-_Google_Art_Project_-_restoration_crop.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Mary_Garrity_-_Ida_B._Wells-Barnett_-_Google_Art_Project_-_restoration_crop.jpg",
+      "credit": "Adam Cuerden",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Ida_B._Wells",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Wells gathered records and checked stories that newspapers often repeated without question. She published evidence and helped build campaigning organisations.",
+      "references": [
+        {
+          "label": "Ida B. Wells · reference",
+          "url": "https://en.wikipedia.org/wiki/Ida_B._Wells"
+        }
+      ]
+    },
+    {
+      "id": "mary-mcleod-bethune",
+      "name": "Mary McLeod Bethune",
+      "poses": [
+        "art/mary-mcleod-bethune-card.webp"
+      ],
+      "hero": "art/mary-mcleod-bethune.webp",
+      "description": "She founded a school that grew into a university.",
+      "source": "https://commons.wikimedia.org/wiki/File:Mary_McLeod_Bethune_by_Carl_Van_Vechten.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Mary_McLeod_Bethune_by_Carl_Van_Vechten.jpg",
+      "credit": "Carl Van Vechten / Adam Cuerden",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Mary_McLeod_Bethune",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Bethune started a school in Florida for Black girls. She also worked in public service and advised the US government on opportunities for Black Americans.",
+      "references": [
+        {
+          "label": "Mary McLeod Bethune · reference",
+          "url": "https://en.wikipedia.org/wiki/Mary_McLeod_Bethune"
+        }
+      ]
+    },
+    {
+      "id": "shirley-chisholm",
+      "name": "Shirley Chisholm",
+      "poses": [
+        "art/shirley-chisholm-card.webp"
+      ],
+      "hero": "art/shirley-chisholm.webp",
+      "description": "She was the first Black woman elected to the United States Congress.",
+      "source": "https://commons.wikimedia.org/wiki/File:Shirley_Chisholm.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/10/Shirley_Chisholm.jpg",
+      "credit": "Adam Cuerden",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Shirley_Chisholm",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Chisholm represented part of Brooklyn. She later campaigned for her party’s presidential nomination and urged more people to take part in politics.",
+      "references": [
+        {
+          "label": "Shirley Chisholm · reference",
+          "url": "https://en.wikipedia.org/wiki/Shirley_Chisholm"
+        }
+      ]
+    },
+    {
+      "id": "dolores-huerta",
+      "name": "Dolores Huerta",
+      "poses": [
+        "art/dolores-huerta-card.webp"
+      ],
+      "hero": "art/dolores-huerta.webp",
+      "description": "She helped farm workers organise for better pay and working conditions.",
+      "source": "https://commons.wikimedia.org/wiki/File:Rally_for_Impeachment_of_Richard_Nixon,_Whitman_Auditorim,_Brooklyn_College._Photos_by_Bill_Andrews._Apr_17,_1974_Slide_30_Edit.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Rally_for_Impeachment_of_Richard_Nixon%2C_Whitman_Auditorim%2C_Brooklyn_College._Photos_by_Bill_Andrews._Apr_17%2C_1974_Slide_30_Edit.png",
+      "credit": "Bill Andrews for the Daily World",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Dolores_Huerta",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Huerta helped build the union that became the United Farm Workers. Organising, negotiations, and boycotts were among the methods she used.",
+      "references": [
+        {
+          "label": "Dolores Huerta · reference",
+          "url": "https://en.wikipedia.org/wiki/Dolores_Huerta"
+        }
+      ]
+    },
+    {
+      "id": "sonia-sotomayor",
+      "name": "Sonia Sotomayor",
+      "poses": [
+        "art/sonia-sotomayor-card.webp"
+      ],
+      "hero": "art/sonia-sotomayor.webp",
+      "description": "She became the first Hispanic justice of the United States Supreme Court.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sonia_Sotomayor_in_SCOTUS_robe.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/15/Sonia_Sotomayor_in_SCOTUS_robe.jpg",
+      "credit": "Collection of the Supreme Court of the United States, Steve Petteway source",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Sonia_Sotomayor",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Sotomayor grew up in New York City and was a lawyer and judge before joining the highest court. Her work there includes reading cases and explaining decisions in writing.",
+      "references": [
+        {
+          "label": "Sonia Sotomayor · reference",
+          "url": "https://en.wikipedia.org/wiki/Sonia_Sotomayor"
+        }
+      ]
+    },
+    {
+      "id": "ruth-bader-ginsburg",
+      "name": "Ruth Bader Ginsburg",
+      "poses": [
+        "art/ruth-bader-ginsburg-card.webp"
+      ],
+      "hero": "art/ruth-bader-ginsburg.webp",
+      "description": "She challenged laws that treated people differently because of their sex.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ruth_Bader_Ginsburg_2016_portrait.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ruth_Bader_Ginsburg_2016_portrait.jpg",
+      "credit": "Supreme Court of the United States, Photographer: Steve Petteway [1]",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Before joining the US Supreme Court, Ginsburg argued equality cases. She often chose examples that showed how rigid rules could harm men as well as women.",
+      "references": [
+        {
+          "label": "Ruth Bader Ginsburg · reference",
+          "url": "https://en.wikipedia.org/wiki/Ruth_Bader_Ginsburg"
+        }
+      ]
+    },
+    {
+      "id": "angela-merkel",
+      "name": "Angela Merkel",
+      "poses": [
+        "art/angela-merkel-card.webp"
+      ],
+      "hero": "art/angela-merkel.webp",
+      "description": "She was Germany’s first woman chancellor.",
+      "source": "https://commons.wikimedia.org/wiki/File:Angela_Merkel_2019_cropped.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Angela_Merkel_2019_cropped.jpg",
+      "credit": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Angela_Merkel",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Merkel led Germany’s government from 2005 to 2021. Before entering politics, she trained as a scientist.",
+      "references": [
+        {
+          "label": "Angela Merkel · reference",
+          "url": "https://en.wikipedia.org/wiki/Angela_Merkel"
+        }
+      ]
+    },
+    {
+      "id": "ellen-johnson-sirleaf",
+      "name": "Ellen Johnson Sirleaf",
+      "poses": [
+        "art/ellen-johnson-sirleaf-card.webp"
+      ],
+      "hero": "art/ellen-johnson-sirleaf.webp",
+      "description": "She became Africa’s first elected woman head of state.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ellen_Johnson-Sirleaf_(2022)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ellen_Johnson-Sirleaf_%282022%29_%28cropped%29.jpg",
+      "credit": "PMO Barbados",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Ellen_Johnson_Sirleaf",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Sirleaf was elected president of Liberia after years of civil war. She shared the 2011 Nobel Peace Prize with two other women.",
+      "references": [
+        {
+          "label": "Ellen Johnson Sirleaf · reference",
+          "url": "https://en.wikipedia.org/wiki/Ellen_Johnson_Sirleaf"
+        },
+        {
+          "label": "Nobel Prize",
+          "url": "https://www.nobelprize.org/laureate/864"
+        }
+      ]
+    },
+    {
+      "id": "leymah-gbowee",
+      "name": "Leymah Gbowee",
+      "poses": [
+        "art/leymah-gbowee-card.webp"
+      ],
+      "hero": "art/leymah-gbowee.webp",
+      "description": "She helped organise women in Liberia to call for peace.",
+      "source": "https://commons.wikimedia.org/wiki/File:Leymah_Gbowee_no_Fronteiras_do_Pensamento_Porto_Alegre_2013_(9730602149)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Leymah_Gbowee_no_Fronteiras_do_Pensamento_Porto_Alegre_2013_%289730602149%29_%28cropped%29.jpg",
+      "credit": "Fronteiras do Pensamento",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Leymah_Gbowee",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Gbowee brought together women from different faiths and communities to press for an end to war. She shared the 2011 Nobel Peace Prize.",
+      "references": [
+        {
+          "label": "Leymah Gbowee · reference",
+          "url": "https://en.wikipedia.org/wiki/Leymah_Gbowee"
+        },
+        {
+          "label": "Nobel Prize",
+          "url": "https://www.nobelprize.org/laureate/867"
+        }
+      ]
+    },
+    {
+      "id": "tawakkol-karman",
+      "name": "Tawakkol Karman",
+      "poses": [
+        "art/tawakkol-karman-card.webp"
+      ],
+      "hero": "art/tawakkol-karman.webp",
+      "description": "She organised and advocated for peaceful change in Yemen.",
+      "source": "https://commons.wikimedia.org/wiki/File:Tawakkol_Karman_Photo.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Tawakkol_Karman_Photo.jpg",
+      "credit": "Salam4yemen",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Tawakkol_Karman",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Karman was a journalist as well as an organiser. Her work on peaceful protest and women’s participation was recognised with a share of the 2011 Nobel Peace Prize.",
+      "references": [
+        {
+          "label": "Tawakkol Karman · reference",
+          "url": "https://en.wikipedia.org/wiki/Tawakkol_Karman"
+        },
+        {
+          "label": "Nobel Prize",
+          "url": "https://www.nobelprize.org/laureate/868"
+        }
+      ]
+    },
+    {
+      "id": "emmeline-pankhurst",
+      "name": "Emmeline Pankhurst",
+      "poses": [
+        "art/emmeline-pankhurst-card.webp"
+      ],
+      "hero": "art/emmeline-pankhurst.webp",
+      "description": "She organised for women’s voting rights in Britain.",
+      "source": "https://commons.wikimedia.org/wiki/File:Emmeline_Pankhurst,_seated_(1913).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Emmeline_Pankhurst%2C_seated_%281913%29.jpg",
+      "credit": "Adam Cuerden",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Emmeline_Pankhurst",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Pankhurst helped form the Women’s Social and Political Union. Suffrage campaigners used meetings, marches, and protests to press Parliament for change.",
+      "references": [
+        {
+          "label": "Emmeline Pankhurst · reference",
+          "url": "https://en.wikipedia.org/wiki/Emmeline_Pankhurst"
+        }
+      ]
+    },
+    {
+      "id": "kate-sheppard",
+      "name": "Kate Sheppard",
+      "poses": [
+        "art/kate-sheppard-card.webp"
+      ],
+      "hero": "art/kate-sheppard.webp",
+      "description": "She helped win women the vote in New Zealand.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kate_Sheppard.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/60/Kate_Sheppard.jpg",
+      "credit": "H. H. Clifford, see https://collection.canterburymuseum.com/objects/243177/glass-plate-negative-kate-w-sheppard",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Kate_Sheppard",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Sheppard organised campaigns and helped present huge petitions to Parliament. In 1893 New Zealand granted women the right to vote in parliamentary elections.",
+      "references": [
+        {
+          "label": "Kate Sheppard · reference",
+          "url": "https://en.wikipedia.org/wiki/Kate_Sheppard"
+        }
+      ]
+    },
+    {
+      "id": "millicent-fawcett",
+      "name": "Millicent Fawcett",
+      "poses": [
+        "art/millicent-fawcett-card.webp"
+      ],
+      "hero": "art/millicent-fawcett.webp",
+      "description": "She led a long campaign for women’s voting rights in Britain.",
+      "source": "https://commons.wikimedia.org/wiki/File:Millicent_Fawcett.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/13/Millicent_Fawcett.jpg",
+      "credit": "Adam Cuerden",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Millicent_Fawcett",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Fawcett helped bring suffrage societies together. They used public meetings, petitions, and work with members of Parliament.",
+      "references": [
+        {
+          "label": "Millicent Fawcett · reference",
+          "url": "https://en.wikipedia.org/wiki/Millicent_Fawcett"
+        }
+      ]
+    },
+    {
+      "id": "ellen-wilkinson",
+      "name": "Ellen Wilkinson",
+      "poses": [
+        "art/ellen-wilkinson-card.webp"
+      ],
+      "hero": "art/ellen-wilkinson.webp",
+      "description": "A former teacher led the United Kingdom’s education ministry.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ellen_Cicely_Wilkinson.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ellen_Cicely_Wilkinson.jpg",
+      "credit": "Bassano Ltd",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Ellen_Wilkinson",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Wilkinson helped put a new education law into practice after the Second World War. During her time as education minister the school leaving age was raised to 15.",
+      "references": [
+        {
+          "label": "Ellen Wilkinson · reference",
+          "url": "https://en.wikipedia.org/wiki/Ellen_Wilkinson"
+        }
+      ]
+    },
+    {
+      "id": "vijaya-lakshmi-pandit",
+      "name": "Vijaya Lakshmi Pandit",
+      "poses": [
+        "art/vijaya-lakshmi-pandit-card.webp"
+      ],
+      "hero": "art/vijaya-lakshmi-pandit.webp",
+      "description": "She became the first woman president of the United Nations General Assembly.",
+      "source": "https://commons.wikimedia.org/wiki/File:Vijaya_Lakshmi_Pandit.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Vijaya_Lakshmi_Pandit.jpg",
+      "credit": "Bassano",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Vijaya_Lakshmi_Pandit",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Pandit had worked as an Indian diplomat before taking the role. She led meetings where representatives from many countries debated shared problems.",
+      "references": [
+        {
+          "label": "Vijaya Lakshmi Pandit · reference",
+          "url": "https://en.wikipedia.org/wiki/Vijaya_Lakshmi_Pandit"
+        }
+      ]
+    },
+    {
+      "id": "sirima-bandaranaike",
+      "name": "Sirima Bandaranaike",
+      "poses": [
+        "art/sirima-bandaranaike-card.webp"
+      ],
+      "hero": "art/sirima-bandaranaike.webp",
+      "description": "She became the world’s first woman prime minister.",
+      "source": "https://commons.wikimedia.org/wiki/File:Bandaranaike_1974.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Bandaranaike_1974.jpg",
+      "credit": "Indiragandhifan",
+      "license": "CC0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Sirima_Bandaranaike",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Bandaranaike became prime minister of Ceylon, now Sri Lanka, in 1960. Her election was a milestone for women in government.",
+      "references": [
+        {
+          "label": "Sirima Bandaranaike · reference",
+          "url": "https://en.wikipedia.org/wiki/Sirima_Bandaranaike"
+        }
+      ]
+    },
+    {
+      "id": "benazir-bhutto",
+      "name": "Benazir Bhutto",
+      "poses": [
+        "art/benazir-bhutto-card.webp"
+      ],
+      "hero": "art/benazir-bhutto.webp",
+      "description": "She became Pakistan’s first woman prime minister.",
+      "source": "https://commons.wikimedia.org/wiki/File:Oliver_Mark_-_Benazir_Bhutto,_Dubai_2006_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Oliver_Mark_-_Benazir_Bhutto%2C_Dubai_2006_%28cropped%29.jpg",
+      "credit": "© Oliver Mark",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Benazir_Bhutto",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Bhutto led her party and served as prime minister twice. She was the first woman to head the government of a Muslim-majority country.",
+      "references": [
+        {
+          "label": "Benazir Bhutto · reference",
+          "url": "https://en.wikipedia.org/wiki/Benazir_Bhutto"
+        }
+      ]
+    },
+    {
+      "id": "gro-harlem-brundtland",
+      "name": "Gro Harlem Brundtland",
+      "poses": [
+        "art/gro-harlem-brundtland-card.webp"
+      ],
+      "hero": "art/gro-harlem-brundtland.webp",
+      "description": "She helped bring the idea of sustainable development to worldwide attention.",
+      "source": "https://commons.wikimedia.org/wiki/File:Gro_Harlem_Brundtland_in_2025_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Gro_Harlem_Brundtland_in_2025_%28cropped%29.jpg",
+      "credit": "© European Union, 2026",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Gro_Harlem_Brundtland",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "The former Norwegian prime minister led a United Nations commission. Its report asked countries to meet today’s needs while protecting the opportunities of future generations.",
+      "references": [
+        {
+          "label": "Gro Harlem Brundtland · reference",
+          "url": "https://en.wikipedia.org/wiki/Gro_Harlem_Brundtland"
+        }
+      ]
+    },
+    {
+      "id": "michelle-bachelet",
+      "name": "Michelle Bachelet",
+      "poses": [
+        "art/michelle-bachelet-card.webp"
+      ],
+      "hero": "art/michelle-bachelet.webp",
+      "description": "She was Chile’s first woman president.",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_Michelle_Bachelet.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/02/Portrait_Michelle_Bachelet.jpg",
+      "credit": "Estado de Chile",
+      "license": "CC BY 3.0 cl",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/cl/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Michelle_Bachelet",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Bachelet served two terms as president. She later led UN Women and served as the United Nations high commissioner for human rights.",
+      "references": [
+        {
+          "label": "Michelle Bachelet · reference",
+          "url": "https://en.wikipedia.org/wiki/Michelle_Bachelet"
+        }
+      ]
+    },
+    {
+      "id": "tarja-halonen",
+      "name": "Tarja Halonen",
+      "poses": [
+        "art/tarja-halonen-card.webp"
+      ],
+      "hero": "art/tarja-halonen.webp",
+      "description": "She became Finland’s first woman president.",
+      "source": "https://commons.wikimedia.org/wiki/File:Tarja_Halonen_1c389_8827-2.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Tarja_Halonen_1c389_8827-2.jpg",
+      "credit": "Tarja_Halonen_1c389_8827.jpg : Janwikifoto derivative work: Bff ( talk )",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Tarja_Halonen",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Halonen had worked as a lawyer and a government minister before becoming president. She used her public roles to promote human rights and participation.",
+      "references": [
+        {
+          "label": "Tarja Halonen · reference",
+          "url": "https://en.wikipedia.org/wiki/Tarja_Halonen"
+        }
+      ]
+    },
+    {
+      "id": "sanna-marin",
+      "name": "Sanna Marin",
+      "poses": [
+        "art/sanna-marin-card.webp"
+      ],
+      "hero": "art/sanna-marin.webp",
+      "description": "She became prime minister of Finland at 34.",
+      "source": "https://commons.wikimedia.org/wiki/File:SannaMarin-byPhilipRomano.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e2/SannaMarin-byPhilipRomano.jpg",
+      "credit": "PhilipRomano",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Sanna_Marin",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Marin led a coalition government. A coalition brings parties together so they can agree on policies and govern.",
+      "references": [
+        {
+          "label": "Sanna Marin · reference",
+          "url": "https://en.wikipedia.org/wiki/Sanna_Marin"
+        }
+      ]
+    },
+    {
+      "id": "amina-j-mohammed",
+      "name": "Amina J. Mohammed",
+      "poses": [
+        "art/amina-j-mohammed-card.webp"
+      ],
+      "hero": "art/amina-j-mohammed.webp",
+      "description": "She helped coordinate work on the United Nations Sustainable Development Goals.",
+      "source": "https://commons.wikimedia.org/wiki/File:UN_Deputy_Secretary_General_Amina_J._Mohammed_(3x4_cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c9/UN_Deputy_Secretary_General_Amina_J._Mohammed_%283x4_cropped%29.jpg",
+      "credit": "U.S. Department of State",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Amina_J._Mohammed",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Mohammed worked on the global goals before becoming deputy secretary-general. The goals are shared targets such as improving education and reducing poverty.",
+      "references": [
+        {
+          "label": "Amina J. Mohammed · reference",
+          "url": "https://en.wikipedia.org/wiki/Amina_J._Mohammed"
+        }
+      ]
+    },
+    {
+      "id": "ngozi-okonjo-iweala",
+      "name": "Ngozi Okonjo-Iweala",
+      "poses": [
+        "art/ngozi-okonjo-iweala-card.webp"
+      ],
+      "hero": "art/ngozi-okonjo-iweala.webp",
+      "description": "She became the first woman and first African to lead the World Trade Organization.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ngozi_Okonjo-Iweala_takes_over_as_new_WTO_Director-General,_1_March_2021_(50993534756)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Ngozi_Okonjo-Iweala_takes_over_as_new_WTO_Director-General%2C_1_March_2021_%2850993534756%29_%28cropped%29.jpg",
+      "credit": "World Trade Organization",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Ngozi_Okonjo-Iweala",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Okonjo-Iweala worked as an economist and served as Nigeria’s finance minister. At the World Trade Organization she helps governments discuss ways to manage trade.",
+      "references": [
+        {
+          "label": "Ngozi Okonjo-Iweala · reference",
+          "url": "https://en.wikipedia.org/wiki/Ngozi_Okonjo-Iweala"
+        }
+      ]
+    },
+    {
+      "id": "helen-clark",
+      "name": "Helen Clark",
+      "poses": [
+        "art/helen-clark-card.webp"
+      ],
+      "hero": "art/helen-clark.webp",
+      "description": "She led New Zealand’s government and later a United Nations agency.",
+      "source": "https://commons.wikimedia.org/wiki/File:Helen_Clark_official_photo_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Helen_Clark_official_photo_%28cropped%29.jpg",
+      "credit": "Global Commission on Drug Policy",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Helen_Clark",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "After serving as prime minister, Clark led the United Nations Development Programme. The programme works with countries on problems such as poverty and disaster recovery.",
+      "references": [
+        {
+          "label": "Helen Clark · reference",
+          "url": "https://en.wikipedia.org/wiki/Helen_Clark"
+        }
+      ]
+    },
+    {
+      "id": "mary-robinson",
+      "name": "Mary Robinson",
+      "poses": [
+        "art/mary-robinson-card.webp"
+      ],
+      "hero": "art/mary-robinson.webp",
+      "description": "She was Ireland’s first woman president.",
+      "source": "https://commons.wikimedia.org/wiki/File:Mary_Robinson_in_2024_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Mary_Robinson_in_2024_%28cropped%29.jpg",
+      "credit": "Embaixada dos EUA - Brasil",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Mary_Robinson",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Robinson later served as a United Nations human rights official. Her public work has included attention to how climate change affects poorer communities.",
+      "references": [
+        {
+          "label": "Mary Robinson · reference",
+          "url": "https://en.wikipedia.org/wiki/Mary_Robinson"
+        }
+      ]
+    },
+    {
+      "id": "michelle-obama",
+      "name": "Michelle Obama",
+      "poses": [
+        "art/michelle-obama-card.webp"
+      ],
+      "hero": "art/michelle-obama.webp",
+      "description": "She promoted healthy activity and learning opportunities for young people.",
+      "source": "https://commons.wikimedia.org/wiki/File:Michelle_Obama_2013_official_portrait.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Michelle_Obama_2013_official_portrait.jpg",
+      "credit": "Official White House Photo by Chuck Kennedy",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Michelle_Obama",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Through initiatives while serving as US first lady, Obama encouraged schools and families to support children’s health. She has also advocated for girls’ education.",
+      "references": [
+        {
+          "label": "Michelle Obama · reference",
+          "url": "https://en.wikipedia.org/wiki/Michelle_Obama"
+        }
+      ]
+    },
+    {
+      "id": "greta-thunberg",
+      "name": "Greta Thunberg",
+      "poses": [
+        "art/greta-thunberg-card.webp"
+      ],
+      "hero": "art/greta-thunberg.webp",
+      "description": "Her school strike inspired young people to speak up about climate change.",
+      "source": "https://commons.wikimedia.org/wiki/File:Greta_Thunberg_in_May_2026_(cropped_3x4).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Greta_Thunberg_in_May_2026_%28cropped_3x4%29.jpg",
+      "credit": "Kushal Das",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Greta_Thunberg",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Thunberg began protesting outside Sweden’s parliament in 2018. A wider youth movement grew as students organised strikes and other actions in their own communities.",
+      "references": [
+        {
+          "label": "Greta Thunberg · reference",
+          "url": "https://en.wikipedia.org/wiki/Greta_Thunberg"
+        }
+      ]
+    },
+    {
+      "id": "rigoberta-menchu",
+      "name": "Rigoberta Menchú",
+      "poses": [
+        "art/rigoberta-menchu-card.webp"
+      ],
+      "hero": "art/rigoberta-menchu.webp",
+      "description": "She brought international attention to Indigenous rights in Guatemala.",
+      "source": "https://commons.wikimedia.org/wiki/File:20240620_NP_PRESIDENTE_BERNARDO_AREVALO_Y_KARIN_HERRERA_PARTICIPAN_EN_DIALOGO_PREMIO_NOBEL_DE_LA_PAZ_054_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/81/20240620_NP_PRESIDENTE_BERNARDO_AREVALO_Y_KARIN_HERRERA_PARTICIPAN_EN_DIALOGO_PREMIO_NOBEL_DE_LA_PAZ_054_%28cropped%29.jpg",
+      "credit": "Gobierno de Guatemala",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Rigoberta_Mench%C3%BA",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Menchú is a K’iche’ Maya activist. Her public work focused on Indigenous peoples, equality, and the effects of violence on communities.",
+      "references": [
+        {
+          "label": "Rigoberta Menchú · reference",
+          "url": "https://en.wikipedia.org/wiki/Rigoberta_Mench%C3%BA"
+        }
+      ]
+    },
+    {
+      "id": "ellen-ochoa",
+      "name": "Ellen Ochoa",
+      "poses": [
+        "art/ellen-ochoa-card.webp"
+      ],
+      "hero": "art/ellen-ochoa.webp",
+      "description": "An astronaut later became director of the Johnson Space Center.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ellen_Ochoa.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ellen_Ochoa.jpg",
+      "credit": "NASA",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Ellen_Ochoa",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Ochoa flew on several space shuttle missions and later led a NASA centre that trains astronauts and supports human spaceflight.",
+      "references": [
+        {
+          "label": "Ellen Ochoa · reference",
+          "url": "https://en.wikipedia.org/wiki/Ellen_Ochoa"
+        },
+        {
+          "label": "NASA",
+          "url": "https://www.nasa.gov/people/ellen-ochoa/"
+        }
+      ]
+    }
+  ]
+}

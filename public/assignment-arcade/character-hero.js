@@ -13,7 +13,7 @@ function creditLink(text, url) {
 export function characterHero(art,onChange){
   const animations=art.animations, id=animations.selectedCharacter;
   const fighter=animations.characters[id];
-  const cover=art.cover && !art.athleteSelected ? art.cover : null;
+  const cover=art.cover && !art.profileSelected ? art.cover : null;
   const profile=cover || (art.skin==='street-fighter' ? {...fighter,...streetProfiles[id]} : fighter);
   const box=el('div','arena home-fight-banner');
   let asset;
@@ -40,8 +40,8 @@ export function characterHero(art,onChange){
 
   const figure=el('figure','profile-feature'), caption=el('figcaption','profile-caption');
   figure.dataset.skin=art.skin;
-  figure.classList.toggle('sports-profile',Boolean(art.cover));
-  figure.classList.toggle('sport-cover',Boolean(cover));
+  figure.classList.toggle('catalogue-profile',Boolean(art.cover));
+  figure.classList.toggle('catalogue-cover',Boolean(cover));
   const title=el('h2','',profile.name), description=el('p','',profile.description);
   const actions=el('div','profile-actions');
   let panel;

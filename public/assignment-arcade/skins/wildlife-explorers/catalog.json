@@ -1,0 +1,821 @@
+{
+  "iconCredit": {
+    "source": "https://commons.wikimedia.org/wiki/File:Serengeti-Landscape-2012.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Serengeti-Landscape-2012.JPG",
+    "credit": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized for the theme cover and displayed as a cropped skin icon in the picker."
+  },
+  "characters": [
+    {
+      "id": "koala",
+      "name": "Koala",
+      "poses": [
+        "art/koala-card.webp"
+      ],
+      "hero": "art/koala.webp",
+      "description": "Koalas eat mostly eucalyptus leaves.",
+      "source": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/49/Koala_climbing_tree.jpg",
+      "credit": "Diliff",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Koala",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "A koala’s grip helps it climb and rest high in trees. A young koala first grows in its mother’s pouch, then rides on her back.",
+      "references": [
+        {
+          "label": "Koala · reference",
+          "url": "https://en.wikipedia.org/wiki/Koala"
+        }
+      ]
+    },
+    {
+      "id": "platypus",
+      "name": "Platypus",
+      "poses": [
+        "art/platypus-card.webp"
+      ],
+      "hero": "art/platypus.webp",
+      "description": "The platypus is a mammal that lays eggs.",
+      "source": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg",
+      "credit": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Platypus",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Underwater, a platypus can find prey using sensors in its bill. It closes its eyes and ears as it searches.",
+      "references": [
+        {
+          "label": "Platypus · reference",
+          "url": "https://en.wikipedia.org/wiki/Platypus"
+        }
+      ]
+    },
+    {
+      "id": "common-wombat",
+      "name": "Common wombat",
+      "poses": [
+        "art/common-wombat-card.webp"
+      ],
+      "hero": "art/common-wombat.webp",
+      "description": "A wombat builds underground burrows and feeds on plants.",
+      "source": "https://commons.wikimedia.org/wiki/File:Vombatus_ursinus_-Maria_Island_National_Park.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/Vombatus_ursinus_-Maria_Island_National_Park.jpg",
+      "credit": "JJ Harrison ( jjharrison89@facebook.com )",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Common_wombat",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Its strong claws are useful for digging. Its stocky body is well suited to moving through burrows.",
+      "references": [
+        {
+          "label": "Common wombat · reference",
+          "url": "https://en.wikipedia.org/wiki/Common_wombat"
+        }
+      ]
+    },
+    {
+      "id": "cassowary",
+      "name": "Cassowary",
+      "poses": [
+        "art/cassowary-card.webp"
+      ],
+      "hero": "art/cassowary.webp",
+      "description": "Cassowaries help spread seeds through tropical forests.",
+      "source": "https://commons.wikimedia.org/wiki/File:Southern_Cassowary_7071.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/54/Southern_Cassowary_7071.jpg",
+      "credit": "Summerdrought",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Southern_cassowary",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "They swallow fruit, and seeds can pass through their digestive system. This helps some rainforest plants reach new places.",
+      "references": [
+        {
+          "label": "Cassowary · reference",
+          "url": "https://en.wikipedia.org/wiki/Southern_cassowary"
+        }
+      ]
+    },
+    {
+      "id": "kookaburra",
+      "name": "Kookaburra",
+      "poses": [
+        "art/kookaburra-card.webp"
+      ],
+      "hero": "art/kookaburra.webp",
+      "description": "The laughing kookaburra is known for its loud group call.",
+      "source": "https://commons.wikimedia.org/wiki/File:Laughing_Kookaburra_1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/71/Laughing_Kookaburra_1.jpg",
+      "credit": "Photo by: Paulweberphoto - paulweberphoto.com",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Laughing_kookaburra",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Its call sounds like laughter, but it is used in communication, including marking territory. It catches prey from perches.",
+      "references": [
+        {
+          "label": "Kookaburra · reference",
+          "url": "https://en.wikipedia.org/wiki/Laughing_kookaburra"
+        }
+      ]
+    },
+    {
+      "id": "emu",
+      "name": "Emu",
+      "poses": [
+        "art/emu-card.webp"
+      ],
+      "hero": "art/emu.webp",
+      "description": "An emu can run quickly even though it cannot fly.",
+      "source": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Emu_1_-_Tidbinbilla.jpg",
+      "credit": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Emu",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "After the eggs are laid, the male usually incubates them and looks after the chicks. The chicks have stripes that help them blend into their surroundings.",
+      "references": [
+        {
+          "label": "Emu · reference",
+          "url": "https://en.wikipedia.org/wiki/Emu"
+        }
+      ]
+    },
+    {
+      "id": "tasmanian-devil",
+      "name": "Tasmanian devil",
+      "poses": [
+        "art/tasmanian-devil-card.webp"
+      ],
+      "hero": "art/tasmanian-devil.webp",
+      "description": "This stocky marsupial helps clean up by eating carrion.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sarcophilus_harrisii_taranna.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/Sarcophilus_harrisii_taranna.jpg",
+      "credit": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Tasmanian_devil",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Tasmanian devils use strong jaws to feed on animals they find or catch. They often forage at night.",
+      "references": [
+        {
+          "label": "Tasmanian devil · reference",
+          "url": "https://en.wikipedia.org/wiki/Tasmanian_devil"
+        }
+      ]
+    },
+    {
+      "id": "quokka",
+      "name": "Quokka",
+      "poses": [
+        "art/quokka-card.webp"
+      ],
+      "hero": "art/quokka.webp",
+      "description": "A quokka is a small Australian marsupial related to kangaroos.",
+      "source": "https://commons.wikimedia.org/wiki/File:Setonix_brachyurus_on_Rottnest_Island_1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Setonix_brachyurus_on_Rottnest_Island_1.jpg",
+      "credit": "Christophe95",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Quokka",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Quokkas eat a range of plants and shelter in vegetation. A large population lives on Rottnest Island off Western Australia.",
+      "references": [
+        {
+          "label": "Quokka · reference",
+          "url": "https://en.wikipedia.org/wiki/Quokka"
+        }
+      ]
+    },
+    {
+      "id": "fairy-penguin",
+      "name": "Fairy penguin",
+      "poses": [
+        "art/fairy-penguin-card.webp"
+      ],
+      "hero": "art/fairy-penguin.webp",
+      "description": "This tiny penguin spends much of its time hunting at sea.",
+      "source": "https://commons.wikimedia.org/wiki/File:Eudyptula_minor_Bruny_1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/38/Eudyptula_minor_Bruny_1.jpg",
+      "credit": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Little_penguin",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Little penguins use their flippers to swim after small fish and other prey. Many come ashore at night when they return to nesting sites.",
+      "references": [
+        {
+          "label": "Fairy penguin · reference",
+          "url": "https://en.wikipedia.org/wiki/Little_penguin"
+        }
+      ]
+    },
+    {
+      "id": "saltwater-crocodile",
+      "name": "Saltwater crocodile",
+      "poses": [
+        "art/saltwater-crocodile-card.webp"
+      ],
+      "hero": "art/saltwater-crocodile.webp",
+      "description": "This very large reptile can use rivers, estuaries, and seawater.",
+      "source": "https://commons.wikimedia.org/wiki/File:SaltwaterCrocodile(%27Maximo%27).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/SaltwaterCrocodile%28%27Maximo%27%29.jpg",
+      "credit": "Obtained from Molly Ebersold of the St. Augustine Alligator Farm",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Saltwater_crocodile",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "A crocodile can float with most of its body hidden while its eyes and nostrils stay above water. Its tail helps power it through the water.",
+      "references": [
+        {
+          "label": "Saltwater crocodile · reference",
+          "url": "https://en.wikipedia.org/wiki/Saltwater_crocodile"
+        }
+      ]
+    },
+    {
+      "id": "green-sea-turtle",
+      "name": "Green sea turtle",
+      "poses": [
+        "art/green-sea-turtle-card.webp"
+      ],
+      "hero": "art/green-sea-turtle.webp",
+      "description": "A green turtle may travel far between feeding grounds and nesting beaches.",
+      "source": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg",
+      "credit": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Green_sea_turtle",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Adult green turtles often feed on seagrass and algae. Females come ashore to dig nests and lay eggs. Sylvia Earle campaigns to protect ocean habitats used by animals like these.",
+      "references": [
+        {
+          "label": "Green sea turtle · reference",
+          "url": "https://en.wikipedia.org/wiki/Green_sea_turtle"
+        }
+      ]
+    },
+    {
+      "id": "whale-shark",
+      "name": "Whale shark",
+      "poses": [
+        "art/whale-shark-card.webp"
+      ],
+      "hero": "art/whale-shark.webp",
+      "description": "The biggest fish feeds mainly on tiny organisms and small prey.",
+      "source": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg",
+      "credit": "Abe Khao Lak",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Whale_shark",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "A whale shark swims with a broad mouth and filters food from the water. Its pattern of pale spots can help scientists recognise individuals.",
+      "references": [
+        {
+          "label": "Whale shark · reference",
+          "url": "https://en.wikipedia.org/wiki/Whale_shark"
+        }
+      ]
+    },
+    {
+      "id": "humpback-whale",
+      "name": "Humpback whale",
+      "poses": [
+        "art/humpback-whale-card.webp"
+      ],
+      "hero": "art/humpback-whale.webp",
+      "description": "Male humpback whales can produce long, repeated songs.",
+      "source": "https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
+      "credit": "Juan Cruzado Cortés",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Humpback_whale",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Humpbacks feed in productive waters and often migrate long distances. Their song patterns can change as whales learn from others.",
+      "references": [
+        {
+          "label": "Humpback whale · reference",
+          "url": "https://en.wikipedia.org/wiki/Humpback_whale"
+        }
+      ]
+    },
+    {
+      "id": "octopus",
+      "name": "Octopus",
+      "poses": [
+        "art/octopus-card.webp"
+      ],
+      "hero": "art/octopus.webp",
+      "description": "An octopus can change the appearance of its skin rapidly.",
+      "source": "https://commons.wikimedia.org/wiki/File:Octopus2.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/Octopus2.jpg",
+      "credit": "albert kok",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Common_octopus",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "It can alter its colour and texture to blend with its surroundings or signal. Its flexible body helps it squeeze through small spaces.",
+      "references": [
+        {
+          "label": "Octopus · reference",
+          "url": "https://en.wikipedia.org/wiki/Common_octopus"
+        }
+      ]
+    },
+    {
+      "id": "sea-otter",
+      "name": "Sea otter",
+      "poses": [
+        "art/sea-otter-card.webp"
+      ],
+      "hero": "art/sea-otter.webp",
+      "description": "Sea otters sometimes use rocks as tools.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sea_Otter_(Enhydra_lutris)_(25169790524)_crop.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/02/Sea_Otter_%28Enhydra_lutris%29_%2825169790524%29_crop.jpg",
+      "credit": "Marshal Hedin from San Diego",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Sea_otter",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "An otter can float on its back and place a shellfish on its chest. A rock can serve as a tool to break open a hard shell.",
+      "references": [
+        {
+          "label": "Sea otter · reference",
+          "url": "https://en.wikipedia.org/wiki/Sea_otter"
+        }
+      ]
+    },
+    {
+      "id": "giant-panda",
+      "name": "Giant panda",
+      "poses": [
+        "art/giant-panda-card.webp"
+      ],
+      "hero": "art/giant-panda.webp",
+      "description": "Giant pandas spend much of their day eating bamboo.",
+      "source": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Grosser_Panda.JPG",
+      "credit": "J. Patrick Fischer",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Giant_panda",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "A paw bone acts like an extra thumb, helping a panda grip bamboo stems. Its strong jaws help it chew fibrous plant material.",
+      "references": [
+        {
+          "label": "Giant panda · reference",
+          "url": "https://en.wikipedia.org/wiki/Giant_panda"
+        }
+      ]
+    },
+    {
+      "id": "snow-leopard",
+      "name": "Snow leopard",
+      "poses": [
+        "art/snow-leopard-card.webp"
+      ],
+      "hero": "art/snow-leopard.webp",
+      "description": "A long tail helps this cat balance on steep rocky slopes.",
+      "source": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Irbis4.JPG",
+      "credit": "Irbis1983",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Snow_leopard",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Snow leopards live in mountain regions of Asia. Their thick fur helps protect them from cold, and their pattern blends with rocky terrain.",
+      "references": [
+        {
+          "label": "Snow leopard · reference",
+          "url": "https://en.wikipedia.org/wiki/Snow_leopard"
+        }
+      ]
+    },
+    {
+      "id": "african-savanna-elephant",
+      "name": "African savanna elephant",
+      "poses": [
+        "art/african-savanna-elephant-card.webp"
+      ],
+      "hero": "art/african-savanna-elephant.webp",
+      "description": "Elephants use their trunks to smell, drink, and grasp objects.",
+      "source": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/94/178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+      "credit": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/African_bush_elephant",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Elephants also communicate with one another in many ways. A herd’s experienced members can play an important role in finding food and water.",
+      "references": [
+        {
+          "label": "African savanna elephant · reference",
+          "url": "https://en.wikipedia.org/wiki/African_bush_elephant"
+        }
+      ]
+    },
+    {
+      "id": "chimpanzee",
+      "name": "Chimpanzee",
+      "poses": [
+        "art/chimpanzee-card.webp"
+      ],
+      "hero": "art/chimpanzee.webp",
+      "description": "Chimpanzees have been observed using sticks to reach insects.",
+      "source": "https://commons.wikimedia.org/wiki/File:015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/42/015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+      "credit": "© Giles Laurent , gileslaurent.com , License CC BY-SA",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Chimpanzee",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Different groups of chimpanzees use tools in different ways. Watching wild communities over many years helps scientists see how behaviours spread. Jane Goodall’s research at Gombe is one example.",
+      "references": [
+        {
+          "label": "Chimpanzee · reference",
+          "url": "https://en.wikipedia.org/wiki/Chimpanzee"
+        }
+      ]
+    },
+    {
+      "id": "mountain-gorilla",
+      "name": "Mountain gorilla",
+      "poses": [
+        "art/mountain-gorilla-card.webp"
+      ],
+      "hero": "art/mountain-gorilla.webp",
+      "description": "Mountain gorillas live in forested mountain regions of central Africa.",
+      "source": "https://commons.wikimedia.org/wiki/File:Susa_group,_mountain_gorilla.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Susa_group%2C_mountain_gorilla.jpg",
+      "credit": "https://www.flickr.com/photos/deepphoto/ d_proffer",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Mountain_gorilla",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "They mostly eat plants. Scientists learn about their social lives by observing the same groups over long periods. Dian Fossey followed mountain gorillas in Rwanda.",
+      "references": [
+        {
+          "label": "Mountain gorilla · reference",
+          "url": "https://en.wikipedia.org/wiki/Mountain_gorilla"
+        }
+      ]
+    },
+    {
+      "id": "honey-bee",
+      "name": "Honey bee",
+      "poses": [
+        "art/honey-bee-card.webp"
+      ],
+      "hero": "art/honey-bee.webp",
+      "description": "Honey bees can share information about where they found food.",
+      "source": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Apis_mellifera_Western_honey_bee.jpg",
+      "credit": "Andreas Trepte",
+      "license": "CC BY-SA 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
+      "biography": "https://en.wikipedia.org/wiki/Western_honey_bee",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "A foraging bee can perform a waggle dance inside the hive. The direction and duration of the dance help other bees find the food source.",
+      "references": [
+        {
+          "label": "Honey bee · reference",
+          "url": "https://en.wikipedia.org/wiki/Western_honey_bee"
+        }
+      ]
+    },
+    {
+      "id": "jane-goodall",
+      "name": "Jane Goodall",
+      "poses": [
+        "art/jane-goodall-card.webp"
+      ],
+      "hero": "art/jane-goodall.webp",
+      "description": "She observed wild chimpanzees using tools.",
+      "source": "https://commons.wikimedia.org/wiki/File:Jane_Goodall_2010.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/99/Jane_Goodall_2010.jpg",
+      "credit": "Nicolas Richoffer",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Jane_Goodall",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "By watching chimpanzees at Gombe over many years, Goodall documented tool use and long-term social relationships. Her work helped transform the study of wild primates.",
+      "references": [
+        {
+          "label": "Jane Goodall · reference",
+          "url": "https://en.wikipedia.org/wiki/Jane_Goodall"
+        },
+        {
+          "label": "Jane Goodall Institute · Gombe field research",
+          "url": "https://janegoodall.org/our-work/our-approach/science/"
+        }
+      ]
+    },
+    {
+      "id": "sylvia-earle",
+      "name": "Sylvia Earle",
+      "poses": [
+        "art/sylvia-earle-card.webp"
+      ],
+      "hero": "art/sylvia-earle.webp",
+      "description": "She explored underwater habitats and campaigned to protect the ocean.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sylvia_Earle_in_2026_02.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Sylvia_Earle_in_2026_02.jpg",
+      "credit": "Cmichel67",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Sylvia_Earle",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Earle led research dives and spent long periods observing life underwater. Through conservation work, she calls attention to ocean places that need protection.",
+      "references": [
+        {
+          "label": "Sylvia Earle · reference",
+          "url": "https://en.wikipedia.org/wiki/Sylvia_Earle"
+        }
+      ]
+    },
+    {
+      "id": "dian-fossey",
+      "name": "Dian Fossey",
+      "poses": [
+        "art/dian-fossey-card.webp"
+      ],
+      "hero": "art/dian-fossey.webp",
+      "description": "She spent years studying mountain gorillas.",
+      "source": "https://commons.wikimedia.org/wiki/File:Dian_Fossey_October_1968.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Dian_Fossey_October_1968.jpg",
+      "credit": "Tribune Publishing, no photographer credited",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Dian_Fossey",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "By returning to observe gorillas in the same region, Fossey documented their behaviour and advocated for protecting their habitat.",
+      "references": [
+        {
+          "label": "Dian Fossey · reference",
+          "url": "https://en.wikipedia.org/wiki/Dian_Fossey"
+        }
+      ]
+    },
+    {
+      "id": "birute-galdikas",
+      "name": "Birutė Galdikas",
+      "poses": [
+        "art/birute-galdikas-card.webp"
+      ],
+      "hero": "art/birute-galdikas.webp",
+      "description": "She studied wild orangutans in Borneo.",
+      "source": "https://commons.wikimedia.org/wiki/File:Dr_Birute_Galdikas.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/19/Dr_Birute_Galdikas.jpg",
+      "credit": "Simon Fraser University - University Communications",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Birut%C4%97_Galdikas",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Orangutans can be hard to follow through the forest canopy. Galdikas spent years observing them and working to protect the forest they live in.",
+      "references": [
+        {
+          "label": "Birutė Galdikas · reference",
+          "url": "https://en.wikipedia.org/wiki/Birut%C4%97_Galdikas"
+        }
+      ]
+    },
+    {
+      "id": "anne-innis-dagg",
+      "name": "Anne Innis Dagg",
+      "poses": [
+        "art/anne-innis-dagg-card.webp"
+      ],
+      "hero": "art/anne-innis-dagg.webp",
+      "description": "She travelled to study giraffes in the wild.",
+      "source": "https://commons.wikimedia.org/wiki/File:Anne_Innis_Dagg_in_Africa.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Anne_Innis_Dagg_in_Africa.jpg",
+      "credit": "Livefornature",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Anne_Innis_Dagg",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Dagg recorded giraffe behaviour, feeding, and movement. Her early fieldwork helped build knowledge about how giraffes live.",
+      "references": [
+        {
+          "label": "Anne Innis Dagg · reference",
+          "url": "https://en.wikipedia.org/wiki/Anne_Innis_Dagg"
+        }
+      ]
+    },
+    {
+      "id": "rachel-carson",
+      "name": "Rachel Carson",
+      "poses": [
+        "art/rachel-carson-card.webp"
+      ],
+      "hero": "art/rachel-carson.webp",
+      "description": "She explained how chemicals can move through food webs.",
+      "source": "https://commons.wikimedia.org/wiki/File:Rachel-Carson.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Rachel-Carson.jpg",
+      "credit": "U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Rachel_Carson",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Carson studied the sea and wrote books about nature. In Silent Spring she described how the widespread use of certain pesticides could harm wildlife.",
+      "references": [
+        {
+          "label": "Rachel Carson · reference",
+          "url": "https://en.wikipedia.org/wiki/Rachel_Carson"
+        }
+      ]
+    },
+    {
+      "id": "wangari-maathai",
+      "name": "Wangari Maathai",
+      "poses": [
+        "art/wangari-maathai-card.webp"
+      ],
+      "hero": "art/wangari-maathai.webp",
+      "description": "She helped communities plant trees to restore their local environment.",
+      "source": "https://commons.wikimedia.org/wiki/File:Wangari_Maathai_in_2001.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/da/Wangari_Maathai_in_2001.jpg",
+      "credit": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Wangari_Maathai",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "The Green Belt Movement supported tree planting in Kenya. Trees help protect soil and can provide places for wildlife to live.",
+      "references": [
+        {
+          "label": "Wangari Maathai · reference",
+          "url": "https://en.wikipedia.org/wiki/Wangari_Maathai"
+        }
+      ]
+    },
+    {
+      "id": "eugenie-clark",
+      "name": "Eugenie Clark",
+      "poses": [
+        "art/eugenie-clark-card.webp"
+      ],
+      "hero": "art/eugenie-clark.webp",
+      "description": "She studied sharks and other fish underwater.",
+      "source": "https://commons.wikimedia.org/wiki/File:Eugenie_Clark.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Eugenie_Clark.jpg",
+      "credit": "U.S. Department of Labor",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Eugenie_Clark",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Clark made field observations and ran experiments on fish behaviour. She helped people learn about sharks as animals with behaviours they could study.",
+      "references": [
+        {
+          "label": "Eugenie Clark · reference",
+          "url": "https://en.wikipedia.org/wiki/Eugenie_Clark"
+        }
+      ]
+    },
+    {
+      "id": "jeanne-villepreux-power",
+      "name": "Jeanne Villepreux-Power",
+      "poses": [
+        "art/jeanne-villepreux-power-card.webp"
+      ],
+      "hero": "art/jeanne-villepreux-power.webp",
+      "description": "She built observation tanks to study marine animals.",
+      "source": "https://commons.wikimedia.org/wiki/File:Jeanne_Villepreux-Power.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Jeanne_Villepreux-Power.jpg",
+      "credit": "Eugène Disdéri",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Jeanne_Villepreux-Power",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Power kept and watched living marine animals. Her observations helped settle a question about whether the paper nautilus makes its own shell.",
+      "references": [
+        {
+          "label": "Jeanne Villepreux-Power · reference",
+          "url": "https://en.wikipedia.org/wiki/Jeanne_Villepreux-Power"
+        }
+      ]
+    },
+    {
+      "id": "katharine-payne",
+      "name": "Katharine Payne",
+      "poses": [
+        "art/katharine-payne-card.webp"
+      ],
+      "hero": "art/katharine-payne.webp",
+      "description": "She helped discover that elephants communicate in very low sounds.",
+      "source": "https://commons.wikimedia.org/wiki/File:Katy_Payne_-_Pop!Tech_2009_-_Camden,_ME_(4035567592)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/36/Katy_Payne_-_Pop%21Tech_2009_-_Camden%2C_ME_%284035567592%29_%28cropped%29.jpg",
+      "credit": "PopTech from Camden, Maine and Brooklyn, NY, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Katharine_Payne",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Some of the sounds are too low for most people to hear. Recordings and careful observation helped Payne and her colleagues connect the sounds with the elephants’ behaviour.",
+      "references": [
+        {
+          "label": "Katharine Payne · reference",
+          "url": "https://en.wikipedia.org/wiki/Katharine_Payne"
+        }
+      ]
+    },
+    {
+      "id": "bindi-irwin",
+      "name": "Bindi Irwin",
+      "poses": [
+        "art/bindi-irwin-card.webp"
+      ],
+      "hero": "art/bindi-irwin.webp",
+      "description": "She introduces audiences to wildlife and conservation.",
+      "source": "https://commons.wikimedia.org/wiki/File:Bindi_Irwin_in_June_2013.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/65/Bindi_Irwin_in_June_2013.jpg",
+      "credit": "Eva Rinaldi",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Bindi_Irwin",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Irwin grew up around animal care at Australia Zoo. Her television and public work encourages children to learn about animals and their habitats.",
+      "references": [
+        {
+          "label": "Bindi Irwin · reference",
+          "url": "https://en.wikipedia.org/wiki/Bindi_Irwin"
+        }
+      ]
+    },
+    {
+      "id": "terri-irwin",
+      "name": "Terri Irwin",
+      "poses": [
+        "art/terri-irwin-card.webp"
+      ],
+      "hero": "art/terri-irwin.webp",
+      "description": "She has led wildlife conservation work through Australia Zoo and Wildlife Warriors.",
+      "source": "https://commons.wikimedia.org/wiki/File:Terri_Irwin_2011.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Terri_Irwin_2011.jpg",
+      "credit": "Eva Rinaldi",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Terri_Irwin",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "The organisation supports work such as treating injured wildlife and protecting habitats. Recovering animals can sometimes be returned to the wild.",
+      "references": [
+        {
+          "label": "Terri Irwin · reference",
+          "url": "https://en.wikipedia.org/wiki/Terri_Irwin"
+        }
+      ]
+    },
+    {
+      "id": "jane-lubchenco",
+      "name": "Jane Lubchenco",
+      "poses": [
+        "art/jane-lubchenco-card.webp"
+      ],
+      "hero": "art/jane-lubchenco.webp",
+      "description": "She studied how the creatures of rocky shores live together.",
+      "source": "https://commons.wikimedia.org/wiki/File:LubchencoJane-NOAA.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/LubchencoJane-NOAA.jpg",
+      "credit": "National Oceanic and Atmospheric Administration",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Jane_Lubchenco",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Lubchenco worked on coastal ecosystems, including the relationships between seaweeds and the animals that graze on them. She has also led US ocean science services.",
+      "references": [
+        {
+          "label": "Jane Lubchenco · reference",
+          "url": "https://en.wikipedia.org/wiki/Jane_Lubchenco"
+        }
+      ]
+    },
+    {
+      "id": "ayana-elizabeth-johnson",
+      "name": "Ayana Elizabeth Johnson",
+      "poses": [
+        "art/ayana-elizabeth-johnson-card.webp"
+      ],
+      "hero": "art/ayana-elizabeth-johnson.webp",
+      "description": "She connects marine science with ways to care for the ocean.",
+      "source": "https://commons.wikimedia.org/wiki/File:AEJ.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/AEJ.jpg",
+      "credit": "Julia Kokernak",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Ayana_Elizabeth_Johnson",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Johnson has worked on ocean conservation and public policy. She helps communicate how people can protect living systems they depend on.",
+      "references": [
+        {
+          "label": "Ayana Elizabeth Johnson · reference",
+          "url": "https://en.wikipedia.org/wiki/Ayana_Elizabeth_Johnson"
+        }
+      ]
+    }
+  ]
+}
