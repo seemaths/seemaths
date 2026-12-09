@@ -1,4 +1,21 @@
-body.assignment-arcade{margin:0;background:#14152b;color:#f7f8ff}
+body.assignment-arcade{--arcade-image-radius:4px;margin:0;background:#14152b;color:#f7f8ff}
+
+/* Round the artwork without rounding the surrounding game controls. */
+body.assignment-arcade img,
+.assignment-arcade .profile-feature img,
+.assignment-arcade .home-fight-banner.arena,
+.assignment-arcade .home-fight-banner .character-preview{
+  border-radius:var(--arcade-image-radius);
+}
+.assignment-arcade .profile-feature:not(.catalogue-cover) .profile-image,
+.assignment-arcade .catalogue-cover[data-skin="human-body"] .profile-image,
+.assignment-arcade .streak-figure > img{
+  width:auto;
+  height:auto;
+  max-width:100%;
+  max-height:100%;
+}
+.assignment-arcade .stage-fighter{width:auto;max-width:100%}
 .assignment-arcade #game{max-width:none;margin:0;padding:0}
 .assignment-arcade .arcade-question{width:100%;--paper-max-width:100%;color:#192847}
 .assignment-arcade .arcade-question > .paper-heading,
