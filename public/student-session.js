@@ -61,7 +61,8 @@ function installBadge(session) {
   window.addEventListener('pagehide', () => observer.disconnect(), {once:true});
 }
 function recipeFromURL() {
-  return {...(parameters.has('questionOrder') ? {questionOrder:parameters.get('questionOrder')} : {}),topic:parameters.get('topic') || 'random', mode:parameters.get('mode') || 'practice', player:parameters.get('player') || 'standard', count:Number(parameters.get('count') || 10),levelMin:Number(parameters.get('levelMin') || 1),levelMax:Number(parameters.get('levelMax') || 5),minutes:Number(parameters.get('minutes') || 30), ...(parameters.has('blueprint') ? {blueprint:parameters.get('blueprint')} : {})};
+  const arcadeSkin = parameters.get('arcadeSkin');
+  return {...(parameters.get('player') === 'arcade' && arcadeSkin ? {arcadeSkin} : {}),...(parameters.has('questionOrder') ? {questionOrder:parameters.get('questionOrder')} : {}),topic:parameters.get('topic') || 'random', mode:parameters.get('mode') || 'practice', player:parameters.get('player') || 'standard', count:Number(parameters.get('count') || 10),levelMin:Number(parameters.get('levelMin') || 1),levelMax:Number(parameters.get('levelMax') || 5),minutes:Number(parameters.get('minutes') || 30), ...(parameters.has('blueprint') ? {blueprint:parameters.get('blueprint')} : {})};
 }
 export function draftIsLocal(student) {
   return student?.draft && !JSON.parse(sessionStorage.getItem('seemaths.draft.'+student.assignmentId) || '{}').published;
@@ -78,7 +79,7 @@ export async function snapshotDraft(id,recipe) {
 export async function prepareStudent() {
   const reporting = ['practice','exam'].includes(parameters.get('mode') || 'practice');
   if (!reporting && !parameters.has('assignment')) return null;
-  let session, assignmentId = parameters.get('assignment');
+  let session, assignment, assignmentId = parameters.get('assignment');
   if (creatorPreview && parameters.has('draft')) {
     const id=parameters.get('draft'), draft=JSON.parse(sessionStorage.getItem('seemaths.draft.'+id) || 'null');
     if (!draft) throw new Error('Reopen this draft from the exercise builder.');
@@ -98,9 +99,12 @@ export async function prepareStudent() {
       const {selectStages} = await import('/assignment-arcade/campaign.js');
       recipe.stages = await selectStages(recipe);
     }
-    const assignment = assignmentId && uuid.test(assignmentId)
-      ? await request(`/api/assignments/${assignmentId}`)
-      : await request('/api/assignments/resolve', {method:'POST',body:recipe});
+    const resolvedExercise = globalThis.seemathsResolvedExercise;
+    assignment = resolvedExercise && resolvedExercise.id === assignmentId
+      ? resolvedExercise
+      : assignmentId && uuid.test(assignmentId)
+        ? await request(`/api/assignments/${assignmentId}`)
+        : await request('/api/assignments/resolve', {method:'POST',body:recipe});
     assignmentId = assignment.id;
     if (!reporting) return null;
     // Explicit exercise settings are authoritative; students cannot alter a shared recipe.
@@ -149,7 +153,8 @@ export async function prepareStudent() {
       throw error;
     }
     if (assignmentId && error.status===409) throw error;
-    if (session?.expiresAt && session.expiresAt <= Date.now()/1000) {
+    const expiresAt = assignment?.expiresAt ?? session?.expiresAt;
+    if (expiresAt && expiresAt <= Date.now()/1000) {
       const expired = new Error('This exercise has expired. Ask for a new exercise link.');
       expired.status = 410; throw expired;
     }
@@ -158,6 +163,11 @@ export async function prepareStudent() {
       unavailable.status = 503; throw unavailable;
     }
     if (!reporting) return null;
+    if (session?.id && assignment) {
+      // A failed join does not make the cached session's recipe authoritative.
+      session = {...session, recipe:assignment.recipe, title:assignment.title, expiresAt:assignment.expiresAt};
+      saveStudentSession(session);
+    }
     pendingMessage = error.message;
     installBadge(session);
     // Keep previously allocated numbers visible offline; do not invent numbers.
