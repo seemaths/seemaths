@@ -1,4 +1,4 @@
-import {illustratedSkins,illustratedCatalogue} from './assignment-arcade/skins.js';
+import {illustratedSkins,illustratedCatalogue,sportsSkins} from './assignment-arcade/skins.js';
 // Sit-N-Study verifies its native player and generator packages before launching the local app.
 export const installedDesktopPlayer = Boolean(document.querySelector('link[href^="/assignment-runtime/"]'));
 // Download the activity's complete module set after its first question paints.
@@ -254,7 +254,8 @@ export async function prefetchQuodes(ids, roots = [], requiredRoots = []) {
 export async function arcadeAssetRoots(skin) {
   if (Object.hasOwn(illustratedSkins,skin)) {
     const {url,characters}=await illustratedCatalogue(skin);
-    return [...new Set([url.href,...characters.flatMap(c=>[...c.poses,c.hero].filter(Boolean).map(file=>new URL(file,url).href))])];
+    const cover=Object.hasOwn(sportsSkins,skin) ? [new URL('icon.webp',url).href] : [];
+    return [...new Set([url.href,...cover,...characters.flatMap(c=>[...c.poses,c.hero].filter(Boolean).map(file=>new URL(file,url).href))])];
   }
   const base=new URL(skin === 'shrek' ? '/assignment-arcade/skins/shrek/' : '/arcade-player/',location.origin);
   const response=await fetch(new URL('assets/manifest.json',base));

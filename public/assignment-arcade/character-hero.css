@@ -29,3 +29,24 @@
 .profile-references{clear:both}
 .profile-references a{display:list-item;margin-left:1.25em}
 .profile-feature[data-skin="street-fighter"] .home-fight-banner.arena{height:auto;aspect-ratio:16/9}
+
+.sport-cover .profile-image{object-fit:cover}
+.sports-profile .home-fight-banner .athlete-picker{
+  inset:auto auto 14px 14px;width:auto;height:auto;min-height:44px;
+  padding:8px 16px;border:1px solid #fff6;border-radius:24px;
+  background:#181d30;color:#fff;
+}
+.sports-profile .athlete-picker:hover{background:#303950}
+.sports-profile .character-thumbnail img{object-fit:cover;border-radius:5px}
+.sports-profile .character-thumbnail{height:105px}
+.sports-profile .character-thumbnail span{font-size:.75rem;white-space:normal}
+.sports-profile .character-thumbnail img{height:66px}
+@media(max-width:480px){
+  .sports-profile .character-sticker-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .sports-profile .character-thumbnail{height:91px}
+  .sports-profile .character-thumbnail img{height:54px}
+}
+.athlete-roster-header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.athlete-roster-header h3{margin:0;font-size:1.05rem}
+.athlete-roster-header button{min-height:44px;border-radius:10px;padding:6px 12px;background:#fff2;color:inherit}
+.athlete-roster-header button:focus-visible{outline:2px solid #fff;outline-offset:2px}

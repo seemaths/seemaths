@@ -1,0 +1,1410 @@
+{
+  "iconCredit": {
+    "source": "https://commons.wikimedia.org/wiki/File:Swimming_pool_with_lane_ropes_in_place.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Swimming_pool_with_lane_ropes_in_place.jpg",
+    "credit": "Xander from Yellowknife, NT, Canada",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized for the sport artwork and displayed as a cropped skin icon in the picker."
+  },
+  "characters": [
+    {
+      "id": "michael-phelps",
+      "name": "Michael Phelps",
+      "poses": [
+        "art/michael-phelps-card.webp"
+      ],
+      "hero": "art/michael-phelps.webp",
+      "description": "Won 23 Olympic gold medals in swimming.",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_Phelps_in_200_backstroke_(6423779805).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Michael_Phelps_in_200_backstroke_%286423779805%29.jpg",
+      "credit": "JD Lasica from Pleasanton, CA, US",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Michael_Phelps",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Phelps won eight golds at Beijing 2008. His races included butterfly, individual medley, freestyle and team relays.",
+      "references": [
+        {
+          "label": "Michael Phelps · biography",
+          "url": "https://en.wikipedia.org/wiki/Michael_Phelps"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1001621/wd"
+        }
+      ]
+    },
+    {
+      "id": "katie-ledecky",
+      "name": "Katie Ledecky",
+      "poses": [
+        "art/katie-ledecky-card.webp"
+      ],
+      "hero": "art/katie-ledecky.webp",
+      "description": "Won Olympic gold in the 800-metre freestyle at four consecutive Games.",
+      "source": "https://commons.wikimedia.org/wiki/File:Katie_Ledecky_2016b.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Katie_Ledecky_2016b.jpg",
+      "credit": "Agência Brasil Fotografias",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Katie_Ledecky",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Ledecky won her first Olympic title in London in 2012 at age 15. She is known for racing the longest freestyle events in the pool.",
+      "references": [
+        {
+          "label": "Katie Ledecky · biography",
+          "url": "https://en.wikipedia.org/wiki/Katie_Ledecky"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1002483/wd"
+        }
+      ]
+    },
+    {
+      "id": "ian-thorpe",
+      "name": "Ian Thorpe",
+      "poses": [
+        "art/ian-thorpe-card.webp"
+      ],
+      "hero": "art/ian-thorpe.webp",
+      "description": "Won five Olympic swimming gold medals for Australia.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ian_Thorpe_2012.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Ian_Thorpe_2012.jpg",
+      "credit": "Doha Stadium Plus Qatar from Doha, Qatar",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Ian_Thorpe",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Thorpe won the 400-metre freestyle in Sydney and again in Athens. His long, powerful freestyle stroke made him a standout middle-distance swimmer.",
+      "references": [
+        {
+          "label": "Ian Thorpe · biography",
+          "url": "https://en.wikipedia.org/wiki/Ian_Thorpe"
+        },
+        {
+          "label": "Australian Olympic Committee · athlete profile",
+          "url": "https://www.olympics.com.au/olympians/ian-thorpe/"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1010811/-"
+        }
+      ]
+    },
+    {
+      "id": "dawn-fraser",
+      "name": "Dawn Fraser",
+      "poses": [
+        "art/dawn-fraser-card.webp"
+      ],
+      "hero": "art/dawn-fraser.webp",
+      "description": "Won the Olympic 100-metre freestyle at three consecutive Games.",
+      "source": "https://commons.wikimedia.org/wiki/File:Dawn_Fraser.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Dawn_Fraser.jpg",
+      "credit": "Eva Rinaldi",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Dawn_Fraser",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Fraser won in Melbourne, Rome and Tokyo. She was the first woman to swim the 100-metre freestyle in under a minute.",
+      "references": [
+        {
+          "label": "Dawn Fraser · biography",
+          "url": "https://en.wikipedia.org/wiki/Dawn_Fraser"
+        },
+        {
+          "label": "Australian Olympic Committee · athlete profile",
+          "url": "https://www.olympics.com.au/olympians/dawn-fraser/"
+        }
+      ]
+    },
+    {
+      "id": "caeleb-dressel",
+      "name": "Caeleb Dressel",
+      "poses": [
+        "art/caeleb-dressel-card.webp"
+      ],
+      "hero": "art/caeleb-dressel.webp",
+      "description": "Won five swimming gold medals at the Tokyo Olympics.",
+      "source": "https://commons.wikimedia.org/wiki/File:Caeleb_Dressel_before_winning_100_fly_(42769914221)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/Caeleb_Dressel_before_winning_100_fly_%2842769914221%29_%28cropped%29.jpg",
+      "credit": "JD Lasica from Pleasanton, CA, US",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Caeleb_Dressel",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Dressel won individual events in sprint freestyle and butterfly, as well as relay golds. He grew up swimming in Florida.",
+      "references": [
+        {
+          "label": "Caeleb Dressel · biography",
+          "url": "https://en.wikipedia.org/wiki/Caeleb_Dressel"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1036454/-"
+        }
+      ]
+    },
+    {
+      "id": "emma-mckeon",
+      "name": "Emma McKeon",
+      "poses": [
+        "art/emma-mckeon-card.webp"
+      ],
+      "hero": "art/emma-mckeon.webp",
+      "description": "Won seven swimming medals at the Tokyo Olympics.",
+      "source": "https://commons.wikimedia.org/wiki/File:Emma_McKeon_-_2021_World_Cup_-_01.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Emma_McKeon_-_2021_World_Cup_-_01.jpg",
+      "credit": "Tatarstan.ru",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Emma_McKeon",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "McKeon won gold in both the 50-metre and 100-metre freestyle in Tokyo. The Australian also won medals in a range of relays.",
+      "references": [
+        {
+          "label": "Emma McKeon · biography",
+          "url": "https://en.wikipedia.org/wiki/Emma_McKeon"
+        },
+        {
+          "label": "Australian Olympic Committee · athlete profile",
+          "url": "https://www.olympics.com.au/olympians/emma-mckeon/"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1003916/wd"
+        }
+      ]
+    },
+    {
+      "id": "mark-spitz",
+      "name": "Mark Spitz",
+      "poses": [
+        "art/mark-spitz-card.webp"
+      ],
+      "hero": "art/mark-spitz.webp",
+      "description": "Won seven swimming gold medals at Munich 1972.",
+      "source": "https://commons.wikimedia.org/wiki/File:Mark_Spitz.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/03/Mark_Spitz.jpg",
+      "credit": "Doha Stadium Plus Qatar Photograph: Vinod Divakaran ( www.dohastadiumplusqatar.com )",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Mark_Spitz",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Spitz set a world record in each of those seven events. His races included freestyle and butterfly.",
+      "references": [
+        {
+          "label": "Mark Spitz · biography",
+          "url": "https://en.wikipedia.org/wiki/Mark_Spitz"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1149730/mark-spitz"
+        }
+      ]
+    },
+    {
+      "id": "simone-manuel",
+      "name": "Simone Manuel",
+      "poses": [
+        "art/simone-manuel-card.webp"
+      ],
+      "hero": "art/simone-manuel.webp",
+      "description": "Shared Olympic gold in the 100-metre freestyle at Rio 2016.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kazan_2015_-_Simone_Manuel.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Kazan_2015_-_Simone_Manuel.jpg",
+      "credit": "Voltmetro",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Simone_Manuel",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Manuel became the first Black American woman to win an individual Olympic swimming title. She tied with Canada's Penny Oleksiak.",
+      "references": [
+        {
+          "label": "Simone Manuel · biography",
+          "url": "https://en.wikipedia.org/wiki/Simone_Manuel"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1002059/-"
+        }
+      ]
+    },
+    {
+      "id": "cameron-mcevoy",
+      "name": "Cameron McEvoy",
+      "poses": [
+        "art/cameron-mcevoy-card.webp"
+      ],
+      "hero": "art/cameron-mcevoy.webp",
+      "description": "Won Olympic gold in the 50-metre freestyle at Paris 2024.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kazan_2015_-_McEvoy_200m_freestyle_semi.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/06/Kazan_2015_-_McEvoy_200m_freestyle_semi.JPG",
+      "credit": "Oleg Bkhambri (Voltmetro)",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Cameron_McEvoy",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "McEvoy was the first Australian to win the men's Olympic 50-metre freestyle. Paris was his fourth Olympic Games.",
+      "references": [
+        {
+          "label": "Cameron McEvoy · biography",
+          "url": "https://en.wikipedia.org/wiki/Cameron_McEvoy"
+        },
+        {
+          "label": "Australian Olympic Committee · athlete profile",
+          "url": "https://www.olympics.com.au/olympians/cameron-mcevoy/"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1000604/wd"
+        }
+      ]
+    },
+    {
+      "id": "sarah-sjostrom",
+      "name": "Sarah Sjöström",
+      "poses": [
+        "art/sarah-sjostrom-card.webp"
+      ],
+      "hero": "art/sarah-sjostrom.webp",
+      "description": "Won Olympic gold in butterfly and freestyle.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kazan_2015_-_Sarah_Sj%C3%B6str%C3%B6m_after_100m_butterfly_final_(1).JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Kazan_2015_-_Sarah_Sj%C3%B6str%C3%B6m_after_100m_butterfly_final_%281%29.JPG",
+      "credit": "Voltmetro",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Sarah_Sj%C3%B6str%C3%B6m",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Swedish sprinter won the 100-metre butterfly at Rio 2016 and both the 50-metre and 100-metre freestyle at Paris 2024.",
+      "references": [
+        {
+          "label": "Sarah Sjöström · biography",
+          "url": "https://en.wikipedia.org/wiki/Sarah_Sj%C3%B6str%C3%B6m"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1000553/wd"
+        }
+      ]
+    },
+    {
+      "id": "adam-peaty",
+      "name": "Adam Peaty",
+      "poses": [
+        "art/adam-peaty-card.webp"
+      ],
+      "hero": "art/adam-peaty.webp",
+      "description": "Won the Olympic 100-metre breaststroke in Rio and Tokyo.",
+      "source": "https://commons.wikimedia.org/wiki/File:Adam_Peaty_Olympics_100m_breaststroke_2016.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Adam_Peaty_Olympics_100m_breaststroke_2016.jpg",
+      "credit": "Fernando Frazão/Agência Brasil",
+      "license": "CC BY 3.0 br",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Adam_Peaty",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Peaty became the first man to finish the long-course 100-metre breaststroke in under 57 seconds.",
+      "references": [
+        {
+          "label": "Adam Peaty · biography",
+          "url": "https://en.wikipedia.org/wiki/Adam_Peaty"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1000785/adam-peaty"
+        }
+      ]
+    },
+    {
+      "id": "kaylee-mckeown",
+      "name": "Kaylee McKeown",
+      "poses": [
+        "art/kaylee-mckeown-card.webp"
+      ],
+      "hero": "art/kaylee-mckeown.webp",
+      "description": "Won both Olympic backstroke distances at Tokyo and Paris.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kaylee_McKeown_(AUS)_2018.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Kaylee_McKeown_%28AUS%29_2018.jpg",
+      "credit": "crop by User:Leonprimer",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Kaylee_McKeown",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "McKeown took gold in the 100-metre and 200-metre backstroke at both Games, a first for a woman in Olympic swimming.",
+      "references": [
+        {
+          "label": "Kaylee McKeown · biography",
+          "url": "https://en.wikipedia.org/wiki/Kaylee_McKeown"
+        },
+        {
+          "label": "Australian Olympic Committee · athlete profile",
+          "url": "https://www.olympics.com.au/olympians/kaylee-mckeown/"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1051356/wd"
+        }
+      ]
+    },
+    {
+      "id": "leon-marchand",
+      "name": "Léon Marchand",
+      "poses": [
+        "art/leon-marchand-card.webp"
+      ],
+      "hero": "art/leon-marchand.webp",
+      "description": "Won four individual swimming gold medals at Paris 2024.",
+      "source": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Marchand,_2023_Pac-12_Championships,_400_yard_individual_medley_preliminaries_-_3_March_2023_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b4/L%C3%A9on_Marchand%2C_2023_Pac-12_Championships%2C_400_yard_individual_medley_preliminaries_-_3_March_2023_%28cropped%29.jpg",
+      "credit": "Tanis Coralee Leonhardi",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/L%C3%A9on_Marchand",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Marchand won the 200-metre butterfly, 200-metre breaststroke and both individual medleys in front of his home crowd.",
+      "references": [
+        {
+          "label": "Léon Marchand · biography",
+          "url": "https://en.wikipedia.org/wiki/L%C3%A9on_Marchand"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1188005/-"
+        }
+      ]
+    },
+    {
+      "id": "chad-le-clos",
+      "name": "Chad le Clos",
+      "poses": [
+        "art/chad-le-clos-card.webp"
+      ],
+      "hero": "art/chad-le-clos.webp",
+      "description": "Won Olympic gold in the 200-metre butterfly at London 2012.",
+      "source": "https://commons.wikimedia.org/wiki/File:Chad_le_Clos_2013_3.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/02/Chad_le_Clos_2013_3.jpg",
+      "credit": "Doha Stadium Plus Qatar",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Chad_le_Clos",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Le Clos won that race for South Africa by touching the wall five hundredths of a second ahead of Michael Phelps.",
+      "references": [
+        {
+          "label": "Chad le Clos · biography",
+          "url": "https://en.wikipedia.org/wiki/Chad_le_Clos"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1000903/-"
+        }
+      ]
+    },
+    {
+      "id": "libby-trickett",
+      "name": "Libby Trickett",
+      "poses": [
+        "art/libby-trickett-card.webp"
+      ],
+      "hero": "art/libby-trickett.webp",
+      "description": "Won Olympic gold in the 100-metre butterfly in Beijing.",
+      "source": "https://commons.wikimedia.org/wiki/File:Libby_Trickett_being_interviewed_by_the_media_at_the_Welcome_Home_parade_in_Sydney.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Libby_Trickett_being_interviewed_by_the_media_at_the_Welcome_Home_parade_in_Sydney.jpg",
+      "credit": "Bidgee",
+      "license": "CC BY-SA 3.0 au",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Libby_Trickett",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Trickett also won Olympic relay gold for Australia. During her career she raced sprint freestyle and butterfly.",
+      "references": [
+        {
+          "label": "Libby Trickett · biography",
+          "url": "https://en.wikipedia.org/wiki/Libby_Trickett"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1016251/-"
+        }
+      ]
+    },
+    {
+      "id": "grant-hackett",
+      "name": "Grant Hackett",
+      "poses": [
+        "art/grant-hackett-card.webp"
+      ],
+      "hero": "art/grant-hackett.webp",
+      "description": "Won the Olympic 1,500-metre freestyle in Sydney and Athens.",
+      "source": "https://commons.wikimedia.org/wiki/File:Olympian_Grant_Hackett_takes_the_Pledge_(34690236782)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/de/Olympian_Grant_Hackett_takes_the_Pledge_%2834690236782%29_%28cropped%29.jpg",
+      "credit": "PoolSafely",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Grant_Hackett",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Hackett was known for distance freestyle. He went on to win Olympic silver at the same distance in Beijing.",
+      "references": [
+        {
+          "label": "Grant Hackett · biography",
+          "url": "https://en.wikipedia.org/wiki/Grant_Hackett"
+        },
+        {
+          "label": "Australian Olympic Committee · athlete profile",
+          "url": "https://www.olympics.com.au/olympians/grant-hackett/"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1019971/wd"
+        }
+      ]
+    },
+    {
+      "id": "penny-oleksiak",
+      "name": "Penny Oleksiak",
+      "poses": [
+        "art/penny-oleksiak-card.webp"
+      ],
+      "hero": "art/penny-oleksiak.webp",
+      "description": "Shared Olympic gold in the 100-metre freestyle at age 16.",
+      "source": "https://commons.wikimedia.org/wiki/File:Penny_Oleksiak_JUNE2023_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/Penny_Oleksiak_JUNE2023_%28cropped%29.jpg",
+      "credit": "Collision Conf",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Penny_Oleksiak",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Oleksiak won four medals at Rio 2016 for Canada, including in freestyle, butterfly and relays.",
+      "references": [
+        {
+          "label": "Penny Oleksiak · biography",
+          "url": "https://en.wikipedia.org/wiki/Penny_Oleksiak"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1035859/-"
+        }
+      ]
+    },
+    {
+      "id": "katinka-hosszu",
+      "name": "Katinka Hosszú",
+      "poses": [
+        "art/katinka-hosszu-card.webp"
+      ],
+      "hero": "art/katinka-hosszu.webp",
+      "description": "Won three swimming gold medals at Rio 2016.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kazan_2015_-_Hossz%C3%BA_Katinka_200m_backstroke.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/41/Kazan_2015_-_Hossz%C3%BA_Katinka_200m_backstroke.JPG",
+      "credit": "Extracted and retouched by Rlevente ; Original photo by Oleg Bkhambri (Voltmetro)",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Katinka_Hossz%C3%BA",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Hosszú won both individual medleys and the 100-metre backstroke in Rio. The medley challenges swimmers to race all four strokes.",
+      "references": [
+        {
+          "label": "Katinka Hosszú · biography",
+          "url": "https://en.wikipedia.org/wiki/Katinka_Hossz%C3%BA"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1000855/wd"
+        }
+      ]
+    },
+    {
+      "id": "yusra-mardini",
+      "name": "Yusra Mardini",
+      "poses": [
+        "art/yusra-mardini-card.webp"
+      ],
+      "hero": "art/yusra-mardini.webp",
+      "description": "Swam for the Refugee Olympic Team in Rio and Tokyo.",
+      "source": "https://commons.wikimedia.org/wiki/File:Yusra_Mardini_Olimpics_(crop).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/Yusra_Mardini_Olimpics_%28crop%29.jpg",
+      "credit": "ONU Brasil",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Yusra_Mardini",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Mardini grew up in Syria. She raced the 100-metre butterfly at both Olympics.",
+      "references": [
+        {
+          "label": "Yusra Mardini · biography",
+          "url": "https://en.wikipedia.org/wiki/Yusra_Mardini"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1017372/-"
+        }
+      ]
+    },
+    {
+      "id": "kristof-milak",
+      "name": "Kristóf Milák",
+      "poses": [
+        "art/kristof-milak-card.webp"
+      ],
+      "hero": "art/kristof-milak.webp",
+      "description": "Won Olympic gold in both the 100-metre and 200-metre butterfly.",
+      "source": "https://commons.wikimedia.org/wiki/File:2018-10-07_Swimming_Boys%27_400_m_Freestyle_Final_at_2018_Summer_Youth_Olympics_(Martin_Rulsch)_45.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4c/2018-10-07_Swimming_Boys%27_400_m_Freestyle_Final_at_2018_Summer_Youth_Olympics_%28Martin_Rulsch%29_45.jpg",
+      "credit": "Martin Rulsch, Wikimedia Commons , CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Krist%C3%B3f_Mil%C3%A1k",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Milák won the longer event at Tokyo 2020. He won the shorter event at Paris 2024 for Hungary.",
+      "references": [
+        {
+          "label": "Kristóf Milák · biography",
+          "url": "https://en.wikipedia.org/wiki/Krist%C3%B3f_Mil%C3%A1k"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1035878/-"
+        }
+      ]
+    },
+    {
+      "id": "cate-campbell",
+      "name": "Cate Campbell",
+      "poses": [
+        "art/cate-campbell-card.webp"
+      ],
+      "hero": "art/cate-campbell.webp",
+      "description": "Won Olympic gold in Australian freestyle and medley relays.",
+      "source": "https://commons.wikimedia.org/wiki/File:Cate_Campbell_-_Kazan_2015_-_Victory_Ceremony_100m_freestyle.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Cate_Campbell_-_Kazan_2015_-_Victory_Ceremony_100m_freestyle.jpg",
+      "credit": "Oleg Bkhambri (Voltmetro)",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Cate_Campbell",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Campbell swam at four Olympic Games. Her sister Bronte was also an Olympic swimmer and relay teammate.",
+      "references": [
+        {
+          "label": "Cate Campbell · biography",
+          "url": "https://en.wikipedia.org/wiki/Cate_Campbell"
+        },
+        {
+          "label": "Australian Olympic Committee · athlete profile",
+          "url": "https://www.olympics.com.au/olympians/cate-campbell/"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1006057/-"
+        }
+      ]
+    },
+    {
+      "id": "ruta-meilutyte",
+      "name": "Rūta Meilutytė",
+      "poses": [
+        "art/ruta-meilutyte-card.webp"
+      ],
+      "hero": "art/ruta-meilutyte.webp",
+      "description": "Won the Olympic 100-metre breaststroke at age 15.",
+      "source": "https://commons.wikimedia.org/wiki/File:R%C5%ABta_Meilutyt%C4%97_portrait.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/R%C5%ABta_Meilutyt%C4%97_portrait.jpg",
+      "credit": "nrcphotos",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/R%C5%ABta_Meilutyt%C4%97",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Meilutytė represented Lithuania at London 2012, where she won her country's first Olympic swimming gold.",
+      "references": [
+        {
+          "label": "Rūta Meilutytė · biography",
+          "url": "https://en.wikipedia.org/wiki/R%C5%ABta_Meilutyt%C4%97"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1000661/wd"
+        }
+      ]
+    },
+    {
+      "id": "yui-ohashi",
+      "name": "Yui Ohashi",
+      "poses": [
+        "art/yui-ohashi-card.webp"
+      ],
+      "hero": "art/yui-ohashi.webp",
+      "description": "Won both Olympic women's individual medleys at Tokyo 2020.",
+      "source": "https://commons.wikimedia.org/wiki/File:Yui_Ohashi_200216a.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Yui_Ohashi_200216a.jpg",
+      "credit": "江戸村のとくぞう",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Yui_Ohashi",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Ohashi won the 200-metre and the 400-metre medley for Japan at her home Games.",
+      "references": [
+        {
+          "label": "Yui Ohashi · biography",
+          "url": "https://en.wikipedia.org/wiki/Yui_Ohashi"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1006109/wd"
+        }
+      ]
+    },
+    {
+      "id": "kosuke-kitajima",
+      "name": "Kosuke Kitajima",
+      "poses": [
+        "art/kosuke-kitajima-card.webp"
+      ],
+      "hero": "art/kosuke-kitajima.webp",
+      "description": "Won both Olympic breaststroke finals at two successive Games.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kitajima-2.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Kitajima-2.jpg",
+      "credit": "Kitajima.jpg : Jmex60 derivative work: Philipmj24 ( talk )",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Kosuke_Kitajima",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Kitajima took gold in the 100-metre and 200-metre breaststroke in Athens and Beijing.",
+      "references": [
+        {
+          "label": "Kosuke Kitajima · biography",
+          "url": "https://en.wikipedia.org/wiki/Kosuke_Kitajima"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1005542/kosuke/profile"
+        }
+      ]
+    },
+    {
+      "id": "missy-franklin",
+      "name": "Missy Franklin",
+      "poses": [
+        "art/missy-franklin-card.webp"
+      ],
+      "hero": "art/missy-franklin.webp",
+      "description": "Won four swimming gold medals at London 2012.",
+      "source": "https://commons.wikimedia.org/wiki/File:Missy_Franklin_after_winning_200m_backstroke_(8991936317)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/80/Missy_Franklin_after_winning_200m_backstroke_%288991936317%29_%28cropped%29.jpg",
+      "credit": "JD Lasica from Pleasanton, CA, US",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Missy_Franklin",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Franklin won the 100-metre and 200-metre backstroke and two relays. She was 17 at those Games.",
+      "references": [
+        {
+          "label": "Missy Franklin · biography",
+          "url": "https://en.wikipedia.org/wiki/Missy_Franklin"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1009660/-"
+        }
+      ]
+    },
+    {
+      "id": "ryan-lochte",
+      "name": "Ryan Lochte",
+      "poses": [
+        "art/ryan-lochte-card.webp"
+      ],
+      "hero": "art/ryan-lochte.webp",
+      "description": "Won 12 Olympic swimming medals.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ryan_Lochte_before_race_(42052324064)_(cropped)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/96/Ryan_Lochte_before_race_%2842052324064%29_%28cropped%29_%28cropped%29.jpg",
+      "credit": "JD Lasica from Pleasanton, CA, US",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Ryan_Lochte",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Lochte competed at four Olympics. He won individual gold in the 200-metre backstroke and the 400-metre individual medley.",
+      "references": [
+        {
+          "label": "Ryan Lochte · biography",
+          "url": "https://en.wikipedia.org/wiki/Ryan_Lochte"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1002615/-"
+        }
+      ]
+    },
+    {
+      "id": "natalie-coughlin",
+      "name": "Natalie Coughlin",
+      "poses": [
+        "art/natalie-coughlin-card.webp"
+      ],
+      "hero": "art/natalie-coughlin.webp",
+      "description": "Won 12 Olympic swimming medals.",
+      "source": "https://commons.wikimedia.org/wiki/File:Natalie_Coughlin,_2018_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Natalie_Coughlin%2C_2018_%28cropped%29.jpg",
+      "credit": "Fuzheado",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Natalie_Coughlin",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Coughlin won the 100-metre backstroke at both Athens and Beijing. At Beijing she took home six medals.",
+      "references": [
+        {
+          "label": "Natalie Coughlin · biography",
+          "url": "https://en.wikipedia.org/wiki/Natalie_Coughlin"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1000583/-"
+        }
+      ]
+    },
+    {
+      "id": "rebecca-adlington",
+      "name": "Rebecca Adlington",
+      "poses": [
+        "art/rebecca-adlington-card.webp"
+      ],
+      "hero": "art/rebecca-adlington.webp",
+      "description": "Won the Olympic 400-metre and 800-metre freestyle at Beijing 2008.",
+      "source": "https://commons.wikimedia.org/wiki/File:Becky_Adlington2012_Olympic_Parade.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Becky_Adlington2012_Olympic_Parade.jpg",
+      "credit": "Richard Gillin from St Albans, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Rebecca_Adlington",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Adlington set a world record in the 800-metre final. She won two more medals at London 2012.",
+      "references": [
+        {
+          "label": "Rebecca Adlington · biography",
+          "url": "https://en.wikipedia.org/wiki/Rebecca_Adlington"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1011145/rebecca-adlington/profile"
+        }
+      ]
+    },
+    {
+      "id": "cesar-cielo",
+      "name": "César Cielo",
+      "poses": [
+        "art/cesar-cielo-card.webp"
+      ],
+      "hero": "art/cesar-cielo.webp",
+      "description": "Won Olympic gold in the 50-metre freestyle at Beijing 2008.",
+      "source": "https://commons.wikimedia.org/wiki/File:Filhopodium50cropped.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Filhopodium50cropped.jpg",
+      "credit": "Jmex60, cropped by MachoCarioca",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/C%C3%A9sar_Cielo",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Cielo became the first Brazilian swimmer to win an Olympic gold medal. He also won bronze in the 100-metre freestyle in Beijing.",
+      "references": [
+        {
+          "label": "César Cielo · biography",
+          "url": "https://en.wikipedia.org/wiki/C%C3%A9sar_Cielo"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1017742/-"
+        }
+      ]
+    },
+    {
+      "id": "kirsty-coventry",
+      "name": "Kirsty Coventry",
+      "poses": [
+        "art/kirsty-coventry-card.webp"
+      ],
+      "hero": "art/kirsty-coventry.webp",
+      "description": "Won Olympic gold in the 200-metre backstroke in Athens and Beijing.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kirsty_Coventry_2025.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Kirsty_Coventry_2025.jpg",
+      "credit": "Nm5011",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Kirsty_Coventry",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Coventry won seven swimming medals across those two Games. She represented Zimbabwe.",
+      "references": [
+        {
+          "label": "Kirsty Coventry · biography",
+          "url": "https://en.wikipedia.org/wiki/Kirsty_Coventry"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1020160/-"
+        }
+      ]
+    },
+    {
+      "id": "federica-pellegrini",
+      "name": "Federica Pellegrini",
+      "poses": [
+        "art/federica-pellegrini-card.webp"
+      ],
+      "hero": "art/federica-pellegrini.webp",
+      "description": "Won Olympic gold in the 200-metre freestyle at Beijing 2008.",
+      "source": "https://commons.wikimedia.org/wiki/File:Federica_Pellegrini_e_Luca_Marin_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Federica_Pellegrini_e_Luca_Marin_%28cropped%29.jpg",
+      "credit": "br1dotcom from Milan, Italy",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Federica_Pellegrini",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Pellegrini also won silver at Athens and made the Olympic final in the same distance at five successive Games.",
+      "references": [
+        {
+          "label": "Federica Pellegrini · biography",
+          "url": "https://en.wikipedia.org/wiki/Federica_Pellegrini"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1000901/wd"
+        }
+      ]
+    },
+    {
+      "id": "ellie-cole",
+      "name": "Ellie Cole",
+      "poses": [
+        "art/ellie-cole-card.webp"
+      ],
+      "hero": "art/ellie-cole.webp",
+      "description": "Won 17 Paralympic swimming medals for Australia.",
+      "source": "https://commons.wikimedia.org/wiki/File:XXXX15_-_Ellie_Cole_-_3b_-_2016_Team_processing.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/03/XXXX15_-_Ellie_Cole_-_3b_-_2016_Team_processing.jpg",
+      "credit": "Australian Paralympic Committee",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Ellie_Cole",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Cole raced at four Paralympic Games and won medals in freestyle, backstroke, butterfly and relays.",
+      "references": [
+        {
+          "label": "Ellie Cole · biography",
+          "url": "https://en.wikipedia.org/wiki/Ellie_Cole"
+        },
+        {
+          "label": "International Paralympic Committee · athlete profile",
+          "url": "https://www.paralympic.org/ellie-cole"
+        },
+        {
+          "label": "Paralympics Australia · athlete profile",
+          "url": "https://www.paralympic.org.au/athlete/ellie-cole/"
+        }
+      ]
+    },
+    {
+      "id": "jessica-long",
+      "name": "Jessica Long",
+      "poses": [
+        "art/jessica-long-card.webp"
+      ],
+      "hero": "art/jessica-long.webp",
+      "description": "Won her first three Paralympic swimming golds at age 12.",
+      "source": "https://commons.wikimedia.org/wiki/File:Jessica_Long_Rio2016c.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/50/Jessica_Long_Rio2016c.jpg",
+      "credit": "Fernando Frazão/Agência Brasil",
+      "license": "CC BY 3.0 br",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Jessica_Long",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Long made her Paralympic debut at Athens 2004 for the United States. She went on to win medals in several strokes.",
+      "references": [
+        {
+          "label": "Jessica Long · biography",
+          "url": "https://en.wikipedia.org/wiki/Jessica_Long"
+        },
+        {
+          "label": "International Paralympic Committee · athlete profile",
+          "url": "https://www.paralympic.org/jessica-long"
+        }
+      ]
+    },
+    {
+      "id": "duncan-scott",
+      "name": "Duncan Scott",
+      "poses": [
+        "art/duncan-scott-card.webp"
+      ],
+      "hero": "art/duncan-scott.webp",
+      "description": "Won four Olympic swimming medals at Tokyo 2020.",
+      "source": "https://commons.wikimedia.org/wiki/File:Duncan_Scott_2024_Paris_Olympics.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Duncan_Scott_2024_Paris_Olympics.jpg",
+      "credit": "National Lottery Good Causes",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Duncan_Scott",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Scott took gold in the 4-by-200-metre freestyle relay and silver in both the 200-metre freestyle and 200-metre individual medley.",
+      "references": [
+        {
+          "label": "Duncan Scott · biography",
+          "url": "https://en.wikipedia.org/wiki/Duncan_Scott"
+        },
+        {
+          "label": "Aquatics GB · athlete profile",
+          "url": "https://www.britishswimming.org/athlete-swimming-profiles/british-swimming-profiles/duncan-scott/"
+        }
+      ]
+    },
+    {
+      "id": "siobhan-haughey",
+      "name": "Siobhán Haughey",
+      "poses": [
+        "art/siobhan-haughey-card.webp"
+      ],
+      "hero": "art/siobhan-haughey.webp",
+      "description": "Won Hong Kong's first Olympic swimming medals.",
+      "source": "https://commons.wikimedia.org/wiki/File:Siobh%C3%A1n_Haughey_1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Siobh%C3%A1n_Haughey_1.jpg",
+      "credit": "BAswim",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Siobh%C3%A1n_Haughey",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Haughey won silver in both the 100-metre and the 200-metre freestyle at Tokyo. She returned to take bronze in both events in Paris.",
+      "references": [
+        {
+          "label": "Siobhán Haughey · biography",
+          "url": "https://en.wikipedia.org/wiki/Siobh%C3%A1n_Haughey"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1001344/-"
+        }
+      ]
+    },
+    {
+      "id": "pieter-van-den-hoogenband",
+      "name": "Pieter van den Hoogenband",
+      "poses": [
+        "art/pieter-van-den-hoogenband-card.webp"
+      ],
+      "hero": "art/pieter-van-den-hoogenband.webp",
+      "description": "Won the Olympic 100-metre freestyle in Sydney and Athens.",
+      "source": "https://commons.wikimedia.org/wiki/File:Pieter_van_den_Hoogenband_(2008-08-25).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/55/Pieter_van_den_Hoogenband_%282008-08-25%29.jpg",
+      "credit": "McSmit",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Pieter_van_den_Hoogenband",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "At Sydney 2000, the Dutch swimmer also won the 200-metre freestyle and set world records at both distances during the Games.",
+      "references": [
+        {
+          "label": "Pieter van den Hoogenband · biography",
+          "url": "https://en.wikipedia.org/wiki/Pieter_van_den_Hoogenband"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1037136/wd"
+        }
+      ]
+    },
+    {
+      "id": "ranomi-kromowidjojo",
+      "name": "Ranomi Kromowidjojo",
+      "poses": [
+        "art/ranomi-kromowidjojo-card.webp"
+      ],
+      "hero": "art/ranomi-kromowidjojo.webp",
+      "description": "Won the Olympic 50-metre and 100-metre freestyle at London 2012.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ranomi_Kromowidjojo_2010_closeup.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Ranomi_Kromowidjojo_2010_closeup.jpg",
+      "credit": "Michiel Jelijs from Groningen, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Ranomi_Kromowidjojo",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Dutch swimmer had already won Olympic gold in the 4-by-100-metre freestyle relay in Beijing.",
+      "references": [
+        {
+          "label": "Ranomi Kromowidjojo · biography",
+          "url": "https://en.wikipedia.org/wiki/Ranomi_Kromowidjojo"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1000685/wd"
+        }
+      ]
+    },
+    {
+      "id": "dara-torres",
+      "name": "Dara Torres",
+      "poses": [
+        "art/dara-torres-card.webp"
+      ],
+      "hero": "art/dara-torres.webp",
+      "description": "Won 12 swimming medals across five Olympic Games.",
+      "source": "https://commons.wikimedia.org/wiki/File:Dara_Torres_2crop.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Dara_Torres_2crop.jpg",
+      "credit": "Original image: Bryan Allison",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Dara_Torres",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Torres was 41 when she won three silver medals at Beijing 2008. One of those medals was in the 50-metre freestyle.",
+      "references": [
+        {
+          "label": "Dara Torres · biography",
+          "url": "https://en.wikipedia.org/wiki/Dara_Torres"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1008868/-"
+        }
+      ]
+    },
+    {
+      "id": "alex-popov",
+      "name": "Alex Popov",
+      "poses": [
+        "art/alex-popov-card.webp"
+      ],
+      "hero": "art/alex-popov.webp",
+      "description": "Won both Olympic sprint freestyle titles in Barcelona and Atlanta.",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexander_Popov_006.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Alexander_Popov_006.jpg",
+      "credit": "www.volganet.ru",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Alexander_Popov_%28swimmer%29",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Popov was the first man since the 1920s to win the Olympic 100-metre freestyle at two consecutive Games.",
+      "references": [
+        {
+          "label": "Alex Popov · biography",
+          "url": "https://en.wikipedia.org/wiki/Alexander_Popov_%28swimmer%29"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1038294/wd"
+        }
+      ]
+    },
+    {
+      "id": "shane-gould",
+      "name": "Shane Gould",
+      "poses": [
+        "art/shane-gould-card.webp"
+      ],
+      "hero": "art/shane-gould.webp",
+      "description": "Won five swimming medals at Munich 1972 at age 15.",
+      "source": "https://commons.wikimedia.org/wiki/File:Shane_Gould_1972.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Shane_Gould_1972.jpg",
+      "credit": "Australian Information Service",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Shane_Gould",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Gould won gold in the 200-metre freestyle, 400-metre freestyle and 200-metre individual medley. She set world records in all three wins.",
+      "references": [
+        {
+          "label": "Shane Gould · biography",
+          "url": "https://en.wikipedia.org/wiki/Shane_Gould"
+        },
+        {
+          "label": "Australian Olympic Committee · athlete profile",
+          "url": "https://www.olympics.com.au/olympians/shane-gould/"
+        }
+      ]
+    },
+    {
+      "id": "mack-horton",
+      "name": "Mack Horton",
+      "poses": [
+        "art/mack-horton-card.webp"
+      ],
+      "hero": "art/mack-horton.webp",
+      "description": "Won Olympic gold in the 400-metre freestyle at Rio 2016.",
+      "source": "https://commons.wikimedia.org/wiki/File:Mackenzie_Horton_(AUS)_2015.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/54/Mackenzie_Horton_%28AUS%29_2015.JPG",
+      "credit": "Oleg Bkhambri (Voltmetro)",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Mack_Horton",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Australia's Horton also raced in the 4-by-200-metre freestyle relay that won bronze in Tokyo.",
+      "references": [
+        {
+          "label": "Mack Horton · biography",
+          "url": "https://en.wikipedia.org/wiki/Mack_Horton"
+        },
+        {
+          "label": "Australian Olympic Committee · athlete profile",
+          "url": "https://www.olympics.com.au/olympians/mack-horton/"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1007971/-"
+        }
+      ]
+    },
+    {
+      "id": "emily-seebohm",
+      "name": "Emily Seebohm",
+      "poses": [
+        "art/emily-seebohm-card.webp"
+      ],
+      "hero": "art/emily-seebohm.webp",
+      "description": "Won three Olympic gold medals in Australian relay teams.",
+      "source": "https://commons.wikimedia.org/wiki/File:Emily_Seebohm_after_winning_100m_backstroke_(27533650892).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Emily_Seebohm_after_winning_100m_backstroke_%2827533650892%29.jpg",
+      "credit": "JD Lasica from Pleasanton, CA, US",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Emily_Seebohm",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Seebohm won 100-metre backstroke silver at London 2012 and 200-metre backstroke bronze at Tokyo. She competed at four Olympics.",
+      "references": [
+        {
+          "label": "Emily Seebohm · biography",
+          "url": "https://en.wikipedia.org/wiki/Emily_Seebohm"
+        },
+        {
+          "label": "Australian Olympic Committee · athlete profile",
+          "url": "https://www.olympics.com.au/olympians/emily-seebohm/"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1000096/-"
+        }
+      ]
+    },
+    {
+      "id": "bronte-campbell",
+      "name": "Bronte Campbell",
+      "poses": [
+        "art/bronte-campbell-card.webp"
+      ],
+      "hero": "art/bronte-campbell.webp",
+      "description": "Won Olympic gold in Australia's freestyle relay teams.",
+      "source": "https://commons.wikimedia.org/wiki/File:Bronte_Campbell.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/Bronte_Campbell.jpg",
+      "credit": "Emily Seebohm and Bronte Campbell Brisbane.jpg : Craig Franklin derivative work: Berita",
+      "license": "CC BY-SA 3.0 au",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Bronte_Campbell",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Campbell won the 50-metre and 100-metre freestyle world titles at Kazan in 2015. She swam on Olympic relay teams with her sister Cate.",
+      "references": [
+        {
+          "label": "Bronte Campbell · biography",
+          "url": "https://en.wikipedia.org/wiki/Bronte_Campbell"
+        },
+        {
+          "label": "Australian Olympic Committee · athlete profile",
+          "url": "https://www.olympics.com.au/olympians/bronte-campbell/"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1000938/-"
+        }
+      ]
+    },
+    {
+      "id": "jacqueline-freney",
+      "name": "Jacqueline Freney",
+      "poses": [
+        "art/jacqueline-freney-card.webp"
+      ],
+      "hero": "art/jacqueline-freney.webp",
+      "description": "Won eight swimming gold medals at the London 2012 Paralympics.",
+      "source": "https://commons.wikimedia.org/wiki/File:010912_-_Jacqueline_Freney_-_3b_-_2012_Summer_Paralympics.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8d/010912_-_Jacqueline_Freney_-_3b_-_2012_Summer_Paralympics.jpg",
+      "credit": "Australian Paralympic Committee",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Jacqueline_Freney",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Freney won freestyle, backstroke, butterfly and medley events. She also helped Australia's relay teams win gold.",
+      "references": [
+        {
+          "label": "Jacqueline Freney · biography",
+          "url": "https://en.wikipedia.org/wiki/Jacqueline_Freney"
+        },
+        {
+          "label": "International Paralympic Committee · athlete profile",
+          "url": "https://www.paralympic.org/jacqueline-freney"
+        }
+      ]
+    },
+    {
+      "id": "matthew-cowdrey",
+      "name": "Matthew Cowdrey",
+      "poses": [
+        "art/matthew-cowdrey-card.webp"
+      ],
+      "hero": "art/matthew-cowdrey.webp",
+      "description": "Won 13 Paralympic swimming gold medals for Australia.",
+      "source": "https://commons.wikimedia.org/wiki/File:030912_-_Matthew_Cowdrey_-_3b_-_2012_Summer_Paralympics.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2f/030912_-_Matthew_Cowdrey_-_3b_-_2012_Summer_Paralympics.jpg",
+      "credit": "Australian Paralympic Committee",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Matthew_Cowdrey",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Cowdrey raced in three Paralympic Games and won a total of 23 medals. His events included freestyle and individual medley.",
+      "references": [
+        {
+          "label": "Matthew Cowdrey · biography",
+          "url": "https://en.wikipedia.org/wiki/Matthew_Cowdrey"
+        },
+        {
+          "label": "International Paralympic Committee · athlete profile",
+          "url": "https://www.paralympic.org/matthew-cowdrey"
+        }
+      ]
+    },
+    {
+      "id": "brenden-hall",
+      "name": "Brenden Hall",
+      "poses": [
+        "art/brenden-hall-card.webp"
+      ],
+      "hero": "art/brenden-hall.webp",
+      "description": "Won Paralympic gold in the 400-metre freestyle S9 at two Games.",
+      "source": "https://commons.wikimedia.org/wiki/File:310812_-_Brenden_Hall_-_3b_-_2012_Summer_Paralympics_(01).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a8/310812_-_Brenden_Hall_-_3b_-_2012_Summer_Paralympics_%2801%29.jpg",
+      "credit": "Australian Paralympic Committee",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Brenden_Hall",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Australian won the event at London 2012 and Rio 2016. He also won relay gold with Australia in London.",
+      "references": [
+        {
+          "label": "Brenden Hall · biography",
+          "url": "https://en.wikipedia.org/wiki/Brenden_Hall"
+        },
+        {
+          "label": "International Paralympic Committee · athlete profile",
+          "url": "https://www.paralympic.org/brenden-hall"
+        },
+        {
+          "label": "Paralympics Australia · athlete profile",
+          "url": "https://www.paralympic.org.au/athlete/brenden-hall/"
+        }
+      ]
+    },
+    {
+      "id": "maddison-elliott",
+      "name": "Maddison Elliott",
+      "poses": [
+        "art/maddison-elliott-card.webp"
+      ],
+      "hero": "art/maddison-elliott.webp",
+      "description": "Won four Paralympic swimming medals at age 13.",
+      "source": "https://commons.wikimedia.org/wiki/File:030912_-_Maddison_Elliott_-_3b_-_2012_Summer_Paralympics.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/030912_-_Maddison_Elliott_-_3b_-_2012_Summer_Paralympics.jpg",
+      "credit": "Australian Paralympic Committee",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Maddison_Elliott",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "At London 2012, Elliott helped Australia win relay gold and earned three individual medals.",
+      "references": [
+        {
+          "label": "Maddison Elliott · biography",
+          "url": "https://en.wikipedia.org/wiki/Maddison_Elliott"
+        },
+        {
+          "label": "International Paralympic Committee · athlete profile",
+          "url": "https://www.paralympic.org/maddison-elliott"
+        },
+        {
+          "label": "Paralympics Australia · athlete profile",
+          "url": "https://www.paralympic.org.au/athlete/maddison-elliott/"
+        }
+      ]
+    },
+    {
+      "id": "lilly-king",
+      "name": "Lilly King",
+      "poses": [
+        "art/lilly-king-card.webp"
+      ],
+      "hero": "art/lilly-king.webp",
+      "description": "Won Olympic gold in the 100-metre breaststroke at Rio 2016.",
+      "source": "https://commons.wikimedia.org/wiki/File:Lilly_King_(USA).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/Lilly_King_%28USA%29.jpg",
+      "credit": "JD Lasica from Pleasanton, CA, US",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Lilly_King",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "King also won relay gold in Rio. In breaststroke, swimmers pull with both arms and use a frog-like kick.",
+      "references": [
+        {
+          "label": "Lilly King · biography",
+          "url": "https://en.wikipedia.org/wiki/Lilly_King"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1003868/wd"
+        }
+      ]
+    },
+    {
+      "id": "torri-huske",
+      "name": "Torri Huske",
+      "poses": [
+        "art/torri-huske-card.webp"
+      ],
+      "hero": "art/torri-huske.webp",
+      "description": "Won the Olympic 100-metre butterfly at Paris 2024.",
+      "source": "https://commons.wikimedia.org/wiki/File:Torri_Huske_at_the_White_House_in_2024.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/47/Torri_Huske_at_the_White_House_in_2024.jpg",
+      "credit": "The White House",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Torri_Huske",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Huske won five medals in Paris. She also won Olympic relay silver in Tokyo at age 18.",
+      "references": [
+        {
+          "label": "Torri Huske · biography",
+          "url": "https://en.wikipedia.org/wiki/Torri_Huske"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1190607/wd"
+        }
+      ]
+    },
+    {
+      "id": "anthony-ervin",
+      "name": "Anthony Ervin",
+      "poses": [
+        "art/anthony-ervin-card.webp"
+      ],
+      "hero": "art/anthony-ervin.webp",
+      "description": "Won the Olympic 50-metre freestyle in Sydney and Rio.",
+      "source": "https://commons.wikimedia.org/wiki/File:Anthony_Ervin_at_start_of_50m_free_(27023743703).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/81/Anthony_Ervin_at_start_of_50m_free_%2827023743703%29.jpg",
+      "credit": "JD Lasica from Pleasanton, CA, US",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Anthony_Ervin",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Ervin shared gold in Sydney in 2000. He came back to win the same sprint 16 years later in Rio at age 35.",
+      "references": [
+        {
+          "label": "Anthony Ervin · biography",
+          "url": "https://en.wikipedia.org/wiki/Anthony_Ervin"
+        },
+        {
+          "label": "World Aquatics · athlete profile",
+          "url": "https://www.worldaquatics.com/athletes/1002023/-"
+        }
+      ]
+    }
+  ]
+}

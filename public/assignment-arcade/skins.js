@@ -1,4 +1,12 @@
 // Only catalogue IDs resolve to local resources.
+export const sportsSkins = Object.freeze({
+  basketball:'Basketball',
+  soccer:'Soccer',
+  cricket:'Cricket',
+  tennis:'Tennis',
+  swimming:'Swimming',
+});
+
 export const illustratedSkins = Object.freeze({
   'paths-of-wisdom':'Paths of Wisdom',
   'festivals-of-light':'Festivals of Light',
@@ -6,6 +14,7 @@ export const illustratedSkins = Object.freeze({
   kpop:'KPop Demon Hunters',
   'jurassic-park':'Jurassic Park',
   scientists:'Scientists',
+  ...sportsSkins,
 });
 
 export function validSkin(id) {
@@ -37,6 +46,6 @@ export async function illustratedCatalogue(skin) {
   const url = new URL('./skins/' + skin + '/catalog.json',import.meta.url);
   const response = await fetch(url);
   if (!response.ok) throw Error('Could not load ' + illustratedSkins[skin]);
-  const {characters} = await response.json();
-  return {url, characters};
+  const {characters, iconCredit} = await response.json();
+  return {url, characters, iconCredit};
 }
