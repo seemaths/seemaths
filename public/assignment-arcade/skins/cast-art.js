@@ -1,8 +1,12 @@
 import {characterSelection} from '/arcade-player/character-selection.js';
 
-export function createCastArt(characters, base, preferenceKey, onSelection) {
-  let savedCharacter;try{savedCharacter=localStorage.getItem(preferenceKey);}catch{}
-  const selection=characterSelection(new URLSearchParams(globalThis.location?.search||''),characters,savedCharacter || Object.keys(characters)[0]);
+export function createCastArt(characters, base, preferenceKey, onSelection, randomStart = false) {
+  let preferredCharacter;
+  if (!randomStart) {
+    try{preferredCharacter=localStorage.getItem(preferenceKey);}catch{}
+    preferredCharacter ||= Object.keys(characters)[0];
+  }
+  const selection=characterSelection(new URLSearchParams(globalThis.location?.search||''),characters,preferredCharacter);
   const availableCharacters=selection.allowed.sort((a,b)=>characters[a].name.localeCompare(characters[b].name));
   let selectedCharacter;
   const library={},slots={},stagePoses=[],banners=[];
@@ -40,7 +44,9 @@ export function createCastArt(characters, base, preferenceKey, onSelection) {
     stagePoses.splice(0,stagePoses.length,...journeyPoses(id));
     Object.assign(slots,{home:character.poses[0],stages:[...stagePoses],correct:character.correct,streak:character.streak,nextLevel:character.nextLevel,cleared:character.cleared});
     banners.splice(0,banners.length,...character.poses);
-    try{localStorage.setItem(preferenceKey,id);}catch{}
+    if (!randomStart) {
+      try{localStorage.setItem(preferenceKey,id);}catch{}
+    }
     onSelection?.(id);
     return true;
   }

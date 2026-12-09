@@ -13,7 +13,8 @@ function creditLink(text, url) {
 export function characterHero(art,onChange){
   const animations=art.animations, id=animations.selectedCharacter;
   const fighter=animations.characters[id];
-  const profile=art.skin==='street-fighter' ? {...fighter,...streetProfiles[id]} : fighter;
+  const cover=art.cover && !art.athleteSelected ? art.cover : null;
+  const profile=cover || (art.skin==='street-fighter' ? {...fighter,...streetProfiles[id]} : fighter);
   const box=el('div','arena home-fight-banner');
   let asset;
   if (profile.hero) {
@@ -39,6 +40,8 @@ export function characterHero(art,onChange){
 
   const figure=el('figure','profile-feature'), caption=el('figcaption','profile-caption');
   figure.dataset.skin=art.skin;
+  figure.classList.toggle('sports-profile',Boolean(art.cover));
+  figure.classList.toggle('sport-cover',Boolean(cover));
   const title=el('h2','',profile.name), description=el('p','',profile.description);
   const actions=el('div','profile-actions');
   let panel;
@@ -97,8 +100,11 @@ export function characterHero(art,onChange){
     if(profile.licenseURL) content.push(creditLink('Licence terms',profile.licenseURL));
     showDetails(credit,'Image Credit',content);
   },'profile-action');
-  actions.append(about,credit);
-  caption.append(title,description,actions);
+  if(!cover) actions.append(about);
+  actions.append(credit);
+  caption.append(title);
+  if(!cover) caption.append(description);
+  caption.append(actions);
   figure.append(box,caption);
   return figure;
 }

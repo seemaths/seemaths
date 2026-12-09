@@ -30,14 +30,24 @@ function entry(message = '') {
     lastArcadeSkin().then(async skin => {
       if (!skin || !heading.isConnected) return;
       const {loadArt} = await import('./assignment-arcade/skin-art.js');
-      const {animations} = await loadArt(skin);
-      const profile = animations.characters[animations.selectedCharacter];
+      const {animations, cover} = await loadArt(skin);
+      const profile = cover || animations.characters[animations.selectedCharacter];
       const image = profile.hero ? document.createElement('img') : animations.animationImage(animations.nextHomeBanner());
       if (profile.hero) image.src = profile.hero;
       image.className = 'exercise-hero';
       image.alt = '';
       await image.decode();
-      if (heading.isConnected) heading.after(image);
+      if (!heading.isConnected) return;
+      heading.after(image);
+      if (cover?.source) {
+        const credit = document.createElement('a');
+        credit.className = 'exercise-hero-credit';
+        credit.href = cover.source;
+        credit.target = '_blank';
+        credit.rel = 'noopener noreferrer';
+        credit.textContent = [cover.credit, cover.license, cover.changes].filter(Boolean).join(' ');
+        image.after(credit);
+      }
     }).catch(() => {});
   }
   const form = document.createElement('form');

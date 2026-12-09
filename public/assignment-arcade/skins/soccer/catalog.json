@@ -1,0 +1,1222 @@
+{
+  "iconCredit": {
+    "source": "https://commons.wikimedia.org/wiki/File:Soccer_ball_on_ground.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Soccer_ball_on_ground.jpg",
+    "credit": "Petey21",
+    "license": "CC0",
+    "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized for the sport artwork and displayed as a cropped skin icon in the picker."
+  },
+  "characters": [
+    {
+      "id": "pele",
+      "name": "Pelé",
+      "poses": [
+        "art/pele-card.webp"
+      ],
+      "hero": "art/pele.webp",
+      "description": "Won three FIFA World Cups with Brazil.",
+      "source": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Pelé was 17 when he scored twice in Brazil's victory in the 1958 World Cup final. He was also part of the winning squads in 1962 and 1970, and spent much of his club career with Santos.",
+      "references": [
+        {
+          "label": "Pelé · biography",
+          "url": "https://en.wikipedia.org/wiki/Pel%C3%A9"
+        },
+        {
+          "label": "FIFA World Cup records",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/australia-new-zealand2023/articles/records-milestones-stats-statistics-that-could-be-broken-womens-world-cup-2023"
+        }
+      ]
+    },
+    {
+      "id": "marta",
+      "name": "Marta",
+      "poses": [
+        "art/marta-card.webp"
+      ],
+      "hero": "art/marta.webp",
+      "description": "Scored in five Women's World Cups for Brazil.",
+      "source": "https://commons.wikimedia.org/wiki/File:Marta_(41257117200).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Marta_%2841257117200%29.jpg",
+      "credit": "Jamie Smed from Cincinnati, Ohio",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Marta_%28footballer%29",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Marta's quick footwork and balance helped her change direction without losing the ball. By the end of the 2023 tournament she had scored 17 Women's World Cup goals, more than any player in the competition's history at the time.",
+      "references": [
+        {
+          "label": "Marta · biography",
+          "url": "https://en.wikipedia.org/wiki/Marta_%28footballer%29"
+        },
+        {
+          "label": "FIFA Special Award",
+          "url": "https://www.fifa.com/en/the-best-fifa-football-awards/articles/incredible-marta-honoured-with-special-award"
+        }
+      ]
+    },
+    {
+      "id": "lionel-messi",
+      "name": "Lionel Messi",
+      "poses": [
+        "art/lionel-messi-card.webp"
+      ],
+      "hero": "art/lionel-messi.webp",
+      "description": "Captained Argentina to the 2022 FIFA World Cup title.",
+      "source": "https://commons.wikimedia.org/wiki/File:Lionel_Messi_vs_Valladolid_3_cropped.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Lionel_Messi_vs_Valladolid_3_cropped.jpg",
+      "credit": "www.realvalladolid.es",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Lionel_Messi",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Messi grew up in Rosario and joined Barcelona as a teenager. At the 2022 World Cup, he scored in the final against France and converted Argentina's first kick in the shootout.",
+      "references": [
+        {
+          "label": "Lionel Messi · biography",
+          "url": "https://en.wikipedia.org/wiki/Lionel_Messi"
+        },
+        {
+          "label": "FIFA World Cup records",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/australia-new-zealand2023/articles/records-milestones-stats-statistics-that-could-be-broken-womens-world-cup-2023"
+        }
+      ]
+    },
+    {
+      "id": "sam-kerr",
+      "name": "Sam Kerr",
+      "poses": [
+        "art/sam-kerr-card.webp"
+      ],
+      "hero": "art/sam-kerr.webp",
+      "description": "Helped Australia make its first Women's World Cup semifinal.",
+      "source": "https://commons.wikimedia.org/wiki/File:AusChi3_-_Kerr6_(51555184377)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/AusChi3_-_Kerr6_%2851555184377%29_%28cropped%29.jpg",
+      "credit": "LittleBlinky",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Sam_Kerr",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Kerr grew up in Western Australia and became a leading scorer in the United States and England. In the 2023 World Cup semifinal in Sydney, she scored for Australia with a long-range shot against England.",
+      "references": [
+        {
+          "label": "Sam Kerr · biography",
+          "url": "https://en.wikipedia.org/wiki/Sam_Kerr"
+        },
+        {
+          "label": "FIFA World Cup records",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/australia-new-zealand2023/articles/records-milestones-stats-statistics-that-could-be-broken-womens-world-cup-2023"
+        }
+      ]
+    },
+    {
+      "id": "cristiano-ronaldo",
+      "name": "Cristiano Ronaldo",
+      "poses": [
+        "art/cristiano-ronaldo-card.webp"
+      ],
+      "hero": "art/cristiano-ronaldo.webp",
+      "description": "Captained Portugal to its first men's European Championship.",
+      "source": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Iran_vs_Portugal.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Cristiano_Ronaldo_Iran_vs_Portugal.jpg",
+      "credit": "Fars Media Corporation",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Ronaldo moved from Madeira to mainland Portugal as a young player. He later won the UEFA Champions League with Manchester United and Real Madrid, and captained Portugal's winning squad at Euro 2016.",
+      "references": [
+        {
+          "label": "Cristiano Ronaldo · biography",
+          "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+        },
+        {
+          "label": "FIFA World Cup records",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/australia-new-zealand2023/articles/records-milestones-stats-statistics-that-could-be-broken-womens-world-cup-2023"
+        }
+      ]
+    },
+    {
+      "id": "mia-hamm",
+      "name": "Mia Hamm",
+      "poses": [
+        "art/mia-hamm-card.webp"
+      ],
+      "hero": "art/mia-hamm.webp",
+      "description": "Won two World Cups and two Olympic gold medals with the United States.",
+      "source": "https://commons.wikimedia.org/wiki/File:Mia_Hamm_corner_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Mia_Hamm_corner_%28cropped%29.jpg",
+      "credit": "Johnmaxmena ( talk )John Mena",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Mia_Hamm",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Hamm played in the first Women's World Cup in 1991 and helped the United States win it at 19. She also played on the winning team in 1999, when the final against China was decided by penalties.",
+      "references": [
+        {
+          "label": "Mia Hamm · biography",
+          "url": "https://en.wikipedia.org/wiki/Mia_Hamm"
+        },
+        {
+          "label": "FIFA football icons",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/marta-aitana-bonmati-mia-hamm-wendie-renard-inspirations"
+        }
+      ]
+    },
+    {
+      "id": "diego-maradona",
+      "name": "Diego Maradona",
+      "poses": [
+        "art/diego-maradona-card.webp"
+      ],
+      "hero": "art/diego-maradona.webp",
+      "description": "Captained Argentina to a World Cup title in 1986.",
+      "source": "https://commons.wikimedia.org/wiki/File:Argentina_celebrando_copa_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/48/Argentina_celebrando_copa_%28cropped%29.jpg",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Diego_Maradona",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Maradona could carry the ball through a crowded midfield. In the 1986 quarter-final against England he took the ball from inside his own half, slipped past several defenders and scored.",
+      "references": [
+        {
+          "label": "Diego Maradona · biography",
+          "url": "https://en.wikipedia.org/wiki/Diego_Maradona"
+        }
+      ]
+    },
+    {
+      "id": "alex-morgan",
+      "name": "Alex Morgan",
+      "poses": [
+        "art/alex-morgan-card.webp"
+      ],
+      "hero": "art/alex-morgan.webp",
+      "description": "Won the 2015 and 2019 Women's World Cups with the United States.",
+      "source": "https://commons.wikimedia.org/wiki/File:Alex_Morgan_May19.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/10/Alex_Morgan_May19.jpg",
+      "credit": "Jamie Smed",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Alex_Morgan",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Morgan made runs behind defenders to meet passes in open space. She scored a late extra-time header against Canada to send her team to the 2012 Olympic final, where the United States won gold.",
+      "references": [
+        {
+          "label": "Alex Morgan · biography",
+          "url": "https://en.wikipedia.org/wiki/Alex_Morgan"
+        },
+        {
+          "label": "FIFA World Cup records",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/australia-new-zealand2023/articles/records-milestones-stats-statistics-that-could-be-broken-womens-world-cup-2023"
+        }
+      ]
+    },
+    {
+      "id": "kylian-mbappe",
+      "name": "Kylian Mbappé",
+      "poses": [
+        "art/kylian-mbappe-card.webp"
+      ],
+      "hero": "art/kylian-mbappe.webp",
+      "description": "Won the 2018 World Cup with France as a teenager.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg",
+      "credit": "Bryan Berlin / WikiPortraits",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Mbappé scored in the 2018 final aged 19. Four years later he scored three goals in the final against Argentina and won the Golden Boot for the most goals in the 2022 tournament.",
+      "references": [
+        {
+          "label": "Kylian Mbappé · biography",
+          "url": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
+        }
+      ]
+    },
+    {
+      "id": "aitana-bonmati",
+      "name": "Aitana Bonmatí",
+      "poses": [
+        "art/aitana-bonmati-card.webp"
+      ],
+      "hero": "art/aitana-bonmati.webp",
+      "description": "Won the Golden Ball at the 2023 Women's World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:Aitana_Bonmat%C3%AD_in_2019_(sq_cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Aitana_Bonmat%C3%AD_in_2019_%28sq_cropped%29.jpg",
+      "credit": "Steffen Prößdorf",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Bonmatí controlled play from midfield as Spain won its first Women's World Cup. Her habit of looking around before the ball arrives helps her know where to turn and whom she can pass to.",
+      "references": [
+        {
+          "label": "Aitana Bonmatí · biography",
+          "url": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD"
+        },
+        {
+          "label": "FIFA football icons",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/marta-aitana-bonmati-mia-hamm-wendie-renard-inspirations"
+        }
+      ]
+    },
+    {
+      "id": "ronaldinho",
+      "name": "Ronaldinho",
+      "poses": [
+        "art/ronaldinho-card.webp"
+      ],
+      "hero": "art/ronaldinho.webp",
+      "description": "Won a World Cup with Brazil and a Champions League with Barcelona.",
+      "source": "https://commons.wikimedia.org/wiki/File:2019_-_Press_conferences_-_Day_1_ENX_6950_(49019873887)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/2019_-_Press_conferences_-_Day_1_ENX_6950_%2849019873887%29_%28cropped%29.jpg",
+      "credit": "Web Summit",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Ronaldinho",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Ronaldinho used quick changes of direction and disguised passes to get past defenders. He played for Brazil when it won the 2002 World Cup and won the Ballon d'Or in 2005.",
+      "references": [
+        {
+          "label": "Ronaldinho · biography",
+          "url": "https://en.wikipedia.org/wiki/Ronaldinho"
+        }
+      ]
+    },
+    {
+      "id": "megan-rapinoe",
+      "name": "Megan Rapinoe",
+      "poses": [
+        "art/megan-rapinoe-card.webp"
+      ],
+      "hero": "art/megan-rapinoe.webp",
+      "description": "Won both the Golden Ball and Golden Boot at the 2019 Women's World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(48675274817)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Megan_Rapinoe_%2848675274817%29_%28cropped%29.jpg",
+      "credit": "Lorie Shaull from St Paul, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Megan_Rapinoe",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Rapinoe regularly took free kicks, corners and penalties for the United States. In the 2019 final against the Netherlands, she scored from the penalty spot to open a 2–0 win.",
+      "references": [
+        {
+          "label": "Megan Rapinoe · biography",
+          "url": "https://en.wikipedia.org/wiki/Megan_Rapinoe"
+        },
+        {
+          "label": "FIFA Golden Ball winners",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/every-fifa-womens-world-cup-golden-ball-winner"
+        }
+      ]
+    },
+    {
+      "id": "ronaldo-nazario",
+      "name": "Ronaldo Nazário",
+      "poses": [
+        "art/ronaldo-nazario-card.webp"
+      ],
+      "hero": "art/ronaldo-nazario.webp",
+      "description": "Scored both goals in Brazil's 2002 World Cup final win.",
+      "source": "https://commons.wikimedia.org/wiki/File:12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_(cropped2).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/36/12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg",
+      "credit": "Lula Oficial",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Ronaldo_%28Brazilian_footballer%29",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "After serious knee injuries, Ronaldo returned to international football and scored eight times at the 2002 World Cup. Against Germany in the final, he scored twice to take Brazil to the title.",
+      "references": [
+        {
+          "label": "Ronaldo Nazário · biography",
+          "url": "https://en.wikipedia.org/wiki/Ronaldo_%28Brazilian_footballer%29"
+        }
+      ]
+    },
+    {
+      "id": "christine-sinclair",
+      "name": "Christine Sinclair",
+      "poses": [
+        "art/christine-sinclair-card.webp"
+      ],
+      "hero": "art/christine-sinclair.webp",
+      "description": "Played in six Women's World Cups for Canada.",
+      "source": "https://commons.wikimedia.org/wiki/File:Christine_Sinclair_2016_(3x4_cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Christine_Sinclair_2016_%283x4_cropped%29.jpg",
+      "credit": "Robin Glover",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Christine_Sinclair",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Sinclair first played at a senior World Cup in 2003 and made her sixth appearance at the tournament in 2023. She also captained Canada's team when it won Olympic gold at Tokyo 2020.",
+      "references": [
+        {
+          "label": "Christine Sinclair · biography",
+          "url": "https://en.wikipedia.org/wiki/Christine_Sinclair"
+        },
+        {
+          "label": "FIFA career profile",
+          "url": "https://www.fifa.com/en/articles/christine-sinclair-before-they-became-stars"
+        }
+      ]
+    },
+    {
+      "id": "zinedine-zidane",
+      "name": "Zinedine Zidane",
+      "poses": [
+        "art/zinedine-zidane-card.webp"
+      ],
+      "hero": "art/zinedine-zidane.webp",
+      "description": "Scored twice as France won its first men's World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Zinedine_Zidane_by_Tasnim_03.jpg",
+      "credit": "Tasnim News Agency",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Both of Zidane's goals in the 1998 final came from headers after corner kicks. He was also known for controlling the ball under pressure with his first touch.",
+      "references": [
+        {
+          "label": "Zinedine Zidane · biography",
+          "url": "https://en.wikipedia.org/wiki/Zinedine_Zidane"
+        }
+      ]
+    },
+    {
+      "id": "alexia-putellas",
+      "name": "Alexia Putellas",
+      "poses": [
+        "art/alexia-putellas-card.webp"
+      ],
+      "hero": "art/alexia-putellas.webp",
+      "description": "Won the Ballon d'Or Féminin in 2021 and 2022.",
+      "source": "https://commons.wikimedia.org/wiki/File:Premios_Goya_2026_-_Alexia_Putellas_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Premios_Goya_2026_-_Alexia_Putellas_%28cropped%29.jpg",
+      "credit": "Pedro J Pacheco",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Alexia_Putellas",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Putellas is a Spanish midfielder with a strong left foot. She helped Barcelona win its first UEFA Women's Champions League in 2021 and was part of Spain's winning World Cup squad in 2023.",
+      "references": [
+        {
+          "label": "Alexia Putellas · biography",
+          "url": "https://en.wikipedia.org/wiki/Alexia_Putellas"
+        }
+      ]
+    },
+    {
+      "id": "johan-cruyff",
+      "name": "Johan Cruyff",
+      "poses": [
+        "art/johan-cruyff-card.webp"
+      ],
+      "hero": "art/johan-cruyff.webp",
+      "description": "Helped make the Netherlands' Total Football famous.",
+      "source": "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Johan_Cruijff_%281974%29.jpg",
+      "credit": "Rob Mieremet / Anefo",
+      "license": "CC0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Johan_Cruyff",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Netherlands reached the 1974 World Cup final with Cruyff as captain. A move from that tournament became known as the Cruyff turn: he pretended to pass, then pulled the ball behind his standing leg and turned away.",
+      "references": [
+        {
+          "label": "Johan Cruyff · biography",
+          "url": "https://en.wikipedia.org/wiki/Johan_Cruyff"
+        }
+      ]
+    },
+    {
+      "id": "homare-sawa",
+      "name": "Homare Sawa",
+      "poses": [
+        "art/homare-sawa-card.webp"
+      ],
+      "hero": "art/homare-sawa.webp",
+      "description": "Captained Japan to its first Women's World Cup title.",
+      "source": "https://commons.wikimedia.org/wiki/File:Homare_Sawa_2015_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Homare_Sawa_2015_%28cropped%29.jpg",
+      "credit": "GoToVan from Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Homare_Sawa",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "In the 2011 final against the United States, Sawa scored a late equaliser from a corner. Japan then won on penalties, and Sawa received the tournament's Golden Ball and Golden Boot.",
+      "references": [
+        {
+          "label": "Homare Sawa · biography",
+          "url": "https://en.wikipedia.org/wiki/Homare_Sawa"
+        },
+        {
+          "label": "FIFA Golden Ball winners",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/every-fifa-womens-world-cup-golden-ball-winner"
+        }
+      ]
+    },
+    {
+      "id": "david-beckham",
+      "name": "David Beckham",
+      "poses": [
+        "art/david-beckham-card.webp"
+      ],
+      "hero": "art/david-beckham.webp",
+      "description": "Helped Manchester United win three major trophies in one season.",
+      "source": "https://commons.wikimedia.org/wiki/File:David_Beckham_2010_LA_Galaxy.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/David_Beckham_2010_LA_Galaxy.jpg",
+      "credit": "Regular Daddy",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/David_Beckham",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "United won the Premier League, FA Cup and Champions League in 1999. Beckham was known for sending passes and free kicks curving through the air with his right foot.",
+      "references": [
+        {
+          "label": "David Beckham · biography",
+          "url": "https://en.wikipedia.org/wiki/David_Beckham"
+        }
+      ]
+    },
+    {
+      "id": "birgit-prinz",
+      "name": "Birgit Prinz",
+      "poses": [
+        "art/birgit-prinz-card.webp"
+      ],
+      "hero": "art/birgit-prinz.webp",
+      "description": "Won back-to-back Women's World Cups with Germany.",
+      "source": "https://commons.wikimedia.org/wiki/File:Birgit_Prinz_20180519_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/39/Birgit_Prinz_20180519_%28cropped%29.jpg",
+      "credit": "El Loko",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Birgit_Prinz",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Prinz first won the World Cup in 2003, when she also took home the Golden Ball. In 2007 she captained Germany to another title, scoring the opening goal in the final against Brazil.",
+      "references": [
+        {
+          "label": "Birgit Prinz · biography",
+          "url": "https://en.wikipedia.org/wiki/Birgit_Prinz"
+        },
+        {
+          "label": "FIFA Golden Ball winners",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/every-fifa-womens-world-cup-golden-ball-winner"
+        }
+      ]
+    },
+    {
+      "id": "thierry-henry",
+      "name": "Thierry Henry",
+      "poses": [
+        "art/thierry-henry-card.webp"
+      ],
+      "hero": "art/thierry-henry.webp",
+      "description": "Won the 1998 World Cup and became Arsenal's record goalscorer.",
+      "source": "https://commons.wikimedia.org/wiki/File:Thierry_Henry_Euro_2008.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/Thierry_Henry_Euro_2008.JPG",
+      "credit": "Londenp",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Thierry_Henry",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Henry often began attacks on the left before cutting toward the goal. In 2003–04 his Arsenal side finished the entire Premier League season without losing a game.",
+      "references": [
+        {
+          "label": "Thierry Henry · biography",
+          "url": "https://en.wikipedia.org/wiki/Thierry_Henry"
+        }
+      ]
+    },
+    {
+      "id": "abby-wambach",
+      "name": "Abby Wambach",
+      "poses": [
+        "art/abby-wambach-card.webp"
+      ],
+      "hero": "art/abby-wambach.webp",
+      "description": "Won two Olympic gold medals and the 2015 Women's World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:Wambach-cropped.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/53/Wambach-cropped.jpg",
+      "credit": "Abby_Wambach_USA_vs_Can_Sep17.jpg : Ampatent derivative work: Hmlarson",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Abby_Wambach",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Wambach was known for her powerful headers. In the 2011 World Cup quarter-final against Brazil, she headed a late equaliser that gave the United States a chance to win on penalties.",
+      "references": [
+        {
+          "label": "Abby Wambach · biography",
+          "url": "https://en.wikipedia.org/wiki/Abby_Wambach"
+        }
+      ]
+    },
+    {
+      "id": "neymar",
+      "name": "Neymar",
+      "poses": [
+        "art/neymar-card.webp"
+      ],
+      "hero": "art/neymar.webp",
+      "description": "Scored the winning penalty for Brazil's first men's Olympic football gold.",
+      "source": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
+      "credit": "Bryan Berlin / WikiPortraits",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Neymar",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "At the Rio 2016 Olympics, Neymar scored from a free kick in the final against Germany. When the match went to penalties, he took the final kick in front of a home crowd.",
+      "references": [
+        {
+          "label": "Neymar · biography",
+          "url": "https://en.wikipedia.org/wiki/Neymar"
+        }
+      ]
+    },
+    {
+      "id": "wendie-renard",
+      "name": "Wendie Renard",
+      "poses": [
+        "art/wendie-renard-card.webp"
+      ],
+      "hero": "art/wendie-renard.webp",
+      "description": "Became a key defender in Lyon's run of European club titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:2019-05-17_Fu%C3%9Fball,_Frauen,_UEFA_Women%27s_Champions_League,_Olympique_Lyonnais_-_FC_Barcelona_StP_0635_LR10_by_Stepro.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/2019-05-17_Fu%C3%9Fball%2C_Frauen%2C_UEFA_Women%27s_Champions_League%2C_Olympique_Lyonnais_-_FC_Barcelona_StP_0635_LR10_by_Stepro.jpg",
+      "credit": "Steffen Prößdorf",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Wendie_Renard",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "At centre-back, Renard uses her height and reading of the game to defend crosses. She is also a scoring threat when her own team gets a corner kick.",
+      "references": [
+        {
+          "label": "Wendie Renard · biography",
+          "url": "https://en.wikipedia.org/wiki/Wendie_Renard"
+        },
+        {
+          "label": "FIFA football icons",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/marta-aitana-bonmati-mia-hamm-wendie-renard-inspirations"
+        }
+      ]
+    },
+    {
+      "id": "mohamed-salah",
+      "name": "Mohamed Salah",
+      "poses": [
+        "art/mohamed-salah-card.webp"
+      ],
+      "hero": "art/mohamed-salah.webp",
+      "description": "Helped Liverpool win the Champions League and the Premier League.",
+      "source": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg",
+      "credit": "Bryan Berlin / WikiPortraits",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Mohamed_Salah",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Salah grew up in Egypt and played in Switzerland and Italy before joining Liverpool. He often starts wide on the right and cuts in to shoot with his left foot.",
+      "references": [
+        {
+          "label": "Mohamed Salah · biography",
+          "url": "https://en.wikipedia.org/wiki/Mohamed_Salah"
+        }
+      ]
+    },
+    {
+      "id": "mary-fowler",
+      "name": "Mary Fowler",
+      "poses": [
+        "art/mary-fowler-card.webp"
+      ],
+      "hero": "art/mary-fowler.webp",
+      "description": "Made her senior debut for the Matildas at 15.",
+      "source": "https://commons.wikimedia.org/wiki/File:Adelaide_United_v_Canberra_United_W-League_Rd_6_2019-12-22_Fowler_(49258071411)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Adelaide_United_v_Canberra_United_W-League_Rd_6_2019-12-22_Fowler_%2849258071411%29_%28cropped%29.jpg",
+      "credit": "LittleBlinky",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Mary_Fowler",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Fowler represented Australia at the 2023 Women's World Cup and played in its first semifinal. She is comfortable striking the ball with either foot, giving her more options when a defender closes in.",
+      "references": [
+        {
+          "label": "Mary Fowler · biography",
+          "url": "https://en.wikipedia.org/wiki/Mary_Fowler"
+        }
+      ]
+    },
+    {
+      "id": "erling-haaland",
+      "name": "Erling Haaland",
+      "poses": [
+        "art/erling-haaland-card.webp"
+      ],
+      "hero": "art/erling-haaland.webp",
+      "description": "Scored 36 Premier League goals in his first season in England.",
+      "source": "https://commons.wikimedia.org/wiki/File:Erling_Braut_Haaland_Norway.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Erling_Braut_Haaland_Norway.jpg",
+      "credit": "Jahrenvisuals",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Erling_Haaland",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Haaland joined Manchester City from Borussia Dortmund in 2022. His first season ended with City winning the Premier League, FA Cup and Champions League.",
+      "references": [
+        {
+          "label": "Erling Haaland · biography",
+          "url": "https://en.wikipedia.org/wiki/Erling_Haaland"
+        }
+      ]
+    },
+    {
+      "id": "carli-lloyd",
+      "name": "Carli Lloyd",
+      "poses": [
+        "art/carli-lloyd-card.webp"
+      ],
+      "hero": "art/carli-lloyd.webp",
+      "description": "Scored a hat-trick in the 2015 Women's World Cup final.",
+      "source": "https://commons.wikimedia.org/wiki/File:Carli_Lloyd_USA_vs_Can_Sep17.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Carli_Lloyd_USA_vs_Can_Sep17.jpg",
+      "credit": "Ampatent",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Carli_Lloyd",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Lloyd scored three times in the first 16 minutes of the final against Japan. Her third goal came after she spotted the goalkeeper off her line and shot from near midfield.",
+      "references": [
+        {
+          "label": "Carli Lloyd · biography",
+          "url": "https://en.wikipedia.org/wiki/Carli_Lloyd"
+        },
+        {
+          "label": "FIFA Golden Ball winners",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/every-fifa-womens-world-cup-golden-ball-winner"
+        }
+      ]
+    },
+    {
+      "id": "andres-iniesta",
+      "name": "Andrés Iniesta",
+      "poses": [
+        "art/andres-iniesta-card.webp"
+      ],
+      "hero": "art/andres-iniesta.webp",
+      "description": "Scored the goal that won Spain its first men's World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Iniesta_2018.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/af/Andr%C3%A9s_Iniesta_2018.jpg",
+      "credit": "Fars Media Corporation",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The 2010 final against the Netherlands was still scoreless in extra time when Iniesta received a pass inside the penalty area and struck the winner.",
+      "references": [
+        {
+          "label": "Andrés Iniesta · biography",
+          "url": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta"
+        }
+      ]
+    },
+    {
+      "id": "ellie-carpenter",
+      "name": "Ellie Carpenter",
+      "poses": [
+        "art/ellie-carpenter-card.webp"
+      ],
+      "hero": "art/ellie-carpenter.webp",
+      "description": "Played Olympic football for Australia at 16.",
+      "source": "https://commons.wikimedia.org/wiki/File:20250905-Ellie_Carpenter.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/20250905-Ellie_Carpenter.jpg",
+      "credit": "Katie Chan",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Ellie_Carpenter",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Carpenter represented Australia at Rio 2016 and went on to play for Lyon in France. A full-back, she often runs up the sideline to give her team an extra passing option in attack.",
+      "references": [
+        {
+          "label": "Ellie Carpenter · biography",
+          "url": "https://en.wikipedia.org/wiki/Ellie_Carpenter"
+        }
+      ]
+    },
+    {
+      "id": "luka-modric",
+      "name": "Luka Modrić",
+      "poses": [
+        "art/luka-modric-card.webp"
+      ],
+      "hero": "art/luka-modric.webp",
+      "description": "Won the Golden Ball as Croatia reached the 2018 World Cup final.",
+      "source": "https://commons.wikimedia.org/wiki/File:Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/80/Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg",
+      "credit": "Bryan Berlin / WikiPortraits",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Modrić was captain of the Croatia side that made it to its first men's World Cup final in 2018. He used close control and passes with the outside of his foot to move the ball through midfield.",
+      "references": [
+        {
+          "label": "Luka Modrić · biography",
+          "url": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87"
+        }
+      ]
+    },
+    {
+      "id": "lucy-bronze",
+      "name": "Lucy Bronze",
+      "poses": [
+        "art/lucy-bronze-card.webp"
+      ],
+      "hero": "art/lucy-bronze.webp",
+      "description": "Helped England win its first Women's European Championship.",
+      "source": "https://commons.wikimedia.org/wiki/File:20250510-Lucy_Bronze_(cropped_-_portrait).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4e/20250510-Lucy_Bronze_%28cropped_-_portrait%29.jpg",
+      "credit": "Katie Chan",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Lucy_Bronze",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Bronze played at right-back for England during its winning campaign at Euro 2022. She has also won the UEFA Women's Champions League with Lyon and Barcelona.",
+      "references": [
+        {
+          "label": "Lucy Bronze · biography",
+          "url": "https://en.wikipedia.org/wiki/Lucy_Bronze"
+        }
+      ]
+    },
+    {
+      "id": "son-heung-min",
+      "name": "Son Heung-min",
+      "poses": [
+        "art/son-heung-min-card.webp"
+      ],
+      "hero": "art/son-heung-min.webp",
+      "description": "Shared the Premier League Golden Boot in 2021–22.",
+      "source": "https://commons.wikimedia.org/wiki/File:Son_Heung-min_NYCFC_v_LAFC_17_October_2026-057.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Son_Heung-min_NYCFC_v_LAFC_17_October_2026-057.jpg",
+      "credit": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Son_Heung-min",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Son scored 23 league goals for Tottenham that season. He grew up in South Korea, played in Germany as a young professional and is comfortable shooting with either foot.",
+      "references": [
+        {
+          "label": "Son Heung-min · biography",
+          "url": "https://en.wikipedia.org/wiki/Son_Heung-min"
+        }
+      ]
+    },
+    {
+      "id": "tim-cahill",
+      "name": "Tim Cahill",
+      "poses": [
+        "art/tim-cahill-card.webp"
+      ],
+      "hero": "art/tim-cahill.webp",
+      "description": "Scored Australia's first goals at a men's FIFA World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:2017_Confederation_Cup_-_CHIAUS_-_Tim_Cahill.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cd/2017_Confederation_Cup_-_CHIAUS_-_Tim_Cahill.jpg",
+      "credit": "Voltmetro",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Tim_Cahill",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Cahill came off the bench and scored twice against Japan in 2006 as Australia won 3–1. He scored at three World Cups, including a volley against the Netherlands in 2014.",
+      "references": [
+        {
+          "label": "Tim Cahill · biography",
+          "url": "https://en.wikipedia.org/wiki/Tim_Cahill"
+        }
+      ]
+    },
+    {
+      "id": "caitlin-foord",
+      "name": "Caitlin Foord",
+      "poses": [
+        "art/caitlin-foord-card.webp"
+      ],
+      "hero": "art/caitlin-foord.webp",
+      "description": "Won the Best Young Player award at the 2011 Women's World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:20260927-Caitlin_Foord.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d9/20260927-Caitlin_Foord.jpg",
+      "credit": "Katie Chan",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Caitlin_Foord",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Foord played at her first senior World Cup at 16. She went on to play for clubs in Australia, the United States and England and helped reach the 2023 World Cup semifinal with Australia.",
+      "references": [
+        {
+          "label": "Caitlin Foord · biography",
+          "url": "https://en.wikipedia.org/wiki/Caitlin_Foord"
+        }
+      ]
+    },
+    {
+      "id": "didier-drogba",
+      "name": "Didier Drogba",
+      "poses": [
+        "art/didier-drogba-card.webp"
+      ],
+      "hero": "art/didier-drogba.webp",
+      "description": "Scored the equaliser and winning penalty in a Champions League final.",
+      "source": "https://commons.wikimedia.org/wiki/File:Didier_Drogba_(2019)_(cropped2).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Didier_Drogba_%282019%29_%28cropped2%29.jpg",
+      "credit": "Y.Leclercq©",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Didier_Drogba",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Drogba headed Chelsea back into the 2012 final after Bayern Munich took the lead. The match went to penalties, where Drogba's final kick won Chelsea its first Champions League title.",
+      "references": [
+        {
+          "label": "Didier Drogba · biography",
+          "url": "https://en.wikipedia.org/wiki/Didier_Drogba"
+        }
+      ]
+    },
+    {
+      "id": "ada-hegerberg",
+      "name": "Ada Hegerberg",
+      "poses": [
+        "art/ada-hegerberg-card.webp"
+      ],
+      "hero": "art/ada-hegerberg.webp",
+      "description": "Won the first Ballon d'Or Féminin.",
+      "source": "https://commons.wikimedia.org/wiki/File:AHegerberg.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e2/AHegerberg.jpg",
+      "credit": "crop by User:Benj90",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Ada_Hegerberg",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Norwegian forward received the first edition of the award in 2018. She showed how quickly she could finish chances by scoring three first-half goals for Lyon in the 2019 Champions League final.",
+      "references": [
+        {
+          "label": "Ada Hegerberg · biography",
+          "url": "https://en.wikipedia.org/wiki/Ada_Hegerberg"
+        }
+      ]
+    },
+    {
+      "id": "gianluigi-buffon",
+      "name": "Gianluigi Buffon",
+      "poses": [
+        "art/gianluigi-buffon-card.webp"
+      ],
+      "hero": "art/gianluigi-buffon.webp",
+      "description": "Kept goal as Italy won the 2006 World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_44_(Gianluigi_Buffon).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Norway_Italy_-_June_2025_A_44_%28Gianluigi_Buffon%29.jpg",
+      "credit": "MichaelEmilio",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Gianluigi_Buffon",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Buffon became a top-flight goalkeeper as a teenager. During the 2006 World Cup he conceded only twice, one own goal and one penalty, and made an important save in extra time of the final.",
+      "references": [
+        {
+          "label": "Gianluigi Buffon · biography",
+          "url": "https://en.wikipedia.org/wiki/Gianluigi_Buffon"
+        }
+      ]
+    },
+    {
+      "id": "mackenzie-arnold",
+      "name": "Mackenzie Arnold",
+      "poses": [
+        "art/mackenzie-arnold-card.webp"
+      ],
+      "hero": "art/mackenzie-arnold.webp",
+      "description": "Saved three penalties in Australia's 2023 World Cup quarter-final shootout.",
+      "source": "https://commons.wikimedia.org/wiki/File:Mackenzie_Arnold_Gotham_Portland_26_Sep_2025-006_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mackenzie_Arnold_Gotham_Portland_26_Sep_2025-006_%28cropped%29.jpg",
+      "credit": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Mackenzie_Arnold",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Arnold kept a clean sheet through extra time against France. The shootout lasted until each side had taken ten kicks, and Australia reached its first Women's World Cup semifinal.",
+      "references": [
+        {
+          "label": "Mackenzie Arnold · biography",
+          "url": "https://en.wikipedia.org/wiki/Mackenzie_Arnold"
+        }
+      ]
+    },
+    {
+      "id": "manuel-neuer",
+      "name": "Manuel Neuer",
+      "poses": [
+        "art/manuel-neuer-card.webp"
+      ],
+      "hero": "art/manuel-neuer.webp",
+      "description": "Won the Golden Glove at the 2014 World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg",
+      "credit": "Bryan Berlin / WikiPortraits",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Manuel_Neuer",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Neuer helped Germany win the 2014 final against Argentina. He often moves outside his penalty area to collect through balls before an opponent can reach them, a style known as sweeper-keeping.",
+      "references": [
+        {
+          "label": "Manuel Neuer · biography",
+          "url": "https://en.wikipedia.org/wiki/Manuel_Neuer"
+        }
+      ]
+    },
+    {
+      "id": "alessia-russo",
+      "name": "Alessia Russo",
+      "poses": [
+        "art/alessia-russo-card.webp"
+      ],
+      "hero": "art/alessia-russo.webp",
+      "description": "Scored a backheel in England's Euro 2022 semifinal.",
+      "source": "https://commons.wikimedia.org/wiki/File:20260927-Alessia_Russo.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a6/20260927-Alessia_Russo.jpg",
+      "credit": "Katie Chan",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Alessia_Russo",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Russo received the ball with her back to goal, so she used her heel to send it through the goalkeeper's legs. England beat Sweden and then won the final against Germany.",
+      "references": [
+        {
+          "label": "Alessia Russo · biography",
+          "url": "https://en.wikipedia.org/wiki/Alessia_Russo"
+        }
+      ]
+    },
+    {
+      "id": "george-weah",
+      "name": "George Weah",
+      "poses": [
+        "art/george-weah-card.webp"
+      ],
+      "hero": "art/george-weah.webp",
+      "description": "Became the first African player to win the Ballon d'Or.",
+      "source": "https://commons.wikimedia.org/wiki/File:Coppa_UEFA_1992-93_-_Napoli_vs_PSG_-_George_Weah.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/68/Coppa_UEFA_1992-93_-_Napoli_vs_PSG_-_George_Weah.jpg",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/George_Weah",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Weah grew up in Liberia and played for clubs including Monaco, Paris Saint-Germain and AC Milan. He won the Ballon d'Or in 1995 after years of using speed and strength to run past defenders.",
+      "references": [
+        {
+          "label": "George Weah · biography",
+          "url": "https://en.wikipedia.org/wiki/George_Weah"
+        }
+      ]
+    },
+    {
+      "id": "saki-kumagai",
+      "name": "Saki Kumagai",
+      "poses": [
+        "art/saki-kumagai-card.webp"
+      ],
+      "hero": "art/saki-kumagai.webp",
+      "description": "Scored Japan's winning penalty in the 2011 Women's World Cup final.",
+      "source": "https://commons.wikimedia.org/wiki/File:20260906-Saki_Kumagai.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/20260906-Saki_Kumagai.jpg",
+      "credit": "Katie Chan",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Saki_Kumagai",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Kumagai was 20 when she took the kick that decided the final against the United States. She later played at centre-back and in midfield for several of Europe's leading clubs.",
+      "references": [
+        {
+          "label": "Saki Kumagai · biography",
+          "url": "https://en.wikipedia.org/wiki/Saki_Kumagai"
+        },
+        {
+          "label": "FIFA World Cup records",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/australia-new-zealand2023/articles/records-milestones-stats-statistics-that-could-be-broken-womens-world-cup-2023"
+        }
+      ]
+    },
+    {
+      "id": "robert-lewandowski",
+      "name": "Robert Lewandowski",
+      "poses": [
+        "art/robert-lewandowski-card.webp"
+      ],
+      "hero": "art/robert-lewandowski.webp",
+      "description": "Once scored five goals in under nine minutes in the Bundesliga.",
+      "source": "https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/95/Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg",
+      "credit": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Lewandowski came on as a substitute for Bayern Munich against Wolfsburg in 2015 and scored all five of Bayern's goals. He also won the Champions League with Bayern in 2020.",
+      "references": [
+        {
+          "label": "Robert Lewandowski · biography",
+          "url": "https://en.wikipedia.org/wiki/Robert_Lewandowski"
+        }
+      ]
+    },
+    {
+      "id": "pernille-harder",
+      "name": "Pernille Harder",
+      "poses": [
+        "art/pernille-harder-card.webp"
+      ],
+      "hero": "art/pernille-harder.webp",
+      "description": "Helped Denmark reach the Euro 2017 final.",
+      "source": "https://commons.wikimedia.org/wiki/File:20170706_OEFB_AUT-DEN_Pernille_Harder_DSC_8228.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/20170706_OEFB_AUT-DEN_Pernille_Harder_DSC_8228.jpg",
+      "credit": "Granada",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Pernille_Harder",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Harder captained Denmark in the final and scored against the Netherlands. She has played in several European leagues, including for Wolfsburg in Germany and Chelsea in England.",
+      "references": [
+        {
+          "label": "Pernille Harder · biography",
+          "url": "https://en.wikipedia.org/wiki/Pernille_Harder"
+        }
+      ]
+    },
+    {
+      "id": "sadio-mane",
+      "name": "Sadio Mané",
+      "poses": [
+        "art/sadio-mane-card.webp"
+      ],
+      "hero": "art/sadio-mane.webp",
+      "description": "Scored the penalty that won Senegal its first Africa Cup of Nations.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sadio_Mane_France_v_Senegal_16_June_2026-450.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/92/Sadio_Mane_France_v_Senegal_16_June_2026-450.jpg",
+      "credit": "Bryan Berlin / WikiPortraits",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Sadio_Man%C3%A9",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Senegal faced Egypt in the final of the edition held in early 2022. The match ended without a goal after extra time, and Mané struck the winning kick in the shootout.",
+      "references": [
+        {
+          "label": "Sadio Mané · biography",
+          "url": "https://en.wikipedia.org/wiki/Sadio_Man%C3%A9"
+        }
+      ]
+    },
+    {
+      "id": "lindsey-heaps",
+      "name": "Lindsey Heaps",
+      "poses": [
+        "art/lindsey-heaps-card.webp"
+      ],
+      "hero": "art/lindsey-heaps.webp",
+      "description": "Won the 2019 Women's World Cup with the United States.",
+      "source": "https://commons.wikimedia.org/wiki/File:Lindsey_Heaps_USWNT_vs_Italy_Nov_28_2025-047_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Lindsey_Heaps_USWNT_vs_Italy_Nov_28_2025-047_%28cropped%29.jpg",
+      "credit": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Lindsey_Heaps",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Heaps, who played for much of her career as Lindsey Horan, moved to France to play for Paris Saint-Germain as a teenager. As a midfielder she links up with forwards and also arrives late in the penalty area to score.",
+      "references": [
+        {
+          "label": "Lindsey Heaps · biography",
+          "url": "https://en.wikipedia.org/wiki/Lindsey_Heaps"
+        }
+      ]
+    },
+    {
+      "id": "harry-kane",
+      "name": "Harry Kane",
+      "poses": [
+        "art/harry-kane-card.webp"
+      ],
+      "hero": "art/harry-kane.webp",
+      "description": "Won the Golden Boot at the 2018 FIFA World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-219_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Harry_Kane_England_v_Ghana_23_June_2026-219_%28cropped%29.jpg",
+      "credit": "Bryan Berlin / WikiPortraits",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Harry_Kane",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Kane captained England in 2018 and scored six goals in the tournament. A centre-forward, he can also drop into midfield to pass to teammates running behind the defence.",
+      "references": [
+        {
+          "label": "Harry Kane · biography",
+          "url": "https://en.wikipedia.org/wiki/Harry_Kane"
+        }
+      ]
+    },
+    {
+      "id": "vivianne-miedema",
+      "name": "Vivianne Miedema",
+      "poses": [
+        "art/vivianne-miedema-card.webp"
+      ],
+      "hero": "art/vivianne-miedema.webp",
+      "description": "Scored twice as the Netherlands won the Euro 2017 final.",
+      "source": "https://commons.wikimedia.org/wiki/File:Miedemavliverpool.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Miedemavliverpool.jpg",
+      "credit": "Suzanne Lycett",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Vivianne_Miedema",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Miedema scored in the Dutch team's 4–2 win against Denmark. She has scored goals in major club leagues in Germany and England as well as for her national team.",
+      "references": [
+        {
+          "label": "Vivianne Miedema · biography",
+          "url": "https://en.wikipedia.org/wiki/Vivianne_Miedema"
+        }
+      ]
+    },
+    {
+      "id": "khadija-shaw",
+      "name": "Khadija Shaw",
+      "poses": [
+        "art/khadija-shaw-card.webp"
+      ],
+      "hero": "art/khadija-shaw.webp",
+      "description": "Captained Jamaica to the Women's World Cup knockout stage.",
+      "source": "https://commons.wikimedia.org/wiki/File:Khadija_Shaw.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Khadija_Shaw.jpg",
+      "credit": "Dianaatflourish",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Khadija_Shaw",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Shaw helped Jamaica advance from the group at the 2023 tournament, becoming the first Caribbean team to reach the knockout stages of a Women's World Cup. She also became a leading scorer for Manchester City.",
+      "references": [
+        {
+          "label": "Khadija Shaw · biography",
+          "url": "https://en.wikipedia.org/wiki/Khadija_Shaw"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1310 @@
+{
+  "iconCredit": {
+    "source": "https://commons.wikimedia.org/wiki/File:Basketball_through_hoop.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/10/Basketball_through_hoop.jpg",
+    "credit": "Airman 1st Class Kerelin Molina",
+    "license": "Public domain",
+    "licenseURL": "",
+    "changes": "Resized for the sport artwork and displayed as a cropped skin icon in the picker."
+  },
+  "characters": [
+    {
+      "id": "michael-jordan",
+      "name": "Michael Jordan",
+      "poses": [
+        "art/michael-jordan-card.webp"
+      ],
+      "hero": "art/michael-jordan.webp",
+      "description": "Won six NBA championships with the Chicago Bulls.",
+      "source": "https://commons.wikimedia.org/wiki/File:Jordan_by_Lipofsky_16577_(high_quality).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Jordan_by_Lipofsky_16577_%28high_quality%29.jpg",
+      "credit": "Steve Lipofsky at basketballphoto.com",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "biography": "https://en.wikipedia.org/wiki/Michael_Jordan",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Jordan could change direction in the air and finish around defenders. The Bulls won two runs of three championships with him in the 1990s, and he was named the Finals MVP each time.",
+      "references": [
+        {
+          "label": "Michael Jordan · biography",
+          "url": "https://en.wikipedia.org/wiki/Michael_Jordan"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "lauren-jackson",
+      "name": "Lauren Jackson",
+      "poses": [
+        "art/lauren-jackson-card.webp"
+      ],
+      "hero": "art/lauren-jackson.webp",
+      "description": "Led Australia to a world championship and won three WNBA MVP awards.",
+      "source": "https://commons.wikimedia.org/wiki/File:Lauren_Jackson_on_court.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/be/Lauren_Jackson_on_court.jpg",
+      "credit": "Women's National Basketball Association",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Lauren_Jackson",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "From Albury, New South Wales, Jackson became a star with the Seattle Storm and helped the Opals win the 2006 world championship. Her long-range shooting made her a threat even when she moved away from the basket.",
+      "references": [
+        {
+          "label": "Lauren Jackson · biography",
+          "url": "https://en.wikipedia.org/wiki/Lauren_Jackson"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "lebron-james",
+      "name": "LeBron James",
+      "poses": [
+        "art/lebron-james-card.webp"
+      ],
+      "hero": "art/lebron-james.webp",
+      "description": "Won NBA titles with three different teams.",
+      "source": "https://commons.wikimedia.org/wiki/File:LeBron_James_Layup_(Cleveland_vs_Brooklyn_2018).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3b/LeBron_James_Layup_%28Cleveland_vs_Brooklyn_2018%29.jpg",
+      "credit": "Erik Drost",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/LeBron_James",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "James went straight from high school to the NBA. In 2016 he helped Cleveland come back from three games to one down to win the Finals, making a crucial chase-down block in the deciding game.",
+      "references": [
+        {
+          "label": "LeBron James · biography",
+          "url": "https://en.wikipedia.org/wiki/LeBron_James"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "diana-taurasi",
+      "name": "Diana Taurasi",
+      "poses": [
+        "art/diana-taurasi-card.webp"
+      ],
+      "hero": "art/diana-taurasi.webp",
+      "description": "Won six Olympic basketball gold medals.",
+      "source": "https://commons.wikimedia.org/wiki/File:Taurasi7-20180601_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Taurasi7-20180601_%28cropped%29.jpg",
+      "credit": "SusanLesch",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Diana_Taurasi",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Taurasi was known for scoring from long range. Her run of Olympic gold medals with the United States began in Athens in 2004 and continued through Paris in 2024. A stretch that long covered six Olympic tournaments.",
+      "references": [
+        {
+          "label": "Diana Taurasi · biography",
+          "url": "https://en.wikipedia.org/wiki/Diana_Taurasi"
+        },
+        {
+          "label": "WNBA game notes",
+          "url": "https://cdn.wnba.com/sites/1611661330/2024/08/8.20.24-Mercury-Game-Notes-at-ATL.pdf"
+        }
+      ]
+    },
+    {
+      "id": "stephen-curry",
+      "name": "Stephen Curry",
+      "poses": [
+        "art/stephen-curry-card.webp"
+      ],
+      "hero": "art/stephen-curry.webp",
+      "description": "Changed how teams defend the three-point line.",
+      "source": "https://commons.wikimedia.org/wiki/File:Stephen_Curry,_Olympic_Games_2024.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Stephen_Curry%2C_Olympic_Games_2024.jpg",
+      "credit": "Clément Bardot",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Stephen_Curry",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Curry helped Golden State win four NBA titles from 2015 to 2022. He is dangerous so far from the hoop that defenders often have to follow him well past the three-point line.",
+      "references": [
+        {
+          "label": "Stephen Curry · biography",
+          "url": "https://en.wikipedia.org/wiki/Stephen_Curry"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "lisa-leslie",
+      "name": "Lisa Leslie",
+      "poses": [
+        "art/lisa-leslie-card.webp"
+      ],
+      "hero": "art/lisa-leslie.webp",
+      "description": "Made the first dunk in a WNBA game.",
+      "source": "https://commons.wikimedia.org/wiki/File:LisaLeslieDec10.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/LisaLeslieDec10.jpg",
+      "credit": "Angela George",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Lisa_Leslie",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Leslie played centre for the Los Angeles Sparks and won league titles in 2001 and 2002. In July 2002 she went up on a fast break and became the first player to dunk in a WNBA game.",
+      "references": [
+        {
+          "label": "Lisa Leslie · biography",
+          "url": "https://en.wikipedia.org/wiki/Lisa_Leslie"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "kobe-bryant",
+      "name": "Kobe Bryant",
+      "poses": [
+        "art/kobe-bryant-card.webp"
+      ],
+      "hero": "art/kobe-bryant.webp",
+      "description": "Spent 20 NBA seasons with the Lakers and won five titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kobe_Bryant_248.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Kobe_Bryant_248.jpg",
+      "credit": "Sgt. Joseph A. Lee",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Kobe_Bryant",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Bryant entered the NBA as a teenager and built his game around detailed footwork. He often turned away from a defender as he rose for a jump shot, making the ball difficult to reach.",
+      "references": [
+        {
+          "label": "Kobe Bryant · biography",
+          "url": "https://en.wikipedia.org/wiki/Kobe_Bryant"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "sue-bird",
+      "name": "Sue Bird",
+      "poses": [
+        "art/sue-bird-card.webp"
+      ],
+      "hero": "art/sue-bird.webp",
+      "description": "Won four WNBA championships across three decades.",
+      "source": "https://commons.wikimedia.org/wiki/File:Bird-20180912_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bird-20180912_%28cropped%29.jpg",
+      "credit": "SusanLesch",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Sue_Bird",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "As a point guard, Bird organised the Seattle Storm's attack. The club won titles in 2004, 2010, 2018 and 2020 with her in the line-up. She also won five Olympic gold medals with the United States.",
+      "references": [
+        {
+          "label": "Sue Bird · biography",
+          "url": "https://en.wikipedia.org/wiki/Sue_Bird"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "shaquille-o-neal",
+      "name": "Shaquille O'Neal",
+      "poses": [
+        "art/shaquille-o-neal-card.webp"
+      ],
+      "hero": "art/shaquille-o-neal.webp",
+      "description": "Won four NBA titles with his powerful play at centre.",
+      "source": "https://commons.wikimedia.org/wiki/File:Shaquille_O%27Neal_Free_Throw.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Shaquille_O%27Neal_Free_Throw.jpg",
+      "credit": "Keith Allison from Baltimore, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Shaquille_O%27Neal",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "O'Neal anchored three straight Lakers championships from 2000 to 2002 and later won a title with Miami. When he caught the ball near the basket, defenders had to try to move him farther from his favourite scoring area.",
+      "references": [
+        {
+          "label": "Shaquille O'Neal · biography",
+          "url": "https://en.wikipedia.org/wiki/Shaquille_O%27Neal"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "candace-parker",
+      "name": "Candace Parker",
+      "poses": [
+        "art/candace-parker-card.webp"
+      ],
+      "hero": "art/candace-parker.webp",
+      "description": "Won a WNBA championship with three different clubs.",
+      "source": "https://commons.wikimedia.org/wiki/File:Parker5_20171004.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Parker5_20171004.jpg",
+      "credit": "SusanLesch",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Candace_Parker",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Parker won titles with Los Angeles, Chicago and Las Vegas. At 6 feet 4 inches she could rebound with centres, bring the ball up the court and find a teammate with a pass.",
+      "references": [
+        {
+          "label": "Candace Parker · biography",
+          "url": "https://en.wikipedia.org/wiki/Candace_Parker"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "magic-johnson",
+      "name": "Magic Johnson",
+      "poses": [
+        "art/magic-johnson-card.webp"
+      ],
+      "hero": "art/magic-johnson.webp",
+      "description": "Used his passing to drive the Lakers' fast breaks.",
+      "source": "https://commons.wikimedia.org/wiki/File:Magic_johnson_lakers_1980_02.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Magic_johnson_lakers_1980_02.jpg",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Magic_Johnson",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Johnson was a 6-foot-9 point guard. In the final game of his first NBA season he filled in at centre for an injured Kareem Abdul-Jabbar and scored 42 points as the Lakers clinched the title.",
+      "references": [
+        {
+          "label": "Magic Johnson · biography",
+          "url": "https://en.wikipedia.org/wiki/Magic_Johnson"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "a-ja-wilson",
+      "name": "A'ja Wilson",
+      "poses": [
+        "art/a-ja-wilson-card.webp"
+      ],
+      "hero": "art/a-ja-wilson.webp",
+      "description": "Won her first WNBA championship with Las Vegas in 2022.",
+      "source": "https://commons.wikimedia.org/wiki/File:A%27ja_Wilson_shoots_a_foul_shot_(48092778642).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/48/A%27ja_Wilson_shoots_a_foul_shot_%2848092778642%29.jpg",
+      "credit": "Lorie Shaull from St Paul, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/A%27ja_Wilson",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Wilson could score near the hoop, rebound and block shots. She helped the Aces win back-to-back titles in 2022 and 2023 and won an Olympic gold medal with the United States in 2024.",
+      "references": [
+        {
+          "label": "A'ja Wilson · biography",
+          "url": "https://en.wikipedia.org/wiki/A%27ja_Wilson"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "larry-bird",
+      "name": "Larry Bird",
+      "poses": [
+        "art/larry-bird-card.webp"
+      ],
+      "hero": "art/larry-bird.webp",
+      "description": "Won three straight NBA MVP awards for the Boston Celtics.",
+      "source": "https://commons.wikimedia.org/wiki/File:Larrybird.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Larrybird.jpg",
+      "credit": "Kurt Shimala",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Larry_Bird",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Bird used quick decisions and precise shooting to make Boston's offence work. During the 1980s his Celtics met Magic Johnson's Lakers in three NBA Finals.",
+      "references": [
+        {
+          "label": "Larry Bird · biography",
+          "url": "https://en.wikipedia.org/wiki/Larry_Bird"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "breanna-stewart",
+      "name": "Breanna Stewart",
+      "poses": [
+        "art/breanna-stewart-card.webp"
+      ],
+      "hero": "art/breanna-stewart.webp",
+      "description": "Won four college championships in four seasons at UConn.",
+      "source": "https://commons.wikimedia.org/wiki/File:Breanna_Stewart_12_United_States_20260910_(1)_(cropped).JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Breanna_Stewart_12_United_States_20260910_%281%29_%28cropped%29.JPG",
+      "credit": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Breanna_Stewart",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Stewart helped Connecticut win the national championship every year she played there. In the WNBA she won titles with Seattle before helping the New York Liberty to their first championship in 2024.",
+      "references": [
+        {
+          "label": "Breanna Stewart · biography",
+          "url": "https://en.wikipedia.org/wiki/Breanna_Stewart"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "kareem-abdul-jabbar",
+      "name": "Kareem Abdul-Jabbar",
+      "poses": [
+        "art/kareem-abdul-jabbar-card.webp"
+      ],
+      "hero": "art/kareem-abdul-jabbar.webp",
+      "description": "Made the skyhook one of basketball's best-known shots.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kareem_Abdul-Jabbar_1974.jpeg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/de/Kareem_Abdul-Jabbar_1974.jpeg",
+      "credit": "Frank Bryan",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Kareem_Abdul-Jabbar",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "For the skyhook, Abdul-Jabbar turned his body sideways and released the ball high with one hand. He used it across 20 NBA seasons and won six league MVP awards.",
+      "references": [
+        {
+          "label": "Kareem Abdul-Jabbar · biography",
+          "url": "https://en.wikipedia.org/wiki/Kareem_Abdul-Jabbar"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "caitlin-clark",
+      "name": "Caitlin Clark",
+      "poses": [
+        "art/caitlin-clark-card.webp"
+      ],
+      "hero": "art/caitlin-clark.webp",
+      "description": "Finished her college career as the leading scorer in NCAA Division I basketball history.",
+      "source": "https://commons.wikimedia.org/wiki/File:Caitlin_Clark_12_United_States_20260913_(6)_(cropped).JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Caitlin_Clark_12_United_States_20260913_%286%29_%28cropped%29.JPG",
+      "credit": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Caitlin_Clark",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "At Iowa, Clark could shoot from several steps behind the three-point line and use the extra space to pass to teammates. The Indiana Fever took her with the first pick of the 2024 WNBA draft.",
+      "references": [
+        {
+          "label": "Caitlin Clark · biography",
+          "url": "https://en.wikipedia.org/wiki/Caitlin_Clark"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "bill-russell",
+      "name": "Bill Russell",
+      "poses": [
+        "art/bill-russell-card.webp"
+      ],
+      "hero": "art/bill-russell.webp",
+      "description": "Helped the Boston Celtics win 11 NBA championships.",
+      "source": "https://commons.wikimedia.org/wiki/File:Bill_russell_dribbling_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Bill_russell_dribbling_%28cropped%29.jpg",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Bill_Russell",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Russell's defence and rebounding powered Boston's remarkable run in the 1950s and 1960s. He became the NBA's first Black head coach while he was still playing for the Celtics.",
+      "references": [
+        {
+          "label": "Bill Russell · biography",
+          "url": "https://en.wikipedia.org/wiki/Bill_Russell"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "sheryl-swoopes",
+      "name": "Sheryl Swoopes",
+      "poses": [
+        "art/sheryl-swoopes-card.webp"
+      ],
+      "hero": "art/sheryl-swoopes.webp",
+      "description": "Won the first four WNBA titles with the Houston Comets.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sheryl_Swoopes_WNBA.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/91/Sheryl_Swoopes_WNBA.jpg",
+      "credit": "© Two Gypsy Hearts (photo taken by Kate)",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Sheryl_Swoopes",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Swoopes was the first player signed by the new WNBA. Alongside Cynthia Cooper and Tina Thompson she helped shape the Comets' early success, while winning three league MVP awards of her own.",
+      "references": [
+        {
+          "label": "Sheryl Swoopes · biography",
+          "url": "https://en.wikipedia.org/wiki/Sheryl_Swoopes"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "wilt-chamberlain",
+      "name": "Wilt Chamberlain",
+      "poses": [
+        "art/wilt-chamberlain-card.webp"
+      ],
+      "hero": "art/wilt-chamberlain.webp",
+      "description": "Scored 100 points in one NBA game.",
+      "source": "https://commons.wikimedia.org/wiki/File:Wilt_Chamberlain_1960_(cropped)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/Wilt_Chamberlain_1960_%28cropped%29_%28cropped%29.jpg",
+      "credit": "Bill Allen",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Wilt_Chamberlain",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Chamberlain reached 100 points for the Philadelphia Warriors against the New York Knicks on 2 March 1962. His size and jumping ability also made him a dominant rebounder.",
+      "references": [
+        {
+          "label": "Wilt Chamberlain · biography",
+          "url": "https://en.wikipedia.org/wiki/Wilt_Chamberlain"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "tamika-catchings",
+      "name": "Tamika Catchings",
+      "poses": [
+        "art/tamika-catchings-card.webp"
+      ],
+      "hero": "art/tamika-catchings.webp",
+      "description": "Made defence a big part of her Hall of Fame career.",
+      "source": "https://commons.wikimedia.org/wiki/File:Tamika_Catchings.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/82/Tamika_Catchings.jpg",
+      "credit": "Ruben.caraveo",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Tamika_Catchings",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Catchings could read where the next pass was going and step into its path. She spent her WNBA career with Indiana, won five Defensive Player of the Year awards and helped the Fever lift the 2012 title.",
+      "references": [
+        {
+          "label": "Tamika Catchings · biography",
+          "url": "https://en.wikipedia.org/wiki/Tamika_Catchings"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "tim-duncan",
+      "name": "Tim Duncan",
+      "poses": [
+        "art/tim-duncan-card.webp"
+      ],
+      "hero": "art/tim-duncan.webp",
+      "description": "Won five NBA titles in 19 seasons with San Antonio.",
+      "source": "https://commons.wikimedia.org/wiki/File:Tim_Duncan.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Tim_Duncan.jpg",
+      "credit": "Keith Allison from Owings Mills, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Tim_Duncan",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Duncan was nicknamed the Big Fundamental. One of his reliable moves was to shoot off the backboard, using the glass to guide the ball in from an angle.",
+      "references": [
+        {
+          "label": "Tim Duncan · biography",
+          "url": "https://en.wikipedia.org/wiki/Tim_Duncan"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "maya-moore",
+      "name": "Maya Moore",
+      "poses": [
+        "art/maya-moore-card.webp"
+      ],
+      "hero": "art/maya-moore.webp",
+      "description": "Won four WNBA championships with the Minnesota Lynx.",
+      "source": "https://commons.wikimedia.org/wiki/File:Maya_Moore_speaking_at_the_Marshall_Project_in_Washington_DC_(48751715837)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Maya_Moore_speaking_at_the_Marshall_Project_in_Washington_DC_%2848751715837%29_%28cropped%29.jpg",
+      "credit": "Lorie Shaull from St Paul, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Maya_Moore",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Moore helped the Lynx win their first championship in her rookie season, then three more followed. She also won two Olympic gold medals.",
+      "references": [
+        {
+          "label": "Maya Moore · biography",
+          "url": "https://en.wikipedia.org/wiki/Maya_Moore"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "hakeem-olajuwon",
+      "name": "Hakeem Olajuwon",
+      "poses": [
+        "art/hakeem-olajuwon-card.webp"
+      ],
+      "hero": "art/hakeem-olajuwon.webp",
+      "description": "Used clever footwork to lead Houston to two NBA titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Nigerian_President_Buhari_Stands_With_Secretary_Kerry,_U.S._Delegation_After_They_Attended_His_Inauguration_Ceremony_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/Nigerian_President_Buhari_Stands_With_Secretary_Kerry%2C_U.S._Delegation_After_They_Attended_His_Inauguration_Ceremony_%28cropped%29.jpg",
+      "credit": "U.S. Department of State",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Hakeem_Olajuwon",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Born in Nigeria, Olajuwon moved to the United States to play college basketball. His Dream Shake combined pivots and shot fakes to get a defender off balance before he shot.",
+      "references": [
+        {
+          "label": "Hakeem Olajuwon · biography",
+          "url": "https://en.wikipedia.org/wiki/Hakeem_Olajuwon"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "sabrina-ionescu",
+      "name": "Sabrina Ionescu",
+      "poses": [
+        "art/sabrina-ionescu-card.webp"
+      ],
+      "hero": "art/sabrina-ionescu.webp",
+      "description": "Recorded 26 triple-doubles at the University of Oregon.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sabrina_Ionescu_2025_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Sabrina_Ionescu_2025_%28cropped%29.jpg",
+      "credit": "John Mac",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Sabrina_Ionescu",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "A triple-double means reaching double figures in three statistical categories in one game. Ionescu made a habit of doing it at Oregon and later helped the Liberty win the 2024 WNBA title.",
+      "references": [
+        {
+          "label": "Sabrina Ionescu · biography",
+          "url": "https://en.wikipedia.org/wiki/Sabrina_Ionescu"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "kevin-durant",
+      "name": "Kevin Durant",
+      "poses": [
+        "art/kevin-durant-card.webp"
+      ],
+      "hero": "art/kevin-durant.webp",
+      "description": "Won back-to-back NBA Finals MVP awards with Golden State.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kevin_Durant,_Paris_2024_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Kevin_Durant%2C_Paris_2024_%28cropped%29.jpg",
+      "credit": "Clément Bardot",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Kevin_Durant",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Durant can handle the ball and shoot over many defenders because of his height and reach. He was the Finals MVP in 2017 and 2018 and won Olympic gold with the United States in four tournaments from 2012 to 2024.",
+      "references": [
+        {
+          "label": "Kevin Durant · biography",
+          "url": "https://en.wikipedia.org/wiki/Kevin_Durant"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "brittney-griner",
+      "name": "Brittney Griner",
+      "poses": [
+        "art/brittney-griner-card.webp"
+      ],
+      "hero": "art/brittney-griner.webp",
+      "description": "Won a college title with Baylor and a WNBA title with Phoenix.",
+      "source": "https://commons.wikimedia.org/wiki/File:260706_Lynx_Sun_JohnMc164_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/92/260706_Lynx_Sun_JohnMc164_%28cropped%29.jpg",
+      "credit": "John Mac",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Brittney_Griner",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Griner helped Baylor finish its 2011–12 season unbeaten. In the pros she was a strong shot blocker, and in 2014 she helped the Phoenix Mercury win the WNBA title.",
+      "references": [
+        {
+          "label": "Brittney Griner · biography",
+          "url": "https://en.wikipedia.org/wiki/Brittney_Griner"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "giannis-antetokounmpo",
+      "name": "Giannis Antetokounmpo",
+      "poses": [
+        "art/giannis-antetokounmpo-card.webp"
+      ],
+      "hero": "art/giannis-antetokounmpo.webp",
+      "description": "Scored 50 points as Milwaukee clinched the 2021 NBA title.",
+      "source": "https://commons.wikimedia.org/wiki/File:Giannis_Antetokounmpo_(51915153421)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Giannis_Antetokounmpo_%2851915153421%29_%28cropped%29.jpg",
+      "credit": "Erik Drost",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Antetokounmpo grew up in Athens and was drafted by the Bucks at 18. In the deciding game of the 2021 Finals he scored 50 points, taking Milwaukee to its first NBA championship in 50 years.",
+      "references": [
+        {
+          "label": "Giannis Antetokounmpo · biography",
+          "url": "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "elena-delle-donne",
+      "name": "Elena Delle Donne",
+      "poses": [
+        "art/elena-delle-donne-card.webp"
+      ],
+      "hero": "art/elena-delle-donne.webp",
+      "description": "Won WNBA MVP awards with two different clubs.",
+      "source": "https://commons.wikimedia.org/wiki/File:20140814_Elena_Delle_Donne_2.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d9/20140814_Elena_Delle_Donne_2.jpg",
+      "credit": "TonyTheTiger",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Elena_Delle_Donne",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Delle Donne was named league MVP with Chicago in 2015 and Washington in 2019. Her 2019 shooting percentages reached 50 percent from the field, 40 percent from three and 90 percent at the free-throw line.",
+      "references": [
+        {
+          "label": "Elena Delle Donne · biography",
+          "url": "https://en.wikipedia.org/wiki/Elena_Delle_Donne"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "nikola-jokic",
+      "name": "Nikola Jokić",
+      "poses": [
+        "art/nikola-jokic-card.webp"
+      ],
+      "hero": "art/nikola-jokic.webp",
+      "description": "Helped Denver win its first NBA championship.",
+      "source": "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_free_throw_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Nikola_Jokic_free_throw_%28cropped%29.jpg",
+      "credit": "All-Pro Reels",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Nikola_Joki%C4%87",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Serbian centre was selected 41st in the 2014 draft. His passing from the middle of the court helped turn the Nuggets into champions in 2023. A centre who can pass gives teammates a reason to keep moving around him.",
+      "references": [
+        {
+          "label": "Nikola Jokić · biography",
+          "url": "https://en.wikipedia.org/wiki/Nikola_Joki%C4%87"
+        }
+      ]
+    },
+    {
+      "id": "nneka-ogwumike",
+      "name": "Nneka Ogwumike",
+      "poses": [
+        "art/nneka-ogwumike-card.webp"
+      ],
+      "hero": "art/nneka-ogwumike.webp",
+      "description": "Was voted league MVP and won the WNBA title in 2016.",
+      "source": "https://commons.wikimedia.org/wiki/File:260725_WNBA_All_Star_game_JohnMc162_(55419893240)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/260725_WNBA_All_Star_game_JohnMc162_%2855419893240%29_%28cropped%29.jpg",
+      "credit": "John Mac",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Nneka_Ogwumike",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Ogwumike shot efficiently around the basket for the Los Angeles Sparks. In the deciding game of the 2016 Finals, she scored the winning basket after gathering an offensive rebound.",
+      "references": [
+        {
+          "label": "Nneka Ogwumike · biography",
+          "url": "https://en.wikipedia.org/wiki/Nneka_Ogwumike"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "dirk-nowitzki",
+      "name": "Dirk Nowitzki",
+      "poses": [
+        "art/dirk-nowitzki-card.webp"
+      ],
+      "hero": "art/dirk-nowitzki.webp",
+      "description": "Led Dallas to its first NBA championship.",
+      "source": "https://commons.wikimedia.org/wiki/File:Dirk_Nowitzki_2_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Dirk_Nowitzki_2_%28cropped%29.jpg",
+      "credit": "Keith Allison from Baltimore, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Dirk_Nowitzki",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Nowitzki grew up in Germany and spent his NBA career with the Mavericks. He made a high, one-legged fadeaway his trademark and was named Finals MVP when Dallas won in 2011.",
+      "references": [
+        {
+          "label": "Dirk Nowitzki · biography",
+          "url": "https://en.wikipedia.org/wiki/Dirk_Nowitzki"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "tina-thompson",
+      "name": "Tina Thompson",
+      "poses": [
+        "art/tina-thompson-card.webp"
+      ],
+      "hero": "art/tina-thompson.webp",
+      "description": "Was the first player selected in a WNBA draft.",
+      "source": "https://commons.wikimedia.org/wiki/File:Tina_Thompson_cropped.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Tina_Thompson_cropped.jpg",
+      "credit": "Danny Karwoski",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Tina_Thompson",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Thompson went first in the inaugural WNBA draft in 1997. Her outside shooting helped open space for teammates on the Houston Comets, who won the first four league titles.",
+      "references": [
+        {
+          "label": "Tina Thompson · biography",
+          "url": "https://en.wikipedia.org/wiki/Tina_Thompson"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "yao-ming",
+      "name": "Yao Ming",
+      "poses": [
+        "art/yao-ming-card.webp"
+      ],
+      "hero": "art/yao-ming.webp",
+      "description": "Became an NBA All-Star after starring in China.",
+      "source": "https://commons.wikimedia.org/wiki/File:Yao_Ming_in_2014_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Yao_Ming_in_2014_%28cropped%29.jpg",
+      "credit": "World Travel & Tourism Council",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Yao_Ming",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Houston Rockets selected Yao first in the 2002 draft. At 7 feet 6 inches he could block shots around the hoop, and his soft shooting touch made him an effective scorer from farther out.",
+      "references": [
+        {
+          "label": "Yao Ming · biography",
+          "url": "https://en.wikipedia.org/wiki/Yao_Ming"
+        }
+      ]
+    },
+    {
+      "id": "penny-taylor",
+      "name": "Penny Taylor",
+      "poses": [
+        "art/penny-taylor-card.webp"
+      ],
+      "hero": "art/penny-taylor.webp",
+      "description": "Won three WNBA titles with Phoenix and an Opals world title.",
+      "source": "https://commons.wikimedia.org/wiki/File:Australian_Olympic_Team_Uniforms_for_Rio_2016_(Penny_Taylor).JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Australian_Olympic_Team_Uniforms_for_Rio_2016_%28Penny_Taylor%29.JPG",
+      "credit": "Hpeterswald (Hugh Peterswald)",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Penny_Taylor",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Taylor helped Australia win the 2006 world championship and was named the tournament's most valuable player. With the Phoenix Mercury, she won titles in 2007, 2009 and 2014.",
+      "references": [
+        {
+          "label": "Penny Taylor · biography",
+          "url": "https://en.wikipedia.org/wiki/Penny_Taylor"
+        }
+      ]
+    },
+    {
+      "id": "luka-doncic",
+      "name": "Luka Dončić",
+      "poses": [
+        "art/luka-doncic-card.webp"
+      ],
+      "hero": "art/luka-doncic.webp",
+      "description": "Won the EuroLeague championship and MVP award at 19.",
+      "source": "https://commons.wikimedia.org/wiki/File:Luka_Don%C4%8Di%C4%87.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Luka_Don%C4%8Di%C4%87.jpg",
+      "credit": "Cristina Ruiz/Unnika",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Dončić joined Real Madrid's youth system as a teenager and won the EuroLeague title in 2018. He became an NBA star by using changes of speed to get past defenders and find teammates.",
+      "references": [
+        {
+          "label": "Luka Dončić · biography",
+          "url": "https://en.wikipedia.org/wiki/Luka_Don%C4%8Di%C4%87"
+        }
+      ]
+    },
+    {
+      "id": "ezi-magbegor",
+      "name": "Ezi Magbegor",
+      "poses": [
+        "art/ezi-magbegor-card.webp"
+      ],
+      "hero": "art/ezi-magbegor.webp",
+      "description": "Won a WNBA title with Seattle in her first season.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ezi_Magbegor_13_Australia_20260312_(4).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/Ezi_Magbegor_13_Australia_20260312_%284%29.jpg",
+      "credit": "Zafer",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Ezi_Magbegor",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Magbegor began representing Australia as a teenager and helped the Opals win bronze at Paris 2024. Her timing lets her challenge a shot as it leaves an opponent's hand.",
+      "references": [
+        {
+          "label": "Ezi Magbegor · biography",
+          "url": "https://en.wikipedia.org/wiki/Ezi_Magbegor"
+        }
+      ]
+    },
+    {
+      "id": "dwyane-wade",
+      "name": "Dwyane Wade",
+      "poses": [
+        "art/dwyane-wade-card.webp"
+      ],
+      "hero": "art/dwyane-wade.webp",
+      "description": "Led Miami to its first NBA championship.",
+      "source": "https://commons.wikimedia.org/wiki/File:Dwyane_Wade_e1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Dwyane_Wade_e1.jpg",
+      "credit": "Flickr user Keith Allison",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Dwyane_Wade",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Against Dallas in 2006, Wade helped Miami recover after losing the first two games. His quick first step got him past defenders and earned him the nickname Flash.",
+      "references": [
+        {
+          "label": "Dwyane Wade · biography",
+          "url": "https://en.wikipedia.org/wiki/Dwyane_Wade"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "sami-whitcomb",
+      "name": "Sami Whitcomb",
+      "poses": [
+        "art/sami-whitcomb-card.webp"
+      ],
+      "hero": "art/sami-whitcomb.webp",
+      "description": "Won WNBA championships with the Seattle Storm in 2018 and 2020.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sami_Whitcomb_32_Be%C5%9Fikta%C5%9F_WB_TKBSL_20251224_(3)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Sami_Whitcomb_32_Be%C5%9Fikta%C5%9F_WB_TKBSL_20251224_%283%29_%28cropped%29.jpg",
+      "credit": "Zafer",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Sami_Whitcomb",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Whitcomb built her game around quick shooting and played in Australian club basketball before reaching the WNBA. She also represented the Opals as they won bronze at Paris 2024.",
+      "references": [
+        {
+          "label": "Sami Whitcomb · biography",
+          "url": "https://en.wikipedia.org/wiki/Sami_Whitcomb"
+        }
+      ]
+    },
+    {
+      "id": "allen-iverson",
+      "name": "Allen Iverson",
+      "poses": [
+        "art/allen-iverson-card.webp"
+      ],
+      "hero": "art/allen-iverson.webp",
+      "description": "Led Philadelphia to the 2001 NBA Finals.",
+      "source": "https://commons.wikimedia.org/wiki/File:Allen_Iverson_08_B.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Allen_Iverson_08_B.jpg",
+      "credit": "Keith Allison",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Allen_Iverson",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "At roughly six feet tall, Iverson played against much taller defenders. His crossover moved the ball sharply from one hand to the other, opening enough space for a shot or a drive.",
+      "references": [
+        {
+          "label": "Allen Iverson · biography",
+          "url": "https://en.wikipedia.org/wiki/Allen_Iverson"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "becky-hammon",
+      "name": "Becky Hammon",
+      "poses": [
+        "art/becky-hammon-card.webp"
+      ],
+      "hero": "art/becky-hammon.webp",
+      "description": "Went from undrafted WNBA player to championship-winning coach.",
+      "source": "https://commons.wikimedia.org/wiki/File:Becky_Hammon_2025_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/Becky_Hammon_2025_%28cropped%29.jpg",
+      "credit": "John Mac",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Becky_Hammon",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Hammon became an All-Star guard after entering the league undrafted. Years later she coached the Las Vegas Aces to the WNBA title in each of her first two seasons as their head coach.",
+      "references": [
+        {
+          "label": "Becky Hammon · biography",
+          "url": "https://en.wikipedia.org/wiki/Becky_Hammon"
+        }
+      ]
+    },
+    {
+      "id": "patty-mills",
+      "name": "Patty Mills",
+      "poses": [
+        "art/patty-mills-card.webp"
+      ],
+      "hero": "art/patty-mills.webp",
+      "description": "Scored 42 points to help the Boomers win their first Olympic medal.",
+      "source": "https://commons.wikimedia.org/wiki/File:Patty_Mills_Spurs.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/Patty_Mills_Spurs.jpg",
+      "credit": "File:John Wall Patty Mills.jpg : Keith Allison derivative work: Chrishmt0423",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Patty_Mills",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Mills captained Australia in the Tokyo 2020 bronze-medal game against Slovenia. He also won an NBA championship with San Antonio in 2014 and carried Australia's flag at the Tokyo opening ceremony.",
+      "references": [
+        {
+          "label": "Patty Mills · biography",
+          "url": "https://en.wikipedia.org/wiki/Patty_Mills"
+        }
+      ]
+    },
+    {
+      "id": "angel-reese",
+      "name": "Angel Reese",
+      "poses": [
+        "art/angel-reese-card.webp"
+      ],
+      "hero": "art/angel-reese.webp",
+      "description": "Helped LSU win its first women's basketball national championship.",
+      "source": "https://commons.wikimedia.org/wiki/File:Angel_Reese_Dream_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Angel_Reese_Dream_%28cropped%29.jpg",
+      "credit": "John Mac",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Angel_Reese",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Reese was named the tournament's most outstanding player in 2023. She is known for rebounding, where judging how a shot will bounce can be just as important as jumping high.",
+      "references": [
+        {
+          "label": "Angel Reese · biography",
+          "url": "https://en.wikipedia.org/wiki/Angel_Reese"
+        }
+      ]
+    },
+    {
+      "id": "andrew-gaze",
+      "name": "Andrew Gaze",
+      "poses": [
+        "art/andrew-gaze-card.webp"
+      ],
+      "hero": "art/andrew-gaze.webp",
+      "description": "Represented Australia at five Olympic Games.",
+      "source": "https://commons.wikimedia.org/wiki/File:Andrew_gaze_(cropped).JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/Andrew_gaze_%28cropped%29.JPG",
+      "credit": "Sliat 1981 at en.wikipedia",
+      "license": "CC0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Andrew_Gaze",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Gaze played much of his club career for the Melbourne Tigers and carried Australia's flag at the Sydney 2000 opening ceremony. He also earned an NBA championship ring with San Antonio in 1999.",
+      "references": [
+        {
+          "label": "Andrew Gaze · biography",
+          "url": "https://en.wikipedia.org/wiki/Andrew_Gaze"
+        }
+      ]
+    },
+    {
+      "id": "cynthia-cooper",
+      "name": "Cynthia Cooper",
+      "poses": [
+        "art/cynthia-cooper-card.webp"
+      ],
+      "hero": "art/cynthia-cooper.webp",
+      "description": "Won the first four WNBA Finals MVP awards.",
+      "source": "https://commons.wikimedia.org/wiki/File:Cynthia_Cooper_2026_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Cynthia_Cooper_2026_%28cropped%29.jpg",
+      "credit": "John Mac",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Cynthia_Cooper-Dyke",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Cooper played professionally in Europe before becoming a star in the WNBA's first season. Her Houston Comets won every championship from 1997 to 2000, and she was Finals MVP each time.",
+      "references": [
+        {
+          "label": "Cynthia Cooper · biography",
+          "url": "https://en.wikipedia.org/wiki/Cynthia_Cooper-Dyke"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "steve-nash",
+      "name": "Steve Nash",
+      "poses": [
+        "art/steve-nash-card.webp"
+      ],
+      "hero": "art/steve-nash.webp",
+      "description": "Won two straight NBA MVP awards as a point guard.",
+      "source": "https://commons.wikimedia.org/wiki/File:SteveNash2014.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/99/SteveNash2014.jpg",
+      "credit": "Scott L from Los Angeles, United States of America",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Steve_Nash",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Nash grew up in Canada and directed the Phoenix Suns' fast-paced offence. He was especially good at keeping his dribble alive until a defender moved and a teammate became open.",
+      "references": [
+        {
+          "label": "Steve Nash · biography",
+          "url": "https://en.wikipedia.org/wiki/Steve_Nash"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    },
+    {
+      "id": "seimone-augustus",
+      "name": "Seimone Augustus",
+      "poses": [
+        "art/seimone-augustus-card.webp"
+      ],
+      "hero": "art/seimone-augustus.webp",
+      "description": "Won four WNBA titles with the Minnesota Lynx.",
+      "source": "https://commons.wikimedia.org/wiki/File:Seimone_Augustus_in_2019_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/79/Seimone_Augustus_in_2019_%28cropped%29.jpg",
+      "credit": "Lorie Shaull from St Paul, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Seimone_Augustus",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Lynx drafted Augustus first in 2006. Her smooth mid-range shooting helped Minnesota win its first title in 2011, the year she was named Finals MVP.",
+      "references": [
+        {
+          "label": "Seimone Augustus · biography",
+          "url": "https://en.wikipedia.org/wiki/Seimone_Augustus"
+        },
+        {
+          "label": "WNBA history",
+          "url": "https://www.wnba.com/news/wnba-faq"
+        }
+      ]
+    },
+    {
+      "id": "manu-ginobili",
+      "name": "Manu Ginóbili",
+      "poses": [
+        "art/manu-ginobili-card.webp"
+      ],
+      "hero": "art/manu-ginobili.webp",
+      "description": "Won Olympic gold with Argentina and four NBA titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Manu_Ginobili_Spurs-Magic011_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/33/Manu_Ginobili_Spurs-Magic011_%28cropped%29.jpg",
+      "credit": "Mike",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Manu_Gin%C3%B3bili",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Ginóbili helped Argentina win the 2004 Olympic tournament. He also spent his NBA career with San Antonio, using his change of direction to get around defenders on the way to the basket.",
+      "references": [
+        {
+          "label": "Manu Ginóbili · biography",
+          "url": "https://en.wikipedia.org/wiki/Manu_Gin%C3%B3bili"
+        }
+      ]
+    },
+    {
+      "id": "arike-ogunbowale",
+      "name": "Arike Ogunbowale",
+      "poses": [
+        "art/arike-ogunbowale-card.webp"
+      ],
+      "hero": "art/arike-ogunbowale.webp",
+      "description": "Hit the winning shot in two straight college tournament games.",
+      "source": "https://commons.wikimedia.org/wiki/File:Arike_Ogunbowale_01_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Arike_Ogunbowale_01_%28cropped%29.jpg",
+      "credit": "Lorie Shaull",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Arike_Ogunbowale",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Ogunbowale hit last-second shots for Notre Dame in both the 2018 national semifinal and the final. The second one was a three-pointer that gave her team the championship.",
+      "references": [
+        {
+          "label": "Arike Ogunbowale · biography",
+          "url": "https://en.wikipedia.org/wiki/Arike_Ogunbowale"
+        }
+      ]
+    },
+    {
+      "id": "vince-carter",
+      "name": "Vince Carter",
+      "poses": [
+        "art/vince-carter-card.webp"
+      ],
+      "hero": "art/vince-carter.webp",
+      "description": "Played in the NBA across four different decades.",
+      "source": "https://commons.wikimedia.org/wiki/File:Vince_Carter_2013-03-25_(1).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Vince_Carter_2013-03-25_%281%29.jpg",
+      "credit": "Danny Bollinger",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Vince_Carter",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Carter joined the NBA in 1998 and played his last game in 2020. Several high-flying moves at the 2000 NBA Slam Dunk Contest helped earn him the nickname Half Man, Half Amazing.",
+      "references": [
+        {
+          "label": "Vince Carter · biography",
+          "url": "https://en.wikipedia.org/wiki/Vince_Carter"
+        }
+      ]
+    },
+    {
+      "id": "tony-parker",
+      "name": "Tony Parker",
+      "poses": [
+        "art/tony-parker-card.webp"
+      ],
+      "hero": "art/tony-parker.webp",
+      "description": "Became the first European player to win NBA Finals MVP.",
+      "source": "https://commons.wikimedia.org/wiki/File:Tony_Parker_France_20260704_(2).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Tony_Parker_France_20260704_%282%29.jpg",
+      "credit": "Zafer",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Tony_Parker",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The French guard won the award in 2007, one of his four NBA championships with San Antonio. He also led France to the 2013 EuroBasket title.",
+      "references": [
+        {
+          "label": "Tony Parker · biography",
+          "url": "https://en.wikipedia.org/wiki/Tony_Parker"
+        },
+        {
+          "label": "NBA 75th Anniversary Team",
+          "url": "https://pr.nba.com/nba-75th-anniversary-team-announced/"
+        }
+      ]
+    }
+  ]
+}

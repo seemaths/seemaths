@@ -1,0 +1,1438 @@
+{
+  "iconCredit": {
+    "source": "https://commons.wikimedia.org/wiki/File:Empty_clay_tennis_court_in_Melbourne_Australia_looking_down_the_middle.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Empty_clay_tennis_court_in_Melbourne_Australia_looking_down_the_middle.jpg",
+    "credit": "KeepActive Australia from Melbourne, VIC, Australia",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized for the sport artwork and displayed as a cropped skin icon in the picker."
+  },
+  "characters": [
+    {
+      "id": "serena-williams",
+      "name": "Serena Williams",
+      "poses": [
+        "art/serena-williams-card.webp"
+      ],
+      "hero": "art/serena-williams.webp",
+      "description": "Won 23 Grand Slam singles titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Serena_Williams_at_the_Summer_Olympics_2016.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Serena_Williams_at_the_Summer_Olympics_2016.jpg",
+      "credit": "Rwjabour",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Serena_Williams",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Her powerful serve helped her dictate points from the very first shot. Serena also teamed up with her sister Venus in doubles.",
+      "references": [
+        {
+          "label": "Serena Williams · biography",
+          "url": "https://en.wikipedia.org/wiki/Serena_Williams"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/230234"
+        }
+      ]
+    },
+    {
+      "id": "roger-federer",
+      "name": "Roger Federer",
+      "poses": [
+        "art/roger-federer-card.webp"
+      ],
+      "hero": "art/roger-federer.webp",
+      "description": "Won eight Wimbledon singles titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Roger_Federer_serve_in_Wimbledon_2012.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Roger_Federer_serve_in_Wimbledon_2012.jpg",
+      "credit": "Nick Webb",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Roger_Federer",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Federer mixed a precise serve and forehand with quick trips to the net. He also won Olympic doubles gold for Switzerland with Stan Wawrinka.",
+      "references": [
+        {
+          "label": "Roger Federer · biography",
+          "url": "https://en.wikipedia.org/wiki/Roger_Federer"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/roger-federer/f324/overview"
+        }
+      ]
+    },
+    {
+      "id": "rafael-nadal",
+      "name": "Rafael Nadal",
+      "poses": [
+        "art/rafael-nadal-card.webp"
+      ],
+      "hero": "art/rafael-nadal.webp",
+      "description": "Won the French Open singles title 14 times.",
+      "source": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_Forehand.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/Rafael_Nadal_Forehand.jpg",
+      "credit": "Yann Caradec",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Rafael_Nadal",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Nadal hit a heavy left-handed forehand with topspin, especially effective on clay. He carried the Spanish flag at the opening ceremony of the Rio Olympics.",
+      "references": [
+        {
+          "label": "Rafael Nadal · biography",
+          "url": "https://en.wikipedia.org/wiki/Rafael_Nadal"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/rafael-nadal/n409/overview"
+        }
+      ]
+    },
+    {
+      "id": "billie-jean-king",
+      "name": "Billie Jean King",
+      "poses": [
+        "art/billie-jean-king-card.webp"
+      ],
+      "hero": "art/billie-jean-king.webp",
+      "description": "Won 39 Grand Slam titles across singles and doubles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Billie_Jean_King_at_the_2026_Sundance_Film_Festival_02_(crop_2).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Billie_Jean_King_at_the_2026_Sundance_Film_Festival_02_%28crop_2%29.jpg",
+      "credit": "Claire Fridkin / WikiPortraits",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Billie_Jean_King",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The American champion helped create the Women's Tennis Association in 1973 and campaigned for equal prize money.",
+      "references": [
+        {
+          "label": "Billie Jean King · biography",
+          "url": "https://en.wikipedia.org/wiki/Billie_Jean_King"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/billie-jean-king"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/110100"
+        }
+      ]
+    },
+    {
+      "id": "novak-djokovic",
+      "name": "Novak Djokovic",
+      "poses": [
+        "art/novak-djokovic-card.webp"
+      ],
+      "hero": "art/novak-djokovic.webp",
+      "description": "Became the first man to win every Grand Slam singles tournament at least three times.",
+      "source": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg",
+      "credit": "Andymiah",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Novak_Djokovic",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Djokovic built his game around a deep return of serve and strong defensive movement. Winning singles gold at Paris 2024 completed his career Golden Slam.",
+      "references": [
+        {
+          "label": "Novak Djokovic · biography",
+          "url": "https://en.wikipedia.org/wiki/Novak_Djokovic"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/novak-djokovic/d643/overview"
+        }
+      ]
+    },
+    {
+      "id": "evonne-goolagong-cawley",
+      "name": "Evonne Goolagong Cawley",
+      "poses": [
+        "art/evonne-goolagong-cawley-card.webp"
+      ],
+      "hero": "art/evonne-goolagong-cawley.webp",
+      "description": "Won seven Grand Slam singles titles for Australia.",
+      "source": "https://commons.wikimedia.org/wiki/File:Evonne_Cawley_1973.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Evonne_Cawley_1973.jpg",
+      "credit": "Australian Information Service",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Evonne_Goolagong_Cawley",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Goolagong Cawley grew up in Barellan, New South Wales. She won Wimbledon singles in 1971 and again in 1980.",
+      "references": [
+        {
+          "label": "Evonne Goolagong Cawley · biography",
+          "url": "https://en.wikipedia.org/wiki/Evonne_Goolagong_Cawley"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/70120"
+        }
+      ]
+    },
+    {
+      "id": "venus-williams",
+      "name": "Venus Williams",
+      "poses": [
+        "art/venus-williams-card.webp"
+      ],
+      "hero": "art/venus-williams.webp",
+      "description": "Won Wimbledon singles five times.",
+      "source": "https://commons.wikimedia.org/wiki/File:Venus_Williams_(2025_DC_Open)_crop.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/19/Venus_Williams_%282025_DC_Open%29_crop.jpg",
+      "credit": "Hameltion",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Venus_Williams",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Venus combined a big serve with powerful groundstrokes. She won Olympic singles gold in Sydney in 2000 and won the doubles gold there with Serena.",
+      "references": [
+        {
+          "label": "Venus Williams · biography",
+          "url": "https://en.wikipedia.org/wiki/Venus_Williams"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/230220"
+        }
+      ]
+    },
+    {
+      "id": "rod-laver",
+      "name": "Rod Laver",
+      "poses": [
+        "art/rod-laver-card.webp"
+      ],
+      "hero": "art/rod-laver.webp",
+      "description": "Won all four major singles titles in the same year twice.",
+      "source": "https://commons.wikimedia.org/wiki/File:Tennis_%27great%27,_Rod_Laver_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Tennis_%27great%27%2C_Rod_Laver_%28cropped%29.jpg",
+      "credit": "Brisbane City Council",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Rod_Laver",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The left-handed Queenslander completed calendar-year Grand Slams in 1962 and 1969. The main stadium at the Australian Open bears his name.",
+      "references": [
+        {
+          "label": "Rod Laver · biography",
+          "url": "https://en.wikipedia.org/wiki/Rod_Laver"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/rod-laver"
+        }
+      ]
+    },
+    {
+      "id": "steffi-graf",
+      "name": "Steffi Graf",
+      "poses": [
+        "art/steffi-graf-card.webp"
+      ],
+      "hero": "art/steffi-graf.webp",
+      "description": "Won all four majors and Olympic singles gold in 1988.",
+      "source": "https://commons.wikimedia.org/wiki/File:Steffi_Graf_in_Hamburg_2010_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Steffi_Graf_in_Hamburg_2010_%28cropped%29.jpg",
+      "credit": "Steffi_Graf_in_Hamburg.jpg : Mark Henckel from Hamburg-Altona, Deutschland ( http://sommer-in-hamburg.de/ ) derivative work: César",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Steffi_Graf",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "That sweep became known as the Golden Slam. Graf's forehand and quick footwork helped her win on grass, clay and hard courts.",
+      "references": [
+        {
+          "label": "Steffi Graf · biography",
+          "url": "https://en.wikipedia.org/wiki/Steffi_Graf"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/70044"
+        }
+      ]
+    },
+    {
+      "id": "andre-agassi",
+      "name": "Andre Agassi",
+      "poses": [
+        "art/andre-agassi-card.webp"
+      ],
+      "hero": "art/andre-agassi.webp",
+      "description": "Won all four major singles titles and Olympic singles gold.",
+      "source": "https://commons.wikimedia.org/wiki/File:Andre_Agassi_(2011).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Andre_Agassi_%282011%29.jpg",
+      "credit": "Shinya Suzuki from New York, U.S.A.",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Andre_Agassi",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Agassi became known for taking the ball early on his return of serve. His 1999 French Open victory completed his career Grand Slam.",
+      "references": [
+        {
+          "label": "Andre Agassi · biography",
+          "url": "https://en.wikipedia.org/wiki/Andre_Agassi"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/andre-agassi/a092/overview"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/andre-agassi"
+        }
+      ]
+    },
+    {
+      "id": "ashleigh-barty",
+      "name": "Ashleigh Barty",
+      "poses": [
+        "art/ashleigh-barty-card.webp"
+      ],
+      "hero": "art/ashleigh-barty.webp",
+      "description": "Won singles majors on clay, grass and hard courts.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ashleigh_Barty_(AUS)_(9614653789).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ashleigh_Barty_%28AUS%29_%289614653789%29.jpg",
+      "credit": "robbiesaurus from Smithtown, NY, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Ashleigh_Barty",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Australian won the French Open, Wimbledon and the Australian Open. She also played professional cricket during a break from tennis.",
+      "references": [
+        {
+          "label": "Ashleigh Barty · biography",
+          "url": "https://en.wikipedia.org/wiki/Ashleigh_Barty"
+        },
+        {
+          "label": "Australian Olympic Committee · athlete profile",
+          "url": "https://www.olympics.com.au/olympians/ashleigh-barty/"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/318033"
+        }
+      ]
+    },
+    {
+      "id": "pete-sampras",
+      "name": "Pete Sampras",
+      "poses": [
+        "art/pete-sampras-card.webp"
+      ],
+      "hero": "art/pete-sampras.webp",
+      "description": "Won seven Wimbledon singles titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Pete_Sampras_Champions_Shootout_2.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Pete_Sampras_Champions_Shootout_2.jpg",
+      "credit": "Shinya Suzuki",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Pete_Sampras",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Sampras often followed his serve to the net, where he could finish the point with a volley. He won 14 Grand Slam singles titles.",
+      "references": [
+        {
+          "label": "Pete Sampras · biography",
+          "url": "https://en.wikipedia.org/wiki/Pete_Sampras"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/pete-sampras/s402/overview"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/pete-sampras"
+        }
+      ]
+    },
+    {
+      "id": "martina-navratilova",
+      "name": "Martina Navratilova",
+      "poses": [
+        "art/martina-navratilova-card.webp"
+      ],
+      "hero": "art/martina-navratilova.webp",
+      "description": "Won a record nine Wimbledon women's singles titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Martina_Navratilova_-_240422_183713_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/52/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Martina_Navratilova_-_240422_183713_%28cropped%29.jpg",
+      "credit": "Barcex",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Martina_Navratilova",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Navratilova attacked the net with sharp volleys. She also won Grand Slam titles in women's doubles and mixed doubles.",
+      "references": [
+        {
+          "label": "Martina Navratilova · biography",
+          "url": "https://en.wikipedia.org/wiki/Martina_Navratilova"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/martina-navratilova"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/140007"
+        }
+      ]
+    },
+    {
+      "id": "bjorn-borg",
+      "name": "Björn Borg",
+      "poses": [
+        "art/bjorn-borg-card.webp"
+      ],
+      "hero": "art/bjorn-borg.webp",
+      "description": "Won five Wimbledon singles titles in a row.",
+      "source": "https://commons.wikimedia.org/wiki/File:Bjorn_Borg_en_2014.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Bjorn_Borg_en_2014.jpg",
+      "credit": "Michaël Bemelmans",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Swedish champion also won six French Opens. His powerful topspin and two-handed backhand worked on very different court surfaces.",
+      "references": [
+        {
+          "label": "Björn Borg · biography",
+          "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/bjorn-borg/b058/overview"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/bjorn-borg"
+        }
+      ]
+    },
+    {
+      "id": "chris-evert",
+      "name": "Chris Evert",
+      "poses": [
+        "art/chris-evert-card.webp"
+      ],
+      "hero": "art/chris-evert.webp",
+      "description": "Won 18 Grand Slam singles titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Chris_Evert.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/21/Chris_Evert.jpg",
+      "credit": "unknown, Florida Memory",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Chris_Evert",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Evert was known for consistent groundstrokes and a two-handed backhand. She claimed seven French Open singles titles.",
+      "references": [
+        {
+          "label": "Chris Evert · biography",
+          "url": "https://en.wikipedia.org/wiki/Chris_Evert"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/chris-evert"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/50020"
+        }
+      ]
+    },
+    {
+      "id": "arthur-ashe",
+      "name": "Arthur Ashe",
+      "poses": [
+        "art/arthur-ashe-card.webp"
+      ],
+      "hero": "art/arthur-ashe.webp",
+      "description": "Won the U.S. Open, Australian Open and Wimbledon singles titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Arthur_Ashe_in_the_1966_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/Arthur_Ashe_in_the_1966_%28cropped%29.jpg",
+      "credit": "Unknown -- Photos in the Los Angeles Daily News collection at the UCLA library are from the newspaper of that name that existed from 1923 to 1954. This is more likely to be from the Los Angeles Times.",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Arthur_Ashe",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Ashe won the first U.S. Open of the Open Era in 1968. The U.S. Open's main stadium was named in his honour.",
+      "references": [
+        {
+          "label": "Arthur Ashe · biography",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Ashe"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/arthur-ashe/a063/overview"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/arthur-ashe"
+        }
+      ]
+    },
+    {
+      "id": "margaret-court",
+      "name": "Margaret Court",
+      "poses": [
+        "art/margaret-court-card.webp"
+      ],
+      "hero": "art/margaret-court.webp",
+      "description": "Won 24 Grand Slam singles titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Margaret_Court.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Margaret_Court.png",
+      "credit": "Pellowe Talk",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Margaret_Court",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Australian also completed a calendar-year singles Grand Slam in 1970. She won major titles in singles, doubles and mixed doubles.",
+      "references": [
+        {
+          "label": "Margaret Court · biography",
+          "url": "https://en.wikipedia.org/wiki/Margaret_Court"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/30160"
+        }
+      ]
+    },
+    {
+      "id": "andy-murray",
+      "name": "Andy Murray",
+      "poses": [
+        "art/andy-murray-card.webp"
+      ],
+      "hero": "art/andy-murray.webp",
+      "description": "Won Olympic men's singles gold in 2012 and 2016.",
+      "source": "https://commons.wikimedia.org/wiki/File:2015_Australian_Open_-_Andy_Murray_12_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/2015_Australian_Open_-_Andy_Murray_12_%28cropped%29.jpg",
+      "credit": "Brendan Dennis",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Andy_Murray",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Murray won Wimbledon twice. His 2013 title was the first Wimbledon men's singles win by a British player in 77 years.",
+      "references": [
+        {
+          "label": "Andy Murray · biography",
+          "url": "https://en.wikipedia.org/wiki/Andy_Murray"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/andy-murray/mc10/overview"
+        }
+      ]
+    },
+    {
+      "id": "monica-seles",
+      "name": "Monica Seles",
+      "poses": [
+        "art/monica-seles-card.webp"
+      ],
+      "hero": "art/monica-seles.webp",
+      "description": "Won nine Grand Slam singles titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Monica_Seles_1999.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/08/Monica_Seles_1999.jpg",
+      "credit": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Monica_Seles",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Seles used both hands on the forehand and backhand. Her first major singles title came at the French Open when she was 16.",
+      "references": [
+        {
+          "label": "Monica Seles · biography",
+          "url": "https://en.wikipedia.org/wiki/Monica_Seles"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/monica-seles"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/190141"
+        }
+      ]
+    },
+    {
+      "id": "john-mcenroe",
+      "name": "John McEnroe",
+      "poses": [
+        "art/john-mcenroe-card.webp"
+      ],
+      "hero": "art/john-mcenroe.webp",
+      "description": "Won seven Grand Slam singles titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:John_McEnroe_005.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/John_McEnroe_005.png",
+      "credit": "Eurosport",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/John_McEnroe",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "McEnroe often rushed the net after serving. He was also an accomplished doubles player, winning multiple major titles with Peter Fleming.",
+      "references": [
+        {
+          "label": "John McEnroe · biography",
+          "url": "https://en.wikipedia.org/wiki/John_McEnroe"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/john-mcenroe"
+        }
+      ]
+    },
+    {
+      "id": "naomi-osaka",
+      "name": "Naomi Osaka",
+      "poses": [
+        "art/naomi-osaka-card.webp"
+      ],
+      "hero": "art/naomi-osaka.webp",
+      "description": "Won the Australian Open and U.S. Open twice each.",
+      "source": "https://commons.wikimedia.org/wiki/File:Naomi_Osaka_(2025_DC_Open)_01_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Naomi_Osaka_%282025_DC_Open%29_01_%28cropped%29.jpg",
+      "credit": "Hameltion",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Naomi_Osaka",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Osaka was the first player from Japan to reach world No. 1 in singles. She lit the Olympic cauldron at the Tokyo Games.",
+      "references": [
+        {
+          "label": "Naomi Osaka · biography",
+          "url": "https://en.wikipedia.org/wiki/Naomi_Osaka"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/319998"
+        }
+      ]
+    },
+    {
+      "id": "carlos-alcaraz",
+      "name": "Carlos Alcaraz",
+      "poses": [
+        "art/carlos-alcaraz-card.webp"
+      ],
+      "hero": "art/carlos-alcaraz.webp",
+      "description": "Won his first Grand Slam singles title at the 2022 U.S. Open.",
+      "source": "https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_-_Roland_Garros_2025_-_serving.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/Carlos_Alcaraz_-_Roland_Garros_2025_-_serving.jpg",
+      "credit": "Kuberzog",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Carlos_Alcaraz",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "That win took Alcaraz to world No. 1 at age 19. He then won Wimbledon in 2023 by beating Novak Djokovic in the final.",
+      "references": [
+        {
+          "label": "Carlos Alcaraz · biography",
+          "url": "https://en.wikipedia.org/wiki/Carlos_Alcaraz"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/carlos-alcaraz/a0e2/overview"
+        }
+      ]
+    },
+    {
+      "id": "iga-swiatek",
+      "name": "Iga Świątek",
+      "poses": [
+        "art/iga-swiatek-card.webp"
+      ],
+      "hero": "art/iga-swiatek.webp",
+      "description": "Won her first French Open singles title at age 19.",
+      "source": "https://commons.wikimedia.org/wiki/File:Iga_Swiatek_2023_Cropped_%2B_Retouched.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/98/Iga_Swiatek_2023_Cropped_%2B_Retouched.jpg",
+      "credit": "Hameltion",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Iga_%C5%9Awi%C4%85tek",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Świątek was the first Polish player to win a major singles title. She won a bronze medal in singles at Paris 2024.",
+      "references": [
+        {
+          "label": "Iga Świątek · biography",
+          "url": "https://en.wikipedia.org/wiki/Iga_%C5%9Awi%C4%85tek"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/326408"
+        }
+      ]
+    },
+    {
+      "id": "coco-gauff",
+      "name": "Coco Gauff",
+      "poses": [
+        "art/coco-gauff-card.webp"
+      ],
+      "hero": "art/coco-gauff.webp",
+      "description": "Won the 2023 U.S. Open singles title at 19.",
+      "source": "https://commons.wikimedia.org/wiki/File:Coco_Gauff_Miami_Open.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Coco_Gauff_Miami_Open.jpg",
+      "credit": "Rick Munroe",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Coco_Gauff",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Gauff first reached the Wimbledon main draw at 15. She has also competed in both singles and doubles at the Olympics.",
+      "references": [
+        {
+          "label": "Coco Gauff · biography",
+          "url": "https://en.wikipedia.org/wiki/Coco_Gauff"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/328560"
+        }
+      ]
+    },
+    {
+      "id": "jannik-sinner",
+      "name": "Jannik Sinner",
+      "poses": [
+        "art/jannik-sinner-card.webp"
+      ],
+      "hero": "art/jannik-sinner.webp",
+      "description": "Won his first Grand Slam singles title at the 2024 Australian Open.",
+      "source": "https://commons.wikimedia.org/wiki/File:Jannik_Sinner_2025_US_Open.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/Jannik_Sinner_2025_US_Open.jpg",
+      "credit": "The White House",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Jannik_Sinner",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Sinner came back from two sets down in that final. Later in 2024, he became the first Italian man to reach world No. 1 in singles.",
+      "references": [
+        {
+          "label": "Jannik Sinner · biography",
+          "url": "https://en.wikipedia.org/wiki/Jannik_Sinner"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/jannik-sinner/s0ag/overview"
+        }
+      ]
+    },
+    {
+      "id": "aryna-sabalenka",
+      "name": "Aryna Sabalenka",
+      "poses": [
+        "art/aryna-sabalenka-card.webp"
+      ],
+      "hero": "art/aryna-sabalenka.webp",
+      "description": "Won the Australian Open singles title in 2023 and 2024.",
+      "source": "https://commons.wikimedia.org/wiki/File:Aryna_Sabalenka_Miami_Open_Final.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/Aryna_Sabalenka_Miami_Open_Final.jpg",
+      "credit": "Rick Munroe",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Aryna_Sabalenka",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Her powerful baseline game is a distinctive part of her tennis. Sabalenka has also won major titles in women's doubles.",
+      "references": [
+        {
+          "label": "Aryna Sabalenka · biography",
+          "url": "https://en.wikipedia.org/wiki/Aryna_Sabalenka"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/320760"
+        }
+      ]
+    },
+    {
+      "id": "lleyton-hewitt",
+      "name": "Lleyton Hewitt",
+      "poses": [
+        "art/lleyton-hewitt-card.webp"
+      ],
+      "hero": "art/lleyton-hewitt.webp",
+      "description": "Became men's singles world No. 1 at age 20.",
+      "source": "https://commons.wikimedia.org/wiki/File:Hewitt_WM16_(12)_(28385918786).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Hewitt_WM16_%2812%29_%2828385918786%29.jpg",
+      "credit": "si.robi",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Lleyton_Hewitt",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Australian won the U.S. Open and Wimbledon. He was famous for chasing down shots and turning defence into attack.",
+      "references": [
+        {
+          "label": "Lleyton Hewitt · biography",
+          "url": "https://en.wikipedia.org/wiki/Lleyton_Hewitt"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/lleyton-hewitt"
+        }
+      ]
+    },
+    {
+      "id": "kim-clijsters",
+      "name": "Kim Clijsters",
+      "poses": [
+        "art/kim-clijsters-card.webp"
+      ],
+      "hero": "art/kim-clijsters.webp",
+      "description": "Won four Grand Slam singles titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kim_Clijsters.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/71/Kim_Clijsters.jpg",
+      "credit": "Vegafi",
+      "license": "CC0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Kim_Clijsters",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Clijsters won the 2009 U.S. Open after returning from retirement. It was just her third tournament back on tour.",
+      "references": [
+        {
+          "label": "Kim Clijsters · biography",
+          "url": "https://en.wikipedia.org/wiki/Kim_Clijsters"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/kim-clijsters"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/30458"
+        }
+      ]
+    },
+    {
+      "id": "justine-henin",
+      "name": "Justine Henin",
+      "poses": [
+        "art/justine-henin-card.webp"
+      ],
+      "hero": "art/justine-henin.webp",
+      "description": "Won the French Open singles title four times.",
+      "source": "https://commons.wikimedia.org/wiki/File:JUSTINE_HENIN_(2714310623).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4e/JUSTINE_HENIN_%282714310623%29.jpg",
+      "credit": "NAPARAZZI",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Justine_Henin",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Belgian champion was known for her one-handed backhand. She also won singles gold at the 2004 Athens Olympics.",
+      "references": [
+        {
+          "label": "Justine Henin · biography",
+          "url": "https://en.wikipedia.org/wiki/Justine_Henin"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/80350"
+        }
+      ]
+    },
+    {
+      "id": "li-na",
+      "name": "Li Na",
+      "poses": [
+        "art/li-na-card.webp"
+      ],
+      "hero": "art/li-na.webp",
+      "description": "Won the French Open in 2011 and Australian Open in 2014.",
+      "source": "https://commons.wikimedia.org/wiki/File:Li_Na_in_quarter-final_victory_at_2011_Australian_Open.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Li_Na_in_quarter-final_victory_at_2011_Australian_Open.jpg",
+      "credit": "Christopher Johnson",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Li_Na",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Li was the first player from China to win a Grand Slam singles title. She previously reached the Olympic singles semifinals in Beijing.",
+      "references": [
+        {
+          "label": "Li Na · biography",
+          "url": "https://en.wikipedia.org/wiki/Li_Na"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/120330"
+        }
+      ]
+    },
+    {
+      "id": "dylan-alcott",
+      "name": "Dylan Alcott",
+      "poses": [
+        "art/dylan-alcott-card.webp"
+      ],
+      "hero": "art/dylan-alcott.webp",
+      "description": "Completed a calendar-year Golden Slam in quad singles in 2021.",
+      "source": "https://commons.wikimedia.org/wiki/File:Dylan_Alcott_(AUS)_(21445690290).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/75/Dylan_Alcott_%28AUS%29_%2821445690290%29.jpg",
+      "credit": "robbiesaurus from Smithtown, NY, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Dylan_Alcott",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Australian wheelchair tennis champion won all four majors and Paralympic singles gold that year. He also played wheelchair basketball for Australia.",
+      "references": [
+        {
+          "label": "Dylan Alcott · biography",
+          "url": "https://en.wikipedia.org/wiki/Dylan_Alcott"
+        },
+        {
+          "label": "Paralympics Australia · athlete profile",
+          "url": "https://www.paralympic.org.au/athlete/dylan-alcott/"
+        }
+      ]
+    },
+    {
+      "id": "leander-paes",
+      "name": "Leander Paes",
+      "poses": [
+        "art/leander-paes-card.webp"
+      ],
+      "hero": "art/leander-paes.webp",
+      "description": "Won Olympic singles bronze and major titles in doubles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Paes_US16_(11)_(29569576630).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Paes_US16_%2811%29_%2829569576630%29.jpg",
+      "credit": "si.robi",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Leander_Paes",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Paes won bronze at Atlanta 1996 for India. He went on to win Grand Slam titles in men's and mixed doubles with several partners.",
+      "references": [
+        {
+          "label": "Leander Paes · biography",
+          "url": "https://en.wikipedia.org/wiki/Leander_Paes"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/leander-paes"
+        }
+      ]
+    },
+    {
+      "id": "martina-hingis",
+      "name": "Martina Hingis",
+      "poses": [
+        "art/martina-hingis-card.webp"
+      ],
+      "hero": "art/martina-hingis.webp",
+      "description": "Won five Grand Slam singles titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Hingis_RG16_(10)_(27331857371).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/86/Hingis_RG16_%2810%29_%2827331857371%29.jpg",
+      "credit": "si.robi",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Martina_Hingis",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Hingis won the 1997 Australian Open at age 16. She later returned to tour and won more major titles in doubles and mixed doubles.",
+      "references": [
+        {
+          "label": "Martina Hingis · biography",
+          "url": "https://en.wikipedia.org/wiki/Martina_Hingis"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/martina-hingis"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/80301"
+        }
+      ]
+    },
+    {
+      "id": "angelique-kerber",
+      "name": "Angelique Kerber",
+      "poses": [
+        "art/angelique-kerber-card.webp"
+      ],
+      "hero": "art/angelique-kerber.webp",
+      "description": "Won three major singles titles across grass and hard courts.",
+      "source": "https://commons.wikimedia.org/wiki/File:Australian_Open_2020_(49836755508)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Australian_Open_2020_%2849836755508%29_%28cropped%29.jpg",
+      "credit": "Rob Keating from Canberra, Australia, Australia",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Angelique_Kerber",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The German left-hander won Olympic silver in 2016 and beat Serena Williams in the 2018 Wimbledon final.",
+      "references": [
+        {
+          "label": "Angelique Kerber · biography",
+          "url": "https://en.wikipedia.org/wiki/Angelique_Kerber"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/311470"
+        }
+      ]
+    },
+    {
+      "id": "mary-pierce",
+      "name": "Mary Pierce",
+      "poses": [
+        "art/mary-pierce-card.webp"
+      ],
+      "hero": "art/mary-pierce.webp",
+      "description": "Won singles titles at the Australian and French Opens.",
+      "source": "https://commons.wikimedia.org/wiki/File:Fed_Cup_Final_2016_FRA_vs_CZE_PPP_3181_(31063120255)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/08/Fed_Cup_Final_2016_FRA_vs_CZE_PPP_3181_%2831063120255%29_%28cropped%29.jpg",
+      "credit": "Peter Menzel",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Mary_Pierce",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Pierce represented France and won both the singles and women's doubles at the 2000 French Open.",
+      "references": [
+        {
+          "label": "Mary Pierce · biography",
+          "url": "https://en.wikipedia.org/wiki/Mary_Pierce"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/160142"
+        }
+      ]
+    },
+    {
+      "id": "stan-wawrinka",
+      "name": "Stan Wawrinka",
+      "poses": [
+        "art/stan-wawrinka-card.webp"
+      ],
+      "hero": "art/stan-wawrinka.webp",
+      "description": "Won the Australian Open, French Open and U.S. Open.",
+      "source": "https://commons.wikimedia.org/wiki/File:Wawrinka_Wimbledon.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Wawrinka_Wimbledon.png",
+      "credit": "LHC88",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Stan_Wawrinka",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Swiss champion used a powerful one-handed backhand. He also won Olympic gold with Roger Federer in men's doubles.",
+      "references": [
+        {
+          "label": "Stan Wawrinka · biography",
+          "url": "https://en.wikipedia.org/wiki/Stan_Wawrinka"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/stan-wawrinka/w367/overview"
+        }
+      ]
+    },
+    {
+      "id": "ivan-lendl",
+      "name": "Ivan Lendl",
+      "poses": [
+        "art/ivan-lendl-card.webp"
+      ],
+      "hero": "art/ivan-lendl.webp",
+      "description": "Won eight Grand Slam singles titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ivan_Lendl_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ivan_Lendl_%28cropped%29.jpg",
+      "credit": "Charlie Cowins",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Ivan_Lendl",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Lendl was known for his heavy forehand and training. He reached eight consecutive U.S. Open singles finals.",
+      "references": [
+        {
+          "label": "Ivan Lendl · biography",
+          "url": "https://en.wikipedia.org/wiki/Ivan_Lendl"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/ivan-lendl/l018/overview"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/ivan-lendl"
+        }
+      ]
+    },
+    {
+      "id": "gustavo-kuerten",
+      "name": "Gustavo Kuerten",
+      "poses": [
+        "art/gustavo-kuerten-card.webp"
+      ],
+      "hero": "art/gustavo-kuerten.webp",
+      "description": "Won the French Open singles title three times.",
+      "source": "https://commons.wikimedia.org/wiki/File:Guga_Kuerten.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Guga_Kuerten.jpg",
+      "credit": "Geraldo Magela/Agência Senado",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Gustavo_Kuerten",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Brazilian known as Guga won his first major as an unseeded player in 1997. Clay was the surface on which he won all three of his major titles.",
+      "references": [
+        {
+          "label": "Gustavo Kuerten · biography",
+          "url": "https://en.wikipedia.org/wiki/Gustavo_Kuerten"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/gustavo-kuerten"
+        }
+      ]
+    },
+    {
+      "id": "michael-chang",
+      "name": "Michael Chang",
+      "poses": [
+        "art/michael-chang-card.webp"
+      ],
+      "hero": "art/michael-chang.webp",
+      "description": "Won the 1989 French Open singles title at age 17.",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_Chang.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/02/Michael_Chang.jpg",
+      "credit": "James Phelps from USA",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Michael_Chang",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "In a long match against Ivan Lendl on his way to the title, Chang surprised his opponent by serving underarm.",
+      "references": [
+        {
+          "label": "Michael Chang · biography",
+          "url": "https://en.wikipedia.org/wiki/Michael_Chang"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/michael-chang/c274/overview"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/michael-chang"
+        }
+      ]
+    },
+    {
+      "id": "jennifer-capriati",
+      "name": "Jennifer Capriati",
+      "poses": [
+        "art/jennifer-capriati-card.webp"
+      ],
+      "hero": "art/jennifer-capriati.webp",
+      "description": "Won three Grand Slam singles titles and Olympic singles gold.",
+      "source": "https://commons.wikimedia.org/wiki/File:Jennifer_Capriati_Wimbledon_2004.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Jennifer_Capriati_Wimbledon_2004.jpg",
+      "credit": "daramot",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Jennifer_Capriati",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The American won gold at Barcelona in 1992 at age 16. In 2001 she won both the Australian and French Opens.",
+      "references": [
+        {
+          "label": "Jennifer Capriati · biography",
+          "url": "https://en.wikipedia.org/wiki/Jennifer_Capriati"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/jennifer-capriati"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/30200"
+        }
+      ]
+    },
+    {
+      "id": "ana-ivanovic",
+      "name": "Ana Ivanovic",
+      "poses": [
+        "art/ana-ivanovic-card.webp"
+      ],
+      "hero": "art/ana-ivanovic.webp",
+      "description": "Won the 2008 French Open singles title.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ana_Ivanovic_(24401004824).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ana_Ivanovic_%2824401004824%29.jpg",
+      "credit": "Carine06 from UK",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Ana_Ivanovic",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Ivanovic became world No. 1 after winning her first major. She had also reached the Australian Open final earlier that season.",
+      "references": [
+        {
+          "label": "Ana Ivanovic · biography",
+          "url": "https://en.wikipedia.org/wiki/Ana_Ivanovic"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/311710"
+        }
+      ]
+    },
+    {
+      "id": "samantha-stosur",
+      "name": "Samantha Stosur",
+      "poses": [
+        "art/samantha-stosur-card.webp"
+      ],
+      "hero": "art/samantha-stosur.webp",
+      "description": "Won the U.S. Open singles title in 2011.",
+      "source": "https://commons.wikimedia.org/wiki/File:Stosur_WM19_(1)_(48521876427).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/52/Stosur_WM19_%281%29_%2848521876427%29.jpg",
+      "credit": "si.robi",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Samantha_Stosur",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Stosur beat Serena Williams in the final. The Australian also won majors in women's and mixed doubles.",
+      "references": [
+        {
+          "label": "Samantha Stosur · biography",
+          "url": "https://en.wikipedia.org/wiki/Samantha_Stosur"
+        },
+        {
+          "label": "Australian Olympic Committee · athlete profile",
+          "url": "https://www.olympics.com.au/olympians/samantha-stosur/"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/190787"
+        }
+      ]
+    },
+    {
+      "id": "pat-rafter",
+      "name": "Pat Rafter",
+      "poses": [
+        "art/pat-rafter-card.webp"
+      ],
+      "hero": "art/pat-rafter.webp",
+      "description": "Won consecutive U.S. Open singles titles in 1997 and 1998.",
+      "source": "https://commons.wikimedia.org/wiki/File:Pat_Rafter_AO_party_15.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Pat_Rafter_AO_party_15.png",
+      "credit": "Tourism Victoria from Australia",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Patrick_Rafter",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Australian often ran to the net after his serve. He later reached two Wimbledon singles finals.",
+      "references": [
+        {
+          "label": "Pat Rafter · biography",
+          "url": "https://en.wikipedia.org/wiki/Patrick_Rafter"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/patrick-rafter/r255/bio"
+        }
+      ]
+    },
+    {
+      "id": "ons-jabeur",
+      "name": "Ons Jabeur",
+      "poses": [
+        "art/ons-jabeur-card.webp"
+      ],
+      "hero": "art/ons-jabeur.webp",
+      "description": "Reached three Grand Slam singles finals.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ons_Jabeur_(2024_DC_Open)_08_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/67/Ons_Jabeur_%282024_DC_Open%29_08_%28cropped%29.jpg",
+      "credit": "Hameltion",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Ons_Jabeur",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Jabeur represented Tunisia and reached world No. 2 in singles. On court she often used a drop shot to pull opponents forward.",
+      "references": [
+        {
+          "label": "Ons Jabeur · biography",
+          "url": "https://en.wikipedia.org/wiki/Ons_Jabeur"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/316847"
+        }
+      ]
+    },
+    {
+      "id": "althea-gibson",
+      "name": "Althea Gibson",
+      "poses": [
+        "art/althea-gibson-card.webp"
+      ],
+      "hero": "art/althea-gibson.webp",
+      "description": "Became the first Black player to win a major singles title.",
+      "source": "https://commons.wikimedia.org/wiki/File:Althea_Gibson_in_1956_by_Fred_Palumbo_(NYWTS).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/55/Althea_Gibson_in_1956_by_Fred_Palumbo_%28NYWTS%29.jpg",
+      "credit": "Adam Cuerden",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Althea_Gibson",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Gibson won the 1956 French Championships. She later won the Wimbledon and U.S. national singles titles twice each.",
+      "references": [
+        {
+          "label": "Althea Gibson · biography",
+          "url": "https://en.wikipedia.org/wiki/Althea_Gibson"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/althea-gibson"
+        }
+      ]
+    },
+    {
+      "id": "boris-becker",
+      "name": "Boris Becker",
+      "poses": [
+        "art/boris-becker-card.webp"
+      ],
+      "hero": "art/boris-becker.webp",
+      "description": "Won Wimbledon singles at 17 in 1985.",
+      "source": "https://commons.wikimedia.org/wiki/File:Boris_Becker_-_240422_174721_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Boris_Becker_-_240422_174721_%28cropped%29.jpg",
+      "credit": "Barcex",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Boris_Becker",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Becker was the first unseeded player to win Wimbledon men's singles. He later won Olympic doubles gold for Germany.",
+      "references": [
+        {
+          "label": "Boris Becker · biography",
+          "url": "https://en.wikipedia.org/wiki/Boris_Becker"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/boris-becker/b028/overview"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/boris-becker"
+        }
+      ]
+    },
+    {
+      "id": "gabriela-sabatini",
+      "name": "Gabriela Sabatini",
+      "poses": [
+        "art/gabriela-sabatini-card.webp"
+      ],
+      "hero": "art/gabriela-sabatini.webp",
+      "description": "Won the 1990 U.S. Open singles title.",
+      "source": "https://commons.wikimedia.org/wiki/File:Gabriela_Sabatini_US_Embassy_in_Argentina_cropped.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Gabriela_Sabatini_US_Embassy_in_Argentina_cropped.jpg",
+      "credit": "United States Embassy to Argentina, Buenos Aires",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Gabriela_Sabatini",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Sabatini also won Olympic singles silver in 1988 for Argentina and won the Wimbledon doubles title with Steffi Graf.",
+      "references": [
+        {
+          "label": "Gabriela Sabatini · biography",
+          "url": "https://en.wikipedia.org/wiki/Gabriela_Sabatini"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/gabriela-sabatini"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/190001"
+        }
+      ]
+    },
+    {
+      "id": "juan-martin-del-potro",
+      "name": "Juan Martín del Potro",
+      "poses": [
+        "art/juan-martin-del-potro-card.webp"
+      ],
+      "hero": "art/juan-martin-del-potro.webp",
+      "description": "Won the U.S. Open singles title in 2009.",
+      "source": "https://commons.wikimedia.org/wiki/File:Juan_Martin_Del_Potro_-_Queen%27s_Club_2011.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Juan_Martin_Del_Potro_-_Queen%27s_Club_2011.jpg",
+      "credit": "Kate",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Juan_Mart%C3%ADn_del_Potro",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Argentine beat Rafael Nadal and Roger Federer on his way to that title. He also won two Olympic singles medals.",
+      "references": [
+        {
+          "label": "Juan Martín del Potro · biography",
+          "url": "https://en.wikipedia.org/wiki/Juan_Mart%C3%ADn_del_Potro"
+        },
+        {
+          "label": "ATP Tour · athlete profile",
+          "url": "https://www.atptour.com/en/players/juan-martin-del-potro/d683/overview"
+        }
+      ]
+    },
+    {
+      "id": "amelie-mauresmo",
+      "name": "Amélie Mauresmo",
+      "poses": [
+        "art/amelie-mauresmo-card.webp"
+      ],
+      "hero": "art/amelie-mauresmo.webp",
+      "description": "Won the Australian Open and Wimbledon singles in 2006.",
+      "source": "https://commons.wikimedia.org/wiki/File:Amelie_Mauresmo_at_the_Aegon_Championships_2014.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Amelie_Mauresmo_at_the_Aegon_Championships_2014.jpg",
+      "credit": "Carine06",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Am%C3%A9lie_Mauresmo",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Mauresmo reached world No. 1 in singles. She also won an Olympic singles silver medal for France in Athens.",
+      "references": [
+        {
+          "label": "Amélie Mauresmo · biography",
+          "url": "https://en.wikipedia.org/wiki/Am%C3%A9lie_Mauresmo"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/amelie-mauresmo"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/130450"
+        }
+      ]
+    },
+    {
+      "id": "arantxa-sanchez-vicario",
+      "name": "Arantxa Sánchez Vicario",
+      "poses": [
+        "art/arantxa-sanchez-vicario-card.webp"
+      ],
+      "hero": "art/arantxa-sanchez-vicario.webp",
+      "description": "Won the French Open singles title three times.",
+      "source": "https://commons.wikimedia.org/wiki/File:Arantxa_S%C3%A1nchez_Vicario_in_2016_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/50/Arantxa_S%C3%A1nchez_Vicario_in_2016_%28cropped%29.jpg",
+      "credit": "Tourism Victoria",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Arantxa_S%C3%A1nchez_Vicario",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "The Spanish champion won four Olympic medals across singles and doubles. She was known for chasing down balls and sustaining long rallies.",
+      "references": [
+        {
+          "label": "Arantxa Sánchez Vicario · biography",
+          "url": "https://en.wikipedia.org/wiki/Arantxa_S%C3%A1nchez_Vicario"
+        },
+        {
+          "label": "International Tennis Hall of Fame · athlete profile",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/arantxa-sanchez-vicario"
+        },
+        {
+          "label": "WTA · athlete profile",
+          "url": "https://www.wtatennis.com/players/190008"
+        }
+      ]
+    }
+  ]
+}

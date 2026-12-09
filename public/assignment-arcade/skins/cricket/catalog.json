@@ -1,0 +1,1318 @@
+{
+  "iconCredit": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cricket_ball_at_Church_Times_Cricket_Cup_final_2019.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/Cricket_ball_at_Church_Times_Cricket_Cup_final_2019.jpg",
+    "credit": "Acabashi",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Cropped and resized for the sport artwork and picker icon."
+  },
+  "characters": [
+    {
+      "id": "ellyse-perry",
+      "name": "Ellyse Perry",
+      "poses": [
+        "art/ellyse-perry-card.webp"
+      ],
+      "hero": "art/ellyse-perry.webp",
+      "description": "An Australian all-rounder who scored 213 not out in an Ashes Test.",
+      "source": "https://commons.wikimedia.org/wiki/File:2018%E2%80%9319_WBBL_PS_v_SS_19-01-06_Perry_(01).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fa/2018%E2%80%9319_WBBL_PS_v_SS_19-01-06_Perry_%2801%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Ellyse_Perry",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Perry made her senior cricket debut for Australia at 16. A fast bowler and a batter, she also represented Australia in football, including at the 2011 FIFA Women's World Cup.",
+      "references": [
+        {
+          "label": "Ellyse Perry · biography",
+          "url": "https://en.wikipedia.org/wiki/Ellyse_Perry"
+        },
+        {
+          "label": "ICC · Ellyse Perry",
+          "url": "https://www.icc-cricket.com/100percentcricket/what-we-do/ellyse-perry"
+        }
+      ]
+    },
+    {
+      "id": "don-bradman",
+      "name": "Don Bradman",
+      "poses": [
+        "art/don-bradman-card.webp"
+      ],
+      "hero": "art/don-bradman.webp",
+      "description": "The Australian batter who finished his Test career with an average of 99.94.",
+      "source": "https://commons.wikimedia.org/wiki/File:Don_Bradman_1930.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Don_Bradman_1930.jpg",
+      "credit": "State Library of South Australia from Australia",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Don_Bradman",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Bradman scored 334 in an Ashes Test at Headingley in 1930. In 1948 he captained the Australian touring team known as the Invincibles, which went through its tour of England unbeaten.",
+      "references": [
+        {
+          "label": "Don Bradman · biography",
+          "url": "https://en.wikipedia.org/wiki/Don_Bradman"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-donald-bradman"
+        }
+      ]
+    },
+    {
+      "id": "smriti-mandhana",
+      "name": "Smriti Mandhana",
+      "poses": [
+        "art/smriti-mandhana-card.webp"
+      ],
+      "hero": "art/smriti-mandhana.webp",
+      "description": "An Indian left-handed opener who hit a hundred in her first day-night Test.",
+      "source": "https://commons.wikimedia.org/wiki/File:2017_Women%27s_Cricket_World_Cup_IMG_2641_(36101103166).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/39/2017_Women%27s_Cricket_World_Cup_IMG_2641_%2836101103166%29.jpg",
+      "credit": "Robert Drummond",
+      "license": "CC0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Smriti_Mandhana",
+      "changes": "Cropped around Mandhana and resized for the hero and character card.",
+      "about": "Mandhana scored 127 against Australia in their 2021 pink-ball Test. She captained Royal Challengers Bengaluru to the Women's Premier League title in 2024.",
+      "references": [
+        {
+          "label": "Smriti Mandhana · biography",
+          "url": "https://en.wikipedia.org/wiki/Smriti_Mandhana"
+        },
+        {
+          "label": "ICC · 2022 World Cup team profiles",
+          "url": "https://images.icc-cricket.com/image/upload/prd/sxo0ufhpgayxrqbv2rqz.pdf#page=58"
+        }
+      ]
+    },
+    {
+      "id": "sachin-tendulkar",
+      "name": "Sachin Tendulkar",
+      "poses": [
+        "art/sachin-tendulkar-card.webp"
+      ],
+      "hero": "art/sachin-tendulkar.webp",
+      "description": "The Indian batter who scored 100 international centuries.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sachin_Tendulkar_drives_a_ball_2010.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Sachin_Tendulkar_drives_a_ball_2010.jpg",
+      "credit": "PulkitSinha",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Tendulkar made his Test debut against Pakistan at age 16. He played in six men's World Cups and was part of India's victorious team at the 2011 tournament.",
+      "references": [
+        {
+          "label": "Sachin Tendulkar · biography",
+          "url": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-sachin-tendulkar"
+        }
+      ]
+    },
+    {
+      "id": "meg-lanning",
+      "name": "Meg Lanning",
+      "poses": [
+        "art/meg-lanning-card.webp"
+      ],
+      "hero": "art/meg-lanning.webp",
+      "description": "An Australian captain who led her team to five ICC World Cup titles.",
+      "source": "https://commons.wikimedia.org/wiki/File:Meg_Lanning_playing_at_the_2025%E2%80%9326_WBBL_Melbourne_Stars_v_Perth_Scorchers.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Meg_Lanning_playing_at_the_2025%E2%80%9326_WBBL_Melbourne_Stars_v_Perth_Scorchers.jpg",
+      "credit": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Meg_Lanning",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Lanning scored a one-day international hundred against England at age 18. She captained Australia to four T20 World Cup wins and the 2022 Women's Cricket World Cup title.",
+      "references": [
+        {
+          "label": "Meg Lanning · biography",
+          "url": "https://en.wikipedia.org/wiki/Meg_Lanning"
+        },
+        {
+          "label": "ICC · International career",
+          "url": "https://www.icc-cricket.com/news/australia-captain-announces-shock-retirement-from-international-cricket"
+        }
+      ]
+    },
+    {
+      "id": "shane-warne",
+      "name": "Shane Warne",
+      "poses": [
+        "art/shane-warne-card.webp"
+      ],
+      "hero": "art/shane-warne.webp",
+      "description": "An Australian leg-spinner who took 708 Test wickets.",
+      "source": "https://commons.wikimedia.org/wiki/File:Shane_Warne_February_2015.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Shane_Warne_February_2015.jpg",
+      "credit": "Tourism Victoria from Australia",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Shane_Warne",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "With his first delivery in Ashes cricket, Warne bowled England's Mike Gatting. The ball pitched outside leg stump and spun across Gatting to hit off stump.",
+      "references": [
+        {
+          "label": "Shane Warne · biography",
+          "url": "https://en.wikipedia.org/wiki/Shane_Warne"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-shane-warne"
+        }
+      ]
+    },
+    {
+      "id": "alyssa-healy",
+      "name": "Alyssa Healy",
+      "poses": [
+        "art/alyssa-healy-card.webp"
+      ],
+      "hero": "art/alyssa-healy.webp",
+      "description": "An Australian wicketkeeper who scored 170 in a World Cup final.",
+      "source": "https://commons.wikimedia.org/wiki/File:Alyssa_Healy_playing_for_the_Sydney_Sixers.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/04/Alyssa_Healy_playing_for_the_Sydney_Sixers.jpg",
+      "credit": "Joeyjackets at English Wikipedia",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Alyssa_Healy",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Healy opened the batting against England in the 2022 Women's Cricket World Cup final. Her 170 came from 138 balls as Australia posted 356 runs and won the title.",
+      "references": [
+        {
+          "label": "Alyssa Healy · biography",
+          "url": "https://en.wikipedia.org/wiki/Alyssa_Healy"
+        },
+        {
+          "label": "ICC · 2022 World Cup final",
+          "url": "https://www.icc-cricket.com/news/australia-win-icc-womens-cricket-world-cup-2022-with-special-victory-over-england"
+        }
+      ]
+    },
+    {
+      "id": "virat-kohli",
+      "name": "Virat Kohli",
+      "poses": [
+        "art/virat-kohli-card.webp"
+      ],
+      "hero": "art/virat-kohli.webp",
+      "description": "The Indian batter who scored his 50th one-day international century at the 2023 World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:2015_CWC_I_v_UAE_02-28_Kohli_(03)_(cropped).JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/2015_CWC_I_v_UAE_02-28_Kohli_%2803%29_%28cropped%29.JPG",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Virat_Kohli",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Kohli captained India to the 2008 Under-19 World Cup title. He went on to win the senior men's World Cup in 2011 and pass Sachin Tendulkar's benchmark of 49 ODI hundreds in 2023.",
+      "references": [
+        {
+          "label": "Virat Kohli · biography",
+          "url": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        },
+        {
+          "label": "ICC · 50th ODI century",
+          "url": "https://www.icc-cricket.com/tournaments/cricketworldcup/news/virat-kohli-breaks-sachin-tendulkars-landmark-record-for-most-odi-centuries"
+        }
+      ]
+    },
+    {
+      "id": "sophie-devine",
+      "name": "Sophie Devine",
+      "poses": [
+        "art/sophie-devine-card.webp"
+      ],
+      "hero": "art/sophie-devine.webp",
+      "description": "A New Zealand all-rounder who captained the White Ferns to their first T20 World Cup title.",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_ICC_W_T20_WC_NZ_v_SL_02-22_Devine_(02).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0e/2020_ICC_W_T20_WC_NZ_v_SL_02-22_Devine_%2802%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Sophie_Devine",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Devine led New Zealand to victory over South Africa in the 2024 final. Before focusing on cricket, she also represented New Zealand internationally in field hockey.",
+      "references": [
+        {
+          "label": "Sophie Devine · biography",
+          "url": "https://en.wikipedia.org/wiki/Sophie_Devine"
+        },
+        {
+          "label": "ICC · 2024 T20 World Cup final",
+          "url": "https://www.icc-cricket.com/media-releases/kerr-shines-as-new-zealand-win-their-first-ever-icc-women-s-t20-world-cup-x7488"
+        }
+      ]
+    },
+    {
+      "id": "brian-lara",
+      "name": "Brian Lara",
+      "poses": [
+        "art/brian-lara-card.webp"
+      ],
+      "hero": "art/brian-lara.webp",
+      "description": "The West Indies batter who scored 400 not out in a single Test innings.",
+      "source": "https://commons.wikimedia.org/wiki/File:BrianLaraUkexpatCropped.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ad/BrianLaraUkexpatCropped.jpg",
+      "credit": "Ukexpat",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Brian_Lara",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Lara reached 400 against England in Antigua in 2004. He also scored 501 not out for Warwickshire in 1994, the highest individual score in a first-class innings.",
+      "references": [
+        {
+          "label": "Brian Lara · biography",
+          "url": "https://en.wikipedia.org/wiki/Brian_Lara"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-brian-lara"
+        }
+      ]
+    },
+    {
+      "id": "harmanpreet-kaur",
+      "name": "Harmanpreet Kaur",
+      "poses": [
+        "art/harmanpreet-kaur-card.webp"
+      ],
+      "hero": "art/harmanpreet-kaur.webp",
+      "description": "An Indian batter who struck 171 not out in a World Cup semi-final.",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_ICC_W_T20_WC_I_v_B_02-24_Kaur_(02).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/02/2020_ICC_W_T20_WC_I_v_B_02-24_Kaur_%2802%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Harmanpreet_Kaur",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Kaur hit her unbeaten 171 off 115 balls against Australia in the 2017 Women's World Cup. India won that match to reach the final against England at Lord's.",
+      "references": [
+        {
+          "label": "Harmanpreet Kaur · biography",
+          "url": "https://en.wikipedia.org/wiki/Harmanpreet_Kaur"
+        },
+        {
+          "label": "ICC · 2022 World Cup team profiles",
+          "url": "https://images.icc-cricket.com/image/upload/prd/sxo0ufhpgayxrqbv2rqz.pdf#page=58"
+        }
+      ]
+    },
+    {
+      "id": "ms-dhoni",
+      "name": "MS Dhoni",
+      "poses": [
+        "art/ms-dhoni-card.webp"
+      ],
+      "hero": "art/ms-dhoni.webp",
+      "description": "An Indian wicketkeeper who finished the 2011 World Cup final with a six.",
+      "source": "https://commons.wikimedia.org/wiki/File:Dhoni_behind_Stumps.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Dhoni_behind_Stumps.jpg",
+      "credit": "Pulkitsinha",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/MS_Dhoni",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Dhoni captained India to its first men's T20 World Cup title in 2007. In the 2011 one-day final against Sri Lanka, he scored 91 not out and sealed the chase with a six.",
+      "references": [
+        {
+          "label": "MS Dhoni · biography",
+          "url": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-ms-dhoni"
+        }
+      ]
+    },
+    {
+      "id": "belinda-clark",
+      "name": "Belinda Clark",
+      "poses": [
+        "art/belinda-clark-card.webp"
+      ],
+      "hero": "art/belinda-clark.webp",
+      "description": "An Australian batter who scored the first double century in a one-day international.",
+      "source": "https://commons.wikimedia.org/wiki/File:Belinda_Clark_Batting_for_Women%27s_Cricket_Australia_vs_India_Match_at_North_Sydney_Oval.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Belinda_Clark_Batting_for_Women%27s_Cricket_Australia_vs_India_Match_at_North_Sydney_Oval.jpg",
+      "credit": "University of Sydney Archives, [REF-00013648]",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Belinda_Clark",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Clark made 229 not out against Denmark at the 1997 World Cup. She captained Australia to the title that year and again in 2005.",
+      "references": [
+        {
+          "label": "Belinda Clark · biography",
+          "url": "https://en.wikipedia.org/wiki/Belinda_Clark"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-belinda-clark"
+        }
+      ]
+    },
+    {
+      "id": "viv-richards",
+      "name": "Viv Richards",
+      "poses": [
+        "art/viv-richards-card.webp"
+      ],
+      "hero": "art/viv-richards.webp",
+      "description": "A West Indies batter who hit 138 not out in the 1979 men's World Cup final.",
+      "source": "https://commons.wikimedia.org/wiki/File:Vivian_richards_crop.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Vivian_richards_crop.jpg",
+      "credit": "Original image by Pamri",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Viv_Richards",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Richards struck a century against England at Lord's to help the West Indies win a second World Cup. In Test cricket, he also scored a 56-ball hundred against England in 1986.",
+      "references": [
+        {
+          "label": "Viv Richards · biography",
+          "url": "https://en.wikipedia.org/wiki/Viv_Richards"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-viv-richards"
+        }
+      ]
+    },
+    {
+      "id": "mithali-raj",
+      "name": "Mithali Raj",
+      "poses": [
+        "art/mithali-raj-card.webp"
+      ],
+      "hero": "art/mithali-raj.webp",
+      "description": "An Indian batter who scored a hundred on her one-day international debut at age 16.",
+      "source": "https://commons.wikimedia.org/wiki/File:Mithali_Raj_Truro_2012_square.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Mithali_Raj_Truro_2012_square.jpg",
+      "credit": "Harrias",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Mithali_Raj",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Raj scored 114 not out against Ireland on debut in 1999. She later captained India to the 2005 and 2017 Women's Cricket World Cup finals.",
+      "references": [
+        {
+          "label": "Mithali Raj · biography",
+          "url": "https://en.wikipedia.org/wiki/Mithali_Raj"
+        }
+      ]
+    },
+    {
+      "id": "wasim-akram",
+      "name": "Wasim Akram",
+      "poses": [
+        "art/wasim-akram-card.webp"
+      ],
+      "hero": "art/wasim-akram.webp",
+      "description": "A left-arm fast bowler who helped Pakistan win the 1992 Cricket World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:Wasim_Akram_(IPL_2014).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Wasim_Akram_%28IPL_2014%29.jpg",
+      "credit": "Kolkata Knight Riders - Official",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Wasim_Akram",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Akram took three wickets and scored 33 runs in the final against England. He was named player of the match as Pakistan won its first men's Cricket World Cup.",
+      "references": [
+        {
+          "label": "Wasim Akram · biography",
+          "url": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-wasim-akram"
+        }
+      ]
+    },
+    {
+      "id": "beth-mooney",
+      "name": "Beth Mooney",
+      "poses": [
+        "art/beth-mooney-card.webp"
+      ],
+      "hero": "art/beth-mooney.webp",
+      "description": "An Australian opener who scored an unbeaten 78 in the 2020 T20 World Cup final.",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_ICC_W_T20_WC_A_v_SL_02-24_Mooney_(01)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/41/2020_ICC_W_T20_WC_A_v_SL_02-24_Mooney_%2801%29_%28cropped%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Beth_Mooney",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Mooney and Alyssa Healy shared an opening partnership of 115 against India in the final at the Melbourne Cricket Ground. Australia won the match, and Mooney was named player of the tournament.",
+      "references": [
+        {
+          "label": "Beth Mooney · biography",
+          "url": "https://en.wikipedia.org/wiki/Beth_Mooney"
+        }
+      ]
+    },
+    {
+      "id": "ricky-ponting",
+      "name": "Ricky Ponting",
+      "poses": [
+        "art/ricky-ponting-card.webp"
+      ],
+      "hero": "art/ricky-ponting.webp",
+      "description": "An Australian captain who scored 140 not out in a men's World Cup final.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ricky_Ponting_helmet.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Ricky_Ponting_helmet.jpg",
+      "credit": "YellowMonkey/Blnguyen",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Ricky_Ponting",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Ponting hit eight sixes against India in the 2003 final. Australia also won the 2007 World Cup under his captaincy, completing both tournaments without a defeat.",
+      "references": [
+        {
+          "label": "Ricky Ponting · biography",
+          "url": "https://en.wikipedia.org/wiki/Ricky_Ponting"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-ricky-ponting"
+        }
+      ]
+    },
+    {
+      "id": "suzie-bates",
+      "name": "Suzie Bates",
+      "poses": [
+        "art/suzie-bates-card.webp"
+      ],
+      "hero": "art/suzie-bates.webp",
+      "description": "A New Zealand opening batter and an Olympic basketball player.",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_ICC_W_T20_WC_NZ_v_SL_02-22_Bates_(01).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2f/2020_ICC_W_T20_WC_NZ_v_SL_02-22_Bates_%2801%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Suzie_Bates",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Bates played basketball for New Zealand at the 2008 Beijing Olympics. She helped the White Ferns win the 2024 Women's T20 World Cup, scoring 32 in the final against South Africa.",
+      "references": [
+        {
+          "label": "Suzie Bates · biography",
+          "url": "https://en.wikipedia.org/wiki/Suzie_Bates"
+        },
+        {
+          "label": "ICC · 2024 T20 World Cup final",
+          "url": "https://www.icc-cricket.com/media-releases/kerr-shines-as-new-zealand-win-their-first-ever-icc-women-s-t20-world-cup-x7488"
+        }
+      ]
+    },
+    {
+      "id": "pat-cummins",
+      "name": "Pat Cummins",
+      "poses": [
+        "art/pat-cummins-card.webp"
+      ],
+      "hero": "art/pat-cummins.webp",
+      "description": "A fast bowler who captained Australia to the 2023 men's Cricket World Cup title.",
+      "source": "https://commons.wikimedia.org/wiki/File:RSA_vs_AUS_Day_1-47_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/15/RSA_vs_AUS_Day_1-47_%28cropped%29.jpg",
+      "credit": "EGilham",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Pat_Cummins",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Cummins took six wickets in the second innings of his Test debut against South Africa at age 18. In 2023 he also led Australia to victory in the World Test Championship final.",
+      "references": [
+        {
+          "label": "Pat Cummins · biography",
+          "url": "https://en.wikipedia.org/wiki/Pat_Cummins"
+        },
+        {
+          "label": "ICC · 2023 Cricket World Cup final",
+          "url": "https://www.icc-cricket.com/tournaments/cricketworldcup/news/australia-great-lauds-head-cummins-after-dominant-world-cup-triumph"
+        }
+      ]
+    },
+    {
+      "id": "amelia-kerr",
+      "name": "Amelia Kerr",
+      "poses": [
+        "art/amelia-kerr-card.webp"
+      ],
+      "hero": "art/amelia-kerr.webp",
+      "description": "A New Zealand all-rounder who scored 232 not out in a one-day international at age 17.",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_ICC_W_T20_WC_NZ_v_SL_02-22_A_Kerr_(01).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/2020_ICC_W_T20_WC_NZ_v_SL_02-22_A_Kerr_%2801%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Amelia_Kerr",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Kerr made her double century against Ireland in 2018 and took five wickets in the same match. She was player of the match in the 2024 T20 World Cup final.",
+      "references": [
+        {
+          "label": "Amelia Kerr · biography",
+          "url": "https://en.wikipedia.org/wiki/Amelia_Kerr"
+        },
+        {
+          "label": "ICC · 2024 T20 World Cup final",
+          "url": "https://www.icc-cricket.com/media-releases/kerr-shines-as-new-zealand-win-their-first-ever-icc-women-s-t20-world-cup-x7488"
+        }
+      ]
+    },
+    {
+      "id": "kane-williamson",
+      "name": "Kane Williamson",
+      "poses": [
+        "art/kane-williamson-card.webp"
+      ],
+      "hero": "art/kane-williamson.webp",
+      "description": "A New Zealand batter who captained his country to the first World Test Championship title.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kane_Williamson_(9685855697).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Kane_Williamson_%289685855697%29.jpg",
+      "credit": "Dave Morton",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Kane_Williamson",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Williamson scored a hundred on his Test debut against India. In 2021 he made an unbeaten half-century in the final as New Zealand chased down 139 to beat India.",
+      "references": [
+        {
+          "label": "Kane Williamson · biography",
+          "url": "https://en.wikipedia.org/wiki/Kane_Williamson"
+        },
+        {
+          "label": "ICC · 2021 World Test Championship final",
+          "url": "https://www.icc-cricket.com/media-releases/williamson-and-taylor-steer-new-zealand-to-historic-victory"
+        }
+      ]
+    },
+    {
+      "id": "hayley-matthews",
+      "name": "Hayley Matthews",
+      "poses": [
+        "art/hayley-matthews-card.webp"
+      ],
+      "hero": "art/hayley-matthews.webp",
+      "description": "A West Indies all-rounder who scored 66 in a T20 World Cup final at age 18.",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_ICC_W_T20_WC_WI_v_T_02-22_Matthews_(01).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/03/2020_ICC_W_T20_WC_WI_v_T_02-22_Matthews_%2801%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Hayley_Matthews",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Matthews was player of the match when the West Indies beat Australia in the 2016 final. She also bowls off-spin and has captained the West Indies.",
+      "references": [
+        {
+          "label": "Hayley Matthews · biography",
+          "url": "https://en.wikipedia.org/wiki/Hayley_Matthews"
+        },
+        {
+          "label": "ICC · 2016 T20 World Cup final",
+          "url": "https://www.icc-cricket.com/news/eight-years-on-west-indies-great-still-gets-goosebumps-recalling-t20-world-cup-victory"
+        }
+      ]
+    },
+    {
+      "id": "muttiah-muralitharan",
+      "name": "Muttiah Muralitharan",
+      "poses": [
+        "art/muttiah-muralitharan-card.webp"
+      ],
+      "hero": "art/muttiah-muralitharan.webp",
+      "description": "The Sri Lankan spinner who took 800 Test wickets.",
+      "source": "https://commons.wikimedia.org/wiki/File:Murali.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Murali.jpg",
+      "credit": "RaeA / Rae Allen Original uploader was Chulaww at en.wikipedia . Later version(s) were uploaded by Muchness , Tonked! , YellowMonkey at en.wikipedia .",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Muralitharan helped Sri Lanka win the 1996 Cricket World Cup. In his final Test, he claimed wicket number 800 when India's Pragyan Ojha was caught at slip.",
+      "references": [
+        {
+          "label": "Muttiah Muralitharan · biography",
+          "url": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-muttiah-muralitharan"
+        }
+      ]
+    },
+    {
+      "id": "nat-sciver-brunt",
+      "name": "Nat Sciver-Brunt",
+      "poses": [
+        "art/nat-sciver-brunt-card.webp"
+      ],
+      "hero": "art/nat-sciver-brunt.webp",
+      "description": "An England all-rounder who made an unbeaten 148 in a World Cup final.",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_ICC_W_T20_WC_E_v_SA_02-23_Sciver_(05).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5d/2020_ICC_W_T20_WC_E_v_SA_02-23_Sciver_%2805%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Nat_Sciver-Brunt",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Sciver-Brunt's 148 came against Australia in the 2022 Women's Cricket World Cup final. She has also taken a T20 international hat-trick for England, dismissing three batters with consecutive balls.",
+      "references": [
+        {
+          "label": "Nat Sciver-Brunt · biography",
+          "url": "https://en.wikipedia.org/wiki/Nat_Sciver-Brunt"
+        },
+        {
+          "label": "ICC · 2022 World Cup final",
+          "url": "https://www.icc-cricket.com/news/australia-win-icc-womens-cricket-world-cup-2022-with-special-victory-over-england"
+        }
+      ]
+    },
+    {
+      "id": "jasprit-bumrah",
+      "name": "Jasprit Bumrah",
+      "poses": [
+        "art/jasprit-bumrah-card.webp"
+      ],
+      "hero": "art/jasprit-bumrah.webp",
+      "description": "An Indian fast bowler named player of the tournament at the 2024 men's T20 World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:Jasprit_Bumrah_(2).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Jasprit_Bumrah_%282%29.jpg",
+      "credit": "CRICKETNEXT",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Jasprit_Bumrah",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Bumrah took 15 wickets in India's unbeaten campaign. In the final against South Africa he took two wickets while giving away 18 runs in four overs.",
+      "references": [
+        {
+          "label": "Jasprit Bumrah · biography",
+          "url": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        },
+        {
+          "label": "ICC · 2024 World Cup awards",
+          "url": "https://www.icc-cricket.com/media-releases/icc-awards-2024-bumrah-crowned-icc-men-s-cricketer-of-the-year"
+        }
+      ]
+    },
+    {
+      "id": "ashleigh-gardner",
+      "name": "Ashleigh Gardner",
+      "poses": [
+        "art/ashleigh-gardner-card.webp"
+      ],
+      "hero": "art/ashleigh-gardner.webp",
+      "description": "An Australian all-rounder who took eight wickets in one innings of an Ashes Test.",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_ICC_W_T20_WC_A_v_SL_02-24_Gardner_(02)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/2020_ICC_W_T20_WC_A_v_SL_02-24_Gardner_%2802%29_%28cropped%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Ashleigh_Gardner",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Gardner took 8 for 66 against England at Trent Bridge in 2023 and 12 wickets in the match. She also helped Australia win gold at the 2022 Commonwealth Games.",
+      "references": [
+        {
+          "label": "Ashleigh Gardner · biography",
+          "url": "https://en.wikipedia.org/wiki/Ashleigh_Gardner"
+        },
+        {
+          "label": "ICC · 2023 Ashes Test",
+          "url": "https://www.icc-cricket.com/news/gardners-ground-breaking-blitz-seals-australia-victory-as-records-tumble-in-womens-ashes-test"
+        }
+      ]
+    },
+    {
+      "id": "ab-de-villiers",
+      "name": "AB de Villiers",
+      "poses": [
+        "art/ab-de-villiers-card.webp"
+      ],
+      "hero": "art/ab-de-villiers.webp",
+      "description": "A South African batter who hit a 31-ball one-day international century.",
+      "source": "https://commons.wikimedia.org/wiki/File:AB_de_Villiers_2.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/AB_de_Villiers_2.jpg",
+      "credit": "paddynapper",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/AB_de_Villiers",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "De Villiers reached his hundred against West Indies in Johannesburg in 2015. He finished with 149 runs from 44 balls, including 16 sixes.",
+      "references": [
+        {
+          "label": "AB de Villiers · biography",
+          "url": "https://en.wikipedia.org/wiki/AB_de_Villiers"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-ab-de-villiers"
+        }
+      ]
+    },
+    {
+      "id": "heather-knight",
+      "name": "Heather Knight",
+      "poses": [
+        "art/heather-knight-card.webp"
+      ],
+      "hero": "art/heather-knight.webp",
+      "description": "An England captain who won the 2017 Women's Cricket World Cup at Lord's.",
+      "source": "https://commons.wikimedia.org/wiki/File:2019%E2%80%9320_WBBL_PS_v_HH_19-11-30_Knight_(01).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ae/2019%E2%80%9320_WBBL_PS_v_HH_19-11-30_Knight_%2801%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Heather_Knight",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Knight led England to a nine-run win over India in the final. In the 2022 Women's Ashes Test in Canberra, she scored 168 not out in England's first innings.",
+      "references": [
+        {
+          "label": "Heather Knight · biography",
+          "url": "https://en.wikipedia.org/wiki/Heather_Knight"
+        }
+      ]
+    },
+    {
+      "id": "kumar-sangakkara",
+      "name": "Kumar Sangakkara",
+      "poses": [
+        "art/kumar-sangakkara-card.webp"
+      ],
+      "hero": "art/kumar-sangakkara.webp",
+      "description": "A Sri Lankan wicketkeeper-batter who struck four consecutive centuries at one World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kumar_Sangakkara_bat_in_hand.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Kumar_Sangakkara_bat_in_hand.JPG",
+      "credit": "Amal316",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Kumar_Sangakkara",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Sangakkara scored hundreds against Bangladesh, England, Australia and Scotland at the 2015 World Cup. He also helped Sri Lanka win the 2014 men's T20 World Cup.",
+      "references": [
+        {
+          "label": "Kumar Sangakkara · biography",
+          "url": "https://en.wikipedia.org/wiki/Kumar_Sangakkara"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-kumar-sangakkara"
+        }
+      ]
+    },
+    {
+      "id": "laura-wolvaardt",
+      "name": "Laura Wolvaardt",
+      "poses": [
+        "art/laura-wolvaardt-card.webp"
+      ],
+      "hero": "art/laura-wolvaardt.webp",
+      "description": "A South African opener who captained her country to the 2024 Women's T20 World Cup final.",
+      "source": "https://commons.wikimedia.org/wiki/File:2021%E2%80%9322_WBBL_PS_v_AS_21-10-30_Wolvaardt_(01).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/2021%E2%80%9322_WBBL_PS_v_AS_21-10-30_Wolvaardt_%2801%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Laura_Wolvaardt",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Wolvaardt scored 59 against Australia in the 2023 final. In 2024 she led the tournament in runs and took South Africa to another final.",
+      "references": [
+        {
+          "label": "Laura Wolvaardt · biography",
+          "url": "https://en.wikipedia.org/wiki/Laura_Wolvaardt"
+        },
+        {
+          "label": "ICC · 2024 T20 World Cup final",
+          "url": "https://www.icc-cricket.com/media-releases/kerr-shines-as-new-zealand-win-their-first-ever-icc-women-s-t20-world-cup-x7488"
+        }
+      ]
+    },
+    {
+      "id": "rashid-khan",
+      "name": "Rashid Khan",
+      "poses": [
+        "art/rashid-khan-card.webp"
+      ],
+      "hero": "art/rashid-khan.webp",
+      "description": "An Afghan leg-spinner who captained his country to a men's T20 World Cup semi-final.",
+      "source": "https://commons.wikimedia.org/wiki/File:Rashid_Khan_celebrating.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Rashid_Khan_celebrating.jpg",
+      "credit": "Afghanistan Cricket Board",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Rashid_Khan",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Rashid took four wickets as Afghanistan beat Bangladesh to reach the last four in 2024. Earlier in the tournament, he took four wickets in a win over New Zealand.",
+      "references": [
+        {
+          "label": "Rashid Khan · biography",
+          "url": "https://en.wikipedia.org/wiki/Rashid_Khan"
+        }
+      ]
+    },
+    {
+      "id": "stafanie-taylor",
+      "name": "Stafanie Taylor",
+      "poses": [
+        "art/stafanie-taylor-card.webp"
+      ],
+      "hero": "art/stafanie-taylor.webp",
+      "description": "A West Indies all-rounder who captained her side to its first Women's T20 World Cup title.",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_ICC_W_T20_WC_WI_v_T_02-22_Taylor_(01).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cd/2020_ICC_W_T20_WC_WI_v_T_02-22_Taylor_%2801%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Stafanie_Taylor",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Taylor scored 59 in the final against Australia in 2016. She and Hayley Matthews shared an opening stand of 120 as West Indies chased 149 to win.",
+      "references": [
+        {
+          "label": "Stafanie Taylor · biography",
+          "url": "https://en.wikipedia.org/wiki/Stafanie_Taylor"
+        },
+        {
+          "label": "ICC · 2016 T20 World Cup final",
+          "url": "https://www.icc-cricket.com/news/eight-years-on-west-indies-great-still-gets-goosebumps-recalling-t20-world-cup-victory"
+        }
+      ]
+    },
+    {
+      "id": "ben-stokes",
+      "name": "Ben Stokes",
+      "poses": [
+        "art/ben-stokes-card.webp"
+      ],
+      "hero": "art/ben-stokes.webp",
+      "description": "An England all-rounder who scored 135 not out in a one-wicket Ashes victory.",
+      "source": "https://commons.wikimedia.org/wiki/File:3_14_Captain_Ben_(cropped)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/3_14_Captain_Ben_%28cropped%29_%28cropped%29.jpg",
+      "credit": "Dave Morton",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Ben_Stokes",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "England were nine wickets down at Headingley in 2019 when Stokes and Jack Leach added the final 76 runs needed to beat Australia. Stokes had earlier made an unbeaten 84 in England's World Cup final win.",
+      "references": [
+        {
+          "label": "Ben Stokes · biography",
+          "url": "https://en.wikipedia.org/wiki/Ben_Stokes"
+        }
+      ]
+    },
+    {
+      "id": "jhulan-goswami",
+      "name": "Jhulan Goswami",
+      "poses": [
+        "art/jhulan-goswami-card.webp"
+      ],
+      "hero": "art/jhulan-goswami.webp",
+      "description": "An Indian fast bowler who took 255 wickets in women's one-day internationals.",
+      "source": "https://commons.wikimedia.org/wiki/File:Jhulan_Goswami_(10_March_2009,_Sydney).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/33/Jhulan_Goswami_%2810_March_2009%2C_Sydney%29.jpg",
+      "credit": "paddynapper",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Jhulan_Goswami",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Goswami played in five Women's Cricket World Cups. She was named ICC Women's Cricketer of the Year in 2007 after rising to international prominence as a pace bowler.",
+      "references": [
+        {
+          "label": "Jhulan Goswami · biography",
+          "url": "https://en.wikipedia.org/wiki/Jhulan_Goswami"
+        }
+      ]
+    },
+    {
+      "id": "chris-gayle",
+      "name": "Chris Gayle",
+      "poses": [
+        "art/chris-gayle-card.webp"
+      ],
+      "hero": "art/chris-gayle.webp",
+      "description": "The West Indies opener who scored the first double century in a men's World Cup match.",
+      "source": "https://commons.wikimedia.org/wiki/File:Chris_Gayle,_2010_(1).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Chris_Gayle%2C_2010_%281%29.jpg",
+      "credit": "paddynapper",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Chris_Gayle",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Gayle made 215 against Zimbabwe at the 2015 World Cup. In a 2013 IPL match for Royal Challengers Bangalore, he hit 175 not out from 66 balls.",
+      "references": [
+        {
+          "label": "Chris Gayle · biography",
+          "url": "https://en.wikipedia.org/wiki/Chris_Gayle"
+        }
+      ]
+    },
+    {
+      "id": "jemimah-rodrigues",
+      "name": "Jemimah Rodrigues",
+      "poses": [
+        "art/jemimah-rodrigues-card.webp"
+      ],
+      "hero": "art/jemimah-rodrigues.webp",
+      "description": "An Indian batter who hit 127 not out to reach the 2025 Women's World Cup final.",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_ICC_W_T20_WC_I_v_B_02-24_Rodrigues_(01)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/2020_ICC_W_T20_WC_I_v_B_02-24_Rodrigues_%2801%29_%28cropped%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Jemimah_Rodrigues",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Rodrigues and captain Harmanpreet Kaur shared a stand of 167 in the semi-final against Australia. India chased down a target of 339 and went on to lift the trophy.",
+      "references": [
+        {
+          "label": "Jemimah Rodrigues · biography",
+          "url": "https://en.wikipedia.org/wiki/Jemimah_Rodrigues"
+        },
+        {
+          "label": "ICC · 2025 World Cup semi-final",
+          "url": "https://www.icc-cricket.com/media-releases/awesome-rodrigues-leads-india-to-icc-women-s-cricket-world-cup-2025-final"
+        }
+      ]
+    },
+    {
+      "id": "kapil-dev",
+      "name": "Kapil Dev",
+      "poses": [
+        "art/kapil-dev-card.webp"
+      ],
+      "hero": "art/kapil-dev.webp",
+      "description": "An Indian all-rounder who captained his country to its first men's Cricket World Cup title.",
+      "source": "https://commons.wikimedia.org/wiki/File:Kapil_Dev_at_Equation_sports_auction_(3x4_cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/88/Kapil_Dev_at_Equation_sports_auction_%283x4_cropped%29.jpg",
+      "credit": "Bollywood Hungama",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Kapil_Dev",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Kapil scored 175 not out against Zimbabwe in the 1983 tournament after India slipped to 17 for five. In the final he took the catch that dismissed Viv Richards.",
+      "references": [
+        {
+          "label": "Kapil Dev · biography",
+          "url": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-kapil-dev"
+        }
+      ]
+    },
+    {
+      "id": "marizanne-kapp",
+      "name": "Marizanne Kapp",
+      "poses": [
+        "art/marizanne-kapp-card.webp"
+      ],
+      "hero": "art/marizanne-kapp.webp",
+      "description": "A South African all-rounder who took five wickets against England in a World Cup match.",
+      "source": "https://commons.wikimedia.org/wiki/File:Marizanne_Kapp_2017%E2%80%9318_WNCL_NSWB_v_ACTM_17-11-26_Kapp_portrait_(01).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Marizanne_Kapp_2017%E2%80%9318_WNCL_NSWB_v_ACTM_17-11-26_Kapp_portrait_%2801%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Marizanne_Kapp",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Kapp took 5 for 45 in the 2022 Women's World Cup group stage. She later scored 150 in a Test against England at Taunton that year.",
+      "references": [
+        {
+          "label": "Marizanne Kapp · biography",
+          "url": "https://en.wikipedia.org/wiki/Marizanne_Kapp"
+        }
+      ]
+    },
+    {
+      "id": "jacques-kallis",
+      "name": "Jacques Kallis",
+      "poses": [
+        "art/jacques-kallis-card.webp"
+      ],
+      "hero": "art/jacques-kallis.webp",
+      "description": "A South African all-rounder who scored over 13,000 Test runs and took 292 Test wickets.",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacques_Kallis_6.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Jacques_Kallis_6.jpg",
+      "credit": "Kolkata Knight Riders - Official",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Jacques_Kallis",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Kallis could bat high in the order and bowl fast-medium. In his final Test, against India at Durban, he scored 115 in South Africa's first innings.",
+      "references": [
+        {
+          "label": "Jacques Kallis · biography",
+          "url": "https://en.wikipedia.org/wiki/Jacques_Kallis"
+        }
+      ]
+    },
+    {
+      "id": "chamari-athapaththu",
+      "name": "Chamari Athapaththu",
+      "poses": [
+        "art/chamari-athapaththu-card.webp"
+      ],
+      "hero": "art/chamari-athapaththu.webp",
+      "description": "A Sri Lanka captain who scored 178 not out against Australia at a World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_ICC_W_T20_WC_NZ_v_SL_02-22_Atapattu_(09).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/2020_ICC_W_T20_WC_NZ_v_SL_02-22_Atapattu_%2809%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Chamari_Athapaththu",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Athapaththu's unbeaten 178 came from 143 balls at Bristol in 2017. In 2024 she led Sri Lanka to its first Women's Asia Cup title.",
+      "references": [
+        {
+          "label": "Chamari Athapaththu · biography",
+          "url": "https://en.wikipedia.org/wiki/Chamari_Athapaththu"
+        },
+        {
+          "label": "ICC · 2017 World Cup match",
+          "url": "https://www.icc-cricket.com/news/lanning-trumps-athapaththu-heroics"
+        }
+      ]
+    },
+    {
+      "id": "rohit-sharma",
+      "name": "Rohit Sharma",
+      "poses": [
+        "art/rohit-sharma-card.webp"
+      ],
+      "hero": "art/rohit-sharma.webp",
+      "description": "An Indian opener who scored 264 in a single one-day international innings.",
+      "source": "https://commons.wikimedia.org/wiki/File:Rohit_Sharma_Batting.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/98/Rohit_Sharma_Batting.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Rohit_Sharma",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Sharma scored his 264 against Sri Lanka at Eden Gardens in 2014. He made three double-centuries in one-day internationals and captained India to the 2024 men's T20 World Cup title.",
+      "references": [
+        {
+          "label": "Rohit Sharma · biography",
+          "url": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        },
+        {
+          "label": "ICC · ODI batting record",
+          "url": "https://www.icc-cricket.com/news/rohit-sharmas-odi-dominance-in-numbers"
+        }
+      ]
+    },
+    {
+      "id": "shafali-verma",
+      "name": "Shafali Verma",
+      "poses": [
+        "art/shafali-verma-card.webp"
+      ],
+      "hero": "art/shafali-verma.webp",
+      "description": "An Indian opener who scored 205 in a Test against South Africa.",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_ICC_W_T20_WC_I_v_B_02-24_Verma_(01).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e7/2020_ICC_W_T20_WC_I_v_B_02-24_Verma_%2801%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Shafali_Verma",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Verma made that double century in Chennai in 2024. She also captained India to victory in the inaugural Women's Under-19 T20 World Cup in 2023.",
+      "references": [
+        {
+          "label": "Shafali Verma · biography",
+          "url": "https://en.wikipedia.org/wiki/Shafali_Verma"
+        },
+        {
+          "label": "ICC · 2025 World Cup Team of the Tournament",
+          "url": "https://www.icc-cricket.com/tournaments/womens-cricket-worldcup-2025/news/icc-women-s-cricket-world-cup-team-of-the-tournament-revealed"
+        }
+      ]
+    },
+    {
+      "id": "joe-root",
+      "name": "Joe Root",
+      "poses": [
+        "art/joe-root-card.webp"
+      ],
+      "hero": "art/joe-root.webp",
+      "description": "An England batter who scored 218 in his 100th Test match.",
+      "source": "https://commons.wikimedia.org/wiki/File:2_05_Root_hundred.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5f/2_05_Root_hundred.jpg",
+      "credit": "Dave Morton",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Joe_Root",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Root reached his double century against India in Chennai in 2021. In the 2019 men's World Cup, he scored centuries against Pakistan and the West Indies as England went on to win the tournament.",
+      "references": [
+        {
+          "label": "Joe Root · biography",
+          "url": "https://en.wikipedia.org/wiki/Joe_Root"
+        }
+      ]
+    },
+    {
+      "id": "sarah-taylor",
+      "name": "Sarah Taylor",
+      "poses": [
+        "art/sarah-taylor-card.webp"
+      ],
+      "hero": "art/sarah-taylor.webp",
+      "description": "An England wicketkeeper who helped win the 2017 Women's Cricket World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sarah_Taylor.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Sarah_Taylor.jpg",
+      "credit": "paddynapper",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Sarah_Taylor_%28cricketer%29",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Taylor scored 54 in the semi-final chase against South Africa. She was also on the England team that won both the Women's World Cup and World Twenty20 in 2009.",
+      "references": [
+        {
+          "label": "Sarah Taylor · biography",
+          "url": "https://en.wikipedia.org/wiki/Sarah_Taylor_%28cricketer%29"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-sarah-taylor"
+        }
+      ]
+    },
+    {
+      "id": "adam-gilchrist",
+      "name": "Adam Gilchrist",
+      "poses": [
+        "art/adam-gilchrist-card.webp"
+      ],
+      "hero": "art/adam-gilchrist.webp",
+      "description": "An Australian wicketkeeper-batter who scored 149 in the 2007 World Cup final.",
+      "source": "https://commons.wikimedia.org/wiki/File:Adam_Gilchrist_of_Australia_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Adam_Gilchrist_of_Australia_%28cropped%29.jpg",
+      "credit": "Luton Anderson",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Adam_Gilchrist",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Gilchrist hit eight sixes in his innings against Sri Lanka. He also played in Australia's winning men's World Cup teams in 1999 and 2003.",
+      "references": [
+        {
+          "label": "Adam Gilchrist · biography",
+          "url": "https://en.wikipedia.org/wiki/Adam_Gilchrist"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-adam-gilchrist"
+        }
+      ]
+    },
+    {
+      "id": "sana-mir",
+      "name": "Sana Mir",
+      "poses": [
+        "art/sana-mir-card.webp"
+      ],
+      "hero": "art/sana-mir.webp",
+      "description": "A Pakistan off-spinner who took 151 wickets in one-day internationals.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sana_Mir_Portrait.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Sana_Mir_Portrait.jpg",
+      "credit": "Pakistan_Womens_Cricket_Team_(1).jpg : paddynapper derivative work: Bigforrap ( talk )",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Sana_Mir",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Mir captained Pakistan to Asian Games gold in 2010 and 2014. She was the first Pakistani woman to top the ICC one-day international bowling rankings.",
+      "references": [
+        {
+          "label": "Sana Mir · biography",
+          "url": "https://en.wikipedia.org/wiki/Sana_Mir"
+        },
+        {
+          "label": "ICC · Hall of Fame profile",
+          "url": "https://www.icc-cricket.com/hall-of-fame/hall-of-famers/hall-of-famer-sana-mir"
+        }
+      ]
+    },
+    {
+      "id": "shakib-al-hasan",
+      "name": "Shakib Al Hasan",
+      "poses": [
+        "art/shakib-al-hasan-card.webp"
+      ],
+      "hero": "art/shakib-al-hasan.webp",
+      "description": "A Bangladesh all-rounder who scored 606 runs and took 11 wickets at one World Cup.",
+      "source": "https://commons.wikimedia.org/wiki/File:Shakib_Al_Hasan_(4)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Shakib_Al_Hasan_%284%29_%28cropped%29.jpg",
+      "credit": "Nurunnaby Chowdhury (Hasive)",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Shakib_Al_Hasan",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Shakib was the first player to combine 600 runs with 10 wickets at a single men's World Cup, in 2019. Against Afghanistan he scored 51 and took five wickets in the same game.",
+      "references": [
+        {
+          "label": "Shakib Al Hasan · biography",
+          "url": "https://en.wikipedia.org/wiki/Shakib_Al_Hasan"
+        }
+      ]
+    },
+    {
+      "id": "deepti-sharma",
+      "name": "Deepti Sharma",
+      "poses": [
+        "art/deepti-sharma-card.webp"
+      ],
+      "hero": "art/deepti-sharma.webp",
+      "description": "An Indian all-rounder who hit 188 in a one-day international.",
+      "source": "https://commons.wikimedia.org/wiki/File:2020_ICC_W_T20_WC_I_v_B_02-24_Sharma_(01).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/33/2020_ICC_W_T20_WC_I_v_B_02-24_Sharma_%2801%29.jpg",
+      "credit": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Deepti_Sharma",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Sharma and Punam Raut shared a 320-run opening stand against Ireland in 2017. Sharma also bowls off-spin and took nine wickets in India's 2023 Test win over England.",
+      "references": [
+        {
+          "label": "Deepti Sharma · biography",
+          "url": "https://en.wikipedia.org/wiki/Deepti_Sharma"
+        },
+        {
+          "label": "ICC · 2025 World Cup Team of the Tournament",
+          "url": "https://www.icc-cricket.com/tournaments/womens-cricket-worldcup-2025/news/icc-women-s-cricket-world-cup-team-of-the-tournament-revealed"
+        }
+      ]
+    },
+    {
+      "id": "travis-head",
+      "name": "Travis Head",
+      "poses": [
+        "art/travis-head-card.webp"
+      ],
+      "hero": "art/travis-head.webp",
+      "description": "An Australian batter who scored 137 in the 2023 men's Cricket World Cup final.",
+      "source": "https://commons.wikimedia.org/wiki/File:RSA_vs_AUS_Day_3-Travis_Head-1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/RSA_vs_AUS_Day_3-Travis_Head-1.jpg",
+      "credit": "EGilham",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Travis_Head",
+      "changes": "Resized for the hero and cropped for the character card.",
+      "about": "Head also caught India's captain Rohit Sharma in that match. Earlier in 2023, he scored 163 in Australia's World Test Championship final win over India.",
+      "references": [
+        {
+          "label": "Travis Head · biography",
+          "url": "https://en.wikipedia.org/wiki/Travis_Head"
+        },
+        {
+          "label": "ICC · 2023 Cricket World Cup final",
+          "url": "https://www.icc-cricket.com/tournaments/cricketworldcup/news/australia-great-lauds-head-cummins-after-dominant-world-cup-triumph"
+        }
+      ]
+    }
+  ]
+}
