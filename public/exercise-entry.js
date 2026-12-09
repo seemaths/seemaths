@@ -135,6 +135,7 @@ async function openExercise(pin, validatedExercise) {
     for (const [key,value] of Object.entries(exercise.recipe)) if (key !== 'stages' && value != null) url.searchParams.set(key,value);
     url.searchParams.set('assignment', exercise.id);
     globalThis.seemathsExercisePath = exerciseBase + pin;
+    globalThis.seemathsResolvedExercise = exercise;
     history.replaceState(null, '', url);
     root.className = ''; root.textContent = '';
     await import('/student-player.js?v=20');

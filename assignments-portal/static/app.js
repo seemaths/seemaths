@@ -326,6 +326,7 @@ async function dashboard(id) {
   const arcade=assignment.recipe.player==="arcade";
   root.innerHTML = `<div class="dashboard-heading"><p class="assignment-reference-tag" aria-label="Exercise ${ref(assignment.reference)}">${ref(assignment.reference)}</p><div class="dashboard-topic"><h1>${escape(assignment.title || topicLabel(assignment.recipe.topic))}</h1>${shareButton(assignment)}</div><div class="heading-meta"><span>${questionCount(assignment.recipe)}</span><span>${assignment.recipe.mode === "exam" ? "Exam" : "Practice"}</span><span>Levels ${assignment.recipe.levelMin}–${assignment.recipe.levelMax}</span><span>Expires ${expiryDate(assignment.expiresAt)}</span><button class="quiet refresh-progress" id="refresh" aria-label="Refresh progress" title="Refresh progress">${reloadIcon}</button>${arcade?legend:''}</div></div>
   <section class="panel students-panel${arcade?' arcade-progress':''}" aria-label="Student progress"><div id="students"></div></section>
+  <fieldset class="panel no-progress-panel" hidden><legend>No progress yet</legend><div id="no-progress-students"></div></fieldset>
   <div class="dashboard-footer"><div class="actions"><button class="secondary" id="export-results">Download results</button><button class="danger" id="delete-assignment">Delete</button></div></div><p class="error-text" id="dashboard-error" role="alert"></p>`;
   let latest = assignment,
     busy = false;
@@ -334,8 +335,23 @@ async function dashboard(id) {
   function render(data) {
     const focusedView=document.activeElement?.closest('.history-control button')?.dataset;
     latest = data;
-    document.querySelector("#students").innerHTML = data.students.length
-      ? `<div class="student-progress-list">${data.students.map(s => {
+    const withProgress = [];
+    const withoutProgress = [];
+    for (const student of data.students) {
+      const hasProgress = student.answers.some(answer =>
+        answer.correct === true ||
+        (arcade && (Object.keys(answer.levels || {}).length > 0 || answer.bonusStreak))
+      );
+      (hasProgress ? withProgress : withoutProgress).push(student);
+    }
+    const noProgressPanel = document.querySelector(".no-progress-panel");
+    noProgressPanel.hidden = withoutProgress.length === 0;
+    document.querySelector("#no-progress-students").textContent =
+      withoutProgress.map(student => student.number).join(", ");
+    const students = document.querySelector("#students");
+    students.closest(".students-panel").hidden = data.students.length > 0 && withProgress.length === 0;
+    students.innerHTML = withProgress.length
+      ? `<div class="student-progress-list">${withProgress.map(s => {
           if (arcade) {
             const table=tableStudents.has(s.id);
             return `<div class="student-progress-row"><div class="student-history-id"><span class="student-number">${studentNumber(s.number)}</span>${historyViewControl(s,table)}</div><div class="student-history-content"><div class="student-progress-dots" aria-label="Stage progress" ${table?'hidden':''}>${stageBars(data.recipe,s,escape)}</div>${table?stageBars(data.recipe,s,escape,true):''}</div></div>`;

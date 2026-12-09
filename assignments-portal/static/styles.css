@@ -553,6 +553,20 @@ select {
   padding: 0;
   overflow: hidden;
 }
+.no-progress-panel {
+  min-inline-size: 0;
+  margin: 16px 0 0;
+  padding: 8px 24px 14px;
+}
+.no-progress-panel legend {
+  margin-inline: auto;
+  padding-inline: 8px;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+#no-progress-students {
+  overflow-wrap: anywhere;
+}
 .students-toolbar {
   padding: 22px 24px;
   display: flex;
