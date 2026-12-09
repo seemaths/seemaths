@@ -1,11 +1,24 @@
-body.assignment-arcade{--arcade-image-radius:4px;margin:0;background:#14152b;color:#f7f8ff}
+body.assignment-arcade{
+  --arcade-image-radius:8px;
+  --arcade-portrait-radius:12px;
+  --arcade-hero-radius:clamp(16px,2vw,24px);
+  margin:0;
+  background:#14152b;
+  color:#f7f8ff;
+}
 
 /* Round the artwork without rounding the surrounding game controls. */
 body.assignment-arcade img,
-.assignment-arcade .profile-feature img,
-.assignment-arcade .home-fight-banner.arena,
-.assignment-arcade .home-fight-banner .character-preview{
+.assignment-arcade .profile-feature img{
   border-radius:var(--arcade-image-radius);
+}
+.assignment-arcade .home-fight-banner.arena,
+.assignment-arcade .home-fight-banner > :is(.profile-image,.fighter-gif){
+  border-radius:var(--arcade-hero-radius);
+}
+.assignment-arcade .home-fight-banner :is(.character-preview,.character-preview img),
+.assignment-arcade .profile-feature :is(.character-thumbnail img,.profile-portrait){
+  border-radius:var(--arcade-portrait-radius);
 }
 .assignment-arcade .profile-feature:not(.catalogue-cover) .profile-image,
 .assignment-arcade .catalogue-cover[data-skin="human-body"] .profile-image,
