@@ -38,7 +38,10 @@ function entry(message = '') {
       image.alt = '';
       await image.decode();
       if (!heading.isConnected) return;
-      heading.after(image);
+      const art = document.createElement('div');
+      art.className = 'exercise-hero-frame';
+      art.append(image);
+      heading.after(art);
       if (cover?.source) {
         const credit = document.createElement('a');
         credit.className = 'exercise-hero-credit';
@@ -46,7 +49,7 @@ function entry(message = '') {
         credit.target = '_blank';
         credit.rel = 'noopener noreferrer';
         credit.textContent = [cover.credit, cover.license, cover.changes].filter(Boolean).join(' ');
-        image.after(credit);
+        art.after(credit);
       }
     }).catch(() => {});
   }
