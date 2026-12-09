@@ -45,6 +45,7 @@ class Recipe(StrictModel):
         'street-fighter', 'shrek', 'paths-of-wisdom', 'festivals-of-light',
         'barbie', 'kpop', 'jurassic-park', 'scientists',
         'basketball', 'soccer', 'cricket', 'tennis', 'swimming',
+        'space', 'human-body', 'women-who-led', 'women-who-invented', 'wildlife-explorers',
     ]] = None
     questionOrder: Optional[Literal['sequential', 'any']] = None
     stages: Optional[list[ArcadeStage]] = Field(default=None, min_length=1, max_length=99)

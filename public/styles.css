@@ -256,7 +256,7 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 @media(max-width:850px){#start-again{top:auto;bottom:calc(100% + 2px);padding:3px 7px;font-size:12px}}
 #arcade-skins{grid-column:2;grid-row:1;justify-self:center;display:grid;grid-template-columns:repeat(8,42px);gap:24px 6px;min-width:0;border:0;margin:0;padding:0}
 #arcade-skins[inert]{display:none}
-#arcade-skins .sports-skin img{object-position:center}
+#arcade-skins .cover-skin img{object-position:center}
 #arcade-skins label{position:relative;display:grid;place-items:center;cursor:pointer}
 #arcade-skins input{position:absolute;opacity:0}
 #arcade-skins img{width:42px;height:42px;object-fit:cover;object-position:top;border:2px solid #d2dade;border-radius:50%;background:#f4f6f8}
@@ -268,10 +268,10 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
   #arcade-skins{grid-column:1}
   .activity-controls .actions #open-activity{grid-column:2}
 }
-@media(max-width:650px){#arcade-skins{grid-template-columns:repeat(5,42px)}}
+@media(min-width:881px){#arcade-skins{grid-template-columns:repeat(9,42px)}}
+@media(max-width:650px){#arcade-skins{grid-template-columns:repeat(6,42px)}}
 @media(max-width:470px){
   .activity-controls .actions:has(#arcade-skins:not([inert])){grid-template-columns:minmax(0,1fr);row-gap:16px}
   .activity-controls .actions:has(#arcade-skins:not([inert])) #open-activity{grid-column:1;grid-row:2;justify-self:center}
-  #arcade-skins{grid-template-columns:repeat(7,42px);gap:20px 4px}
+  #arcade-skins{gap:20px 4px}
 }
-@media(max-width:350px){#arcade-skins{grid-template-columns:repeat(6,42px)}}

@@ -1,0 +1,951 @@
+{
+  "iconCredit": {
+    "source": "https://commons.wikimedia.org/wiki/File:Carina_Nebula_Complex_(1532284_-_50-Cropped).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Carina_Nebula_Complex_%281532284_-_50-Cropped%29.jpg",
+    "credit": "Image: NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+    "license": "Public domain",
+    "licenseURL": "",
+    "changes": "Resized for the theme cover and displayed as a cropped skin icon in the picker."
+  },
+  "characters": [
+    {
+      "id": "mercury",
+      "name": "Mercury",
+      "poses": [
+        "art/mercury-card.webp"
+      ],
+      "hero": "art/mercury.webp",
+      "description": "A rocky planet with an enormous range of temperatures.",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg",
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State University/Carnegie Institution of Washington",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Mercury",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Mercury is the planet nearest the Sun. Its surface preserves craters because its atmosphere is too thin to provide much protection from impacts.",
+      "references": [
+        {
+          "label": "Mercury · reference",
+          "url": "https://en.wikipedia.org/wiki/Mercury"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/mercury/"
+        }
+      ]
+    },
+    {
+      "id": "venus",
+      "name": "Venus",
+      "poses": [
+        "art/venus-card.webp"
+      ],
+      "hero": "art/venus.webp",
+      "description": "Clouds hide the hottest planet in the Solar System.",
+      "source": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/08/Venus_from_Mariner_10.jpg",
+      "credit": "NASA/JPL-Caltech",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Venus",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Venus has a thick atmosphere that traps heat. Radar can see through its clouds and map the mountains, volcanoes, and plains underneath.",
+      "references": [
+        {
+          "label": "Venus · reference",
+          "url": "https://en.wikipedia.org/wiki/Venus"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/venus/"
+        }
+      ]
+    },
+    {
+      "id": "earth",
+      "name": "Earth",
+      "poses": [
+        "art/earth-card.webp"
+      ],
+      "hero": "art/earth.webp",
+      "description": "Our home has oceans, an atmosphere, and life.",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg",
+      "credit": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Earth",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Images from orbit show that water covers most of Earth’s surface. Clouds, oceans, and land help move heat around the planet.",
+      "references": [
+        {
+          "label": "Earth · reference",
+          "url": "https://en.wikipedia.org/wiki/Earth"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/earth/"
+        }
+      ]
+    },
+    {
+      "id": "mars",
+      "name": "Mars",
+      "poses": [
+        "art/mars-card.webp"
+      ],
+      "hero": "art/mars.webp",
+      "description": "Iron minerals give Mars its rusty colour.",
+      "source": "https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png",
+      "credit": "Kevin Gill from Los Angeles, CA, United States",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Mars",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Rovers photograph, drill, and examine Martian rocks. Some rocks preserve evidence of ancient rivers and lakes.",
+      "references": [
+        {
+          "label": "Mars · reference",
+          "url": "https://en.wikipedia.org/wiki/Mars"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/mars/"
+        }
+      ]
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "poses": [
+        "art/jupiter-card.webp"
+      ],
+      "hero": "art/jupiter.webp",
+      "description": "The largest planet has a long-lived giant storm.",
+      "source": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter_OPAL_2024.png",
+      "credit": "NASA/STSCI (S.T.A.R.S)",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Jupiter",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The Great Red Spot is a storm in Jupiter’s atmosphere. Bands of clouds stream around the planet in different directions.",
+      "references": [
+        {
+          "label": "Jupiter · reference",
+          "url": "https://en.wikipedia.org/wiki/Jupiter"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/jupiter/"
+        }
+      ]
+    },
+    {
+      "id": "saturn",
+      "name": "Saturn",
+      "poses": [
+        "art/saturn-card.webp"
+      ],
+      "hero": "art/saturn.webp",
+      "description": "Countless pieces of ice and rock make up its rings.",
+      "source": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png",
+      "credit": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Saturn",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Saturn’s rings look almost solid from a distance. A closer look reveals gaps and bands, some shaped by the gravity of nearby moons.",
+      "references": [
+        {
+          "label": "Saturn · reference",
+          "url": "https://en.wikipedia.org/wiki/Saturn"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/saturn/"
+        }
+      ]
+    },
+    {
+      "id": "uranus",
+      "name": "Uranus",
+      "poses": [
+        "art/uranus-card.webp"
+      ],
+      "hero": "art/uranus.webp",
+      "description": "This ice giant spins tipped far onto its side.",
+      "source": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/69/Uranus_Voyager2_color_calibrated.png",
+      "credit": "Ardenau4",
+      "license": "CC0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Uranus",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Uranus is tipped so far that its poles take turns pointing almost directly at the Sun. Methane in its atmosphere helps give it a blue-green colour.",
+      "references": [
+        {
+          "label": "Uranus · reference",
+          "url": "https://en.wikipedia.org/wiki/Uranus"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/uranus/"
+        }
+      ]
+    },
+    {
+      "id": "neptune",
+      "name": "Neptune",
+      "poses": [
+        "art/neptune-card.webp"
+      ],
+      "hero": "art/neptune.webp",
+      "description": "The most distant major planet has fierce winds.",
+      "source": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Neptune_Voyager2_color_calibrated.png",
+      "credit": "NASA / Voyager 2 / PDS / OPUS / Ardenau4",
+      "license": "CC0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Neptune",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Neptune is cold and far from the Sun, yet its atmosphere is active. Telescopes and spacecraft have seen bright clouds and dark storms there.",
+      "references": [
+        {
+          "label": "Neptune · reference",
+          "url": "https://en.wikipedia.org/wiki/Neptune"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/neptune/"
+        }
+      ]
+    },
+    {
+      "id": "pluto",
+      "name": "Pluto",
+      "poses": [
+        "art/pluto-card.webp"
+      ],
+      "hero": "art/pluto.webp",
+      "description": "A spacecraft photographed a heart-shaped region on this dwarf planet.",
+      "source": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Pluto_in_True_Color_-_High-Res.png",
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Pluto",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "New Horizons flew past Pluto in 2015. The bright heart includes a broad plain of frozen nitrogen.",
+      "references": [
+        {
+          "label": "Pluto · reference",
+          "url": "https://en.wikipedia.org/wiki/Pluto"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/dwarf-planets/pluto/"
+        }
+      ]
+    },
+    {
+      "id": "moon",
+      "name": "Moon",
+      "poses": [
+        "art/moon-card.webp"
+      ],
+      "hero": "art/moon.webp",
+      "description": "Earth’s companion changes its apparent shape through the month.",
+      "source": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg",
+      "credit": "Gregory H. Revera",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Moon",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "One half of the Moon is illuminated by the Sun at almost any moment. As the Moon orbits Earth, we see changing amounts of that lit half.",
+      "references": [
+        {
+          "label": "Moon · reference",
+          "url": "https://en.wikipedia.org/wiki/Moon"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/moon/"
+        }
+      ]
+    },
+    {
+      "id": "phobos",
+      "name": "Phobos",
+      "poses": [
+        "art/phobos-card.webp"
+      ],
+      "hero": "art/phobos.webp",
+      "description": "This small moon circles Mars very close to the planet.",
+      "source": "https://commons.wikimedia.org/wiki/File:Phobos_colour_2008.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Phobos_colour_2008.jpg",
+      "credit": "NASA / JPL-Caltech / University of Arizona",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Phobos",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Phobos has an irregular shape and a large impact crater called Stickney. It goes around Mars faster than Mars spins once.",
+      "references": [
+        {
+          "label": "Phobos · reference",
+          "url": "https://en.wikipedia.org/wiki/Phobos"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/mars/moons/phobos/"
+        }
+      ]
+    },
+    {
+      "id": "io",
+      "name": "Io",
+      "poses": [
+        "art/io-card.webp"
+      ],
+      "hero": "art/io.webp",
+      "description": "Jupiter’s moon Io is dotted with active volcanoes.",
+      "source": "https://commons.wikimedia.org/wiki/File:Io_highest_resolution_natural_color.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/07/Io_highest_resolution_natural_color.png",
+      "credit": "NASA",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Io_%28moon%29",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Jupiter and neighbouring moons tug on Io, flexing its rocky interior. That continual flexing helps supply heat to its volcanoes.",
+      "references": [
+        {
+          "label": "Io · reference",
+          "url": "https://en.wikipedia.org/wiki/Io_%28moon%29"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/jupiter/moons/io/"
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "name": "Europa",
+      "poses": [
+        "art/europa-card.webp"
+      ],
+      "hero": "art/europa.webp",
+      "description": "A global ocean may sit beneath Europa’s ice.",
+      "source": "https://commons.wikimedia.org/wiki/File:Europa_-_Perijove_45_(cropped).png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Europa_-_Perijove_45_%28cropped%29.png",
+      "credit": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Europa_%28moon%29",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Europa’s surface is crossed by dark lines and ridges. Evidence from spacecraft suggests liquid water lies deep beneath the ice.",
+      "references": [
+        {
+          "label": "Europa · reference",
+          "url": "https://en.wikipedia.org/wiki/Europa_%28moon%29"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/jupiter/moons/europa/"
+        }
+      ]
+    },
+    {
+      "id": "ganymede",
+      "name": "Ganymede",
+      "poses": [
+        "art/ganymede-card.webp"
+      ],
+      "hero": "art/ganymede.webp",
+      "description": "The Solar System’s largest moon is bigger than Mercury.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ganymede_-_Perijove_34_Composite.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/21/Ganymede_-_Perijove_34_Composite.png",
+      "credit": "NASA/JPL-Caltech/SwRI/MSSS/ Kevin M. Gill",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Ganymede_%28moon%29",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Ganymede orbits Jupiter and has its own magnetic field. Some of its icy surface is old and cratered, while other areas are covered in grooves.",
+      "references": [
+        {
+          "label": "Ganymede · reference",
+          "url": "https://en.wikipedia.org/wiki/Ganymede_%28moon%29"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/jupiter/moons/ganymede/"
+        }
+      ]
+    },
+    {
+      "id": "titan",
+      "name": "Titan",
+      "poses": [
+        "art/titan-card.webp"
+      ],
+      "hero": "art/titan.webp",
+      "description": "Saturn’s largest moon has lakes made of methane and ethane.",
+      "source": "https://commons.wikimedia.org/wiki/File:Titan_in_true_color_by_Kevin_M._Gill.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Titan_in_true_color_by_Kevin_M._Gill.jpg",
+      "credit": "NASA/JPL-Caltech/SSI/Kevin M. Gill",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Titan_%28moon%29",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Titan is so cold that some substances that are gases on Earth can pool as liquids. A thick, hazy atmosphere makes much of its surface hard to see in ordinary light.",
+      "references": [
+        {
+          "label": "Titan · reference",
+          "url": "https://en.wikipedia.org/wiki/Titan_%28moon%29"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/saturn/moons/titan/"
+        }
+      ]
+    },
+    {
+      "id": "enceladus",
+      "name": "Enceladus",
+      "poses": [
+        "art/enceladus-card.webp"
+      ],
+      "hero": "art/enceladus.webp",
+      "description": "Plumes of icy material erupt from cracks in this moon.",
+      "source": "https://commons.wikimedia.org/wiki/File:PIA17202_-_Approaching_Enceladus.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/83/PIA17202_-_Approaching_Enceladus.jpg",
+      "credit": "National Aeronautics and Space Administration (NASA) / Jet Propulsion Laboratory (JPL)",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Enceladus",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The Cassini spacecraft found material escaping near Enceladus’s south pole. Flying through those plumes let scientists sample material from beneath the icy surface.",
+      "references": [
+        {
+          "label": "Enceladus · reference",
+          "url": "https://en.wikipedia.org/wiki/Enceladus"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/saturn/moons/enceladus/"
+        }
+      ]
+    },
+    {
+      "id": "triton",
+      "name": "Triton",
+      "poses": [
+        "art/triton-card.webp"
+      ],
+      "hero": "art/triton.webp",
+      "description": "Neptune’s largest moon orbits backwards relative to the planet’s spin.",
+      "source": "https://commons.wikimedia.org/wiki/File:Triton-usgs23-with-frame.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/98/Triton-usgs23-with-frame.jpg",
+      "credit": "Michael T. Bland, U.S. Geological Survey (USGS)",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Triton_%28moon%29",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Most large moons orbit the same way their planet rotates. Triton’s opposite direction is one clue that Neptune may have captured it long ago.",
+      "references": [
+        {
+          "label": "Triton · reference",
+          "url": "https://en.wikipedia.org/wiki/Triton_%28moon%29"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/neptune/moons/triton/"
+        }
+      ]
+    },
+    {
+      "id": "ceres",
+      "name": "Ceres",
+      "poses": [
+        "art/ceres-card.webp"
+      ],
+      "hero": "art/ceres.webp",
+      "description": "The largest object in the main asteroid belt is a dwarf planet.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ceres_-_RC3_-_Haulani_Crater_(22381131691)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ceres_-_RC3_-_Haulani_Crater_%2822381131691%29_%28cropped%29.jpg",
+      "credit": "Justin Cowart",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Ceres_%28dwarf_planet%29",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Ceres orbits between Mars and Jupiter. The Dawn spacecraft found bright deposits made largely of salts inside one of its craters.",
+      "references": [
+        {
+          "label": "Ceres · reference",
+          "url": "https://en.wikipedia.org/wiki/Ceres_%28dwarf_planet%29"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/dwarf-planets/ceres/"
+        }
+      ]
+    },
+    {
+      "id": "vesta",
+      "name": "Vesta",
+      "poses": [
+        "art/vesta-card.webp"
+      ],
+      "hero": "art/vesta.webp",
+      "description": "A giant impact carved a basin near this asteroid’s south pole.",
+      "source": "https://commons.wikimedia.org/wiki/File:Vesta_in_natural_color.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/51/Vesta_in_natural_color.jpg",
+      "credit": "NASA / JPL / MPS / DLR / IDA / Björn Jónsson",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/4_Vesta",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The Dawn spacecraft mapped Vesta before going on to Ceres. Some rocky meteorites found on Earth are thought to be pieces of Vesta.",
+      "references": [
+        {
+          "label": "Vesta · reference",
+          "url": "https://en.wikipedia.org/wiki/4_Vesta"
+        }
+      ]
+    },
+    {
+      "id": "bennu",
+      "name": "Bennu",
+      "poses": [
+        "art/bennu-card.webp"
+      ],
+      "hero": "art/bennu.webp",
+      "description": "A spacecraft brought pieces of this asteroid back to Earth.",
+      "source": "https://commons.wikimedia.org/wiki/File:Bennu_mosaic_OSIRIS-REx_(square).png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Bennu_mosaic_OSIRIS-REx_%28square%29.png",
+      "credit": "NASA/Goddard/University of Arizona",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/101955_Bennu",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "OSIRIS-REx collected material from Bennu and returned it in a capsule. Scientists can now study grains from a known asteroid in a laboratory.",
+      "references": [
+        {
+          "label": "Bennu · reference",
+          "url": "https://en.wikipedia.org/wiki/101955_Bennu"
+        },
+        {
+          "label": "NASA mission",
+          "url": "https://science.nasa.gov/mission/osiris-rex/"
+        }
+      ]
+    },
+    {
+      "id": "halleys-comet",
+      "name": "Halley’s Comet",
+      "poses": [
+        "art/halleys-comet-card.webp"
+      ],
+      "hero": "art/halleys-comet.webp",
+      "description": "This comet returns to the inner Solar System about every 76 years.",
+      "source": "https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lspn_comet_halley.jpg",
+      "credit": "NASA/W. Liller",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Halley%27s_Comet",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Heat from the Sun frees gas and dust from the comet’s icy nucleus. The bright cloud and growing tails make a visiting comet easier to see.",
+      "references": [
+        {
+          "label": "Halley’s Comet · reference",
+          "url": "https://en.wikipedia.org/wiki/Halley%27s_Comet"
+        }
+      ]
+    },
+    {
+      "id": "rosettas-comet",
+      "name": "Rosetta’s Comet",
+      "poses": [
+        "art/rosettas-comet-card.webp"
+      ],
+      "hero": "art/rosettas-comet.webp",
+      "description": "Rosetta followed this two-lobed comet around the Sun.",
+      "source": "https://commons.wikimedia.org/wiki/File:Comet_67P_True_color.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Comet_67P_True_color.jpg",
+      "credit": "ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA – CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/67P/Churyumov%E2%80%93Gerasimenko",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Its two lobes are joined by a narrow neck. Rosetta carried a small lander and watched the comet become more active as it approached the Sun.",
+      "references": [
+        {
+          "label": "Rosetta’s Comet · reference",
+          "url": "https://en.wikipedia.org/wiki/67P/Churyumov%E2%80%93Gerasimenko"
+        }
+      ]
+    },
+    {
+      "id": "sun",
+      "name": "Sun",
+      "poses": [
+        "art/sun-card.webp"
+      ],
+      "hero": "art/sun.webp",
+      "description": "Our nearest star lights and warms Earth.",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/83/The_Sun_in_white_light.jpg",
+      "credit": "Matúš Motlo",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Sun",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The Sun is powered by nuclear fusion in its core. Its light takes about eight minutes to reach Earth.",
+      "references": [
+        {
+          "label": "Sun · reference",
+          "url": "https://en.wikipedia.org/wiki/Sun"
+        },
+        {
+          "label": "NASA Solar System Exploration",
+          "url": "https://science.nasa.gov/sun/"
+        }
+      ]
+    },
+    {
+      "id": "sirius",
+      "name": "Sirius",
+      "poses": [
+        "art/sirius-card.webp"
+      ],
+      "hero": "art/sirius.webp",
+      "description": "Sirius is the brightest star in our night sky.",
+      "source": "https://commons.wikimedia.org/wiki/File:Canis_Major_constellation_map.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/af/Canis_Major_constellation_map.svg",
+      "credit": "Canis_major_constellation_map.png : Torsten Bronger . derivative work: Kxx ( talk )",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "biography": "https://en.wikipedia.org/wiki/Sirius",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "It is part of the constellation Canis Major. Sirius also has a faint companion, the white dwarf Sirius B.",
+      "references": [
+        {
+          "label": "Sirius · reference",
+          "url": "https://en.wikipedia.org/wiki/Sirius"
+        }
+      ]
+    },
+    {
+      "id": "betelgeuse",
+      "name": "Betelgeuse",
+      "poses": [
+        "art/betelgeuse-card.webp"
+      ],
+      "hero": "art/betelgeuse.webp",
+      "description": "A red supergiant marks one of Orion’s shoulders.",
+      "source": "https://commons.wikimedia.org/wiki/File:Orion_constellation_map.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Orion_constellation_map.svg",
+      "credit": "Orion_constellation_map.png : Torsten Bronger derivative work: Kxx ( talk )",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "biography": "https://en.wikipedia.org/wiki/Betelgeuse",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Betelgeuse is a much larger star than the Sun, and its brightness changes. Its distinctive reddish colour can help you find it near Orion’s Belt.",
+      "references": [
+        {
+          "label": "Betelgeuse · reference",
+          "url": "https://en.wikipedia.org/wiki/Betelgeuse"
+        }
+      ]
+    },
+    {
+      "id": "proxima-centauri",
+      "name": "Proxima Centauri",
+      "poses": [
+        "art/proxima-centauri-card.webp"
+      ],
+      "hero": "art/proxima-centauri.webp",
+      "description": "The nearest star beyond the Sun is a small red dwarf.",
+      "source": "https://commons.wikimedia.org/wiki/File:New_shot_of_Proxima_Centauri,_our_nearest_neighbour.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/95/New_shot_of_Proxima_Centauri%2C_our_nearest_neighbour.jpg",
+      "credit": "ESA/Hubble",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Proxima_Centauri",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Proxima Centauri is part of the Alpha Centauri system. Even light takes more than four years to travel from it to Earth.",
+      "references": [
+        {
+          "label": "Proxima Centauri · reference",
+          "url": "https://en.wikipedia.org/wiki/Proxima_Centauri"
+        }
+      ]
+    },
+    {
+      "id": "orion",
+      "name": "Orion",
+      "poses": [
+        "art/orion-card.webp"
+      ],
+      "hero": "art/orion.webp",
+      "description": "Three bright stars in a row form Orion’s Belt.",
+      "source": "https://commons.wikimedia.org/wiki/File:Orion_IAU.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Orion_IAU.svg",
+      "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Orion_%28constellation%29",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The belt is an easy starting point for finding the rest of the constellation. Below the belt on many charts is Orion’s Sword, where the Orion Nebula lies.",
+      "references": [
+        {
+          "label": "Orion · reference",
+          "url": "https://en.wikipedia.org/wiki/Orion_%28constellation%29"
+        },
+        {
+          "label": "International Astronomical Union",
+          "url": "https://iauarchive.eso.org/public/themes/constellations/"
+        }
+      ]
+    },
+    {
+      "id": "southern-cross",
+      "name": "Southern Cross",
+      "poses": [
+        "art/southern-cross-card.webp"
+      ],
+      "hero": "art/southern-cross.webp",
+      "description": "The Southern Cross is a small, recognisable pattern in southern skies.",
+      "source": "https://commons.wikimedia.org/wiki/File:Crux_IAU.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Crux_IAU.svg",
+      "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Crux",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Its four most prominent stars form a cross. Two nearby bright stars, Alpha and Beta Centauri, can help you find it.",
+      "references": [
+        {
+          "label": "Southern Cross · reference",
+          "url": "https://en.wikipedia.org/wiki/Crux"
+        },
+        {
+          "label": "International Astronomical Union",
+          "url": "https://iauarchive.eso.org/public/themes/constellations/"
+        }
+      ]
+    },
+    {
+      "id": "scorpius",
+      "name": "Scorpius",
+      "poses": [
+        "art/scorpius-card.webp"
+      ],
+      "hero": "art/scorpius.webp",
+      "description": "A curved tail makes this constellation easy to recognise.",
+      "source": "https://commons.wikimedia.org/wiki/File:Scorpius_IAU.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/38/Scorpius_IAU.svg",
+      "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Scorpius",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Find reddish Antares near the scorpion’s body, then follow the curve of stars towards its stinger.",
+      "references": [
+        {
+          "label": "Scorpius · reference",
+          "url": "https://en.wikipedia.org/wiki/Scorpius"
+        }
+      ]
+    },
+    {
+      "id": "ursa-major",
+      "name": "Ursa Major",
+      "poses": [
+        "art/ursa-major-card.webp"
+      ],
+      "hero": "art/ursa-major.webp",
+      "description": "The Big Dipper forms part of this northern constellation.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ursa_Major_IAU.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/13/Ursa_Major_IAU.svg",
+      "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Ursa_Major",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The dipper is an asterism, a familiar pattern inside the larger constellation of the Great Bear. Two of its stars point roughly toward Polaris.",
+      "references": [
+        {
+          "label": "Ursa Major · reference",
+          "url": "https://en.wikipedia.org/wiki/Ursa_Major"
+        }
+      ]
+    },
+    {
+      "id": "canis-major",
+      "name": "Canis Major",
+      "poses": [
+        "art/canis-major-card.webp"
+      ],
+      "hero": "art/canis-major.webp",
+      "description": "This constellation includes the bright star Sirius.",
+      "source": "https://commons.wikimedia.org/wiki/File:Canis_Major_IAU.svg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/be/Canis_Major_IAU.svg",
+      "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Canis_Major",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The Latin name means Greater Dog. Sirius is often easy to find by following the line of Orion’s Belt in its direction.",
+      "references": [
+        {
+          "label": "Canis Major · reference",
+          "url": "https://en.wikipedia.org/wiki/Canis_Major"
+        }
+      ]
+    },
+    {
+      "id": "orion-nebula",
+      "name": "Orion Nebula",
+      "poses": [
+        "art/orion-nebula-card.webp"
+      ],
+      "hero": "art/orion-nebula.webp",
+      "description": "Stars are forming in this glowing cloud of gas and dust.",
+      "source": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg",
+      "credit": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Orion_Nebula",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "A nebula is a cloud in space. In the Orion Nebula, young stars light up the surrounding gas and alter the shape of the cloud.",
+      "references": [
+        {
+          "label": "Orion Nebula · reference",
+          "url": "https://en.wikipedia.org/wiki/Orion_Nebula"
+        }
+      ]
+    },
+    {
+      "id": "crab-nebula",
+      "name": "Crab Nebula",
+      "poses": [
+        "art/crab-nebula-card.webp"
+      ],
+      "hero": "art/crab-nebula.webp",
+      "description": "The Crab Nebula is debris from an exploded star.",
+      "source": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/Crab_Nebula.jpg",
+      "credit": "NASA , ESA , J. Hester and A. Loll (Arizona State University)",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Crab_Nebula",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Observers recorded a bright new object in 1054. Today a rapidly spinning neutron star, or pulsar, sits inside the expanding debris.",
+      "references": [
+        {
+          "label": "Crab Nebula · reference",
+          "url": "https://en.wikipedia.org/wiki/Crab_Nebula"
+        }
+      ]
+    },
+    {
+      "id": "carina-nebula",
+      "name": "Carina Nebula",
+      "poses": [
+        "art/carina-nebula-card.webp"
+      ],
+      "hero": "art/carina-nebula.webp",
+      "description": "Young stars light up towering clouds in the Carina Nebula.",
+      "source": "https://commons.wikimedia.org/wiki/File:Carina_Nebula_Complex_(1532284_-_50-Cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Carina_Nebula_Complex_%281532284_-_50-Cropped%29.jpg",
+      "credit": "Image: NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Carina_Nebula",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Telescopes reveal hills and ridges shaped by radiation and winds from hot, massive stars. Some of the youngest stars are hidden in dusty regions.",
+      "references": [
+        {
+          "label": "Carina Nebula · reference",
+          "url": "https://en.wikipedia.org/wiki/Carina_Nebula"
+        }
+      ]
+    },
+    {
+      "id": "andromeda-galaxy",
+      "name": "Andromeda Galaxy",
+      "poses": [
+        "art/andromeda-galaxy-card.webp"
+      ],
+      "hero": "art/andromeda-galaxy.webp",
+      "description": "The Milky Way’s large neighbour contains vast numbers of stars.",
+      "source": "https://commons.wikimedia.org/wiki/File:M31-Andromede-16-09-2023-Hamois.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/M31-Andromede-16-09-2023-Hamois.jpg",
+      "credit": "I, Luc Viatour",
+      "license": "CC BY-SA 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
+      "biography": "https://en.wikipedia.org/wiki/Andromeda_Galaxy",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "Andromeda has a spiral structure. Under dark skies its bright central region can appear as a faint smudge to the unaided eye.",
+      "references": [
+        {
+          "label": "Andromeda Galaxy · reference",
+          "url": "https://en.wikipedia.org/wiki/Andromeda_Galaxy"
+        }
+      ]
+    },
+    {
+      "id": "sombrero-galaxy",
+      "name": "Sombrero Galaxy",
+      "poses": [
+        "art/sombrero-galaxy-card.webp"
+      ],
+      "hero": "art/sombrero-galaxy.webp",
+      "description": "A dark dust lane makes this galaxy resemble a wide-brimmed hat.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sombrero_Galaxy_(heic2506a).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Sombrero_Galaxy_%28heic2506a%29.jpg",
+      "credit": "ESA/Hubble",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Sombrero_Galaxy",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "We see the galaxy’s disk at a shallow angle. Its bright centre and sharply outlined dust lane make it easy to recognise in telescope images.",
+      "references": [
+        {
+          "label": "Sombrero Galaxy · reference",
+          "url": "https://en.wikipedia.org/wiki/Sombrero_Galaxy"
+        }
+      ]
+    },
+    {
+      "id": "pleiades",
+      "name": "Pleiades",
+      "poses": [
+        "art/pleiades-card.webp"
+      ],
+      "hero": "art/pleiades.webp",
+      "description": "The Seven Sisters are a cluster of young stars.",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Pleiades_Epsilon-180ED_extender_1.5x_ASI2600MC_Pro.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/The_Pleiades_Epsilon-180ED_extender_1.5x_ASI2600MC_Pro.png",
+      "credit": "Yaumgui24",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Pleiades",
+      "changes": "Resized for the hero and fitted within the card.",
+      "about": "The Pleiades really are a group of nearby stars in space. This is different from a constellation, where stars can look close together while lying at very different distances.",
+      "references": [
+        {
+          "label": "Pleiades · reference",
+          "url": "https://en.wikipedia.org/wiki/Pleiades"
+        }
+      ]
+    }
+  ]
+}

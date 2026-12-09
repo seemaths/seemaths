@@ -7,6 +7,14 @@ export const sportsSkins = Object.freeze({
   swimming:'Swimming',
 });
 
+export const discoverySkins = Object.freeze({
+  'space':'Space',
+  'human-body':'Human Body',
+  'women-who-led':'Women Who Led',
+  'women-who-invented':'Women Who Invented',
+  'wildlife-explorers':'Wildlife Explorers',
+});
+
 export const illustratedSkins = Object.freeze({
   'paths-of-wisdom':'Paths of Wisdom',
   'festivals-of-light':'Festivals of Light',
@@ -15,6 +23,7 @@ export const illustratedSkins = Object.freeze({
   'jurassic-park':'Jurassic Park',
   scientists:'Scientists',
   ...sportsSkins,
+  ...discoverySkins,
 });
 
 export function validSkin(id) {

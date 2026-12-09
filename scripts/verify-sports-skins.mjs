@@ -1,13 +1,14 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
-import {sportsSkins} from '../public/assignment-arcade/skins.js';
+import {discoverySkins,illustratedSkins,sportsSkins} from '../public/assignment-arcade/skins.js';
 
 const origin = new URL(process.env.PROOF_ORIGIN || 'http://127.0.0.1:18981');
 if (!['localhost','127.0.0.1'].includes(origin.hostname)) throw Error('Use a local assignments fixture.');
 const browser = await chromium.launch({channel:'chrome',headless:true});
 const errors = [];
 try {
-  for (const [skin,title] of Object.entries(sportsSkins)) {
+  const themes = process.argv.includes("--discovery") ? discoverySkins : sportsSkins;
+  for (const [skin,title] of Object.entries(themes)) {
     const context = await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
     try {
       const builder = await context.newPage();
@@ -17,7 +18,7 @@ try {
       await builder.getByRole('button',{name:'Practice',exact:true}).click();
       await builder.getByRole('radio',{name:'Arcade',exact:true}).check();
       const picker = builder.locator('#arcade-skins');
-      assert.equal(await picker.getByRole('radio').count(),13);
+      assert.equal(await picker.getByRole('radio').count(),Object.keys(illustratedSkins).length+2);
       await picker.locator('img').evaluateAll(images=>Promise.all(images.map(image=>image.decode())));
       for (const width of [320,390,1280]) {
         await builder.setViewportSize({width,height:844});
@@ -30,8 +31,8 @@ try {
       await picker.getByRole('radio',{name:title,exact:true}).check();
       await builder.getByRole('button',{name:'Generate Exercise',exact:true}).click();
       const frame = builder.frameLocator('#preview-player iframe');
-      await frame.locator('.sport-cover .profile-image').evaluate(image=>image.decode());
-      assert.equal(await frame.locator('.sport-cover h2').textContent(),title);
+      await frame.locator('.catalogue-cover .profile-image').evaluate(image=>image.decode());
+      assert.equal(await frame.locator('.catalogue-cover h2').textContent(),title);
       const published = builder.waitForResponse(response=>response.request().method()==='PUT'&&/\/api\/assignments\/[^/]+\/publish$/.test(new URL(response.url()).pathname));
       await builder.getByRole('button',{name:'Share with students',exact:true}).click();
       const response = await published;
@@ -43,7 +44,7 @@ try {
       student.on('pageerror',error=>errors.push(error.message));
       const entry = new URL('/'+exercise.reference+'?player=arcade',origin);
       await student.goto(entry.href);
-      const cover = student.locator('.sport-cover');
+      const cover = student.locator('.catalogue-cover');
       await cover.locator('.profile-image').evaluate(image=>image.decode());
       assert.equal(await cover.locator('h2').textContent(),title);
       assert.equal(await cover.locator('.profile-image').getAttribute('src'),new URL('/assignment-arcade/skins/'+skin+'/icon.webp',origin).href);
@@ -66,7 +67,7 @@ try {
       for (const athlete of [athletes.last(),athletes.first()]) {
         const name = await athlete.getAttribute('aria-label');
         await athlete.click();
-        const profile = student.locator('.sports-profile');
+        const profile = student.locator('.catalogue-profile');
         assert.equal(await profile.locator('h2').textContent(),name);
         await profile.locator('.profile-image').evaluate(image=>image.decode());
         await profile.getByRole('button',{name:'About '+name,exact:true}).click();

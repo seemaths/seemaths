@@ -30,13 +30,14 @@
 .profile-references a{display:list-item;margin-left:1.25em}
 .profile-feature[data-skin="street-fighter"] .home-fight-banner.arena{height:auto;aspect-ratio:16/9}
 
-.sport-cover .profile-image{object-fit:cover}
-.sports-profile .character-thumbnail img{object-fit:cover;border-radius:5px}
-.sports-profile .character-thumbnail{height:105px}
-.sports-profile .character-thumbnail span{font-size:.75rem;white-space:normal}
-.sports-profile .character-thumbnail img{height:66px}
+.catalogue-cover .profile-image{object-fit:cover}
+.catalogue-cover[data-skin="human-body"] .profile-image{object-fit:contain}
+.catalogue-profile .character-thumbnail img{object-fit:cover;border-radius:5px}
+.catalogue-profile .character-thumbnail{height:105px}
+.catalogue-profile .character-thumbnail span{font-size:.75rem;white-space:normal}
+.catalogue-profile .character-thumbnail img{height:66px}
 @media(max-width:480px){
-  .sports-profile .character-sticker-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .sports-profile .character-thumbnail{height:91px}
-  .sports-profile .character-thumbnail img{height:54px}
+  .catalogue-profile .character-sticker-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .catalogue-profile .character-thumbnail{height:91px}
+  .catalogue-profile .character-thumbnail img{height:54px}
 }

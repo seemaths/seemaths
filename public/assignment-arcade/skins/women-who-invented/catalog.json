@@ -1,0 +1,861 @@
+{
+  "iconCredit": {
+    "source": "https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC_(full_resolution).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Two_women_operating_ENIAC_%28full_resolution%29.jpg",
+    "credit": "Unidentified U.S. Army photographer",
+    "license": "Public domain",
+    "licenseURL": "",
+    "changes": "Resized for the theme cover and displayed as a cropped skin icon in the picker."
+  },
+  "characters": [
+    {
+      "id": "hedy-lamarr",
+      "name": "Hedy Lamarr",
+      "poses": [
+        "art/hedy-lamarr-card.webp"
+      ],
+      "hero": "art/hedy-lamarr.webp",
+      "description": "She helped invent a way for radios to change frequencies in step.",
+      "source": "https://commons.wikimedia.org/wiki/File:Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/83/Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Hedy_Lamarr",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Lamarr and composer George Antheil patented a system that hopped between radio frequencies. Switching together was meant to make a control signal harder to jam.",
+      "references": [
+        {
+          "label": "Hedy Lamarr · reference",
+          "url": "https://en.wikipedia.org/wiki/Hedy_Lamarr"
+        },
+        {
+          "label": "Original patent · Secret communication system",
+          "url": "https://patents.google.com/patent/US2292387A/en"
+        }
+      ]
+    },
+    {
+      "id": "stephanie-kwolek",
+      "name": "Stephanie Kwolek",
+      "poses": [
+        "art/stephanie-kwolek-card.webp"
+      ],
+      "hero": "art/stephanie-kwolek.webp",
+      "description": "She discovered the material that became Kevlar.",
+      "source": "https://commons.wikimedia.org/wiki/File:Stephanie_Kwolek_1986.TIF",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Stephanie_Kwolek_1986.TIF",
+      "credit": "Science History Institute",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Stephanie_Kwolek",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Kwolek and her colleagues were looking for strong fibres. An unusual liquid made in the laboratory could be spun into a fibre that resisted stretching.",
+      "references": [
+        {
+          "label": "Stephanie Kwolek · reference",
+          "url": "https://en.wikipedia.org/wiki/Stephanie_Kwolek"
+        },
+        {
+          "label": "National Inventors Hall of Fame · Kevlar",
+          "url": "https://www.invent.org/inductees/stephanie-louise-kwolek"
+        }
+      ]
+    },
+    {
+      "id": "gladys-west",
+      "name": "Gladys West",
+      "poses": [
+        "art/gladys-west-card.webp"
+      ],
+      "hero": "art/gladys-west.webp",
+      "description": "Her mathematical models helped prepare the way for GPS.",
+      "source": "https://commons.wikimedia.org/wiki/File:181206-F-DT527-087_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/181206-F-DT527-087_%28cropped%29.jpg",
+      "credit": "Adrian Cadiz",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Gladys_West",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "West used satellite measurements and computers to model the shape of Earth. A precise model helps turn signals from navigation satellites into positions on the ground.",
+      "references": [
+        {
+          "label": "Gladys West · reference",
+          "url": "https://en.wikipedia.org/wiki/Gladys_West"
+        }
+      ]
+    },
+    {
+      "id": "grace-hopper",
+      "name": "Grace Hopper",
+      "poses": [
+        "art/grace-hopper-card.webp"
+      ],
+      "hero": "art/grace-hopper.webp",
+      "description": "She built an early tool for turning instructions into computer code.",
+      "source": "https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered)_head_and_shoulders_crop.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/98/Commodore_Grace_M._Hopper%2C_USN_%28covered%29_head_and_shoulders_crop.jpg",
+      "credit": "James S. Davis",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Grace_Hopper",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Hopper helped show that people could write instructions using words and symbols at a higher level. A compiler can translate those instructions for a computer.",
+      "references": [
+        {
+          "label": "Grace Hopper · reference",
+          "url": "https://en.wikipedia.org/wiki/Grace_Hopper"
+        }
+      ]
+    },
+    {
+      "id": "ellen-ochoa",
+      "name": "Ellen Ochoa",
+      "poses": [
+        "art/ellen-ochoa-card.webp"
+      ],
+      "hero": "art/ellen-ochoa.webp",
+      "description": "She helped patent optical methods for recognising patterns.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ellen_Ochoa.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ellen_Ochoa.jpg",
+      "credit": "NASA",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Ellen_Ochoa",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Before becoming an astronaut, Ochoa worked on using patterns of light to process information. She co-invented systems that could identify shapes or remove unwanted detail.",
+      "references": [
+        {
+          "label": "Ellen Ochoa · reference",
+          "url": "https://en.wikipedia.org/wiki/Ellen_Ochoa"
+        },
+        {
+          "label": "NASA",
+          "url": "https://www.nasa.gov/people/ellen-ochoa/"
+        }
+      ]
+    },
+    {
+      "id": "patricia-bath",
+      "name": "Patricia Bath",
+      "poses": [
+        "art/patricia-bath-card.webp"
+      ],
+      "hero": "art/patricia-bath.webp",
+      "description": "She patented a laser device related to cataract surgery.",
+      "source": "https://commons.wikimedia.org/wiki/File:Patriciabath.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/08/Patriciabath.jpg",
+      "credit": "National Library of Medicine",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Patricia_Bath",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Bath was an eye doctor. Her Laserphaco Probe used a laser to help break up and remove a clouded lens.",
+      "references": [
+        {
+          "label": "Patricia Bath · reference",
+          "url": "https://en.wikipedia.org/wiki/Patricia_Bath"
+        },
+        {
+          "label": "Original patent · Laserphaco probe",
+          "url": "https://patents.google.com/patent/US4744360A/en"
+        }
+      ]
+    },
+    {
+      "id": "ada-lovelace",
+      "name": "Ada Lovelace",
+      "poses": [
+        "art/ada-lovelace-card.webp"
+      ],
+      "hero": "art/ada-lovelace.webp",
+      "description": "She described how an early proposed computer could follow a sequence of steps.",
+      "source": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+      "credit": "Antoine Claudet",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Lovelace wrote notes about Charles Babbage’s Analytical Engine. One set of notes described a method the machine could use to calculate a number sequence.",
+      "references": [
+        {
+          "label": "Ada Lovelace · reference",
+          "url": "https://en.wikipedia.org/wiki/Ada_Lovelace"
+        }
+      ]
+    },
+    {
+      "id": "katherine-johnson",
+      "name": "Katherine Johnson",
+      "poses": [
+        "art/katherine-johnson-card.webp"
+      ],
+      "hero": "art/katherine-johnson.webp",
+      "description": "She calculated and checked flight paths for space missions.",
+      "source": "https://commons.wikimedia.org/wiki/File:Katherine_Johnson_1983.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Katherine_Johnson_1983.jpg",
+      "credit": "NASA",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Katherine_Johnson",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Johnson used mathematics to translate mission plans into trajectories. Before John Glenn’s orbital flight, she checked the results calculated by electronic computers.",
+      "references": [
+        {
+          "label": "Katherine Johnson · reference",
+          "url": "https://en.wikipedia.org/wiki/Katherine_Johnson"
+        },
+        {
+          "label": "NASA",
+          "url": "https://www.nasa.gov/people/katherine-johnson/"
+        }
+      ]
+    },
+    {
+      "id": "mary-jackson",
+      "name": "Mary Jackson",
+      "poses": [
+        "art/mary-jackson-card.webp"
+      ],
+      "hero": "art/mary-jackson.webp",
+      "description": "She tested how air moved around objects in a wind tunnel.",
+      "source": "https://commons.wikimedia.org/wiki/File:Mary_Jackson_1979_Portrait_(LRC-1979-B701_P_F002-07086).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Mary_Jackson_1979_Portrait_%28LRC-1979-B701_P_F002-07086%29.jpg",
+      "credit": "NASA Langley Research Center, Bob Nye",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Mary_Jackson_%28engineer%29",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Jackson became NASA’s first Black woman engineer. She worked with experiments that helped engineers understand airflow and improve aircraft design.",
+      "references": [
+        {
+          "label": "Mary Jackson · reference",
+          "url": "https://en.wikipedia.org/wiki/Mary_Jackson_%28engineer%29"
+        },
+        {
+          "label": "NASA · Mary Jackson",
+          "url": "https://www.nasa.gov/people/mary-w-jackson/"
+        }
+      ]
+    },
+    {
+      "id": "dorothy-vaughan",
+      "name": "Dorothy Vaughan",
+      "poses": [
+        "art/dorothy-vaughan-card.webp"
+      ],
+      "hero": "art/dorothy-vaughan.webp",
+      "description": "She led a team that moved from hand calculation to programming.",
+      "source": "https://commons.wikimedia.org/wiki/File:Dorothy_Vaughan_2.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/98/Dorothy_Vaughan_2.jpg",
+      "credit": "NASA on The Commons",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Dorothy_Vaughan",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Vaughan supervised mathematicians at the American aeronautics agency that became NASA. When electronic computers arrived, she learned FORTRAN and taught it to others.",
+      "references": [
+        {
+          "label": "Dorothy Vaughan · reference",
+          "url": "https://en.wikipedia.org/wiki/Dorothy_Vaughan"
+        }
+      ]
+    },
+    {
+      "id": "margaret-hamilton",
+      "name": "Margaret Hamilton",
+      "poses": [
+        "art/margaret-hamilton-card.webp"
+      ],
+      "hero": "art/margaret-hamilton.webp",
+      "description": "She led work on software used in the Apollo Moon missions.",
+      "source": "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_1995.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/68/Margaret_Hamilton_1995.jpg",
+      "credit": "Daphne Weld Nichols",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Margaret_Hamilton_%28software_engineer%29",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Hamilton and colleagues built programs that helped the spacecraft navigate. They designed the software to prioritise the most important tasks if it was overloaded.",
+      "references": [
+        {
+          "label": "Margaret Hamilton · reference",
+          "url": "https://en.wikipedia.org/wiki/Margaret_Hamilton_%28software_engineer%29"
+        }
+      ]
+    },
+    {
+      "id": "radia-perlman",
+      "name": "Radia Perlman",
+      "poses": [
+        "art/radia-perlman-card.webp"
+      ],
+      "hero": "art/radia-perlman.webp",
+      "description": "Her method helped network devices agree on safe paths for data.",
+      "source": "https://commons.wikimedia.org/wiki/File:Radia_Perlman_2009.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/af/Radia_Perlman_2009.jpg",
+      "credit": "Scientist-100 at English Wikipedia",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Radia_Perlman",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Perlman designed the spanning tree algorithm used in network bridges. It stops messages from circulating endlessly when several paths form a loop.",
+      "references": [
+        {
+          "label": "Radia Perlman · reference",
+          "url": "https://en.wikipedia.org/wiki/Radia_Perlman"
+        }
+      ]
+    },
+    {
+      "id": "barbara-liskov",
+      "name": "Barbara Liskov",
+      "poses": [
+        "art/barbara-liskov-card.webp"
+      ],
+      "hero": "art/barbara-liskov.webp",
+      "description": "She developed ideas for organising reliable computer programs.",
+      "source": "https://commons.wikimedia.org/wiki/File:Barbara_Liskov_MIT_computer_scientist_2010.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/38/Barbara_Liskov_MIT_computer_scientist_2010.jpg",
+      "credit": "Kenneth C. Zirkel",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Barbara_Liskov",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Liskov helped develop CLU, a programming language that encouraged programmers to group information and operations into clear units. Her work shaped how software components are designed.",
+      "references": [
+        {
+          "label": "Barbara Liskov · reference",
+          "url": "https://en.wikipedia.org/wiki/Barbara_Liskov"
+        }
+      ]
+    },
+    {
+      "id": "frances-allen",
+      "name": "Frances Allen",
+      "poses": [
+        "art/frances-allen-card.webp"
+      ],
+      "hero": "art/frances-allen.webp",
+      "description": "She developed methods that help compilers make programs run more efficiently.",
+      "source": "https://commons.wikimedia.org/wiki/File:Allen_mg_2528-3750K-b.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/15/Allen_mg_2528-3750K-b.jpg",
+      "credit": "Rama",
+      "license": "CC BY-SA 2.0 fr",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+      "biography": "https://en.wikipedia.org/wiki/Frances_E._Allen",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Allen studied ways a compiler can work out what a program does, then reorganise its instructions while preserving the result.",
+      "references": [
+        {
+          "label": "Frances Allen · reference",
+          "url": "https://en.wikipedia.org/wiki/Frances_E._Allen"
+        }
+      ]
+    },
+    {
+      "id": "jean-bartik",
+      "name": "Jean Bartik",
+      "poses": [
+        "art/jean-bartik-card.webp"
+      ],
+      "hero": "art/jean-bartik.webp",
+      "description": "She was one of the original programmers of ENIAC.",
+      "source": "https://commons.wikimedia.org/wiki/File:Betty_Jennings_(Mrs._Bartik).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Betty_Jennings_%28Mrs._Bartik%29.jpg",
+      "credit": "Unidentified U.S. Army photographer",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Jean_Bartik",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Bartik and the other programmers set up the giant computer to calculate by arranging switches and cables. Early programming often meant working directly with hardware.",
+      "references": [
+        {
+          "label": "Jean Bartik · reference",
+          "url": "https://en.wikipedia.org/wiki/Jean_Bartik"
+        },
+        {
+          "label": "Computer History Museum · ENIAC",
+          "url": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/78"
+        }
+      ]
+    },
+    {
+      "id": "karen-sparck-jones",
+      "name": "Karen Spärck Jones",
+      "poses": [
+        "art/karen-sparck-jones-card.webp"
+      ],
+      "hero": "art/karen-sparck-jones.webp",
+      "description": "She developed an idea that helps search engines decide which words matter.",
+      "source": "https://commons.wikimedia.org/wiki/File:Karen_Sp%C3%A4rck.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/af/Karen_Sp%C3%A4rck.jpg",
+      "credit": "University of Cambridge",
+      "license": "CC BY 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+      "biography": "https://en.wikipedia.org/wiki/Karen_Sp%C3%A4rck_Jones",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "A word that appears in nearly every document tells a search system little. Spärck Jones helped formalise the idea that a less common word can be more useful for finding a match.",
+      "references": [
+        {
+          "label": "Karen Spärck Jones · reference",
+          "url": "https://en.wikipedia.org/wiki/Karen_Sp%C3%A4rck_Jones"
+        }
+      ]
+    },
+    {
+      "id": "fei-fei-li",
+      "name": "Fei-Fei Li",
+      "poses": [
+        "art/fei-fei-li-card.webp"
+      ],
+      "hero": "art/fei-fei-li.webp",
+      "description": "She helped create a large labelled collection of pictures for computer vision research.",
+      "source": "https://commons.wikimedia.org/wiki/File:Fei-Fei_Li_at_AI_for_Good_2017.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Fei-Fei_Li_at_AI_for_Good_2017.jpg",
+      "credit": "ITU Pictures",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Fei-Fei_Li",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "ImageNet gave researchers a common collection of real pictures to use when training and comparing programs that recognise objects.",
+      "references": [
+        {
+          "label": "Fei-Fei Li · reference",
+          "url": "https://en.wikipedia.org/wiki/Fei-Fei_Li"
+        }
+      ]
+    },
+    {
+      "id": "aprille-ericsson",
+      "name": "Aprille Ericsson",
+      "poses": [
+        "art/aprille-ericsson-card.webp"
+      ],
+      "hero": "art/aprille-ericsson.webp",
+      "description": "She worked on instruments and spacecraft at NASA.",
+      "source": "https://commons.wikimedia.org/wiki/File:Aprille_Ericsson,_DoD.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Aprille_Ericsson%2C_DoD.jpg",
+      "credit": "Department of Defense",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Aprille_Ericsson",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Ericsson trained as an aerospace engineer. Her work supported spacecraft and instruments that scientists use to gather measurements.",
+      "references": [
+        {
+          "label": "Aprille Ericsson · reference",
+          "url": "https://en.wikipedia.org/wiki/Aprille_Ericsson"
+        }
+      ]
+    },
+    {
+      "id": "lillian-gilbreth",
+      "name": "Lillian Gilbreth",
+      "poses": [
+        "art/lillian-gilbreth-card.webp"
+      ],
+      "hero": "art/lillian-gilbreth.webp",
+      "description": "She redesigned work and kitchens around the movements people make.",
+      "source": "https://commons.wikimedia.org/wiki/File:Lillian_Moller_Gilbreth,_1921.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/71/Lillian_Moller_Gilbreth%2C_1921.jpg",
+      "credit": "Richard Arthur Norton (1958- ) at en.wikipedia",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Lillian_Gilbreth",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Gilbreth studied how people move while working. That helped her redesign workspaces so frequently used tools were easier to reach and tasks took less effort.",
+      "references": [
+        {
+          "label": "Lillian Gilbreth · reference",
+          "url": "https://en.wikipedia.org/wiki/Lillian_Gilbreth"
+        }
+      ]
+    },
+    {
+      "id": "beatrice-shilling",
+      "name": "Beatrice Shilling",
+      "poses": [
+        "art/beatrice-shilling-card.webp"
+      ],
+      "hero": "art/beatrice-shilling.webp",
+      "description": "She devised a small part that helped solve an aircraft engine problem.",
+      "source": "https://commons.wikimedia.org/wiki/File:Beatrice_SHILLING_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/47/Beatrice_SHILLING_%28cropped%29.jpg",
+      "credit": "Photographer not known, but picture is believed to date from the 1930s.",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Beatrice_Shilling",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Some aircraft engines lost power briefly during sharp dives. Shilling designed a flow restrictor that addressed the problem without replacing the whole engine.",
+      "references": [
+        {
+          "label": "Beatrice Shilling · reference",
+          "url": "https://en.wikipedia.org/wiki/Beatrice_Shilling"
+        }
+      ]
+    },
+    {
+      "id": "hertha-ayrton",
+      "name": "Hertha Ayrton",
+      "poses": [
+        "art/hertha-ayrton-card.webp"
+      ],
+      "hero": "art/hertha-ayrton.webp",
+      "description": "She worked out why early electric lamps hissed and flickered.",
+      "source": "https://commons.wikimedia.org/wiki/File:Hertha_Ayrton_died_1923.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Hertha_Ayrton_died_1923.jpg",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Hertha_Ayrton",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Ayrton investigated how electric arcs behaved. Her measurements helped explain changes in the brightness and sound of arc lamps.",
+      "references": [
+        {
+          "label": "Hertha Ayrton · reference",
+          "url": "https://en.wikipedia.org/wiki/Hertha_Ayrton"
+        }
+      ]
+    },
+    {
+      "id": "maria-telkes",
+      "name": "Mária Telkes",
+      "poses": [
+        "art/maria-telkes-card.webp"
+      ],
+      "hero": "art/maria-telkes.webp",
+      "description": "She helped design a house that stored heat from sunlight.",
+      "source": "https://commons.wikimedia.org/wiki/File:Maria_Telkes_NYWTS.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/Maria_Telkes_NYWTS.jpg",
+      "credit": "New York World-Telegram and the Sun staff photographer",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/M%C3%A1ria_Telkes",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Telkes developed ways to collect solar heat and store it for later. One early solar house used a salt-based material to store heat as it changed form.",
+      "references": [
+        {
+          "label": "Mária Telkes · reference",
+          "url": "https://en.wikipedia.org/wiki/M%C3%A1ria_Telkes"
+        }
+      ]
+    },
+    {
+      "id": "maria-goeppert-mayer",
+      "name": "Maria Goeppert Mayer",
+      "poses": [
+        "art/maria-goeppert-mayer-card.webp"
+      ],
+      "hero": "art/maria-goeppert-mayer.webp",
+      "description": "She helped explain how parts of an atomic nucleus are arranged.",
+      "source": "https://commons.wikimedia.org/wiki/File:Maria_Goeppert-Mayer.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/Maria_Goeppert-Mayer.jpg",
+      "credit": "Nobel foundation",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Maria_Goeppert_Mayer",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "She developed a model in which protons and neutrons occupy groups of states much like shells. The model helped explain why certain nuclei are unusually stable.",
+      "references": [
+        {
+          "label": "Maria Goeppert Mayer · reference",
+          "url": "https://en.wikipedia.org/wiki/Maria_Goeppert_Mayer"
+        }
+      ]
+    },
+    {
+      "id": "donna-strickland",
+      "name": "Donna Strickland",
+      "poses": [
+        "art/donna-strickland-card.webp"
+      ],
+      "hero": "art/donna-strickland.webp",
+      "description": "She co-developed a way to make intense bursts of laser light.",
+      "source": "https://commons.wikimedia.org/wiki/File:Donna_Strickland_EM1B5760_(46183560632)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/38/Donna_Strickland_EM1B5760_%2846183560632%29_%28cropped%29.jpg",
+      "credit": "Bengt Nyman from Vaxholm, Sweden",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Donna_Strickland",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Her method stretches a laser pulse, amplifies it, and then compresses it again. Stretching it first helps protect the equipment during amplification.",
+      "references": [
+        {
+          "label": "Donna Strickland · reference",
+          "url": "https://en.wikipedia.org/wiki/Donna_Strickland"
+        }
+      ]
+    },
+    {
+      "id": "shirley-ann-jackson",
+      "name": "Shirley Ann Jackson",
+      "poses": [
+        "art/shirley-ann-jackson-card.webp"
+      ],
+      "hero": "art/shirley-ann-jackson.webp",
+      "description": "She studied the behaviour of materials and later led major scientific institutions.",
+      "source": "https://commons.wikimedia.org/wiki/File:Jackson-medal-of-science.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/70/Jackson-medal-of-science.jpg",
+      "credit": "Copyright © 2019 Rensselaer Polytechnic Institute (RPI)",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Shirley_Ann_Jackson",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Jackson’s early research used theoretical physics to study how materials behave. She later led work in science education and public oversight.",
+      "references": [
+        {
+          "label": "Shirley Ann Jackson · reference",
+          "url": "https://en.wikipedia.org/wiki/Shirley_Ann_Jackson"
+        }
+      ]
+    },
+    {
+      "id": "jocelyn-bell-burnell",
+      "name": "Jocelyn Bell Burnell",
+      "poses": [
+        "art/jocelyn-bell-burnell-card.webp"
+      ],
+      "hero": "art/jocelyn-bell-burnell.webp",
+      "description": "She noticed unusual repeating signals that revealed pulsars.",
+      "source": "https://commons.wikimedia.org/wiki/File:Launch_of_IYA_2009,_Paris_-_Grygar,_Bell_Burnell_cropped.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Launch_of_IYA_2009%2C_Paris_-_Grygar%2C_Bell_Burnell_cropped.jpg",
+      "credit": "Launch_of_IYA_2009,_Paris_-_Grygar,_Bell_Burnell.jpg : Astronomical Institute, Academy of Sciences of the Czech Republic derivative work: Anrie ( talk )",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "biography": "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "As a graduate student, Bell Burnell spotted a tiny repeating pattern in radio telescope records. Other observations helped show it came from a rapidly spinning neutron star.",
+      "references": [
+        {
+          "label": "Jocelyn Bell Burnell · reference",
+          "url": "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell"
+        }
+      ]
+    },
+    {
+      "id": "mildred-dresselhaus",
+      "name": "Mildred Dresselhaus",
+      "poses": [
+        "art/mildred-dresselhaus-card.webp"
+      ],
+      "hero": "art/mildred-dresselhaus.webp",
+      "description": "She helped reveal what very thin forms of carbon can do.",
+      "source": "https://commons.wikimedia.org/wiki/File:Barack_Obama_greets_Burton_Richter_and_Mildred_Dresselhaus_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Barack_Obama_greets_Burton_Richter_and_Mildred_Dresselhaus_%28cropped%29.jpg",
+      "credit": "Official White House Photo by Pete Souza",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Mildred_Dresselhaus",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Dresselhaus studied how carbon materials carry electricity and heat. Her research helped scientists understand graphite and tiny tubes made of carbon.",
+      "references": [
+        {
+          "label": "Mildred Dresselhaus · reference",
+          "url": "https://en.wikipedia.org/wiki/Mildred_Dresselhaus"
+        }
+      ]
+    },
+    {
+      "id": "tu-youyou",
+      "name": "Tu Youyou",
+      "poses": [
+        "art/tu-youyou-card.webp"
+      ],
+      "hero": "art/tu-youyou.webp",
+      "description": "She helped discover an important malaria medicine.",
+      "source": "https://commons.wikimedia.org/wiki/File:D810_4987_Tu_Youyou,_medicine_(22945001843)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9f/D810_4987_Tu_Youyou%2C_medicine_%2822945001843%29_%28cropped%29.jpg",
+      "credit": "Bengt Nyman from Vaxholm, Sweden",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Tu_Youyou",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Tu’s team studied many traditional remedies. Work on sweet wormwood led to artemisinin, which became part of highly effective malaria treatments.",
+      "references": [
+        {
+          "label": "Tu Youyou · reference",
+          "url": "https://en.wikipedia.org/wiki/Tu_Youyou"
+        }
+      ]
+    },
+    {
+      "id": "katalin-kariko",
+      "name": "Katalin Karikó",
+      "poses": [
+        "art/katalin-kariko-card.webp"
+      ],
+      "hero": "art/katalin-kariko.webp",
+      "description": "She helped make messenger RNA useful in new kinds of medicine.",
+      "source": "https://commons.wikimedia.org/wiki/File:Katalin_Karik%C3%B3_by_Christopher_Michel_in_2024_02.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Katalin_Karik%C3%B3_by_Christopher_Michel_in_2024_02.jpg",
+      "credit": "Cmichel67",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "biography": "https://en.wikipedia.org/wiki/Katalin_Karik%C3%B3",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Karikó and Drew Weissman found that modifying certain building blocks of mRNA could reduce unwanted reactions. Other teams built on this research for vaccines.",
+      "references": [
+        {
+          "label": "Katalin Karikó · reference",
+          "url": "https://en.wikipedia.org/wiki/Katalin_Karik%C3%B3"
+        }
+      ]
+    },
+    {
+      "id": "mary-anderson",
+      "name": "Mary Anderson",
+      "poses": [
+        "art/mary-anderson-card.webp"
+      ],
+      "hero": "art/mary-anderson.webp",
+      "description": "She patented a way to wipe a vehicle’s windscreen from inside.",
+      "source": "https://commons.wikimedia.org/wiki/File:MaryAnderson(inventora).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b9/MaryAnderson%28inventora%29.jpg",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Mary_Anderson_%28inventor%29",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Anderson’s design let the driver move a blade across the glass by operating a lever. Clearing the glass made it easier to see in rain or snow.",
+      "references": [
+        {
+          "label": "Mary Anderson · reference",
+          "url": "https://en.wikipedia.org/wiki/Mary_Anderson_%28inventor%29"
+        },
+        {
+          "label": "Original patent · Window-cleaning device",
+          "url": "https://patents.google.com/patent/US743801A/en"
+        }
+      ]
+    },
+    {
+      "id": "josephine-cochrane",
+      "name": "Josephine Cochrane",
+      "poses": [
+        "art/josephine-cochrane-card.webp"
+      ],
+      "hero": "art/josephine-cochrane.webp",
+      "description": "She developed a practical dishwasher that used jets of water.",
+      "source": "https://commons.wikimedia.org/wiki/File:Stamps_of_Romania,_2013-34.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Stamps_of_Romania%2C_2013-34.jpg",
+      "credit": "Post of Romania",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Josephine_Cochrane",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Cochrane held plates in racks and used pressurised water to wash them. Early buyers included hotels and other places that served many meals.",
+      "references": [
+        {
+          "label": "Josephine Cochrane · reference",
+          "url": "https://en.wikipedia.org/wiki/Josephine_Cochrane"
+        },
+        {
+          "label": "Original patent · Dish washing machine",
+          "url": "https://patents.google.com/patent/US355139A/en"
+        }
+      ]
+    },
+    {
+      "id": "margaret-e-knight",
+      "name": "Margaret E. Knight",
+      "poses": [
+        "art/margaret-e-knight-card.webp"
+      ],
+      "hero": "art/margaret-e-knight.webp",
+      "description": "She invented a machine that made flat-bottomed paper bags.",
+      "source": "https://commons.wikimedia.org/wiki/File:Margaret_knight_boston_sunday_post_march_31_1912_p.45.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/be/Margaret_knight_boston_sunday_post_march_31_1912_p.45.jpg",
+      "credit": "Boston Sunday Post",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Margaret_E._Knight",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "A flat base makes a paper bag easier to fill and stand upright. Knight designed machinery that could fold and glue the bag in a repeatable way.",
+      "references": [
+        {
+          "label": "Margaret E. Knight · reference",
+          "url": "https://en.wikipedia.org/wiki/Margaret_E._Knight"
+        },
+        {
+          "label": "Original patent · Paper-bag machine",
+          "url": "https://patents.google.com/patent/US116842A/en"
+        }
+      ]
+    },
+    {
+      "id": "marion-donovan",
+      "name": "Marion Donovan",
+      "poses": [
+        "art/marion-donovan-card.webp"
+      ],
+      "hero": "art/marion-donovan.webp",
+      "description": "She designed a waterproof cover for cloth nappies.",
+      "source": "https://commons.wikimedia.org/wiki/File:US_4169534_garment_hanger.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/aa/US_4169534_garment_hanger.jpg",
+      "credit": "Marion Donovan",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Marion_Donovan",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Donovan experimented with waterproof materials and fasteners to make nappy changes less messy. She patented the cover and developed other household inventions.",
+      "references": [
+        {
+          "label": "Marion Donovan · reference",
+          "url": "https://en.wikipedia.org/wiki/Marion_Donovan"
+        },
+        {
+          "label": "Original patent · Waterproof nappy cover",
+          "url": "https://patents.google.com/patent/US2556800A/en"
+        }
+      ]
+    },
+    {
+      "id": "bertha-benz",
+      "name": "Bertha Benz",
+      "poses": [
+        "art/bertha-benz-card.webp"
+      ],
+      "hero": "art/bertha-benz.webp",
+      "description": "She demonstrated the usefulness of an early motor car on a long journey.",
+      "source": "https://commons.wikimedia.org/wiki/File:Berthabenzportrait.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/36/Berthabenzportrait.jpg",
+      "credit": "Bühler, Mannheim",
+      "license": "Public domain",
+      "licenseURL": "",
+      "biography": "https://en.wikipedia.org/wiki/Bertha_Benz",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Benz drove an early car over a long distance and improvised solutions when it needed repairs. The journey provided practical evidence about what the vehicle could do and where it needed improvement.",
+      "references": [
+        {
+          "label": "Bertha Benz · reference",
+          "url": "https://en.wikipedia.org/wiki/Bertha_Benz"
+        }
+      ]
+    },
+    {
+      "id": "sophie-wilson",
+      "name": "Sophie Wilson",
+      "poses": [
+        "art/sophie-wilson-card.webp"
+      ],
+      "hero": "art/sophie-wilson.webp",
+      "description": "She helped design the processor architecture that became ARM.",
+      "source": "https://commons.wikimedia.org/wiki/File:Sophie_Wilson.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Sophie_Wilson.jpg",
+      "credit": "Chris Monk",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "biography": "https://en.wikipedia.org/wiki/Sophie_Wilson",
+      "changes": "Resized for the hero and cropped for the card.",
+      "about": "Wilson helped design a processor that used a smaller, simpler set of instructions. ARM-based processors are now used in many kinds of electronic devices.",
+      "references": [
+        {
+          "label": "Sophie Wilson · reference",
+          "url": "https://en.wikipedia.org/wiki/Sophie_Wilson"
+        }
+      ]
+    }
+  ]
+}
