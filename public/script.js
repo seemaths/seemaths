@@ -70,6 +70,10 @@
   }
   function updateStepper() {
     $('start-again').hidden = !document.body.classList.contains('builder-started');
+    const action = mode === 'exam' ? 'Generate Exam' : 'Generate Exercise';
+    $('open-activity').textContent = action;
+    $('finish-step').setAttribute('aria-label', action);
+    document.querySelector('[data-builder-step="3"]').lastElementChild.textContent = action;
     const valid = validate();
     const actionComplete = valid && generatedDesign === designKey();
     $('open-activity').disabled = generating || !valid || actionComplete;
@@ -93,9 +97,6 @@
   });
   $('settings-step').addEventListener('change', () => {
     designComplete = true; updateStepper();
-  });
-  $('settings-step').addEventListener('click', event => {
-    if (event.target.closest('[data-minutes]')) { designComplete = true; updateStepper(); }
   });
   document.querySelector('.actions').addEventListener('focusin', () => {
     designComplete = true; updateStepper();
@@ -137,8 +138,8 @@
     $('open-activity').disabled = true;
     $('activity-summary').textContent = '';
     $('status').textContent = '';
+    setCountBounds();
     updateCount();
-    document.querySelectorAll('[data-minutes]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.minutes === '30')));
     window.scrollTo({top:0, behavior:'instant'});
   }
   // pageshow also runs when Back restores this page from the browser's cache.
@@ -219,13 +220,20 @@
   }
   function activityUrl(seed = blueprint) {
     const params = new URLSearchParams({topic, mode, count:String(bounded($('count-range'),10)), levelMin:'1', levelMax:'5', blueprint:seed});
-    if (mode === 'exam' || mode === 'practice') params.set('questionOrder', form.elements.questionOrder.value);
+    if (mode === 'practice') params.set('questionOrder', form.elements.questionOrder.value);
     params.set('player', mode === 'practice' ? form.elements.player.value : 'standard');
     if (params.get('player') === 'arcade') params.set('arcadeSkin', form.elements.arcadeSkin.value);
-    if (mode === 'exam') params.set('minutes', String(bounded($('exam-minutes'),30)));
+    if (mode === 'exam') params.set('minutes', $('exam-minutes').value);
     const url = new URL('/play', location.origin);
     url.search = params.toString();
     return url.href;
+  }
+  function setCountBounds() {
+    const range = $('count-range');
+    range.min = mode === 'exam' ? '1' : '0';
+    range.max = mode === 'exam' ? '99' : '20';
+    $('count-min').textContent = range.min;
+    $('count-max').textContent = range.max;
   }
   function updateCount() {
     const range = $('count-range');
@@ -248,7 +256,9 @@
   function update() {
     if (!topic || !mode) { updateStepper(); return; }
     $('duration-setting').hidden = mode !== 'exam';
-    $('order-setting').hidden = !['practice','exam'].includes(mode);
+    $('order-setting').hidden = mode !== 'practice';
+    $('settings-step').classList.toggle('exam-settings', mode === 'exam');
+    setCountBounds();
     const title = $('exercise-title');
     if (!title.value || (!generatedDesign && title.value === suggestedTitle)) {
       suggestedTitle = defaultTitle();
@@ -266,10 +276,9 @@
     const count = bounded($('count-range'),10);
     updateStepper();
     updateCount();
-    const duration = mode === 'exam' ? ` · ${bounded($('exam-minutes'),30)} minutes` : '';
+    const duration = mode === 'exam' ? ` · ${$('exam-minutes').value} minutes` : '';
     $('activity-summary').textContent = `${topic.split(',').map(t => topics[t]).join(', ')} · ${count} ${count === 1 ? 'question' : 'questions'}${duration}`;
     $('status').textContent = '';
-    document.querySelectorAll('[data-minutes]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.minutes) === Number($('exam-minutes').value))));
   }
   document.querySelectorAll('[data-topic]').forEach(button => button.addEventListener('click', () => {
     const chosen = button.dataset.topic;
@@ -304,7 +313,7 @@
   });
   $('count-range').addEventListener('input', update);
   $('count-range').addEventListener('change', () => {
-    const next = document.querySelector('.settings-grid fieldset:not([hidden])') || document.querySelector('.actions');
+    const next = mode === 'exam' ? document.querySelector('.actions') : document.querySelector('.settings-grid fieldset:not([hidden])') || document.querySelector('.actions');
     followSelection($('count-range'), next);
   });
   $('exercise-title').addEventListener('blur', () => {
@@ -332,8 +341,7 @@
     }
   });
   form.querySelectorAll('[name="player"], [name="questionOrder"]').forEach(input => input.addEventListener('change', update));
-  $('exam-minutes').addEventListener('change', () => followSelection($('exam-minutes'), document.querySelector('.actions')));
-  document.querySelectorAll('[data-minutes]').forEach(button => button.addEventListener('click', () => { $('exam-minutes').value = button.dataset.minutes; update(); followSelection(button, document.querySelector('.actions')); }));
+  $('exam-minutes').addEventListener('change', () => { update(); followSelection($('exam-minutes'), $('count-range')); });
   let studentShareURL = '', noticeTimeout, previewObserver;
   function configureSharing(url, title) {
     studentShareURL = url;
@@ -418,7 +426,7 @@
     try {
       const draft = JSON.parse(sessionStorage.getItem('seemaths.draft.'+id));
       if (!draft) throw new Error('This draft is unavailable. Generate the exercise again to share it.');
-      const {snapshotDraft} = await import('/student-session.js?v=19');
+      const {snapshotDraft} = await import('/student-session.js?v=20');
       const {progress,checkpoints} = await snapshotDraft(id,draft.recipe);
       const response = await fetch('/api/assignments/'+id+'/publish',{method:'PUT',headers:{'Content-Type':'application/json',Authorization:'Bearer '+draft.token},body:JSON.stringify({recipe:{...draft.recipe,title:draft.title},progress,checkpoints})});
       const data = await response.json();
@@ -489,6 +497,7 @@
       blueprint=draft.blueprint; generatedDesign=draft.generatedDesign;
       designComplete=draft.designComplete; suggestedTitle=draft.suggestedTitle;
       $('exercise-title').value=draft.title; $('count-range').value=draft.count; $('exam-minutes').value=draft.minutes;
+      if (!$('exam-minutes').value) $('exam-minutes').value='30';
       form.elements.player.value=draft.player; form.elements.questionOrder.value=draft.order;
       form.elements.arcadeSkin.value=draft.skin;
       update();

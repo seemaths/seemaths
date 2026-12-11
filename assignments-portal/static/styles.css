@@ -1202,3 +1202,28 @@ body.with-level-preview{display:grid;height:100vh;height:100dvh;overflow:hidden;
 .history-minutes button.level-segment{width:auto;min-width:0;padding-inline:3px;flex:1 1 auto;font:650 11px/1 system-ui;font-variant-numeric:tabular-nums;color:#10213a}
 .history-minutes button.level-segment:last-child{border-right:0;border-radius:0 2px 2px 0}
 @media(max-width:540px){.history-table td:has(.history-minutes){overflow-x:auto}.history-minutes{max-width:none}}
+
+.student-progress-row.exam-progress-row { grid-template-columns: auto minmax(0, 1fr); }
+.exam-progress { min-width: 0; }
+.exam-progress-label {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 12px;
+}
+.exam-progress small { color: var(--muted); }
+.exam-progress progress {
+  display: block;
+  appearance: none;
+  width: 100%;
+  height: 12px;
+  margin: 6px 0;
+  border: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #d9e9e6;
+  color: #086862;
+}
+.exam-progress progress::-webkit-progress-bar { background: #d9e9e6; }
+.exam-progress progress::-webkit-progress-value { background: #086862; }
+.exam-progress progress::-moz-progress-bar { background: #086862; }

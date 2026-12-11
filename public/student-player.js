@@ -1,6 +1,6 @@
 import {installStandardCalculator} from './runtime/standard-calculator.js';
 import {applyPlayerTheme} from './player-theme.js';
-import { prepareStudent, watchProgress } from './student-session.js?v=19';
+import { prepareStudent, watchProgress } from './student-session.js?v=20';
 import { downloadActivity } from './offline-downloads.js?v=6';
 
 // Apply the See Maths header to every render, including restored attempts.
@@ -85,8 +85,9 @@ if ((student?.recipe?.player || new URLSearchParams(location.search).get('player
   installStandardHeading();
   installStandardCalculator(document.querySelector('#app'));
   keepPracticeSlideVisible();
+  if (student?.recipe?.mode === 'exam') watchProgress(student);
   const {readRecipe} = await import('/runtime/seemaths-player.js');
-  watchProgress(student);
+  if (student?.recipe?.mode !== 'exam') watchProgress(student);
   const {planActivity} = await import('/runtime/activity-generation.mjs');
   downloadActivity({readRecipe, planActivity});
 }

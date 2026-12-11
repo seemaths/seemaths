@@ -290,3 +290,28 @@ test('Worker responses identify routed requests without changing private API cac
     assert.equal(api.headers.get('Cache-Control'),'no-store');
   });
 });
+
+test('accepted exam updates reach the live dashboard without changing the student response', async () => {
+  const id = '12345678-1234-4123-8123-123456789abc';
+  const participant = 'cdefabcd-1234-4123-8123-123456789abc';
+  const path = `https://seemaths.org/api/assignments/${id}/students/${participant}`;
+  const payload = {id:participant, examStartedAt:1800000000, examAttempted:2, answers:[]};
+  const sent = [];
+  const tasks = [];
+  const env = {
+    ASSIGNMENTS_ORIGIN:'https://assignments.example',
+    ARCADE_UPDATES:{getByName(name) {
+      assert.equal(name, id);
+      return {fetch:async (url, request) => sent.push(JSON.parse(request.body))};
+    }},
+  };
+  const ctx = {waitUntil(task) { tasks.push(task); }};
+  for (const accepted of [false, true]) {
+    await withFetch(() => Response.json(payload, {headers:accepted ? {'X-SeeMaths-Exam-Updated':'1'} : {}}), async () => {
+      const response = await worker.fetch(new Request(path, {method:'PUT'}), env, ctx);
+      assert.deepEqual(await response.json(), payload);
+    });
+  }
+  await Promise.all(tasks);
+  assert.deepEqual(sent, [payload]);
+});

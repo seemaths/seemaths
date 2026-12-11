@@ -75,6 +75,13 @@ async function handleRequest(request, env, ctx) {
         ctx.waitUntil(env.ARCADE_UPDATES.getByName(level[1]).fetch('https://internal/update',{method:'POST',body}));
         return Response.json({saved:true},{headers:{'Cache-Control':'no-store'}});
       }
+      const examUpdate = response.headers.get('X-SeeMaths-Exam-Updated') === '1'
+        && /^\/api\/assignments\/([0-9a-f-]{36})\/students\/[0-9a-f-]{36}$/.exec(publicPath);
+      if (examUpdate && request.method === 'PUT' && response.ok && env.ARCADE_UPDATES) {
+        const update = response.clone();
+        ctx.waitUntil(update.text().then(body =>
+          env.ARCADE_UPDATES.getByName(examUpdate[1]).fetch('https://internal/update', {method:'POST',body})));
+      }
       const headers = new Headers(response.headers);
       headers.set('Cache-Control', 'no-store');
       return new Response(response.body, {status:response.status, headers});
