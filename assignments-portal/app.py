@@ -20,7 +20,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 ROOT = Path(__file__).resolve().parent
-IDLE_WINDOW = 3 * 86400
+IDLE_WINDOW = 5 * 86400
 
 
 class StrictModel(BaseModel):

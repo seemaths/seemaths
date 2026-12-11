@@ -1,5 +1,5 @@
 import {stageBars,historyViewControl,legend,createLevelPreview,watchLevels} from './arcade-bars.js?v=7';
-import {assignmentDateLabel,assignmentProgressDot} from '/assignment-display.js?v=3';
+import {assignmentDateParts,assignmentProgressDot} from '/assignment-display.js?v=4';
 import {studentAssignmentURL} from '/assignment-links.js?v=3';
 import '/assignment-library.js?v=2';
 const root = document.querySelector("#app");
@@ -245,8 +245,9 @@ function openShare(button, item) {
   });
 }
 function listItem(item) {
-  const createdAt=item.createdAt ?? item.expiresAt-(config.lifetimeDays || 7)*86400;
-  return `<article class="assignment-item"><a class="assignment-number reference" href="/manage/${item.id}" aria-label="View exercise ${ref(item.reference)}">${ref(item.reference)}</a><div class="assignment-topic"><span class="student-count" role="img" aria-label="${item.studentCount ?? 0} student IDs created" title="${item.studentCount ?? 0} student IDs created">${item.studentCount ?? 0}</span><h3 title="${escape(item.title || topicLabel(item.recipe.topic))}"><a href="/manage/${item.id}">${escape(item.title || topicLabel(item.recipe.topic))}</a></h3></div><span>${questionCount(item.recipe)}</span><span class="assignment-dates">${assignmentDateLabel(createdAt,item.expiresAt)}</span>${shareButton(item)}</article>`;
+  const createdAt=item.createdAt ?? item.expiresAt-(config.lifetimeDays || 5)*86400;
+  const dates=assignmentDateParts(createdAt,item.expiresAt);
+  return `<article class="assignment-item"><a class="assignment-number reference" href="/manage/${item.id}" aria-label="View exercise ${ref(item.reference)}">${ref(item.reference)}</a><div class="assignment-topic"><span class="student-count" role="img" aria-label="${item.studentCount ?? 0} student IDs created" title="${item.studentCount ?? 0} student IDs created">${item.studentCount ?? 0}</span><h3 title="${escape(item.title || topicLabel(item.recipe.topic))}"><a href="/manage/${item.id}">${escape(item.title || topicLabel(item.recipe.topic))}</a></h3></div><span>${questionCount(item.recipe)}</span><span class="assignment-dates">${dates.created} <span class="${dates.expiresToday ? 'expires-today' : ''}">(${dates.expiry})</span></span>${shareButton(item)}</article>`;
 }
 function searchTerm(value) {
   let term=value.trim();
