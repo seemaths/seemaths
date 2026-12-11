@@ -96,13 +96,24 @@ export async function snapshotDraft(id,recipe) {
     completed:Boolean(attempt?.result || (recipe.player!=='arcade' && recipe.mode==='practice' && answers.length===recipe.count && answers.every(a=>a.correct===true || a.skipped)))},
     checkpoints:Object.values(state?.checkpoints || {}).map(cp=>({...cp,attemptId:id}))};
 }
+const isDocument = mode => ['workbook','solutions'].includes(mode);
+
+function openDocument(url, id, title) {
+  url.searchParams.set('attempt', id);
+  if (title) url.searchParams.set('title', title);
+  else url.searchParams.delete('title');
+  history.replaceState(null, '', url);
+}
+
 export async function prepareStudent() {
-  const reporting = ['practice','exam'].includes(parameters.get('mode') || 'practice');
-  if (!reporting && !parameters.has('assignment')) return null;
   let session, assignment, assignmentId = parameters.get('assignment');
   if (creatorPreview && parameters.has('draft')) {
     const id=parameters.get('draft'), draft=JSON.parse(sessionStorage.getItem('seemaths.draft.'+id) || 'null');
     if (!draft) throw new Error('Reopen this draft from the exercise builder.');
+    if (isDocument(draft.recipe.mode)) {
+      openDocument(new URL(location.href), id, draft.title);
+      return null;
+    }
     const recipe={...draft.recipe,questionOrder:'any'};
     const session={revision:0,...read(id),id,assignmentId:id,draft:true,key:draft.key,number:0,sharedAttemptId:id,recipe,title:draft.title,expiresAt:Math.floor(Date.now()/1000)+3*86400};
     if(recipe.player!=='arcade') await ensureStudentAttempt(id,recipe);
@@ -112,6 +123,8 @@ export async function prepareStudent() {
     saveStudentSession(session); installBadge(session);
     return session;
   }
+  const reporting = !isDocument(parameters.get('mode'));
+  if (!reporting && !assignmentId) return null;
   try {
     session = assignmentId ? read(assignmentId) : null;
     const recipe = recipeFromURL();
@@ -126,13 +139,16 @@ export async function prepareStudent() {
         ? await request(`/api/assignments/${assignmentId}`)
         : await request('/api/assignments/resolve', {method:'POST',body:recipe});
     assignmentId = assignment.id;
-    if (!reporting) return null;
     // Explicit exercise settings are authoritative; students cannot alter a shared recipe.
     const url = new URL(location.href);
     for (const [key, value] of Object.entries(assignment.recipe)) if (value != null && key !== 'stages') url.searchParams.set(key, value);
     url.searchParams.set('player', assignment.recipe.player || 'standard');
     url.searchParams.set('assignment', assignmentId);
     url.searchParams.delete('teacher');
+    if (isDocument(assignment.recipe.mode)) {
+      openDocument(url, assignmentId, assignment.title);
+      return null;
+    }
     session = read(assignmentId);
     const fragment = new URLSearchParams(location.hash.slice(1));
     let restoring=false;

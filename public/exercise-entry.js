@@ -151,7 +151,7 @@ async function openExercise(pin, validatedExercise) {
     globalThis.seemathsResolvedExercise = exercise;
     history.replaceState(null, '', url);
     root.className = ''; root.textContent = '';
-    await import('/student-player.js?v=21');
+    await import('/student-player.js?v=22');
   } catch (error) {
     entry(error.name === 'TimeoutError' || error instanceof TypeError ? 'Connect to the internet and try again.' : error.message);
   } finally {root.removeAttribute('aria-busy');}

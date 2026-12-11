@@ -60,6 +60,8 @@
   let suggestedTitle = '';
   const selectedTopics = new Set();
   const subjectOrder = ['algebra','arithmetic','geometry','measurement','number','statistics'];
+  const isDocument = type => ['workbook','solutions'].includes(type);
+  const generateLabels = {exam:'Generate Exam', workbook:'Generate Workbook', solutions:'Generate Solution'};
   let mode = null;
   let designComplete = false, generating = false, generatedDesign = '';
   function currentTitle() {
@@ -70,7 +72,7 @@
   }
   function updateStepper() {
     $('start-again').hidden = !document.body.classList.contains('builder-started');
-    const action = mode === 'exam' ? 'Generate Exam' : 'Generate Exercise';
+    const action = generateLabels[mode] || 'Generate Exercise';
     $('open-activity').textContent = action;
     $('finish-step').setAttribute('aria-label', action);
     document.querySelector('[data-builder-step="3"]').lastElementChild.textContent = action;
@@ -209,17 +211,18 @@
     const value = Number(input.value);
     return Number.isInteger(value) && value >= Number(input.min) && value <= Number(input.max) ? value : fallback;
   }
+  const countInput = () => $(isDocument(mode) ? 'document-count' : 'count-range');
   function validate(show = false) {
-    for (const input of [$('count-range'), ...(mode === 'exam' ? [$('exam-minutes')] : [])]) {
+    for (const input of [countInput(), ...(mode === 'exam' ? [$('exam-minutes')] : [])]) {
       if (!input.checkValidity() || !input.value) {
         if (show) { input.reportValidity(); input.focus(); }
         return false;
       }
     }
-    return !!topic && !!mode && $('count-range').valueAsNumber > 0;
+    return !!topic && !!mode && countInput().valueAsNumber > 0;
   }
   function activityUrl(seed = blueprint) {
-    const params = new URLSearchParams({topic, mode, count:String(bounded($('count-range'),10)), levelMin:'1', levelMax:'5', blueprint:seed});
+    const params = new URLSearchParams({topic, mode, count:String(bounded(countInput(),isDocument(mode) ? 25 : 10)), levelMin:'1', levelMax:'5', blueprint:seed});
     if (mode === 'practice') params.set('questionOrder', form.elements.questionOrder.value);
     params.set('player', mode === 'practice' ? form.elements.player.value : 'standard');
     if (params.get('player') === 'arcade') params.set('arcadeSkin', form.elements.arcadeSkin.value);
@@ -258,6 +261,11 @@
     $('duration-setting').hidden = mode !== 'exam';
     $('order-setting').hidden = mode !== 'practice';
     $('settings-step').classList.toggle('exam-settings', mode === 'exam');
+    const printable = isDocument(mode);
+    $('settings-step').classList.toggle('document-settings', printable);
+    $('question-setting').hidden = printable;
+    $('document-count-setting').hidden = !printable;
+    $('document-count').disabled = !printable;
     setCountBounds();
     const title = $('exercise-title');
     if (!title.value || (!generatedDesign && title.value === suggestedTitle)) {
@@ -273,7 +281,7 @@
     skins.inert = mode !== 'practice' || form.elements.player.value !== 'arcade';
     if (!skins.inert) centerSkinCaption();
     $('player-setting').hidden = mode !== 'practice';
-    const count = bounded($('count-range'),10);
+    const count = bounded(countInput(),printable ? 25 : 10);
     updateStepper();
     updateCount();
     const duration = mode === 'exam' ? ` · ${$('exam-minutes').value} minutes` : '';
@@ -297,7 +305,10 @@
     reveal('mode-step'); update(); followSelection(button, $('mode-step'));
   }));
   document.querySelectorAll('[data-mode]').forEach(button => button.addEventListener('click', () => {
-    if (mode !== button.dataset.mode) designComplete = false;
+    if (mode !== button.dataset.mode) {
+      designComplete = false;
+      if (isDocument(button.dataset.mode)) $('document-count').value = '25';
+    }
     mode = button.dataset.mode;
     document.querySelectorAll('[data-mode]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
     reveal('settings-step'); reveal('finish-step'); update();
@@ -312,6 +323,7 @@
     form.querySelector('[data-topic]').focus({preventScroll:true});
   });
   $('count-range').addEventListener('input', update);
+  $('document-count').addEventListener('input', update);
   $('count-range').addEventListener('change', () => {
     const next = mode === 'exam' ? document.querySelector('.actions') : document.querySelector('.settings-grid fieldset:not([hidden])') || document.querySelector('.actions');
     followSelection($('count-range'), next);
@@ -389,7 +401,9 @@
     const doc = frame.contentDocument;
     if (!doc || !frame.isConnected) return;
     const check = () => {
-      if (!doc.querySelector('.paper-question:not([hidden]), .journey, #app > h1, #game h1, .exercise-ended-overlay')) return;
+      const paper = doc.querySelector('.paper-question:not([hidden])');
+      if (!paper && !doc.querySelector('.journey, #app > h1, #game h1, .exercise-ended-overlay')) return;
+      if (paper && isDocument(new URL(frame.src).searchParams.get('mode'))) $('publish-exercise').disabled = false;
       $('preview-progress').hidden = true;
       previewObserver.disconnect();
     };
@@ -399,7 +413,6 @@
     check();
   }
   async function assignmentLink(exercise, title) {
-    if (!['practice', 'exam'].includes(mode)) return {previewURL:exercise, studentURL:exercise};
     const params = new URL(exercise).searchParams;
     const recipe = Object.fromEntries(params);
     for (const key of ['count','levelMin','levelMax','minutes']) if (key in recipe) recipe[key] = Number(recipe[key]);
@@ -426,17 +439,19 @@
     try {
       const draft = JSON.parse(sessionStorage.getItem('seemaths.draft.'+id));
       if (!draft) throw new Error('This draft is unavailable. Generate the exercise again to share it.');
-      const {snapshotDraft} = await import('/student-session.js?v=20');
-      const {progress,checkpoints} = await snapshotDraft(id,draft.recipe);
-      const response = await fetch('/api/assignments/'+id+'/publish',{method:'PUT',headers:{'Content-Type':'application/json',Authorization:'Bearer '+draft.token},body:JSON.stringify({recipe:{...draft.recipe,title:draft.title},progress,checkpoints})});
+      let state = {};
+      if (!isDocument(draft.recipe.mode)) {
+        const {snapshotDraft} = await import('/student-session.js?v=21');
+        state = await snapshotDraft(id,draft.recipe);
+      }
+      const response = await fetch('/api/assignments/'+id+'/publish',{method:'PUT',headers:{'Content-Type':'application/json',Authorization:'Bearer '+draft.token},body:JSON.stringify({recipe:{...draft.recipe,title:draft.title},...state})});
       const data = await response.json();
       if (!response.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Could not create the exercise.');
       const storageKey = 'seemaths.assignments.managed.v1';
       let existing = [];
       try { existing = JSON.parse(localStorage.getItem(storageKey) || '[]'); } catch {}
       localStorage.setItem(storageKey, JSON.stringify([{id:data.id,key:data.managementToken,reference:data.reference,title:data.title,recipe:data.recipe,createdAt:data.createdAt,expiresAt:data.expiresAt}, ...existing.filter(a => a.id !== data.id)]));
-      if (!data.creatorKey) throw new Error('Creator preview is unavailable. Please try again later.');
-      sessionStorage.setItem('seemaths.creator.key.' + data.id, data.creatorKey);
+      if (data.creatorKey) sessionStorage.setItem('seemaths.creator.key.' + data.id, data.creatorKey);
       draft.published=true;
       sessionStorage.setItem('seemaths.draft.'+id,JSON.stringify(draft));
       frame.contentWindow?.dispatchEvent(new Event('online'));
@@ -462,13 +477,14 @@
     $('share-fallback').hidden=true;
     const draft = new URL(previewURL).searchParams.has('draft');
     $('share-error').hidden = true;
-    $('publish-exercise').disabled = false;
+    const printable = isDocument(new URL(previewURL).searchParams.get('mode'));
+    $('publish-exercise').textContent = printable ? 'Share' : 'Share with students';
+    $('publish-exercise').disabled = printable;
     $('publish-exercise').hidden = !draft;
     $('preview-student-link').hidden = true;
     $('share-copy').hidden = true;
     $('preview-link-group').hidden = !draft;
-    $('preview-share-actions').hidden = !draft;
-    $('share-native').hidden = typeof navigator.share !== 'function';
+    $('preview-share-actions').hidden = true;
     if (studentURL) configureSharing(studentURL, frame.title);
     $('preview-player').replaceChildren(frame);
   }
@@ -479,7 +495,7 @@
       if (!generatedDesign) {sessionStorage.removeItem(draftKey);return;}
       const frame=$('preview-player').querySelector('iframe');
       const draft={topics:[...selectedTopics], mode, blueprint, generatedDesign, designComplete, suggestedTitle,
-        title:$('exercise-title').value, count:$('count-range').value, minutes:$('exam-minutes').value,
+        title:$('exercise-title').value, count:$('count-range').value, documentCount:$('document-count').value, minutes:$('exam-minutes').value,
         player:form.elements.player.value, order:form.elements.questionOrder.value, skin:form.elements.arcadeSkin.value,
         preview:frame && {url:frame.src,title:frame.title,studentURL:studentShareURL}, scroll:scrollY};
       sessionStorage.setItem(draftKey,JSON.stringify(draft));
@@ -497,6 +513,7 @@
       blueprint=draft.blueprint; generatedDesign=draft.generatedDesign;
       designComplete=draft.designComplete; suggestedTitle=draft.suggestedTitle;
       $('exercise-title').value=draft.title; $('count-range').value=draft.count; $('exam-minutes').value=draft.minutes;
+      $('document-count').value=draft.documentCount ?? '25';
       if (!$('exam-minutes').value) $('exam-minutes').value='30';
       form.elements.player.value=draft.player; form.elements.questionOrder.value=draft.order;
       form.elements.arcadeSkin.value=draft.skin;

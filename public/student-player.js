@@ -1,6 +1,6 @@
 import {installStandardCalculator} from './runtime/standard-calculator.js';
 import {applyPlayerTheme} from './player-theme.js';
-import { prepareStudent, watchProgress } from './student-session.js?v=20';
+import { prepareStudent, watchProgress } from './student-session.js?v=21';
 import { downloadActivity } from './offline-downloads.js?v=6';
 
 // Apply the See Maths header to every render, including restored attempts.
@@ -21,7 +21,7 @@ function installStandardHeading() {
       wordmark.className = 'seemaths-wordmark'; wordmark.textContent = 'See Maths'; home.append(wordmark);
     }
     const title = heading.querySelector('.paper-brand > h1');
-    if (title) title.hidden = true;
+    if (title && !new URLSearchParams(globalThis.seemathsExerciseSearch || location.search).has('title')) title.hidden = true;
     heading.dataset.seemathsBrand = 'home';
   }
   const observer = new MutationObserver(update);

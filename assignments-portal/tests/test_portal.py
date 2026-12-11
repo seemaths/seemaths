@@ -527,3 +527,27 @@ def test_exam_rejects_preview_marks_and_accepts_empty_submission(portal):
     assert response.status_code == 200
     assert response.json()['completedAt'] == clock[0]
     assert response.json()['correct'] == 0
+
+
+@pytest.mark.parametrize('mode', ['workbook', 'solutions'])
+def test_documents_publish_without_participants_or_attempts(portal, mode):
+    client, _, _ = portal
+    identifier = uuid4()
+    token = secrets.token_hex(32)
+    auth = {'Authorization': f'Bearer {token}'}
+    base = f'/api/assignments/{identifier}'
+    recipe = {'mode': mode, 'count': 50, 'title': 'Printed questions', 'blueprint': 'worksheet'}
+    assert client.get(base).status_code == 404
+    assert client.put(base + '/publish', json={'recipe': {**recipe, 'count': 51}}, headers=auth).status_code == 422
+    assert client.post('/api/assignments/resolve', json={'mode': mode}).status_code == 422
+    response = client.put(base + '/publish', json={'recipe': recipe}, headers=auth)
+    assert response.status_code == 200, response.text
+    document = response.json()
+    assert 'creatorKey' not in document
+    assert document['managementToken'] == token
+    assert (document['recipe']['mode'], document['recipe']['count'], document['studentCount']) == (mode, 50, 0)
+    assert client.get(f"/api/assignments/{document['reference']}").json()['title'] == recipe['title']
+    assert client.get(base + '/manage').json()['students'] == []
+    assert client.post(base + '/join', json={'credential': secrets.token_urlsafe(32)}).status_code == 422
+    retry = client.put(base + '/publish', json={'recipe': recipe}, headers=auth)
+    assert retry.json()['reference'] == document['reference']

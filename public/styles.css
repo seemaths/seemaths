@@ -287,3 +287,21 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
   background: #fff;
   color: var(--ink);
 }
+
+.activity-controls .document-settings .settings-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, 14rem);
+}
+#document-count {
+  width: 100%;
+  min-height: 40px;
+  padding: 7px 11px;
+  border: 1.5px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font-weight: 700;
+}
+@media (max-width: 540px) {
+  .activity-controls .document-settings .settings-grid { grid-template-columns: 1fr; }
+}

@@ -8,7 +8,7 @@
   <meta property="og:title" content="See Maths">
   <meta property="og:url" content="https://seemaths.org/">
   <link rel="icon" href="/favicon.svg?v=division" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles.css?v=live-exams-1">
+  <link rel="stylesheet" href="/styles.css?v=shared-worksheets-1">
   <link rel="stylesheet" href="/runtime/page-layout.css">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=division">
@@ -18,7 +18,7 @@
   <title>See Maths</title>
   <link rel="stylesheet" href="/assignment-library.css?v=1">
   <script src="/assignment-library.js?v=2" defer></script>
-  <script src="/script.js?v=live-exams-1" defer></script>
+  <script src="/script.js?v=shared-worksheets-1" defer></script>
   <link rel="stylesheet" href="/seemaths-brand.css?v=1">
 </head>
 <body>
@@ -105,7 +105,7 @@
               <option value="180">3 hours</option>
             </select>
           </div>
-          <div class="setting question-setting">
+          <div class="setting question-setting" id="question-setting">
             <label for="count-range">Number of questions</label>
             <div class="count-row">
               <span id="count-min" aria-hidden="true">0</span>
@@ -115,6 +115,10 @@
               </div>
               <span id="count-max" aria-hidden="true">20</span>
             </div>
+          </div>
+          <div class="setting" id="document-count-setting" hidden>
+            <label for="document-count">Number of questions</label>
+            <input id="document-count" type="number" min="1" max="50" step="1" value="25" inputmode="numeric" required disabled>
           </div>
           <fieldset class="player-setting" id="player-setting">
             <legend class="visually-hidden">Player</legend>
