@@ -26,9 +26,13 @@ export function saveStudentSession(session) {
         detail.checks=Math.max(detail.checks || 0,old.checks || 0);
         detail.helped=Boolean(detail.helped || old.helped);detail.skipped=Boolean(detail.skipped || old.skipped);
       }
-      session.answers=mergeQuestionOutcomes(previous.answers || previous.pending?.answers,session.answers || session.pending?.answers);
-      session.trackedSeconds=Math.max(session.trackedSeconds || 0,previous.trackedSeconds || 0);
-      session.activeSeconds=Math.max(session.activeSeconds || 0,previous.activeSeconds || 0);
+      if (session.recipe?.mode !== 'exam') {
+        session.answers=mergeQuestionOutcomes(previous.answers || previous.pending?.answers,session.answers || session.pending?.answers);
+        session.trackedSeconds=Math.max(session.trackedSeconds || 0,previous.trackedSeconds || 0);
+        session.activeSeconds=Math.max(session.activeSeconds || 0,previous.activeSeconds || 0);
+      } else if (previous.completedAt && !session.completedAt) {
+        return true;
+      }
     }
     const value=JSON.stringify(session);localStorage.setItem(prefix+session.assignmentId,value);sessionStorage.setItem(prefix+session.assignmentId,value);return true;
   } catch { return false; }
@@ -67,22 +71,49 @@ function recipeFromURL() {
 export function draftIsLocal(student) {
   return student?.draft && !JSON.parse(sessionStorage.getItem('seemaths.draft.'+student.assignmentId) || '{}').published;
 }
+function examSnapshot(attempt) {
+  if (!attempt?.startedAt) return null;
+  const completed = Boolean(attempt.result);
+  const answers = completed ? questionOutcomes(attempt) : [];
+  const attempted = completed ? answers.length : (attempt.state?.answers || [])
+    .filter(answer => String(answer?.value ?? '').trim()).length;
+  const activeSeconds = Math.max(0, Math.min(attempt.recipe.minutes * 60,
+    Math.floor(((attempt.result?.completedAt ?? Date.now()) - attempt.startedAt) / 1000)));
+  return {answers, completed, activeSeconds, attemptId:attempt.id,
+    exam:{startedAt:Math.floor(attempt.startedAt / 1000), attempted}};
+}
+
 export async function snapshotDraft(id,recipe) {
   const session = JSON.parse(localStorage.getItem('seemaths.assignments.creator.v1.'+id) || '{}');
   const attempt = await getAttempt(id);
+  if (recipe.mode === 'exam') {
+    const snapshot = examSnapshot(attempt) || {answers:[], completed:false, activeSeconds:0, attemptId:id};
+    return {progress:{...snapshot, revision:1}, checkpoints:[]};
+  }
   const answers = attempt ? mergeQuestionOutcomes(session.answers,questionOutcomes(attempt,{...session.tracking,...attempt.tracking})) : session.answers || [];
   const state = recipe.player==='arcade' && JSON.parse(localStorage.getItem('seemaths.arcade:'+id+':'+id) || 'null');
   return {progress:{answers,attemptId:id,revision:Math.max(1,session.revision||0),activeSeconds:Math.min(604800,Math.floor(session.trackedSeconds||0)),
     completed:Boolean(attempt?.result || (recipe.player!=='arcade' && recipe.mode==='practice' && answers.length===recipe.count && answers.every(a=>a.correct===true || a.skipped)))},
     checkpoints:Object.values(state?.checkpoints || {}).map(cp=>({...cp,attemptId:id}))};
 }
+const isDocument = mode => ['workbook','solutions'].includes(mode);
+
+function openDocument(url, id, title) {
+  url.searchParams.set('attempt', id);
+  if (title) url.searchParams.set('title', title);
+  else url.searchParams.delete('title');
+  history.replaceState(null, '', url);
+}
+
 export async function prepareStudent() {
-  const reporting = ['practice','exam'].includes(parameters.get('mode') || 'practice');
-  if (!reporting && !parameters.has('assignment')) return null;
   let session, assignment, assignmentId = parameters.get('assignment');
   if (creatorPreview && parameters.has('draft')) {
     const id=parameters.get('draft'), draft=JSON.parse(sessionStorage.getItem('seemaths.draft.'+id) || 'null');
     if (!draft) throw new Error('Reopen this draft from the exercise builder.');
+    if (isDocument(draft.recipe.mode)) {
+      openDocument(new URL(location.href), id, draft.title);
+      return null;
+    }
     const recipe={...draft.recipe,questionOrder:'any'};
     const session={revision:0,...read(id),id,assignmentId:id,draft:true,key:draft.key,number:0,sharedAttemptId:id,recipe,title:draft.title,expiresAt:Math.floor(Date.now()/1000)+3*86400};
     if(recipe.player!=='arcade') await ensureStudentAttempt(id,recipe);
@@ -92,6 +123,8 @@ export async function prepareStudent() {
     saveStudentSession(session); installBadge(session);
     return session;
   }
+  const reporting = !isDocument(parameters.get('mode'));
+  if (!reporting && !assignmentId) return null;
   try {
     session = assignmentId ? read(assignmentId) : null;
     const recipe = recipeFromURL();
@@ -106,13 +139,16 @@ export async function prepareStudent() {
         ? await request(`/api/assignments/${assignmentId}`)
         : await request('/api/assignments/resolve', {method:'POST',body:recipe});
     assignmentId = assignment.id;
-    if (!reporting) return null;
     // Explicit exercise settings are authoritative; students cannot alter a shared recipe.
     const url = new URL(location.href);
     for (const [key, value] of Object.entries(assignment.recipe)) if (value != null && key !== 'stages') url.searchParams.set(key, value);
     url.searchParams.set('player', assignment.recipe.player || 'standard');
     url.searchParams.set('assignment', assignmentId);
     url.searchParams.delete('teacher');
+    if (isDocument(assignment.recipe.mode)) {
+      openDocument(url, assignmentId, assignment.title);
+      return null;
+    }
     session = read(assignmentId);
     const fragment = new URLSearchParams(location.hash.slice(1));
     let restoring=false;
@@ -137,7 +173,10 @@ export async function prepareStudent() {
     // Reserve one local attempt before either tab starts generating questions.
     session.sharedAttemptId=joined.attemptId || identity.attemptId;
     await bindStudentAttempt(identityScope(assignmentId),session.key,session.sharedAttemptId);
-    if(assignment.recipe.player!=='arcade') await ensureStudentAttempt(session.sharedAttemptId,assignment.recipe);
+    if(assignment.recipe.player!=='arcade') {
+      const recipe = assignment.recipe.mode === 'exam' ? {...assignment.recipe,questionOrder:'any'} : assignment.recipe;
+      await ensureStudentAttempt(session.sharedAttemptId,recipe);
+    }
     url.searchParams.set('attempt',session.sharedAttemptId);
     history.replaceState(null,'',url);
     if (!saveStudentSession(session)) notice('Keep this browser open: your Student Id could not be saved.');
@@ -209,8 +248,78 @@ export function endUnavailableExercise(session, status) {
   tick();
 }
 
+function watchExamProgress(session) {
+  const interval = ({15:300, 30:450}[session.recipe.minutes] || 900) * 1000;
+  let timer, busy = false, rerun = false, stopped = false;
+  const schedule = delay => {
+    clearTimeout(timer);
+    if (!stopped && !session.completedAt) timer = setTimeout(sync, delay);
+  };
+
+  async function sync() {
+    if (stopped || session.completedAt || draftIsLocal(session)) return;
+    if (busy) { rerun = true; return; }
+    busy = true;
+    clearTimeout(timer);
+    try {
+      const saved = read(session.assignmentId);
+      if (saved?.key === session.key && (saved.completedAt || saved.revision >= session.revision)) {
+        Object.assign(session, saved);
+      }
+      if (session.completedAt) return;
+      const attempt = await getAttempt(session.sharedAttemptId);
+      const snapshot = examSnapshot(attempt);
+      if (!snapshot) return;
+      const elapsed = snapshot.activeSeconds * 1000;
+      const due = !session.examStartedAt ||
+        (elapsed < session.recipe.minutes * 60000 && Math.floor(elapsed / interval) > Math.floor((session.activeSeconds || 0) * 1000 / interval));
+      if (snapshot.completed || due) {
+        if (navigator.onLine === false) {
+          if (Date.now() / 1000 >= session.expiresAt) {
+            stopped = true;
+            endUnavailableExercise(session, 410);
+          }
+          return;
+        }
+        const revision = await nextStudentRevision(identityScope(session.assignmentId), session.key, session.revision,
+          {expiresAt:session.expiresAt, attemptId:attempt.id});
+        const result = await request(`/api/assignments/${session.assignmentId}/students/${session.id}`,
+          {method:'PUT', key:session.key, body:{...snapshot, revision}});
+        // Use the persisted interval and completion state from the server.
+        Object.assign(session, result);
+        saveStudentSession(session);
+      }
+      if (!snapshot.completed && !session.completedAt) {
+        const next = attempt.startedAt + (Math.floor(elapsed / interval) + 1) * interval;
+        if (next < attempt.deadline) schedule(Math.max(100, next - Date.now()));
+      }
+    } catch (error) {
+      if ([404,410].includes(error.status)) {
+        stopped = true;
+        endUnavailableExercise(session, error.status);
+      } else if ([403,409,422].includes(error.status)) {
+        stopped = true;
+        notice(error.message);
+      } else {
+        schedule(15000);
+      }
+    } finally {
+      busy = false;
+      if (rerun) { rerun = false; queueMicrotask(sync); }
+    }
+  }
+  const onSaved = ({detail}) => {
+    if (detail?.id === session.sharedAttemptId && detail.examStarted && (!session.examStartedAt || detail.completed)) sync();
+  };
+  window.addEventListener('seemaths:attempt-saved', onSaved);
+  window.addEventListener('online', sync);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(); });
+  sync();
+}
+
 export function watchProgress(session) {
   if (!session?.id) return;
+  if (session.recipe?.mode === 'exam') return watchExamProgress(session);
   let rerun = false;
   let busy = false, signature = '', stopped = false, lastAttempt;
   let lastTick = performance.now(), wasVisible = !document.hidden;

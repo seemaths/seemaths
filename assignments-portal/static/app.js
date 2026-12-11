@@ -1,4 +1,4 @@
-import {stageBars,historyViewControl,legend,createLevelPreview,watchLevels} from './arcade-bars.js?v=7';
+import {stageBars,historyViewControl,legend,createLevelPreview,watchAssignmentProgress} from './arcade-bars.js?v=8';
 import {assignmentDateParts,assignmentProgressDot} from '/assignment-display.js?v=4';
 import {studentAssignmentURL} from '/assignment-links.js?v=3';
 import '/assignment-library.js?v=2';
@@ -51,8 +51,11 @@ const ago = (timestamp) => {
 };
 const studentNumber = (number) => String(number).padStart(2, "0");
 const questionCount = recipe => `${recipe.count} ${recipe.count === 1 ? 'question' : 'questions'}`;
+const modeLabels = {practice:'Practice', exam:'Exam', workbook:'Workbook', solutions:'Solution'};
+const isDocument = recipe => recipe.mode === 'workbook' || recipe.mode === 'solutions';
+const modeLabel = recipe => recipe.player === 'arcade' ? 'Arcade' : modeLabels[recipe.mode];
 const recipeSummary = (recipe) =>
-  `${questionCount(recipe)} · ${recipe.player === 'arcade' ? 'Arcade' : recipe.mode === "exam" ? "Exam" : "Practice"} · Levels ${recipe.levelMin}–${recipe.levelMax}`;
+  `${questionCount(recipe)} · ${modeLabel(recipe)} · Levels ${recipe.levelMin}–${recipe.levelMax}`;
 const privateURL = (id, key) =>
   `${location.origin}/manage/${id}#key=${encodeURIComponent(key)}`;
 const studentURL = (id) => `${location.origin}/a/${id}`;
@@ -247,7 +250,7 @@ function openShare(button, item) {
 function listItem(item) {
   const createdAt=item.createdAt ?? item.expiresAt-(config.lifetimeDays || 5)*86400;
   const dates=assignmentDateParts(createdAt,item.expiresAt);
-  return `<article class="assignment-item"><a class="assignment-number reference" href="/manage/${item.id}" aria-label="View exercise ${ref(item.reference)}">${ref(item.reference)}</a><div class="assignment-topic"><span class="student-count" role="img" aria-label="${item.studentCount ?? 0} student IDs created" title="${item.studentCount ?? 0} student IDs created">${item.studentCount ?? 0}</span><h3 title="${escape(item.title || topicLabel(item.recipe.topic))}"><a href="/manage/${item.id}">${escape(item.title || topicLabel(item.recipe.topic))}</a></h3></div><span>${questionCount(item.recipe)}</span><span class="assignment-dates">${dates.created} <span class="${dates.expiresToday ? 'expires-today' : ''}">(${dates.expiry})</span></span>${shareButton(item)}</article>`;
+  return `<article class="assignment-item"><a class="assignment-number reference" href="/manage/${item.id}" aria-label="View exercise ${ref(item.reference)}">${ref(item.reference)}</a><div class="assignment-topic">${isDocument(item.recipe) ? '' : `<span class="student-count" role="img" aria-label="${item.studentCount ?? 0} student IDs created" title="${item.studentCount ?? 0} student IDs created">${item.studentCount ?? 0}</span>`}<h3 title="${escape(item.title || topicLabel(item.recipe.topic))}"><a href="/manage/${item.id}">${escape(item.title || topicLabel(item.recipe.topic))}</a></h3></div><span>${questionCount(item.recipe)}${isDocument(item.recipe) ? ` · ${modeLabel(item.recipe)}` : ''}</span><span class="assignment-dates">${dates.created} <span class="${dates.expiresToday ? 'expires-today' : ''}">(${dates.expiry})</span></span>${shareButton(item)}</article>`;
 }
 function searchTerm(value) {
   let term=value.trim();
@@ -313,6 +316,28 @@ async function home() {
   await search();
 }
 
+function examProgressRow(recipe, student) {
+  const start = student.examStartedAt ?? student.startedAt;
+  const duration = recipe.minutes * 60;
+  const elapsed = Math.min(duration, Math.max(0, student.completedAt
+    ? (student.examStartedAt ? student.activeSeconds : student.completedAt - start)
+    : Math.floor(Date.now() / 1000) - start));
+  const remaining = duration - elapsed;
+  const minutes = Math.ceil(remaining / 60);
+  const remainingText = minutes >= 60
+    ? `${Math.floor(minutes / 60)}h ${minutes % 60}m`
+    : `${minutes} min`;
+  const answered = student.examAttempted ?? student.answered;
+  const status = student.completedAt ? `Score ${student.correct}/${recipe.count}`
+    : remaining ? `${remainingText} remaining` : 'Time ended · awaiting submission';
+  return `<div class="student-progress-row exam-progress-row"><span class="student-number">${studentNumber(student.number)}</span>
+    <div class="exam-progress">
+      <div class="exam-progress-label"><strong>${answered}/${recipe.count} answered</strong><span>${status}</span></div>
+      <progress value="${elapsed}" max="${duration}" aria-label="Exam time elapsed"></progress>
+      <small>Started ${expiryDate(start)}</small>
+    </div></div>`;
+}
+
 async function dashboard(id) {
   const fragment = new URLSearchParams(location.hash.slice(1)),
     stored = savedAssignments().find((a) => a.id === id),
@@ -325,10 +350,38 @@ async function dashboard(id) {
     toast("Browser storage is unavailable. Save your private management link.");
   history.replaceState(null,"",location.pathname);
   const arcade=assignment.recipe.player==="arcade";
-  root.innerHTML = `<div class="dashboard-heading"><p class="assignment-reference-tag" aria-label="Exercise ${ref(assignment.reference)}">${ref(assignment.reference)}</p><div class="dashboard-topic"><h1>${escape(assignment.title || topicLabel(assignment.recipe.topic))}</h1>${shareButton(assignment)}</div><div class="heading-meta"><span>${questionCount(assignment.recipe)}</span><span>${assignment.recipe.mode === "exam" ? "Exam" : "Practice"}</span><span>Levels ${assignment.recipe.levelMin}–${assignment.recipe.levelMax}</span><span>Expires ${expiryDate(assignment.expiresAt)}</span><button class="quiet refresh-progress" id="refresh" aria-label="Refresh progress" title="Refresh progress">${reloadIcon}</button>${arcade?legend:''}</div></div>
-  <section class="panel students-panel${arcade?' arcade-progress':''}" aria-label="Student progress"><div id="students"></div></section>
-  <fieldset class="panel no-progress-panel" hidden><legend>No progress yet</legend><ul id="no-progress-students" role="list"></ul></fieldset>
-  <div class="dashboard-footer"><div class="actions"><button class="secondary" id="export-results">Download results</button><button class="danger" id="delete-assignment">Delete</button></div></div><p class="error-text" id="dashboard-error" role="alert"></p>`;
+  const printable = isDocument(assignment.recipe);
+  const exam=assignment.recipe.mode==="exam";
+  root.innerHTML = `<div class="dashboard-heading"><p class="assignment-reference-tag" aria-label="Exercise ${ref(assignment.reference)}">${ref(assignment.reference)}</p><div class="dashboard-topic"><h1>${escape(assignment.title || topicLabel(assignment.recipe.topic))}</h1>${shareButton(assignment)}</div><div class="heading-meta"><span>${questionCount(assignment.recipe)}</span><span>${modeLabels[assignment.recipe.mode]}</span>${printable ? '' : `<span>Levels ${assignment.recipe.levelMin}–${assignment.recipe.levelMax}</span>`}<span>Expires ${expiryDate(assignment.expiresAt)}</span>${printable ? '' : `<button class="quiet refresh-progress" id="refresh" aria-label="Refresh progress" title="Refresh progress">${reloadIcon}</button>`}${arcade?legend:''}</div></div>
+  ${printable ? '' : `<section class="panel students-panel${arcade?' arcade-progress':''}" aria-label="Student progress"><div id="students"></div></section>
+  <fieldset class="panel no-progress-panel" hidden><legend>No progress yet</legend><ul id="no-progress-students" role="list"></ul></fieldset>`}
+  <div class="dashboard-footer"><div class="actions">${printable ? `<a class="secondary" href="${escape(studentAssignmentURL(assignment))}">Open ${modeLabel(assignment.recipe).toLowerCase()}</a>` : '<button class="secondary" id="export-results">Download results</button>'}<button class="danger" id="delete-assignment">Delete</button></div></div><p class="error-text" id="dashboard-error" role="alert"></p>`;
+  async function deleteAssignment() {
+    if (
+      !(await confirmAction(
+        "Delete this exercise?",
+        printable ? 'This permanently deletes the published document and disables its shared link.'
+          : 'This permanently deletes the exercise and every student’s stored progress, including work in progress. Active students return to PIN entry 10 seconds after their next progress update discovers the deletion.',
+      ))
+    )
+      return;
+    try {
+      await api(`/api/assignments/${id}/manage`, { method: "DELETE", key });
+      write(
+        mineKey,
+        savedAssignments().filter((a) => a.id !== id),
+      );
+      location.assign("/exercises");
+    } catch (e) {
+      toast(e.message);
+    }
+  }
+  const deleteButton = document.querySelector('#delete-assignment');
+  deleteButton.hidden = !key;
+  deleteButton.onclick = deleteAssignment;
+  const share = document.querySelector(".get-assignment-link");
+  share.onclick = () => openShare(share,assignment);
+  if (printable) return;
   let latest = assignment,
     busy = false;
   const tableStudents=new Set();
@@ -339,7 +392,7 @@ async function dashboard(id) {
     const withProgress = [];
     const withoutProgress = [];
     for (const student of data.students) {
-      const hasProgress = student.answers.some(answer =>
+      const hasProgress = exam ? Boolean(student.examStartedAt || student.completedAt) : student.answers.some(answer =>
         answer.correct === true ||
         (arcade && (Object.keys(answer.levels || {}).length > 0 || answer.bonusStreak))
       );
@@ -357,6 +410,7 @@ async function dashboard(id) {
             const table=tableStudents.has(s.id);
             return `<div class="student-progress-row"><div class="student-history-id"><span class="student-number">${studentNumber(s.number)}</span>${historyViewControl(s,table)}</div><div class="student-history-content"><div class="student-progress-dots" aria-label="Stage progress" ${table?'hidden':''}>${stageBars(data.recipe,s,escape)}</div>${table?stageBars(data.recipe,s,escape,true):''}</div></div>`;
           }
+          if (exam) return examProgressRow(data.recipe, s);
           const minutes = Math.floor((s.activeSeconds || 0) / 60);
           const duration = minutes>=60 ? Math.floor(minutes/60)+':'+String(minutes%60).padStart(2,'0') : minutes ? `${minutes} ${minutes === 1 ? 'min' : 'mins'}` : s.activeSeconds ? '<1 min' : '0 mins';
           return `<div class="student-progress-row"><span class="student-number">${studentNumber(s.number)}</span><div class="student-progress-dots" aria-label="Question progress">${Array.from({length:data.recipe.count},(_,index) => {
@@ -368,7 +422,6 @@ async function dashboard(id) {
       : `<div class="empty"><div class="empty-mark" aria-hidden="true">÷</div><h3>No students have started yet.</h3><p>${data.closed ? "This exercise is closed to new students." : "Share the student link. Progress will appear here as students work."}</p></div>`;
     preview?.sync();
     if (focusedView) document.querySelector(`.history-control button[data-student="${CSS.escape(focusedView.student)}"][data-view="${focusedView.view}"]`)?.focus({preventScroll:true});
-    document.querySelector("#dashboard-error").textContent = "";
   }
   async function refresh() {
     if (busy || (document.hidden && !arcade)) return;
@@ -376,7 +429,7 @@ async function dashboard(id) {
     const button = document.querySelector("#refresh"); button.disabled = true;
     try {
       const next=await api(progressPath, { key });
-      if(arcade){
+      if(arcade || exam){
         for(const student of latest.students){
           const index=next.students.findIndex(s=>s.id===student.id);
           if(index<0)next.students.push(student);
@@ -385,6 +438,7 @@ async function dashboard(id) {
         next.students.sort((a,b)=>a.number-b.number);
       }
       render(next);
+      document.querySelector("#dashboard-error").textContent = "";
     } catch (e) {
       if ([404, 410, 403].includes(e.status)) {
         errorPage(e);
@@ -412,17 +466,20 @@ async function dashboard(id) {
       const button=e.target.closest('.level-segment');
       if(button)preview.open(button);
     };
-    watchLevels(id,student=>{
+  }
+  if (arcade || exam) {
+    watchAssignmentProgress(id,student=>{
       const old=latest.students.find(s=>s.id===student.id);
       if(old && old.revision>=student.revision)return;
       render({...latest,students:[...latest.students.filter(s=>s.id!==student.id),student].sort((a,b)=>a.number-b.number)});
     },refresh);
   }
-  if(!key) document.querySelector("#delete-assignment").hidden=true;
-
+  if (exam) {
+    const timer = setInterval(() => { if (!document.hidden) render(latest); }, 15000);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) render(latest); });
+    window.addEventListener('pagehide', event => { if (!event.persisted) clearInterval(timer); });
+  }
   document.querySelector("#refresh").onclick = refresh;
-  const share = document.querySelector(".get-assignment-link");
-  share.onclick = () => openShare(share,assignment);
   document.querySelector("#export-results").onclick = () => {
     const rows = [
       [
@@ -435,10 +492,10 @@ async function dashboard(id) {
       ],
       ...latest.students.map((s) => [
         s.number,
-        s.answered,
+        exam ? s.examAttempted ?? s.answered : s.answered,
         latest.recipe.count,
-        s.correct,
-        s.answers.filter((a) => typeof a.correct === "boolean").length,
+        exam && !s.completedAt ? "" : s.correct,
+        exam && !s.completedAt ? "" : s.answers.filter((a) => typeof a.correct === "boolean").length,
         s.completedAt ? "Yes" : "No",
       ]),
     ];
@@ -448,25 +505,7 @@ async function dashboard(id) {
       "text/csv",
     );
   };
-  document.querySelector("#delete-assignment").onclick = async () => {
-    if (
-      !(await confirmAction(
-        "Delete this exercise?",
-        "This permanently deletes the exercise and every student’s stored progress, including work in progress. Active students return to PIN entry 10 seconds after their next progress update discovers the deletion.",
-      ))
-    )
-      return;
-    try {
-      await api(`/api/assignments/${id}/manage`, { method: "DELETE", key });
-      write(
-        mineKey,
-        savedAssignments().filter((a) => a.id !== id),
-      );
-      location.assign("/exercises");
-    } catch (e) {
-      toast(e.message);
-    }
-  };
+
 }
 
 

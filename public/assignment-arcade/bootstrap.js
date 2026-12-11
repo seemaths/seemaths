@@ -2,7 +2,7 @@ import {prefetchQuodes,arcadeAssetRoots,installedDesktopPlayer} from '/offline-d
 import {campaignFromRecipe, progressAttempt} from './campaign.js';
 import {levelUploader,managedProgressStore} from './checkpoints.js';
 import {putAttempt} from '/runtime/seemaths-attempts.js';
-import {draftIsLocal,watchProgress,endUnavailableExercise,saveStudentSession} from '/student-session.js?v=19';
+import {draftIsLocal,watchProgress,endUnavailableExercise,saveStudentSession} from '/student-session.js?v=21';
 
 function stylesheet(href) {
   return new Promise((resolve,reject)=>{

@@ -59,19 +59,55 @@ export async function buildQuodes(output) {
     }
     await exportRoute('/play/','play/index.html');
     let shell=await readFile(path.join(output,'play/index.html'),'utf8');
-    shell=shell.replace('/runtime/seemaths-player.js','/student-player.js?v=20')
+    shell=shell.replace('/runtime/seemaths-player.js','/student-player.js?v=22')
       .replace('</head>','<link rel="stylesheet" href="/student-session.css?v=14"><link rel="stylesheet" href="/seemaths-brand.css?v=1"></head>');
     await write('play/index.html',shell);
     execFileSync('patch',['--batch','-p1','-d',output],{input:await readFile(new URL('./assignment-order.patch',import.meta.url))});
     const questionnaire = await readFile(path.join(output,'runtime/questionnaire.js'),'utf8');
     const card = "card.dataset.quode = question.portableQuestion?.quode || '';";
     if (!questionnaire.includes(card)) throw Error('Question level integration changed');
-    await write('runtime/questionnaire.js', questionnaire.replace(card, card + "\n    card.dataset.level = question.level ?? '';"));
+    const grading = questionnaire.match(/^    const expressionEntered[^\n]+\n    state\.correct = ([^\n]+);$/m);
+    const rendererExports = '    getState, restoreState, setLocked,';
+    if (!grading || !questionnaire.includes(rendererExports)) throw Error('Exam grading integration changed');
+    const scoreAnswer = grading[0].replace('    state.correct = ', '    return ');
+    await write('runtime/questionnaire.js', questionnaire
+      .replace(card, card + "\n    card.dataset.level = question.level ?? '';")
+      .replace(grading[0], '    state.correct = scoreAnswer(state);')
+      .replace("printTitle.textContent = options.mode === 'exam'", "printTitle.textContent = branding.printTitle || (options.mode === 'exam'")
+      .replace("${branding.name || 'PSAT'} practice questions`;", "${branding.name || 'PSAT'} practice questions`);")
+      .replace('  const notifyState =', `  function scoreAnswer(state) {\n${scoreAnswer}\n  }\n  const notifyState =`)
+      .replace(rendererExports, rendererExports + "\n    scoreExam: () => states.map((state, index) => ({index:index + 1, value:state.value, correct:Boolean(state.value.trim()) && scoreAnswer(state)})),"));
     let player = await readFile(path.join(output,'runtime/seemaths-player.js'),'utf8');
     player = player.replace('readRecipe(search = location.search)', 'readRecipe(search = globalThis.seemathsExerciseSearch || location.search)')
       .replace('new URLSearchParams(location.search), id=', 'new URLSearchParams(globalThis.seemathsExerciseSearch || location.search), id=')
       .replace('const currentURL=()=>{', 'const currentURL=()=>{if(globalThis.seemathsExercisePath)return;')
       .replace("new URLSearchParams(location.search).has('mode')", "new URLSearchParams(globalThis.seemathsExerciseSearch || location.search).has('mode')");
+    const marks = /    const answers=attempt\.questions\.map\([\s\S]*?\n    }\);/;
+    if (!marks.test(player)) throw Error('Exam result integration changed');
+    player = player.replace(marks, '    const answers=renderer.scoreExam();')
+      .replace("import { answersEquivalent } from './questionnaire-answer.js';\n", '')
+      .replace('const button=submitButton.cloneNode(true);', "const button=submitButton.cloneNode(true);button.dataset.toolbarTooltip='Submit all answers and view your score.';")
+      .replace('questionOrder:attempt.recipe.questionOrder,initialState:', "questionOrder:attempt.recipe.mode === 'practice' ? attempt.recipe.questionOrder : undefined,initialState:");
+    const playerRecipe = 'const recipe=readRecipe();await openAttempts();';
+    const playerAttempt = "const params=new URLSearchParams(globalThis.seemathsExerciseSearch || location.search), id=params.get('attempt');";
+    if (!player.includes(playerRecipe + '\n    ' + playerAttempt)) throw Error('Document generation integration changed');
+    player = player
+      .replace("  const save=()=> { const snapshot=", "  const save=()=> { if (managedDocument) return Promise.resolve(); const snapshot=")
+      .replace("  let attempt, renderer,", "  let managedDocument = false, documentTitle = '';\n  let attempt, renderer,")
+      .replace(playerRecipe + '\n    ' + playerAttempt,
+        `const recipe=readRecipe();\n    ${playerAttempt}
+    managedDocument = ['workbook','solutions'].includes(recipe.mode) && Boolean(id) &&
+      (params.has('assignment') || params.has('draft'));
+    if (managedDocument) {
+      documentTitle = params.get('title') || '';
+      if (documentTitle) document.title = documentTitle + ' · See Maths';
+    } else await openAttempts();`)
+      .replace('if(id)attempt=await getAttempt(id);', 'if(id && !managedDocument)attempt=await getAttempt(id);')
+      .replace('attempt={id:randomUUID(),recipe', 'attempt={id:managedDocument ? id : randomUUID(),recipe')
+      .replace("title:attempt.recipe.mode==='exam'?", "title:documentTitle || (attempt.recipe.mode==='exam'?")
+      .replace("'Workbook':'Solutions',shortTitle:", "'Workbook':'Solutions'),shortTitle:")
+      .replace("branding:{name:'See Maths',home:", "branding:{name:'See Maths',printTitle:documentTitle,home:")
+      .replace("if(['workbook','solutions'].includes(attempt.recipe.mode)){", "if(!managedDocument && ['workbook','solutions'].includes(attempt.recipe.mode)){");
     await write('runtime/seemaths-player.js', player);
     await mkdir(path.join(output,'seemaths-assets'),{recursive:true});
     for(const name of ['favicon.svg','apple-touch-icon.png'])await cp(path.join(output,name),path.join(output,'seemaths-assets',name));
@@ -79,7 +115,7 @@ export async function buildQuodes(output) {
     let attempts=await readFile(path.join(output,'runtime/seemaths-attempts.js'),'utf8');
     const put="export const putAttempt = attempt => transaction('readwrite', store => store.put(cloneData({...attempt, updatedAt:Date.now()})));";
     if(!attempts.includes(put))throw Error('Attempt persistence contract changed');
-    await write('runtime/seemaths-attempts.js',attempts.replace(put,put.slice(0,-1)+".then(value => { window.dispatchEvent(new CustomEvent('seemaths:attempt-saved', {detail:{id:attempt.id}})); return value; });"));
+    await write('runtime/seemaths-attempts.js',attempts.replace(put,put.slice(0,-1)+".then(value => { window.dispatchEvent(new CustomEvent('seemaths:attempt-saved', {detail:{id:attempt.id,examStarted:attempt.recipe?.mode==='exam' && Boolean(attempt.startedAt),completed:Boolean(attempt.result)}})); return value; });"));
 
     let exercise=await readFile(path.join(output,'runtime/exercise-generation.mjs'),'utf8');
     const generate='const questions = await browser.generate(options, browser.data);';

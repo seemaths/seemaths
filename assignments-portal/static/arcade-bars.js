@@ -80,7 +80,7 @@ export function historyViewControl(student, table) {
   return `<div class="history-control" role="group" aria-label="Student ${student.number} history view">${buttons.join('')}</div>`;
 }
 
-export function watchLevels(id,update,refresh){
+export function watchAssignmentProgress(id,update,refresh){
   let socket,retry,delay=1000;
   function connect(){
     if(!navigator.onLine || socket)return;

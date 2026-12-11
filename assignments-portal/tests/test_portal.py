@@ -477,3 +477,77 @@ def test_publish_draft_atomically_with_creator_progress_and_retry(portal):
     creator = report['students'][0]
     assert creator['number'] == 0 and creator['attemptId'] == draft
     assert creator['answers'][0]['levels']['4'] == {'helped': True, 'seconds': 42}
+
+
+@pytest.mark.parametrize(('minutes', 'interval'), [(15, 300), (30, 450), (60, 900), (90, 900), (120, 900), (180, 900)])
+def test_exam_reports_start_intervals_and_final_score(portal, minutes, interval):
+    client, clock, _ = portal
+    item = assignment(client, mode='exam', minutes=minutes)
+    learner, auth = student(client, item)
+    base = f"/api/assignments/{item['id']}"
+    endpoint = f"{base}/students/{learner['id']}"
+    start = clock[0]
+    attempt = str(uuid4())
+    assert 'examStartedAt' not in learner
+
+    def report(revision, elapsed, attempted, **changes):
+        response = client.put(endpoint, headers=auth, json={
+            'revision': revision, 'attemptId': attempt, 'activeSeconds': elapsed,
+            'exam': {'startedAt': start, 'attempted': attempted}, 'answers': [], **changes
+        })
+        assert response.status_code == 200, response.text
+        return response.json()
+
+    started = report(1, 0, 0)
+    assert (started['examStartedAt'], started['examAttempted'], started['number']) == (start, 0, learner['number'])
+    clock[0] += interval - 1
+    assert report(2, interval - 1, 1)['examAttempted'] == 0
+    clock[0] += 1
+    live = report(3, interval, 2)
+    assert (live['activeSeconds'], live['examAttempted'], live['answers'], live['completedAt']) == (interval, 2, [], None)
+    assert report(4, interval, 1)['examAttempted'] == 2
+    assert report(2, interval, 1)['examAttempted'] == 2
+    clock[0] += 1
+    final = report(5, interval + 1, 2, completed=True, answers=[
+        {'index': 1, 'correct': True}, {'index': 3, 'correct': False},
+    ])
+    assert (final['completedAt'], final['examAttempted'], final['correct']) == (clock[0], 2, 1)
+    assert report(6, interval + 1, 0)['completedAt'] == clock[0]
+    assert client.get(base + '/manage').json()['students'][-1] == {k: v for k, v in final.items() if k != 'expiresAt'}
+
+
+def test_exam_rejects_preview_marks_and_accepts_empty_submission(portal):
+    client, clock, _ = portal
+    item = assignment(client, mode='exam')
+    learner, auth = student(client, item)
+    endpoint = f"/api/assignments/{item['id']}/students/{learner['id']}"
+    progress = {'revision': 1, 'attemptId': str(uuid4()), 'exam': {'startedAt': clock[0], 'attempted': 0}}
+    assert client.put(endpoint, headers=auth, json={**progress, 'answers': [{'index': 1, 'correct': True}]}).status_code == 422
+    response = client.put(endpoint, headers=auth, json={**progress, 'answers': [], 'completed': True})
+    assert response.status_code == 200
+    assert response.json()['completedAt'] == clock[0]
+    assert response.json()['correct'] == 0
+
+
+@pytest.mark.parametrize('mode', ['workbook', 'solutions'])
+def test_documents_publish_without_participants_or_attempts(portal, mode):
+    client, _, _ = portal
+    identifier = uuid4()
+    token = secrets.token_hex(32)
+    auth = {'Authorization': f'Bearer {token}'}
+    base = f'/api/assignments/{identifier}'
+    recipe = {'mode': mode, 'count': 50, 'title': 'Printed questions', 'blueprint': 'worksheet'}
+    assert client.get(base).status_code == 404
+    assert client.put(base + '/publish', json={'recipe': {**recipe, 'count': 51}}, headers=auth).status_code == 422
+    assert client.post('/api/assignments/resolve', json={'mode': mode}).status_code == 422
+    response = client.put(base + '/publish', json={'recipe': recipe}, headers=auth)
+    assert response.status_code == 200, response.text
+    document = response.json()
+    assert 'creatorKey' not in document
+    assert document['managementToken'] == token
+    assert (document['recipe']['mode'], document['recipe']['count'], document['studentCount']) == (mode, 50, 0)
+    assert client.get(f"/api/assignments/{document['reference']}").json()['title'] == recipe['title']
+    assert client.get(base + '/manage').json()['students'] == []
+    assert client.post(base + '/join', json={'credential': secrets.token_urlsafe(32)}).status_code == 422
+    retry = client.put(base + '/publish', json={'recipe': recipe}, headers=auth)
+    assert retry.json()['reference'] == document['reference']

@@ -14,13 +14,14 @@ from typing import Literal, Optional
 from urllib.parse import urlsplit, urlencode, parse_qs
 from uuid import UUID, uuid4, uuid5, NAMESPACE_URL
 
-from fastapi import FastAPI, HTTPException, Request
+from fastapi import FastAPI, HTTPException, Request, Response
 from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 ROOT = Path(__file__).resolve().parent
 IDLE_WINDOW = 5 * 86400
+DOCUMENT_MODES = {'workbook', 'solutions'}
 
 
 class StrictModel(BaseModel):
@@ -34,7 +35,7 @@ class ArcadeStage(StrictModel):
 
 class Recipe(StrictModel):
     topic: str = Field(default='random', max_length=100)
-    mode: Literal['practice', 'exam'] = 'practice'
+    mode: Literal['practice', 'exam', 'workbook', 'solutions'] = 'practice'
     count: int = Field(default=10, ge=1, le=99, strict=True)
     levelMin: int = Field(default=1, ge=1, le=5, strict=True)
     levelMax: int = Field(default=5, ge=1, le=5, strict=True)
@@ -55,6 +56,8 @@ class Recipe(StrictModel):
         subjects = self.topic.split(',')
         if self.topic != 'random' and (len(set(subjects)) != len(subjects) or any(s not in ('algebra','arithmetic','geometry','measurement','number','statistics') for s in subjects)):
             raise ValueError('Choose a valid maths topic.')
+        if self.mode in DOCUMENT_MODES and self.count > 50:
+            raise ValueError('Workbooks and solutions can contain up to 50 questions.')
         if self.levelMin > self.levelMax:
             raise ValueError('Minimum level cannot exceed maximum level.')
         if self.player == 'arcade':
@@ -85,7 +88,13 @@ class Answer(StrictModel):
     skipped: bool = Field(default=False, strict=True)
 
 
+class ExamProgress(StrictModel):
+    startedAt: int = Field(ge=1, le=9999999999, strict=True)
+    attempted: int = Field(ge=0, le=99, strict=True)
+
+
 class Progress(StrictModel):
+    exam: Optional[ExamProgress] = None
     timeOnly: bool = Field(default=False, strict=True)
     revision: int = Field(ge=1, le=2147483647, strict=True)
     answers: list[Answer] = Field(max_length=99)
@@ -112,7 +121,7 @@ class Closing(StrictModel):
 
 class Publication(StrictModel):
     recipe: CreateRecipe
-    progress: Progress
+    progress: Optional[Progress] = None
     checkpoints: list[LevelCheckpoint] = Field(default_factory=list, max_length=595)
 
 
@@ -170,6 +179,10 @@ class Database:
                 db.execute('UPDATE assignments SET reference=? WHERE id=?',(f'{value:04d}',row['id']))
             if 'active_seconds' not in {row['name'] for row in db.execute('PRAGMA table_info(participants)').fetchall()}:
                 db.execute('ALTER TABLE participants ADD COLUMN active_seconds INTEGER NOT NULL DEFAULT 0 CHECK (active_seconds BETWEEN 0 AND 604800)')
+
+            if 'exam_started_at' not in {row['name'] for row in db.execute('PRAGMA table_info(participants)').fetchall()}:
+                db.execute('ALTER TABLE participants ADD COLUMN exam_started_at BIGINT')
+                db.execute('ALTER TABLE participants ADD COLUMN exam_attempted INTEGER NOT NULL DEFAULT 0')
 
     @contextmanager
     def connect(self):
@@ -275,7 +288,9 @@ def create_app(database_url=None, now=None, rate_secret=None):
         # Older exercises could assign storage slot 0 to a learner. Keep their
         # identity and history intact, and reserve display number 00 for creators.
         number = {-1: 0, 0: 100}.get(row['number'], row['number'])
-        return dict(id=row['id'], number=number, startedAt=row['started_at'], updatedAt=row['updated_at'],
+        exam_started = row['exam_started_at']
+        exam = dict(examStartedAt=exam_started, examAttempted=row['exam_attempted']) if exam_started is not None else {}
+        return dict(**exam, id=row['id'], number=number, startedAt=row['started_at'], updatedAt=row['updated_at'],
                     completedAt=row['completed_at'], revision=row['revision'], answers=answers,
                     answered=sum(not a.get('skipped') or a.get('correct') is not None for a in answers), correct=sum(a['correct'] is True for a in answers), attemptId=row['attempt_id'], activeSeconds=row['active_seconds'])
 
@@ -312,15 +327,21 @@ def create_app(database_url=None, now=None, rate_secret=None):
         # Numeric references are labels, never authorization credentials.
         reference = f'{secrets.randbelow(10_000):04d}'
         created = current_time()
+        track_progress = recipe.mode not in DOCUMENT_MODES
+        creator_key = None
+        if expose_management and track_progress:
+            creator_key = digest('creator:' + credential) if publication else secrets.token_urlsafe(32)
+        management = {'managementToken': credential} if expose_management else {}
+        if creator_key:
+            management['creatorKey'] = creator_key
         with db.connect() as tx:
             if db.postgres:
                 tx.execute('SELECT pg_advisory_xact_lock(742001)')
             if publication:
-                creator_key = digest('creator:' + credential)
                 existing = tx.execute('SELECT * FROM assignments WHERE id=?', (identifier,)).fetchone()
                 if existing:
                     authorize(request, existing['management_hash'])
-                    return {**public(existing), 'managementToken': credential, 'creatorKey': creator_key}
+                    return {**public(existing), **management}
             if not expose_management and tx.execute('SELECT id FROM assignments WHERE id=?', (identifier,)).fetchone():
                 rate(tx, 'resolve:'+peer(request), 300, 3600)
                 return public(assignment(tx, identifier))
@@ -334,12 +355,11 @@ def create_app(database_url=None, now=None, rate_secret=None):
                 reference = f'{secrets.randbelow(10_000):04d}'
             tx.execute('INSERT INTO assignments(id,reference,management_hash,recipe,created_at,expires_at) VALUES (?,?,?,?,?,?)',
                        (identifier, reference, digest(credential), recipe.model_dump_json(exclude_none=True), created, created+IDLE_WINDOW))
-            if expose_management:
-                creator_key = creator_key if publication else secrets.token_urlsafe(32)
+            if creator_key:
                 hashed = digest(creator_key)
                 tx.execute('INSERT INTO participants(id,assignment_id,number,credential_hash,join_hash,started_at,updated_at,attempt_id) '
                            'VALUES (?,?,?,?,?,?,?,?)', (identifier if publication else str(uuid4()), identifier, -1, hashed, hashed, created, created, identifier if publication else str(uuid4())))
-            if publication:
+            if publication and publication.progress:
                 progress = publication.progress
                 answers = {a.index: a.model_dump(exclude_none=False) for a in progress.answers}
                 if len(answers) != len(progress.answers) or any(i > recipe.count for i in answers):
@@ -351,15 +371,24 @@ def create_app(database_url=None, now=None, rate_secret=None):
                     if not cp.bonus or cp.bonusStreak:
                         record_arcade_checkpoint(answers, cp, recipe_data, cp.lastPlayedAt or 0)
                 completed = progress.completed or all_bonus_streaks_complete(answers, recipe.count)
+                if recipe.mode == 'exam':
+                    if progress.exam:
+                        validate_exam_progress(recipe_data, progress)
+                        tx.execute('UPDATE participants SET exam_started_at=?,exam_attempted=? WHERE id=?',
+                                   (min(created, progress.exam.startedAt), progress.exam.attempted, identifier))
+                    if not completed:
+                        answers.clear()
+                elif progress.exam:
+                    raise HTTPException(422, 'Exam progress belongs to exams.')
                 tx.execute('UPDATE participants SET answers=?,revision=?,active_seconds=?,completed_at=? WHERE id=?',
                            (json.dumps(list(answers.values())), progress.revision, progress.activeSeconds,
                             created if completed else None, identifier))
             result = public(assignment(tx, identifier, count_students=True))
-        return {**result, **({'managementToken': credential, 'creatorKey': creator_key} if expose_management else {})}
+        return {**result, **management}
 
     @app.post('/api/assignments', status_code=201)
     def create(recipe: CreateRecipe, request: Request):
-        if recipe.questionOrder is None:
+        if recipe.mode == 'practice' and recipe.questionOrder is None:
             recipe.questionOrder = 'sequential'
         return create_record(recipe, request)
 
@@ -369,12 +398,17 @@ def create_app(database_url=None, now=None, rate_secret=None):
         token = auth.removeprefix('Bearer ')
         if not auth.startswith('Bearer ') or len(token) != 64 or any(c not in '0123456789abcdef' for c in token):
             raise HTTPException(403, 'A private draft key is required.')
-        if str(body.progress.attemptId) != str(assignment_id):
+        if body.recipe.mode in DOCUMENT_MODES:
+            if body.progress is not None or body.checkpoints:
+                raise HTTPException(422, 'Workbooks and solutions have no student progress.')
+        elif not body.progress or str(body.progress.attemptId) != str(assignment_id):
             raise HTTPException(422, 'Invalid preview attempt.')
         return create_record(body.recipe, request, str(assignment_id), publication=body, token=token)
 
     @app.post('/api/assignments/resolve')
     def resolve(recipe: Recipe, request: Request):
+        if recipe.mode in DOCUMENT_MODES:
+            raise HTTPException(422, 'Share the workbook or solution from its preview.')
         # Legacy /play recipe links have no assignment UUID. One recipe/blueprint
         # resolves to one server-allocated assignment, never a teacher credential.
         canonical = recipe.model_dump()
@@ -443,6 +477,8 @@ def create_app(database_url=None, now=None, rate_secret=None):
             if db.postgres:
                 tx.execute('SELECT pg_advisory_xact_lock(742002)')
             row = assignment(tx, assignment_id, lock=True)
+            if json.loads(row['recipe'])['mode'] in DOCUMENT_MODES:
+                raise HTTPException(422, 'Workbooks and solutions have no student progress.')
             rate(tx, 'join:'+peer(request), 300, 3600)
             hashed = digest(body.credential)
             previous = tx.execute('SELECT * FROM participants WHERE assignment_id=? AND join_hash=?',
@@ -481,8 +517,38 @@ def create_app(database_url=None, now=None, rate_secret=None):
             _, student = get_student(tx, assignment_id, participant_id, request)
             return {**participant(student), 'expiresAt': renew(tx, assignment_id)}
 
+    def validate_exam_progress(recipe, body):
+        if (not body.attemptId or body.timeOnly or body.exam.attempted > recipe['count']
+                or body.activeSeconds > recipe['minutes'] * 60
+                or (not body.completed and body.answers)
+                or (body.completed and (len(body.answers) != body.exam.attempted
+                                        or any(a.correct is None for a in body.answers)))):
+            raise HTTPException(422, 'Invalid exam progress.')
+
+    def record_exam_progress(tx, row, student, recipe, body, response):
+        validate_exam_progress(recipe, body)
+        now = current_time()
+        previous_start = student['exam_started_at']
+        started = previous_start if previous_start is not None else max(student['started_at'], min(now, body.exam.startedAt))
+        elapsed = min(body.activeSeconds, max(0, now - started), recipe['minutes'] * 60)
+        # The first update records the start. Later writes are limited to one
+        # per interval, with one final submission even inside the same interval.
+        interval = {15: 300, 30: 450}.get(recipe['minutes'], 900)
+        if student['completed_at'] is not None or (not body.completed and previous_start is not None
+                and (body.revision <= student['revision'] or elapsed // interval <= student['active_seconds'] // interval)):
+            return {**participant(student), 'expiresAt': row['expires_at']}
+        tx.execute('UPDATE participants SET answers=?,revision=?,updated_at=?,completed_at=?,attempt_id=?,'
+                   'active_seconds=?,exam_started_at=?,exam_attempted=? WHERE id=?',
+                   (json.dumps([a.model_dump() for a in body.answers], separators=(',', ':')),
+                    max(student['revision'] + 1, body.revision), now, now if body.completed else None, str(body.attemptId),
+                    max(student['active_seconds'], elapsed) if previous_start is not None else elapsed,
+                    started, body.exam.attempted, student['id']))
+        response.headers['X-SeeMaths-Exam-Updated'] = '1'
+        return {**participant(tx.execute('SELECT * FROM participants WHERE id=?', (student['id'],)).fetchone()),
+                'expiresAt': renew(tx, row['id'])}
+
     @app.put('/api/assignments/{assignment_id}/students/{participant_id}')
-    def progress(assignment_id: UUID, participant_id: UUID, body: Progress, request: Request):
+    def progress(assignment_id: UUID, participant_id: UUID, body: Progress, request: Request, response: Response):
         with db.connect() as tx:
             row, student = get_student(tx, assignment_id, participant_id, request, lock=True)
             rate(tx, 'progress:'+student['id'], 60, 60)
@@ -493,6 +559,13 @@ def create_app(database_url=None, now=None, rate_secret=None):
                 raise HTTPException(422, 'Progress contains invalid question numbers.')
             if student['attempt_id'] and body.attemptId and str(body.attemptId) != student['attempt_id'] and not student['completed_at']:
                 raise HTTPException(409, 'This student number already has a saved activity. Continue in the original browser, or start as another student.')
+            if body.exam:
+                if recipe['mode'] != 'exam':
+                    raise HTTPException(422, 'Exam progress belongs to exams.')
+                return record_exam_progress(tx, row, student, recipe, body, response)
+            if recipe['mode'] == 'exam' and not body.completed:
+                # Older browser releases may still send per-answer progress.
+                return {**participant(student), 'expiresAt': row['expires_at']}
             # A second tab's stale snapshot cannot erase already recorded outcomes.
             outcomes={a['index']:a for a in json.loads(student['answers'])}
             for incoming in body.answers:
