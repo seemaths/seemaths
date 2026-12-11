@@ -138,7 +138,7 @@ def test_only_student_activity_renews_expiry(portal):
     client, now, _ = portal
     item = assignment(client)
     path = '/api/assignments/' + item['id']
-    assert item['expiresAt'] == now[0] + 72 * 3600
+    assert item['expiresAt'] == now[0] + 5 * 86400
     key = secrets.token_urlsafe(32)
     now[0] += IDLE_WINDOW - 1
     learner, auth = student(client, item, key)
