@@ -149,11 +149,12 @@ async function moderatorControls(directory) {
   const {moderator} = await api(moderatorPath + "/session").catch(() => ({moderator:false}));
   if (!directory) return moderator;
   const control = document.createElement("button");
-  control.className = "secondary moderator";
-  control.textContent = moderator ? "Log out" : "Moderator";
+  control.className = moderator ? "moderator avatar" : "secondary moderator";
+  control.textContent = moderator ? "M" : "Moderator";
   if (moderator) {
     control.setAttribute("aria-label", "Log out as moderator");
     control.onclick = async () => {
+      if (!await confirmAction("Log out?", "", false, "Log out")) return;
       try {
         await api(moderatorPath + "/logout", {method:"POST"});
         location.replace("/exercises");
@@ -170,11 +171,12 @@ async function moderatorControls(directory) {
   return moderator;
 }
 
-async function confirmAction(title, description, typed) {
+async function confirmAction(title, description, typed, label = "Delete") {
   const dialog = document.querySelector("#confirm-dialog");
   document.querySelector("#confirm-title").textContent = title;
   document.querySelector("#confirm-description").textContent = description;
   const confirm = document.querySelector("#confirm-button");
+  confirm.textContent = label;
   const word = document.querySelector("#delete-word");
   word.hidden = !typed;
   word.value = "";
