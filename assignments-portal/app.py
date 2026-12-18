@@ -1,6 +1,8 @@
 """Account-free assignments. SQLite locally; Supabase PostgreSQL in production."""
 from __future__ import annotations
 
+import moderator
+
 import hashlib
 import hmac
 import json
@@ -316,6 +318,8 @@ def create_app(database_url=None, now=None, rate_secret=None):
                 "frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
         })
         return response
+
+    moderator.register(app, db, assignment)
 
     @app.get('/api/config')
     def config():

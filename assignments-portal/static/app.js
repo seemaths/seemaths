@@ -130,6 +130,7 @@ async function copy(text, message = "Link copied") {
     dialog.querySelector("button").onclick = () => dialog.close();
     dialog.onclose = () => dialog.remove();
     dialog.showModal();
+  if (typed) word.focus();
     dialog.querySelector("input").select();
     return false;
   }
@@ -142,17 +143,50 @@ function download(name, text, type = "text/plain") {
   link.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
-async function confirmAction(title, description, label = "Delete") {
+const moderatorPath = "/api/assignments/moderator";
+async function moderatorControls(directory) {
+  if (location.hostname !== "seemaths.org" && !["localhost","127.0.0.1"].includes(location.hostname)) return false;
+  const {moderator} = await api(moderatorPath + "/session").catch(() => ({moderator:false}));
+  if (!directory) return moderator;
+  const control = document.createElement("button");
+  control.className = "secondary moderator";
+  control.textContent = moderator ? "Log out" : "Moderator";
+  if (moderator) {
+    control.setAttribute("aria-label", "Log out as moderator");
+    control.onclick = async () => {
+      try {
+        await api(moderatorPath + "/logout", {method:"POST"});
+        location.replace("/exercises");
+      } catch (e) { toast(e.message); }
+    };
+  } else {
+    control.onclick = () => location.assign(moderatorPath + "/login");
+  }
+  document.querySelector(".masthead").append(control);
+  if (new URLSearchParams(location.search).get("login") === "failed") {
+    history.replaceState(null,"","/exercises");
+    toast("Moderator sign-in failed.");
+  }
+  return moderator;
+}
+
+async function confirmAction(title, description, typed) {
   const dialog = document.querySelector("#confirm-dialog");
   document.querySelector("#confirm-title").textContent = title;
   document.querySelector("#confirm-description").textContent = description;
-  document.querySelector("#confirm-button").textContent = label;
+  const confirm = document.querySelector("#confirm-button");
+  const word = document.querySelector("#delete-word");
+  word.hidden = !typed;
+  word.value = "";
+  confirm.disabled = typed;
+  word.oninput = () => { confirm.disabled = word.value !== "delete"; };
   dialog.returnValue = "";
   dialog.showModal();
+  if (typed) word.focus();
   return new Promise((resolve) =>
     dialog.addEventListener(
       "close",
-      () => resolve(dialog.returnValue === "confirm"),
+      () => resolve(dialog.returnValue === "confirm" && (!typed || word.value === "delete")),
       { once: true },
     ),
   );
@@ -343,6 +377,7 @@ async function dashboard(id) {
     stored = savedAssignments().find((a) => a.id === id),
     key = fragment.get("key") || stored?.key;
   const progressPath=`/api/assignments/${id}/manage`;
+  const moderatorSession = moderatorControls(false);
   const assignment = await api(progressPath, { key });
   if (key && remember(assignment, key))
     history.replaceState(null, "", location.pathname);
@@ -355,18 +390,27 @@ async function dashboard(id) {
   root.innerHTML = `<div class="dashboard-heading"><p class="assignment-reference-tag" aria-label="Exercise ${ref(assignment.reference)}">${ref(assignment.reference)}</p><div class="dashboard-topic"><h1>${escape(assignment.title || topicLabel(assignment.recipe.topic))}</h1>${shareButton(assignment)}</div><div class="heading-meta"><span>${questionCount(assignment.recipe)}</span><span>${modeLabels[assignment.recipe.mode]}</span>${printable ? '' : `<span>Levels ${assignment.recipe.levelMin}–${assignment.recipe.levelMax}</span>`}<span>Expires ${expiryDate(assignment.expiresAt)}</span>${printable ? '' : `<button class="quiet refresh-progress" id="refresh" aria-label="Refresh progress" title="Refresh progress">${reloadIcon}</button>`}${arcade?legend:''}</div></div>
   ${printable ? '' : `<section class="panel students-panel${arcade?' arcade-progress':''}" aria-label="Student progress"><div id="students"></div></section>
   <fieldset class="panel no-progress-panel" hidden><legend>No progress yet</legend><ul id="no-progress-students" role="list"></ul></fieldset>`}
-  <div class="dashboard-footer"><div class="actions">${printable ? `<a class="secondary" href="${escape(studentAssignmentURL(assignment))}">Open ${modeLabel(assignment.recipe).toLowerCase()}</a>` : '<button class="secondary" id="export-results">Download results</button>'}<button class="danger" id="delete-assignment">Delete</button></div></div><p class="error-text" id="dashboard-error" role="alert"></p>`;
+  <div class="dashboard-footer"><div class="actions">${printable ? `<a class="secondary" href="${escape(studentAssignmentURL(assignment))}">Open ${modeLabel(assignment.recipe).toLowerCase()}</a>` : '<button class="secondary" id="export-results">Download results</button>'}<button class="danger" id="delete-assignment" hidden>Delete</button></div></div><p class="error-text" id="dashboard-error" role="alert"></p>`;
+  let moderator = false;
   async function deleteAssignment() {
     if (
       !(await confirmAction(
-        "Delete this exercise?",
+        moderator ? "Delete exercise " + ref(assignment.reference) + "?" : "Delete this exercise?",
+        moderator ? "Permanently removes this exercise and all results." :
         printable ? 'This permanently deletes the published document and disables its shared link.'
           : 'This permanently deletes the exercise and every student’s stored progress, including work in progress. Active students return to PIN entry 10 seconds after their next progress update discovers the deletion.',
+        moderator,
       ))
     )
       return;
     try {
-      await api(`/api/assignments/${id}/manage`, { method: "DELETE", key });
+      if (moderator) {
+        await api(moderatorPath + "/" + id, {method:"DELETE", body:{
+          confirm:document.querySelector("#delete-word").value, reference:assignment.reference
+        }});
+      } else {
+        await api(progressPath, {method:"DELETE", key});
+      }
       write(
         mineKey,
         savedAssignments().filter((a) => a.id !== id),
@@ -377,7 +421,11 @@ async function dashboard(id) {
     }
   }
   const deleteButton = document.querySelector('#delete-assignment');
-  deleteButton.hidden = !key;
+  moderatorSession.then(active => {
+    moderator = active;
+    if (active) document.querySelector(".dashboard-topic").append(deleteButton);
+    deleteButton.hidden = !active && !key;
+  });
   deleteButton.onclick = deleteAssignment;
   const share = document.querySelector(".get-assignment-link");
   share.onclick = () => openShare(share,assignment);
@@ -514,7 +562,14 @@ try {
   const parts = location.pathname.split("/").filter(Boolean);
   if (parts[0] === "manage" && parts[1]) await dashboard(parts[1]);
   else if (parts[0] === "a" && parts[1]) location.replace(studentAssignmentURL(await api(`/api/assignments/${parts[1]}`)));
-  else await home();
+  else {
+    if (parts[0] === "exercises") moderatorControls(true);
+    await home();
+  }
 } catch (error) {
   errorPage(error);
 }
+
+window.addEventListener("pageshow", event => {
+  if (event.persisted) location.reload();
+});

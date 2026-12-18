@@ -6,8 +6,8 @@
     <meta name="referrer" content="no-referrer" />
     <title>Exercises · See Maths</title>
     <link rel="icon" href="/assets/favicon.svg?v=division" type="image/svg+xml" />
-    <link rel="stylesheet" href="/assets/styles.css?v=shared-worksheets-1" />
-    <script type="module" src="/assets/app.js?v=shared-worksheets-1"></script>
+    <link rel="stylesheet" href="/assets/styles.css?v=moderator-1" />
+    <script type="module" src="/assets/app.js?v=moderator-1"></script>
 
   </head>
   <body>
@@ -34,10 +34,11 @@
     </main>
     </div>
     <div id="toast" role="status" aria-live="polite" hidden></div>
-    <dialog id="confirm-dialog">
+    <dialog id="confirm-dialog" aria-labelledby="confirm-title">
       <form method="dialog">
         <h2 id="confirm-title"></h2>
         <p id="confirm-description"></p>
+        <input id="delete-word" aria-label="Type delete" placeholder="Type delete" autocomplete="off" autocapitalize="off" spellcheck="false" hidden />
         <div class="actions">
           <button value="cancel" class="secondary">Cancel</button
           ><button value="confirm" class="danger" id="confirm-button">

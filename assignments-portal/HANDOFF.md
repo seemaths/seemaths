@@ -56,3 +56,16 @@ four participants. Student 0001: five correct (one with the full Help Me flow), 
 skipped; 0002: three correct (one after opening Help Me), two skipped; 0003: two
 correct, one skipped; 0004: untried. Remaining questions are grey. The private
 example credentials live only in ignored `artifacts/classroom-test.json`.
+
+## Exercise moderator
+
+Only the Exercises directory offers Moderator login. The See Maths Auth0
+public client accepts the callback https://seemaths.org/api/assignments/moderator/callback
+and uses Google with PKCE. Set MODERATOR_SESSION_SECRET to an independent
+random secret of at least 32 bytes in the SeeMaths Vercel project.
+The one-hour signed cookie is cleared locally by logout. The moderator
+can only delete an exercise after typing lowercase `delete`. The existing
+creator token and student permissions remain independent.
+
+Run `python -m pytest -q` here and `node scripts/verify-moderator.mjs` from
+the website root after building the static assets.
