@@ -8,6 +8,8 @@ const assignment={id,reference:'1122',createdAt:Date.now()/1000,expiresAt:Date.n
 const types={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.png':'image/png','.json':'application/json','.ttf':'font/ttf','.webmanifest':'application/manifest+json'};
 const server=createServer(async(req,res)=>{try{
  const pathname=new URL(req.url,'http://localhost').pathname;
+ if(pathname==='/exercises'){res.writeHead(200,{'Content-Type':'text/html'});res.end(await readFile('assignments-portal/static/index.html'));return;}
+ if(pathname==='/api/assignments'){res.end(JSON.stringify({assignments:[]}));return;}
  if(pathname==='/api/config'){res.writeHead(200,{'Content-Type':'application/json'});res.end(JSON.stringify({lifetimeDays:7}));return;}
  if(pathname===`/api/assignments/${id}/manage`){res.writeHead(200,{'Content-Type':'application/json'});res.end(JSON.stringify(assignment));return;}
  const base=path.resolve(pathname.startsWith('/assets/')||/^\/(?:manage|a)\//.test(pathname)?'assignments-portal/static':'dist');
@@ -41,7 +43,19 @@ try {
   await page.getByText('Cancel',{exact:true}).click();assert(!deleted);
   await page.locator('#delete-assignment').click();assert(await confirm.isDisabled());
   await field.fill('delete');await confirm.click();
-  await page.waitForURL(origin+'/exercises');assert(deleted);console.log(width,'passed');
+  await page.waitForURL(origin+'/exercises');assert(deleted);
+  await page.route('**/api/assignments/moderator/logout',r=>{
+   assert.equal(r.request().method(),'POST');active=false;return r.fulfill({status:204});
+  });
+  const avatar=page.getByRole('button',{name:'Log out as moderator'});
+  await avatar.click();
+  assert.equal(await avatar.textContent(),'M');
+  assert(await field.isHidden());
+  await page.getByText('Cancel',{exact:true}).click();assert(active);
+  await avatar.click();
+  await page.getByRole('button',{name:'Log out',exact:true}).click();
+  await page.getByRole('button',{name:'Moderator',exact:true}).waitFor();
+  assert(!active);console.log(width,'passed');
   await page.close();
  }
 } finally {await b.close();server.close()}
