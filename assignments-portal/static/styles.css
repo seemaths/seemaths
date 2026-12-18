@@ -1227,3 +1227,9 @@ body.with-level-preview{display:grid;height:100vh;height:100dvh;overflow:hidden;
 .exam-progress progress::-webkit-progress-bar { background: #d9e9e6; }
 .exam-progress progress::-webkit-progress-value { background: #086862; }
 .exam-progress progress::-moz-progress-bar { background: #086862; }
+
+.masthead .moderator {align-self:center; padding:8px 14px; font-size:.875rem}
+.moderator[aria-label]::before {content:"M";display:inline-grid;place-items:center;width:26px;height:26px;margin-right:8px;border-radius:50%;background:#066961;color:white}
+.dashboard-topic #delete-assignment {padding:9px 15px;font-size:.875rem}
+#delete-word {width:100%;margin:0 0 20px;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit}
+#confirm-button:disabled {opacity:.45;cursor:not-allowed}
