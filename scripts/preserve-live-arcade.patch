@@ -126,3 +126,21 @@
 @@ -66,0 +67,2 @@
 +
 +.range-marks{position:absolute;left:9px;right:9px;top:16px;height:4px;display:flex;justify-content:space-between;align-items:center;pointer-events:none}.range-marks span{width:2px;height:2px;border-radius:50%;background:#f0eefb}
+--- a/arcade-player/animations.js
++++ b/arcade-player/animations.js
+@@ -88,4 +88,4 @@
+   if(kind==='correct'){
+-    const width=image.getBoundingClientRect().width;
+-    motion=image.animate([{transform:`translateX(${-width-40}px)`,opacity:1},{transform:`translateX(${innerWidth+40}px)`,opacity:1}],{duration,easing:'linear',fill:'both'});
++    box.dataset.characterName=characters[selectedCharacter].name;
++    motion=box.animate([{transform:'translateX(calc(-100% - 40px))',opacity:1},{transform:`translateX(${innerWidth+40}px)`,opacity:1}],{duration,easing:'linear',fill:'both'});
+     motion.finished.then(()=>finish(true)).catch(()=>finish(false));
+--- a/runtime/arcade/animations.js
++++ b/runtime/arcade/animations.js
+@@ -88,4 +88,4 @@
+   if(kind==='correct'){
+-    const width=image.getBoundingClientRect().width;
+-    motion=image.animate([{transform:`translateX(${-width-40}px)`,opacity:1},{transform:`translateX(${innerWidth+40}px)`,opacity:1}],{duration,easing:'linear',fill:'both'});
++    box.dataset.characterName=characters[selectedCharacter].name;
++    motion=box.animate([{transform:'translateX(calc(-100% - 40px))',opacity:1},{transform:`translateX(${innerWidth+40}px)`,opacity:1}],{duration,easing:'linear',fill:'both'});
+     motion.finished.then(()=>finish(true)).catch(()=>finish(false));

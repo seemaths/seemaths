@@ -84,8 +84,8 @@ export function createCastArt(characters, base, preferenceKey, onSelection, rand
     function finish(ok){if(settled)return;settled=true;clearTimeout(timer);motion?.cancel();box.remove();if(current?.box===box)current=null;resolve(ok);}
     const handle={box,finished,cancel(){finish(false);}};current=handle;
     if(kind==='correct'){
-      const width=image.getBoundingClientRect().width;
-      motion=image.animate([{transform:`translateX(${-width-40}px)`,opacity:1},{transform:`translateX(${innerWidth+40}px)`,opacity:1}],{duration,easing:'linear',fill:'both'});
+      box.dataset.characterName=characters[selectedCharacter].name;
+      motion=box.animate([{transform:'translateX(calc(-100% - 40px))',opacity:1},{transform:`translateX(${innerWidth+40}px)`,opacity:1}],{duration,easing:'linear',fill:'both'});
       motion.finished.then(()=>finish(true)).catch(()=>finish(false));
     }else timer=setTimeout(()=>{
       if(kind!=='streak'){finish(true);return;}

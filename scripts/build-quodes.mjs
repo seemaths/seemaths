@@ -147,6 +147,10 @@ export async function buildQuodes(output) {
     }
     execFileSync('patch',['--batch','-p1','-d',output],{input:await readFile(new URL('./preserve-live-arcade.patch',import.meta.url))});
 
+    const nameStrip=await readFile(new URL('./arcade-name.css',import.meta.url),'utf8');
+    for(const target of ['arcade-player/style.css','runtime/arcade/style.css']){
+      await write(target,(await readFile(path.join(output,target),'utf8'))+'\n'+nameStrip);
+    }
     await applyPlayerLoadingUI(output);
 
     // Cache names identify the complete deployment. A waiting service worker
