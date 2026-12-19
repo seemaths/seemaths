@@ -1144,15 +1144,14 @@ dialog .actions {
 .bonus-stage-item{max-width:100%;grid-template-columns:minmax(0,1fr)}
 .bonus-stage-bar{height:auto;min-height:20px}
 .bonus-stage-bar .level-buttons{min-width:0;flex-wrap:wrap}
-.bonus-segment{display:inline-grid;place-items:center;width:13px;height:18px;background:#d9dee1;border-right:1px solid #102a54}
+.bonus-segment{height:18px;background:#d9dee1;border-right:1px solid #102a54}
 .bonus-segment:first-child{border-radius:2px 0 0 2px}
-.history-minutes .bonus-segment{width:auto;min-width:13px}
 button.level-segment:first-child{border-top-left-radius:2px;border-bottom-left-radius:2px}
 button.level-segment,.level-legend i{background:#d9dee1}
-button.level-segment{width:13px;min-width:0;min-height:0;height:100%;border:0;border-right:1px solid #102a54;border-radius:0;padding:0;box-shadow:none}
+button.level-segment{min-height:0;height:100%;border:0;border-right:1px solid #102a54;border-radius:0;padding:0;box-shadow:none}
 button.level-segment:focus-visible{outline:2px solid #102a54;outline-offset:-3px}
 .stage-bar .completed,.level-legend .completed{background:#007a3d}
-.stage-bar .assisted,.level-legend .assisted{background:#ae5000}
+.stage-bar .assisted,.level-legend .assisted{background:#b01226}
 .stage-minutes{align-self:center;min-width:23px;padding-inline:2px;text-align:center;color:white;font:700 11px/1 system-ui;font-variant-numeric:tabular-nums}
 .level-legend,.level-legend span{display:flex;align-items:center;gap:6px}
 .arcade-progress .student-progress-row{grid-template-columns:auto minmax(0,1fr);padding-block:14px}
@@ -1199,10 +1198,10 @@ body.with-level-preview{display:grid;height:100vh;height:100dvh;overflow:hidden;
 .history-table :is(th,td):last-child{text-align:right;font-variant-numeric:tabular-nums}
 .history-table tfoot :is(th,td){border-top:1px solid var(--line);font-weight:650}
 .history-minutes{max-width:100%;vertical-align:middle}
-.history-minutes button.level-segment{width:auto;min-width:0;flex:1 1 auto}
-.history-minutes :is(button.level-segment,.bonus-segment){display:grid;place-items:center;padding:0 3px;font:650 11px/1 system-ui;font-variant-numeric:tabular-nums;color:#fff}
-.history-minutes :is(.level-segment,.bonus-segment)>span{text-box:trim-both cap alphabetic}
-.history-minutes .missing-time{color:#000}
+.history-minutes button.level-segment{flex:1 1 auto}
+.stage-bar :is(button.level-segment,.bonus-segment){display:grid;place-items:center;min-width:13px;flex-shrink:0;padding:0 3px;white-space:nowrap;font:650 11px/1 system-ui;font-variant-numeric:tabular-nums;color:#fff}
+.stage-bar :is(.level-segment,.bonus-segment)>span{text-box:trim-both cap alphabetic}
+.stage-bar .missing-time{color:#000}
 .history-minutes button.level-segment:last-child{border-right:0;border-radius:0 2px 2px 0}
 @media(max-width:540px){.history-table td:has(.history-minutes){overflow-x:auto}.history-minutes{max-width:none}}
 

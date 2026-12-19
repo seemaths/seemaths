@@ -176,6 +176,18 @@ test('returning to a question moves its labelled bar last and keeps its preview 
   assert.match(html,/data-stage="1".*Second question.*data-stage="0".*First question/);
 });
 
+test('compact history shows level and bonus minutes inside cells, including missing times',async()=>{
+  const {stageBars}=await import('../static/arcade-bars.js');
+  const bars=stageBars(recipe(2,1,3),{id:'test',answers:[
+    {index:1,levels:{1:{seconds:120},2:{seconds:720,helped:true}},bonusStreak:{seconds:60}}
+  ]},String);
+  assert.match(bars,/Completed\. 2 min"><span>2<\/span><\/button>/);
+  assert.match(bars,/Used Help Me\. 12 min"><span>12<\/span><\/button>/);
+  assert.match(bars,/No level record\. Time unavailable"><span class="missing-time">–<\/span>/);
+  assert.match(bars,/Bonus streak 1[^>]+><span>1<\/span>/);
+  assert.match(bars,/Bonus streak 2[^>]+><span class="missing-time">–<\/span>/);
+});
+
 test('history table keeps bar order and adds measured seconds before formatting totals',async()=>{
   const {stageBars}=await import('../static/arcade-bars.js');
   const r=recipe(2,1,3);
