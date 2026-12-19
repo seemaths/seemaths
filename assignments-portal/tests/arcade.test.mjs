@@ -187,9 +187,9 @@ test('history table keeps bar order and adds measured seconds before formatting 
   ]};
   const table=stageBars(r,student,String,true);
   assert.ok(table.indexOf('Another question')<table.indexOf('Long question description'));
-  assert.match(table,/level 2\. Completed\. 0 min">0<\/button>/);
-  assert.match(table,/level 1\. Completed\. 1 min">1<\/button>/);
-  assert.match(table,/level 2\. Used Help Me\. 1 min">1<\/button>/);
-  assert.match(table,/Time unavailable">–<\/button>/);
+  assert.match(table,/level 2\. Completed\. 0 min"><span>0<\/span><\/button>/);
+  assert.match(table,/level 1\. Completed\. 1 min"><span>1<\/span><\/button>/);
+  assert.match(table,/level 2\. Used Help Me\. 1 min"><span>1<\/span><\/button>/);
+  assert.match(table,/Time unavailable"><span class="missing-time">–<\/span><\/button>/);
   assert.match(table,/<tfoot>.*1 min recorded/);
 });
