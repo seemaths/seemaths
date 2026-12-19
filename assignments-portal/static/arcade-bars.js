@@ -29,7 +29,7 @@ export function stageBars(recipe,student,escape,table=false){
       const status = assisted ? 'Used Help Me' : completed ? 'Completed' : 'No level record';
       const labelTime=duration(record?.seconds);
       const label=escape(`Stage ${i+1}, ${stage.title}, level ${level}. ${status}. ${labelTime}`);
-      const content = table ? minuteLabel(record) : '';
+      const content = minuteLabel(record);
       buttons.push(`<button type="button" class="level-segment ${assisted?'assisted':completed?'completed':''}" data-stage="${i}" data-level="${level}" data-student="${student.id}" title="${label}" aria-label="${label}">${content}</button>`);
     }
     if (table) {
@@ -56,7 +56,7 @@ export function stageBars(recipe,student,escape,table=false){
       const status=record?.helped?'Used Help Me':record?'Completed':'No streak record';
       const label=escape(`Bonus streak ${index+1}, ${stage.title}. ${status}. ${duration(record?.seconds)}`);
       const color=record?.helped?'assisted':record?'completed':'';
-      const content = table ? minuteLabel(record) : '';
+      const content = minuteLabel(record);
       return `<span class="bonus-segment ${color}" role="img" title="${label}" aria-label="${label}">${content}</span>`;
     }).join('');
     if(table){
