@@ -1,0 +1,33 @@
+/* Move the artwork and its caption together. Only the image sets the width. */
+.fighter-correct[data-character-name]{
+  inset:auto auto 5vh 0;
+  display:flex;
+  flex-direction:column;
+  width:max-content;
+  max-width:70vw;
+}
+.fighter-correct[data-character-name]>.fighter-gif{
+  position:static;
+  display:block;
+  width:auto;
+  height:min(320px,35vh);
+  max-width:min(360px,70vw);
+  object-position:center bottom;
+  border-radius:8px 8px 0 0;
+}
+.fighter-correct[data-character-name]::after{
+  content:attr(data-character-name);
+  box-sizing:border-box;
+  width:100%;
+  contain:inline-size;
+  padding:6px 8px;
+  background:#192647;
+  box-shadow:0 3px 12px #0003;
+  isolation:isolate;
+  color:#fff;
+  border-radius:0 0 8px 8px;
+  text-align:center;
+  text-wrap:balance;
+  overflow-wrap:anywhere;
+  font:700 clamp(14px,1.6vw,20px)/1.2 system-ui,sans-serif;
+}
