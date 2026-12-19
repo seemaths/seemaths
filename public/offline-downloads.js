@@ -136,7 +136,7 @@ export function downloadActivity({readRecipe, planActivity}) {
         roots = [location.href, '/exercise-player.html', '/student-player.js', '/play/', '/api/activities/js-catalog',
           '/offline-downloads.js', '/runtime/questionnaire.js',
           ...performance.getEntriesByType('resource').map(entry => entry.name)]
-          .map(value => new URL(value, location.href).pathname === '/favicon.ico' ? '/favicon.svg?v=division' : value);
+          .map(value => new URL(value, location.href).pathname === '/favicon.ico' ? '/favicon.svg?v=rounded-division' : value);
       }
       update();
       // Shared rendering, styles and the saved-attempt loader must also be ready.
