@@ -318,10 +318,12 @@
       followSelection(button, document.querySelector('.settings-grid > :not([hidden])'));
     }
   }));
-  $('start-again').addEventListener('click', () => {
+  function resetBuilder() {
     freshHome();
     form.querySelector('[data-topic]').focus({preventScroll:true});
-  });
+  }
+  $('start-again').addEventListener('click', resetBuilder);
+  $('preview-done').addEventListener('click', resetBuilder);
   $('count-range').addEventListener('input', update);
   $('document-count').addEventListener('input', update);
   $('count-range').addEventListener('change', () => {

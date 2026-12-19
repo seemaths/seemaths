@@ -1,4 +1,7 @@
 const roundedMinutes = seconds => Math.round(seconds / 60);
+const minuteLabel = record => record?.seconds == null
+  ? '<span class="missing-time">–</span>'
+  : `<span>${roundedMinutes(record.seconds)}</span>`;
 const duration = seconds => seconds == null ? 'Time unavailable' : roundedMinutes(seconds) + ' min';
 const legend='<div class="level-legend"><span><i class="completed"></i>Completed</span><span><i class="assisted"></i>Used Help Me</span><span><i></i>No level record</span><span>Numbers show minutes</span></div>';
 export {legend};
@@ -26,7 +29,7 @@ export function stageBars(recipe,student,escape,table=false){
       const status = assisted ? 'Used Help Me' : completed ? 'Completed' : 'No level record';
       const labelTime=duration(record?.seconds);
       const label=escape(`Stage ${i+1}, ${stage.title}, level ${level}. ${status}. ${labelTime}`);
-      const content=table ? (record?.seconds==null ? '–' : roundedMinutes(record.seconds)) : '';
+      const content = table ? minuteLabel(record) : '';
       buttons.push(`<button type="button" class="level-segment ${assisted?'assisted':completed?'completed':''}" data-stage="${i}" data-level="${level}" data-student="${student.id}" title="${label}" aria-label="${label}">${content}</button>`);
     }
     if (table) {
@@ -53,7 +56,7 @@ export function stageBars(recipe,student,escape,table=false){
       const status=record?.helped?'Used Help Me':record?'Completed':'No streak record';
       const label=escape(`Bonus streak ${index+1}, ${stage.title}. ${status}. ${duration(record?.seconds)}`);
       const color=record?.helped?'assisted':record?'completed':'';
-      const content=table?(record?.seconds==null?'–':roundedMinutes(record.seconds)):'';
+      const content = table ? minuteLabel(record) : '';
       return `<span class="bonus-segment ${color}" role="img" title="${label}" aria-label="${label}">${content}</span>`;
     }).join('');
     if(table){
