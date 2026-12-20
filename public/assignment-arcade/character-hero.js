@@ -24,9 +24,10 @@ export function characterHero(art,onChange){
     image.fetchPriority='high';
     box.append(image);
   } else {
-    const id=animations.nextHomeBanner(), image=animations.animationImage(id);
+    const id=animations.nextHomeBanner(), image=animations.animationImage(id,'',art.online===true);
     asset=animations.library[id];
-    box.style.backgroundImage=`url("${animations.bannerPoster(id)}")`;
+    if(art.online!==undefined)image.className='profile-image';
+    if(art.online===undefined)box.style.backgroundImage=`url("${animations.bannerPoster(id)}")`;
     box.style.backgroundSize='contain';
     box.style.backgroundPosition='center';
     box.style.backgroundRepeat='no-repeat';
@@ -100,8 +101,8 @@ export function characterHero(art,onChange){
     if(profile.licenseURL) content.push(creditLink('Licence terms',profile.licenseURL));
     showDetails(credit,'Image Credit',content);
   },'profile-action');
-  if(!cover) actions.append(about);
-  actions.append(credit);
+  if(!cover && art.online===undefined) actions.append(about);
+  if(art.online!==false) actions.append(credit);
   caption.append(title);
   if(!cover) caption.append(description);
   caption.append(actions);

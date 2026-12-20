@@ -1,8 +1,9 @@
-import {illustratedSkins, illustratedCatalogue} from './skins.js';
+import {illustratedSkins, illustratedCatalogue, giphySkin} from './skins.js';
 import {createCastArt} from './skins/cast-art.js';
 import {castPicker} from './skins/cast-picker.js';
 
 export async function loadArt(skin) {
+  if (skin === giphySkin) return (await import('./skins/giphy/art.js')).loadGiphyArt(skin);
   if (Object.hasOwn(illustratedSkins,skin)) {
     const {url, characters:cast, iconCredit}=await illustratedCatalogue(skin);
     const characters={};

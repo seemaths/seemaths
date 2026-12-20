@@ -1,13 +1,13 @@
 import {characterSelection} from '/arcade-player/character-selection.js';
 
-export function createCastArt(characters, base, preferenceKey, onSelection, randomStart = false) {
+export function createCastArt(characters, base, preferenceKey, onSelection, randomStart = false, {online = false} = {}) {
   let preferredCharacter;
   if (!randomStart) {
     try{preferredCharacter=localStorage.getItem(preferenceKey);}catch{}
     preferredCharacter ||= Object.keys(characters)[0];
   }
-  const selection=characterSelection(new URLSearchParams(globalThis.location?.search||''),characters,preferredCharacter);
-  const availableCharacters=selection.allowed.sort((a,b)=>characters[a].name.localeCompare(characters[b].name));
+  const selection=characterSelection(new URLSearchParams(online?'':globalThis.location?.search||''),characters,online?Object.keys(characters)[0]:preferredCharacter);
+  const availableCharacters=online?selection.allowed:selection.allowed.sort((a,b)=>characters[a].name.localeCompare(characters[b].name));
   let selectedCharacter;
   const library={},slots={},stagePoses=[],banners=[];
   for (const entry of Object.values(characters)) {
@@ -26,7 +26,8 @@ export function createCastArt(characters, base, preferenceKey, onSelection, rand
   }
 
   function journeyPoses(lead) {
-    const cast = [lead, ...shuffled(availableCharacters.filter(id => id !== lead))];
+    const others = availableCharacters.filter(id => id !== lead);
+    const cast = [lead, ...(online?others:shuffled(others))];
     const poses = cast.map(id => shuffled(characters[id].poses));
     const rounds = Math.max(...poses.map(list => list.length));
     const journey = [];
@@ -53,9 +54,11 @@ export function createCastArt(characters, base, preferenceKey, onSelection, rand
   function questionPose(stage, questionNumber, marker) {
     return stagePoses[(stage + Math.max(0, questionNumber - 1) + marker) % stagePoses.length];
   }
-  function frozenPose(id){const image=document.createElement('img');image.className='streak-portrait';image.src=bannerPoster(id);image.alt='';image.setAttribute('aria-hidden','true');image.dataset.pose=id;image.onerror=()=>{image.dataset.failed='true';image.onerror=null;image.src=new URL('/arcade-player/icon.svg',import.meta.url).href;};return image;}
+  function creditImage(image,asset){if(online && asset.page){image.dataset.giphySource=asset.page;image.dataset.giphyCredit=asset.credit;}return image;}
+  function frozenPose(id){const image=document.createElement('img');image.className='streak-portrait';image.src=bannerPoster(id);image.alt='';image.setAttribute('aria-hidden','true');image.dataset.pose=id;creditImage(image,library[id]);image.onerror=()=>{image.dataset.failed='true';image.onerror=null;image.src=new URL('/arcade-player/icon.svg',import.meta.url).href;};return image;}
   let lastBanner;
   function nextHomeBanner(){
+    if(online)return banners[0];
     const key=`${preferenceKey}-banner:${selectedCharacter}`;
     try{lastBanner=localStorage.getItem(key)||lastBanner;}catch{}
     const choices=banners.filter(id=>id!==lastBanner),pool=choices.length?choices:banners,id=pool[Math.floor(Math.random()*pool.length)];lastBanner=id;
@@ -63,13 +66,13 @@ export function createCastArt(characters, base, preferenceKey, onSelection, rand
   }
   function bannerPoster(id){return library[id].poster || new URL(`assets/poses/${id}.png`,base).href;}
   const loaded=new Set(),preloads=new Map();
-  function preloadCelebrations(){for(const id of new Set([...slots.correct,slots.streak,slots.nextLevel]))if(!preloads.has(id)){const image=animationImage(id);preloads.set(id,image);}}
-  function animationImage(id,className=''){
+  function preloadCelebrations(){if(online)return;for(const id of new Set([...slots.correct,slots.streak,slots.nextLevel]))if(!preloads.has(id)){const image=animationImage(id);preloads.set(id,image);}}
+  function animationImage(id,className='',animated=false){
     const asset=library[id],img=document.createElement('img');
-    const still=Boolean(asset.poster) || matchMedia('(prefers-reduced-motion:reduce)').matches;
+    const still=(Boolean(asset.poster) && !animated) || matchMedia('(prefers-reduced-motion:reduce)').matches;
     img.className=`fighter-gif ${className}`;
     img.classList.toggle('still-pose',still);
-    img.src=still?bannerPoster(id):asset.localURL;img.alt=asset.name;img.referrerPolicy='no-referrer';img.decoding='async';img.dataset.animation=id;img.dataset.kind=asset.kind;
+    img.src=still?bannerPoster(id):asset.localURL;img.alt=asset.name;img.referrerPolicy='no-referrer';img.decoding='async';img.dataset.animation=id;img.dataset.kind=asset.kind;creditImage(img,asset);
     img.onload=()=>{if(!img.dataset.failed)loaded.add(id);};img.onerror=()=>{img.dataset.failed='true';img.src=new URL('/arcade-player/icon.svg',import.meta.url).href;img.onerror=null;};return img;
   }
   let current;
@@ -79,7 +82,7 @@ export function createCastArt(characters, base, preferenceKey, onSelection, rand
     if(matchMedia('(prefers-reduced-motion:reduce)').matches)return {finished:Promise.resolve(true),cancel(){}};
     const candidates=kind==='correct'?slots.correct:[slots[kind]],ready=candidates.filter(id=>loaded.has(id)),ids=ready.length?ready:candidates,id=ids[Math.floor(Math.random()*ids.length)];
     const box=document.createElement('div');box.className=`fighter-celebration fighter-${kind}`;box.setAttribute('aria-hidden','true');box.dataset.fightKind=kind;
-    const image=animationImage(id);box.append(image);document.body.append(box);
+    const image=animationImage(id,'',online);box.append(image);document.body.append(box);
     let resolve,timer,motion,settled=false;const finished=new Promise(done=>resolve=done);
     function finish(ok){if(settled)return;settled=true;clearTimeout(timer);motion?.cancel();box.remove();if(current?.box===box)current=null;resolve(ok);}
     const handle={box,finished,cancel(){finish(false);}};current=handle;

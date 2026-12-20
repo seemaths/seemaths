@@ -26,8 +26,10 @@ export const illustratedSkins = Object.freeze({
   ...discoverySkins,
 });
 
+export const giphySkin = 'ninja-turtles';
+
 export function validSkin(id) {
-  return id === 'street-fighter' || id === 'shrek' || Object.hasOwn(illustratedSkins,id);
+  return id === giphySkin || id === 'street-fighter' || id === 'shrek' || Object.hasOwn(illustratedSkins,id);
 }
 
 const lastSkinKey = 'seemaths.arcade.lastSkin';
