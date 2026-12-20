@@ -7,8 +7,7 @@ import {generateExercise} from './campaign.js';
 import {createArcadeAudio} from './audio.js';
 import {createQuestionQueue} from './questions.js';
 import {createFlowerCelebration} from '/runtime/flower-celebration.js';
-import {giphyAttribution} from './skins/giphy/art.js';
-import {rememberArcadeSkin, validSkin} from './skins.js';
+import {rememberArcadeSkin, validSkin, sourceFooter} from './skins.js';
 import {loadArt} from './skin-art.js';
 import {characterHero,el,btn} from './character-hero.js';
 function musicKey(art) {
@@ -37,8 +36,6 @@ if (creator) window.addEventListener('seemaths-skin-change', async () => {
   const hud = root.querySelector('.streak-hud');
   if (hud && state?.active) {
     renderHUD(hud);
-    removeGiphyAttribution?.();
-    removeGiphyAttribution=art.online?giphyAttribution(document.body):null;
   }
 });
 
@@ -100,10 +97,7 @@ async function persist(deliver=true){
 }
 function message(text,error=false){if(feedback){feedback.textContent=text;feedback.className=error?'feedback error':'feedback';}}
 const updateCalculator = createLevelCalculator();
-let removeGiphyAttribution;
 function shell(){
-  removeGiphyAttribution?.();
-  removeGiphyAttribution = null;
   if (screen !== 'play') updateCalculator(0);
   stopClock();
   closeActiveHelp=null;
@@ -122,7 +116,9 @@ function shell(){
   root.append(header);
   const main=el('main','main');root.append(main);
   const speaker=btn('',()=>{audio.toggle();if(audio.muted)celebration.silence();updateSpeaker(speaker);if(!audio.muted)audio.click();},'speaker icon-button');updateSpeaker(speaker);root.append(speaker);
-  if(art.online) removeGiphyAttribution=giphyAttribution(document.body);
+  if (!creator && art.online) root.append(sourceFooter(art.skin, {
+    dark:true, liveSource:art.animations.characters[art.animations.selectedCharacter],
+  }));
   return main;
 }
 function updateSpeaker(button){button.setAttribute('aria-label',audio.muted?'Turn sound on':'Turn sound off');button.setAttribute('aria-pressed',String(!audio.muted));button.innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/>${audio.muted?'<path d="m16 9 6 6m0-6-6 6"/>':'<path d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>'}</svg>`;}

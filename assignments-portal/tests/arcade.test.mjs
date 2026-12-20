@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {creditElement, giphySkin, illustratedSkins, imageSources} from '../../public/assignment-arcade/skins.js';
 import {campaignFromRecipe, progressAttempt} from '../../public/assignment-arcade/campaign.js';
 import {freshState, stageIndex, selectStage, chooseType, present, answer, help, validateState} from '../../public/assignment-arcade/engine.js';
 
@@ -204,4 +205,40 @@ test('history table keeps bar order and adds measured seconds before formatting 
   assert.match(table,/level 2\. Used Help Me\. 1 min"><span>1<\/span><\/button>/);
   assert.match(table,/Time unavailable"><span class="missing-time">–<\/span><\/button>/);
   assert.match(table,/<tfoot>.*1 min recorded/);
+});
+
+test('creator credits each provider once and player credits only its own skin',()=>{
+  const skins = [giphySkin, 'street-fighter', 'shrek', ...Object.keys(illustratedSkins)];
+  const all = imageSources();
+  assert.equal(new Set(all).size, all.length);
+  assert.deepEqual(new Set(skins.flatMap(imageSources)), new Set(all));
+  assert.deepEqual(imageSources(giphySkin), ['GIPHY']);
+  assert.deepEqual(imageSources('shrek'), ['GIPHY','Fandom']);
+  assert.deepEqual(imageSources('basketball'), ['Wikimedia Commons']);
+  assert.deepEqual(imageSources('street-fighter'), ['The Fighters Generation']);
+  assert.ok(imageSources('barbie').includes('Mattel Creations'));
+  assert.ok(!imageSources('kpop').includes('GIPHY'));
+});
+
+test('credits link out only in a public browser', t => {
+  const previous = globalThis.document;
+  t.after(() => {
+    if (previous === undefined) delete globalThis.document;
+    else globalThis.document = previous;
+  });
+  const doc = globalThis.document = Object.assign(new EventTarget(), {
+    documentElement: {dataset:{}},
+    querySelector: () => null,
+    createElement: tag => ({tag}),
+  });
+  const url = 'https://example.org/';
+  assert.deepEqual(creditElement(url), {tag:'a', href:url, target:'_blank', rel:'noopener noreferrer'});
+  doc.documentElement.dataset.exercisePlayer = 'arcade';
+  assert.deepEqual(creditElement(url), {tag:'span'});
+  delete doc.documentElement.dataset.exercisePlayer;
+  doc.querySelector = selector => selector.includes('/assignment-runtime/') ? {} : null;
+  assert.deepEqual(creditElement(url), {tag:'span'});
+  doc.querySelector = () => null;
+  doc.addEventListener('quode-managed-host-check', event => event.preventDefault());
+  assert.deepEqual(creditElement(url), {tag:'span'});
 });
