@@ -33,6 +33,13 @@ function mathspaceRootPath(pathname) {
 async function handleRequest(request, env, ctx) {
     const incoming = new URL(request.url);
     const publicPath = incoming.pathname;
+    if (publicPath === '/assignment-arcade/chat-skins.json' && ['GET','HEAD'].includes(request.method)) {
+      const response = await env.ASSETS.fetch(request);
+      const headers = new Headers(response.headers);
+      headers.set('Access-Control-Allow-Origin','*');
+      headers.set('Cache-Control','public, max-age=300');
+      return new Response(response.body,{status:response.status,headers});
+    }
     if (LEGACY_HOSTS.has(incoming.hostname)) {
       return Response.redirect('https://seemaths.org/', 301);
     }

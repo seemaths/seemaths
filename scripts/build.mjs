@@ -2,6 +2,7 @@ import { cp, mkdir, mkdtemp, rename, rm, readFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { buildArcadeChatCatalog } from './arcade-chat-catalog.mjs';
 import { buildQuodes } from './build-quodes.mjs';
 
 const source = new URL('../public/', import.meta.url);
@@ -9,6 +10,7 @@ const output = new URL('../dist/', import.meta.url);
 const staging=await mkdtemp(path.join(tmpdir(),'seemaths-static-build-'));
 try {
   await cp(source, staging, { recursive: true });
+  await buildArcadeChatCatalog(staging);
   const portal = new URL('../assignments-portal/static/', import.meta.url);
   await cp(portal, path.join(staging,'assets'), {recursive:true});
   for (const name of ['assignment-dashboard','assignments']) {

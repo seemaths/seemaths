@@ -252,7 +252,7 @@ export async function prefetchQuodes(ids, roots = [], requiredRoots = []) {
 }
 
 export async function arcadeAssetRoots(skin) {
-  if (skin === giphySkin) return ['/arcade-player/icon.svg','/assignment-arcade/skins/giphy/art.js','/assignment-arcade/skins/giphy/key.js','/assignment-arcade/skins/giphy/powered-by.png'];
+  if (skin === giphySkin) return ['/arcade-player/icon.svg','/assignment-arcade/skins/giphy/art.js','/assignment-arcade/skins/giphy/key.js','/assignment-arcade/skins/giphy/config.js','/assignment-arcade/skins/giphy/profiles.js','/assignment-arcade/skins/giphy/powered-by.png'];
   if (Object.hasOwn(illustratedSkins,skin)) {
     const {url,characters,iconCredit}=await illustratedCatalogue(skin);
     const cover=iconCredit ? [new URL('icon.webp',url).href] : [];
