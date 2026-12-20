@@ -16,3 +16,10 @@ body:has(.exercise-entry){margin:0;background:#f4f8f7;color:#123d46;font-family:
 
 .exercise-entry #exercise-entry-error{font-size:inherit;font-weight:700}
 .exercise-hero-credit{color:inherit;font-size:.75rem;line-height:1.35;text-align:center;margin:-6px 0 8px;max-width:52ch}
+
+.exercise-hero-frame .giphy-attribution{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;background:#14152b;color:white;font-size:.7rem;padding:5px 8px}
+.exercise-hero-frame .giphy-attribution[hidden]{display:none}
+.exercise-hero-frame .giphy-attribution img{width:112px;height:auto;border-radius:0}
+.exercise-hero-frame .giphy-attribution a{color:white}
+
+.exercise-hero-frame .giphy-attribution details[open] span{display:grid;gap:4px;max-height:140px;overflow:auto}

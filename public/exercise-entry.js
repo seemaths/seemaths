@@ -30,7 +30,7 @@ function entry(message = '') {
     lastArcadeSkin().then(async skin => {
       if (!skin || !heading.isConnected) return;
       const {loadArt} = await import('./assignment-arcade/skin-art.js');
-      const {animations, cover} = await loadArt(skin);
+      const {animations, cover, online} = await loadArt(skin);
       const profile = cover || animations.characters[animations.selectedCharacter];
       const image = profile.hero ? document.createElement('img') : animations.animationImage(animations.nextHomeBanner());
       if (profile.hero) image.src = profile.hero;
@@ -42,6 +42,7 @@ function entry(message = '') {
       art.className = 'exercise-hero-frame';
       art.append(image);
       heading.after(art);
+      if (online) (await import('./assignment-arcade/skins/giphy/art.js')).giphyAttribution(art);
       if (cover?.source) {
         const credit = document.createElement('a');
         credit.className = 'exercise-hero-credit';

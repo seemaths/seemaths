@@ -1,4 +1,4 @@
-import {illustratedSkins,illustratedCatalogue} from './assignment-arcade/skins.js';
+import {illustratedSkins,illustratedCatalogue,giphySkin} from './assignment-arcade/skins.js';
 // Sit-N-Study verifies its native player and generator packages before launching the local app.
 export const installedDesktopPlayer = Boolean(document.querySelector('link[href^="/assignment-runtime/"]'));
 // Download the activity's complete module set after its first question paints.
@@ -247,11 +247,12 @@ export async function prefetchQuodes(ids, roots = [], requiredRoots = []) {
     channel.port1.onmessage=({data})=>{clearTimeout(timer);channel.port1.close();
       data?.activityDownloads===1&&Array.isArray(data.missing)&&!data.missing.length?resolve():reject(Error('Connect to finish downloading this exercise.'));
     };
-    worker.postMessage({type:'cache-page-resources',urls:[...roots,...requiredURLs],requiredURLs},[channel.port2]);
+    worker.postMessage({type:'cache-page-resources',urls:[...roots,...requiredURLs].filter(value=>new URL(value,location.href).origin===location.origin),requiredURLs},[channel.port2]);
   });
 }
 
 export async function arcadeAssetRoots(skin) {
+  if (skin === giphySkin) return ['/arcade-player/icon.svg','/assignment-arcade/skins/giphy/art.js','/assignment-arcade/skins/giphy/key.js','/assignment-arcade/skins/giphy/powered-by.png'];
   if (Object.hasOwn(illustratedSkins,skin)) {
     const {url,characters,iconCredit}=await illustratedCatalogue(skin);
     const cover=iconCredit ? [new URL('icon.webp',url).href] : [];

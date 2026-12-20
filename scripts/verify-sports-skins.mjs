@@ -18,7 +18,7 @@ try {
       await builder.getByRole('button',{name:'Practice',exact:true}).click();
       await builder.getByRole('radio',{name:'Arcade',exact:true}).check();
       const picker = builder.locator('#arcade-skins');
-      assert.equal(await picker.getByRole('radio').count(),Object.keys(illustratedSkins).length+2);
+      assert.equal(await picker.getByRole('radio').count(),Object.keys(illustratedSkins).length+3);
       await picker.locator('img').evaluateAll(images=>Promise.all(images.map(image=>image.decode())));
       for (const width of [320,390,1280]) {
         await builder.setViewportSize({width,height:844});

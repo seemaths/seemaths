@@ -1,4 +1,4 @@
-export function castPicker(art,title,onChange,hero){
+export function castPicker(art,title,onChange,hero,{online=false}={}){
   const {availableCharacters,selectedCharacter,characters,selectCharacter}=art;
   const portrait=id=>{
     const image=art.frozenPose(characters[id].poses[0]);
@@ -25,7 +25,7 @@ export function castPicker(art,title,onChange,hero){
       const name=document.createElement('span');name.textContent=characters[id].name;button.append(portrait(id),name);
       button.onclick=()=>{
         cleanup();selectCharacter(id);
-        const url=new URL(location.href);url.searchParams.set('character',id);history.replaceState(null,'',url);
+        if(!online){const url=new URL(location.href);url.searchParams.set('character',id);history.replaceState(null,'',url);}
         onChange();document.querySelector('.hero-character-trigger')?.focus({preventScroll:true});
       };grid.append(button);
     }
