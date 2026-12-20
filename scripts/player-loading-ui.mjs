@@ -88,8 +88,10 @@ export async function applyArcadeProfiles(output) {
     const app=await readFile(file,'utf8');
     const banner=/function homeBanner\(\)\{[\s\S]*?return createCharacterPicker\(showMap,box\);\}/;
     if(!banner.test(app)) throw Error('Arcade hero build contract changed: '+route);
-    const imports="import {characterHero} from '/assignment-arcade/character-hero.js';\nimport * as heroArt from './animations.js';\n";
-    await writeFile(file,imports+app.replace(banner,"function homeBanner(){return characterHero({skin:'street-fighter',animations:heroArt,picker:{createCharacterPicker}},showMap);}"));
+    const imports="import {sourceFooter} from '/assignment-arcade/skins.js';\nimport {characterHero} from '/assignment-arcade/character-hero.js';\nimport * as heroArt from './animations.js';\n";
+    const shell = "const main=el('main','main');root.append(main);";
+    if(!app.includes(shell)) throw Error('Arcade footer build contract changed: '+route);
+    await writeFile(file,imports+app.replace(shell,shell+"root.append(sourceFooter('street-fighter'));").replace(banner,"function homeBanner(){return characterHero({skin:'street-fighter',animations:heroArt,picker:{createCharacterPicker}},showMap,root.querySelector('.image-sources'));}"));
     const stylesheet=path.join(output,route,'style.css');
     await writeFile(stylesheet,await readFile(stylesheet,'utf8')+'\n'+css);
   }

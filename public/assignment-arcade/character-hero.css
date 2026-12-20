@@ -41,3 +41,11 @@
   .catalogue-profile .character-thumbnail{height:91px}
   .catalogue-profile .character-thumbnail img{height:54px}
 }
+
+#game:has(.image-sources){position:relative;padding-bottom:64px}
+.image-sources{position:absolute;bottom:14px;inset-inline:68px;text-align:center;color:#c5c7d9;font:600 12px/1.5 system-ui,sans-serif}
+.source-row{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:4px 14px}
+.source-row img{width:102px;height:auto;border-radius:0}
+.source-details{display:inline-block;background:transparent;color:inherit;font:inherit;padding:4px;cursor:pointer}
+.source-details:hover{text-decoration:underline}
+@media(max-width:600px){#game:has(.image-sources){padding-bottom:116px}.image-sources{inset-inline:12px 66px}}

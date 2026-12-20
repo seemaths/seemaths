@@ -76,7 +76,7 @@ try {
       assert((await profile.locator('.profile-reading').innerText()).length>250);
       assert((await profile.locator('.profile-references a').count())>=2);
       await profile.getByRole('button',{name:'Close '+lastCharacter}).click();
-      await profile.getByRole('button',{name:'Image Credit',exact:true}).click();
+      await student.getByRole('button',{name:'Image Credit',exact:true}).click();
       assert.match(await profile.getByRole('link',{name:'Image source'}).getAttribute('href'),/^https?:/);
       await student.keyboard.press('Escape');
       assert.equal(await profile.locator('.profile-panel').count(),0);

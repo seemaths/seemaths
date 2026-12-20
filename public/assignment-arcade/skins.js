@@ -60,3 +60,39 @@ export async function illustratedCatalogue(skin) {
   const {characters, iconCredit} = await response.json();
   return {url, characters, iconCredit};
 }
+
+// Image providers only. Biographical references and media CDNs are not sources.
+const providers = {
+  [giphySkin]: ['GIPHY'],
+  'street-fighter': ['The Fighters Generation'],
+  shrek: ['GIPHY', 'Fandom'],
+  barbie: ['GIPHY', 'Mattel Creations', 'ComicBook.com', 'Budge Studios', 'YouTube'],
+  kpop: ['Netflix Tudum', 'Scott Watanabe', 'Jurnal Desain'],
+  'jurassic-park': ['GIPHY', 'Fandom', 'Amblin', 'Industrial Light & Magic'],
+};
+export function imageSources(skin) {
+  if (!skin) return [...new Set([...Object.values(providers).flat(), 'Wikimedia Commons'])];
+  return providers[skin] ?? (validSkin(skin) ? ['Wikimedia Commons'] : []);
+}
+
+export function sourceFooter(skin) {
+  const footer = document.createElement('footer');
+  footer.className = 'image-sources';
+  footer.setAttribute('aria-label', 'Image sources');
+  const row = document.createElement('span');
+  row.className = 'source-row';
+  for (const name of imageSources(skin)) {
+    if (name === 'GIPHY') {
+      const mark = document.createElement('img');
+      mark.src = new URL('./skins/giphy/powered-by.png', import.meta.url).href;
+      mark.alt = 'Powered by GIPHY';
+      row.append(mark);
+    } else {
+      const label = document.createElement('span');
+      label.textContent = name;
+      row.append(label);
+    }
+  }
+  footer.append(row);
+  return footer;
+}

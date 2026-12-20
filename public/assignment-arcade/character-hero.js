@@ -10,7 +10,7 @@ function creditLink(text, url) {
   link.rel='noopener noreferrer';
   return link;
 }
-export function characterHero(art,onChange){
+export function characterHero(art,onChange,footer){
   const animations=art.animations, id=animations.selectedCharacter;
   const fighter=animations.characters[id];
   const cover=art.cover && !art.profileSelected ? art.cover : null;
@@ -102,7 +102,12 @@ export function characterHero(art,onChange){
     showDetails(credit,'Image Credit',content);
   },'profile-action');
   if(!cover && profile.about) actions.append(about);
-  if(art.online!==false) actions.append(credit);
+  if (footer) {
+    credit.className='source-details';
+    credit.setAttribute('aria-label','Image Credit');
+    credit.replaceChildren(...footer.childNodes);
+    footer.append(credit);
+  }
   caption.append(title);
   if(!cover && profile.description) caption.append(description);
   caption.append(actions);

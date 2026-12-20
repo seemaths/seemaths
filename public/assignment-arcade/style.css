@@ -123,15 +123,6 @@ body.assignment-arcade img,
   object-fit:contain;
 }
 
-.giphy-attribution{position:fixed;bottom:6px;left:8px;z-index:40;display:flex;align-items:center;gap:8px;max-width:calc(100% - 80px);padding:5px 8px;font-size:.7rem;color:#fff;background:#14152b;border-radius:8px;border:1px solid #3b3e57}
-.giphy-attribution[hidden]{display:none}
-.giphy-attribution img{width:112px;height:auto;object-fit:contain;border-radius:0!important}
-.giphy-attribution summary{cursor:pointer}
-.giphy-attribution details[open] span{position:absolute;bottom:100%;left:0;display:grid;max-height:45vh;overflow:auto;width:min(390px,85vw);padding:10px;background:#14152b;border:1px solid #3b3e57;border-radius:8px;gap:6px}
-.giphy-attribution a{color:inherit;text-decoration:underline}
-
-.assignment-arcade:has(.giphy-attribution:not([hidden])) #game{padding-bottom:36px}
-
 /* Keep each live GIF's name to one line and dedicate the card to its image. */
 .giphy-character-picker .character-sticker-grid{grid-template-columns:repeat(auto-fit,minmax(80px,1fr))}
 .giphy-character-picker .character-thumbnail{height:96px;gap:3px;padding:4px;overflow:hidden}

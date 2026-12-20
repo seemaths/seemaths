@@ -1,5 +1,6 @@
 (() => {
   'use strict';
+  import('./assignment-arcade/skins.js').then(({sourceFooter}) => document.body.append(sourceFooter()));
   if (['localhost', '127.0.0.1', '::1', '[::1]'].includes(location.hostname)) {
     document.querySelectorAll('[data-local-player]').forEach(link => {
       link.href = link.dataset.localPlayer;
@@ -280,13 +281,12 @@
       selectedSkin.parentElement.append(caption);
     }
     skins.inert = mode !== 'practice' || form.elements.player.value !== 'arcade';
-    $('tmnt-icon-credit').hidden = skins.inert;
     if (!skins.inert) {
       centerSkinCaption();
       if (!onlineSkinIconRequested) {
         onlineSkinIconRequested = true;
         import('./assignment-arcade/skins/giphy/art.js').then(({loadGiphyIcon}) =>
-          loadGiphyIcon(skins.querySelector('.online-skin-icon'), $('tmnt-icon-credit'))
+          loadGiphyIcon(skins.querySelector('.online-skin-icon'))
         ).catch(() => {onlineSkinIconRequested = false;});
       }
     }

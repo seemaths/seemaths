@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {giphySkin, illustratedSkins, imageSources} from '../../public/assignment-arcade/skins.js';
 import {campaignFromRecipe, progressAttempt} from '../../public/assignment-arcade/campaign.js';
 import {freshState, stageIndex, selectStage, chooseType, present, answer, help, validateState} from '../../public/assignment-arcade/engine.js';
 
@@ -204,4 +205,17 @@ test('history table keeps bar order and adds measured seconds before formatting 
   assert.match(table,/level 2\. Used Help Me\. 1 min"><span>1<\/span><\/button>/);
   assert.match(table,/Time unavailable"><span class="missing-time">–<\/span><\/button>/);
   assert.match(table,/<tfoot>.*1 min recorded/);
+});
+
+test('creator credits each provider once and player credits only its own skin',()=>{
+  const skins = [giphySkin, 'street-fighter', 'shrek', ...Object.keys(illustratedSkins)];
+  const all = imageSources();
+  assert.equal(new Set(all).size, all.length);
+  assert.deepEqual(new Set(skins.flatMap(imageSources)), new Set(all));
+  assert.deepEqual(imageSources(giphySkin), ['GIPHY']);
+  assert.deepEqual(imageSources('shrek'), ['GIPHY','Fandom']);
+  assert.deepEqual(imageSources('basketball'), ['Wikimedia Commons']);
+  assert.deepEqual(imageSources('street-fighter'), ['The Fighters Generation']);
+  assert.ok(imageSources('barbie').includes('Mattel Creations'));
+  assert.ok(!imageSources('kpop').includes('GIPHY'));
 });

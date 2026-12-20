@@ -1,5 +1,5 @@
 import {createLoadingProgress} from '/runtime/loading-progress.js';
-import {lastArcadeSkin} from './assignment-arcade/skins.js';
+import {lastArcadeSkin,sourceFooter} from './assignment-arcade/skins.js';
 const root = document.querySelector('#app');
 const exerciseBase = document.documentElement.dataset.exerciseBase || '/';
 const desktopArcade = document.documentElement.dataset.exercisePlayer === 'arcade';
@@ -42,16 +42,18 @@ function entry(message = '') {
       art.className = 'exercise-hero-frame';
       art.append(image);
       heading.after(art);
-      if (online) (await import('./assignment-arcade/skins/giphy/art.js')).giphyAttribution(art);
+      if (online === false) return;
+      const footer = sourceFooter(skin);
       if (cover?.source) {
-        const credit = document.createElement('a');
-        credit.className = 'exercise-hero-credit';
-        credit.href = cover.source;
-        credit.target = '_blank';
-        credit.rel = 'noopener noreferrer';
-        credit.textContent = [cover.credit, cover.license, cover.changes].filter(Boolean).join(' ');
-        art.after(credit);
+        const link = document.createElement('a');
+        link.href = cover.source;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.title = [cover.credit, cover.license, cover.changes].filter(Boolean).join(' ');
+        link.append(...footer.childNodes);
+        footer.append(link);
       }
+      root.append(footer);
     }).catch(() => {});
   }
   const form = document.createElement('form');

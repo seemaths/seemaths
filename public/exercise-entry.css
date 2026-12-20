@@ -15,11 +15,8 @@ body:has(.exercise-entry){margin:0;background:#f4f8f7;color:#123d46;font-family:
 .exercise-home-logo:focus-visible{outline:3px solid #168a82;outline-offset:8px;border-radius:6px}
 
 .exercise-entry #exercise-entry-error{font-size:inherit;font-weight:700}
-.exercise-hero-credit{color:inherit;font-size:.75rem;line-height:1.35;text-align:center;margin:-6px 0 8px;max-width:52ch}
-
-.exercise-hero-frame .giphy-attribution{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;background:#14152b;color:white;font-size:.7rem;padding:5px 8px}
-.exercise-hero-frame .giphy-attribution[hidden]{display:none}
-.exercise-hero-frame .giphy-attribution img{width:112px;height:auto;border-radius:0}
-.exercise-hero-frame .giphy-attribution a{color:white}
-
-.exercise-hero-frame .giphy-attribution details[open] span{display:grid;gap:4px;max-height:140px;overflow:auto}
+.exercise-entry:has(.image-sources){position:relative;padding-bottom:76px}
+.exercise-entry .image-sources{position:absolute;bottom:16px;inset-inline:12px;font-size:12px;color:#52626b}
+.exercise-entry .image-sources a{color:inherit}
+.exercise-entry .source-row{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 12px}
+.exercise-entry .source-row img{width:104px;padding:4px;background:#14152b;border-radius:5px}
