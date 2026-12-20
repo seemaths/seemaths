@@ -44,12 +44,8 @@ class Recipe(StrictModel):
     minutes: int = Field(default=30, ge=1, le=180, strict=True)
     blueprint: Optional[str] = Field(default=None, pattern=r'^[a-zA-Z0-9_-]{1,100}$')
     player: Literal['standard', 'arcade'] = 'standard'
-    arcadeSkin: Optional[Literal[
-        'street-fighter', 'shrek', 'paths-of-wisdom', 'festivals-of-light',
-        'barbie', 'kpop', 'jurassic-park', 'scientists',
-        'basketball', 'soccer', 'cricket', 'tennis', 'swimming',
-        'space', 'human-body', 'women-who-led', 'women-who-invented', 'wildlife-explorers', 'ninja-turtles',
-    ]] = None
+    # Artwork is resolved by the published player catalogue, not the assignment service.
+    arcadeSkin: Optional[str] = Field(default=None, max_length=80, pattern=r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
     questionOrder: Optional[Literal['sequential', 'any']] = None
     stages: Optional[list[ArcadeStage]] = Field(default=None, min_length=1, max_length=99)
 

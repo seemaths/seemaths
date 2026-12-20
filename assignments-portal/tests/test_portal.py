@@ -551,3 +551,12 @@ def test_documents_publish_without_participants_or_attempts(portal, mode):
     assert client.post(base + '/join', json={'credential': secrets.token_urlsafe(32)}).status_code == 422
     retry = client.put(base + '/publish', json={'recipe': recipe}, headers=auth)
     assert retry.json()['reference'] == document['reference']
+
+
+def test_future_arcade_skin_id_is_preserved_without_an_api_release(portal):
+    client, _, _ = portal
+    recipe = dict(player='arcade', count=1, stages=[{'quode': 'number-decimal_order', 'title': 'Decimal order'}])
+    item = assignment(client, arcadeSkin='future-science-theme', **recipe)
+    assert client.get(f"/api/assignments/{item['reference']}").json()['recipe']['arcadeSkin'] == 'future-science-theme'
+    rejected = client.post('/api/assignments', json={**recipe, 'arcadeSkin': '../untrusted'})
+    assert rejected.status_code == 422
