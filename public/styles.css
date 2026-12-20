@@ -308,6 +308,11 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
   .activity-controls .document-settings .settings-grid { grid-template-columns: 1fr; }
 }
 
-#arcade-skins .online-skin-icon{width:42px;height:42px;display:grid;place-items:center;font-size:24px;border:2px solid #d2dade;border-radius:50%;background:#f4f6f8}
+#arcade-skins .online-skin-icon{width:42px;height:42px;display:grid;place-items:center;font-size:10px;font-weight:800;color:#12632a;border:2px solid #d2dade;border-radius:50%;background:#f4f6f8}
 #arcade-skins input:checked + .online-skin-icon{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal)}
 #arcade-skins input:focus-visible + .online-skin-icon{outline:2px solid var(--ink);outline-offset:3px}
+
+#tmnt-icon-credit{display:flex;align-items:center;justify-content:center;gap:8px;font-size:11px;margin-top:5px}
+#tmnt-icon-credit:empty,#tmnt-icon-credit[hidden]{display:none}
+#tmnt-icon-credit img{width:100px;background:#14152b;padding:3px;border-radius:4px}
+#tmnt-icon-credit a{color:var(--ink)}

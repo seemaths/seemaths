@@ -13,29 +13,58 @@ function mediaURL(value) {
   return url.protocol === 'https:' && (url.hostname === 'giphy.com' || url.hostname.endsWith('.giphy.com')) ? value : null;
 }
 
+function characterName(title = '') {
+  const character = title.match(/\b(leo|leonardo|raph|raphael|donnie|donatello|mikey|michelangelo|april|splinter|shredder|bebop|rocksteady|casey|krang|villain)\b/i)?.[1]?.toLowerCase();
+  const aliases = {leo:'Leonardo',raph:'Raphael',donnie:'Donatello',mikey:'Michelangelo'};
+  return aliases[character] || (character ? character[0].toUpperCase()+character.slice(1) : 'Turtles');
+}
+
 function profiles(results) {
   return Object.fromEntries(results.flatMap((gif, index) => {
     const poster = mediaURL(gif.images?.fixed_height_still?.url);
     const animated = mediaURL(gif.images?.downsized?.url);
     if (!poster || !animated) return [];
     const id = 'result-' + index;
-    const name = gif.title || title;
+    const name = characterName(gif.title);
     const source = mediaURL(gif.url);
     const credit = gif.user?.display_name || gif.username || gif.source_tld || 'GIPHY';
-    return [[id, {id, name, description: title, credit, source,
-      assets:{[id]:{name, kind:'sprite', character:id, localURL:animated, poster, credit, page:source}},
+    return [[id, {id, name, description: '', credit, source,
+      assets:{[id]:{name, title:gif.title || title, kind:'sprite', character:id, localURL:animated, poster, credit, page:source}},
       poses:[id], correct:[id], streak:id, nextLevel:id, cleared:id}]];
   }));
 }
 
+async function search(query, limit) {
+  const url = new URL('https://api.giphy.com/v1/gifs/search');
+  url.search = new URLSearchParams({api_key:giphyKey,q:query,rating:'g',limit:String(limit),lang:'en'});
+  const response = await fetch(url, {cache:'no-store', credentials:'omit', signal:AbortSignal.timeout(6000)});
+  return response.ok ? profiles((await response.json()).data) : {};
+}
+
+export async function loadGiphyIcon(placeholder, creditBox) {
+  const result = Object.values(await search('@tmnt leonardo',1))[0];
+  if (!result) return;
+  const image = document.createElement('img');
+  image.src = result.assets[result.id].poster;
+  image.alt = '';
+  await image.decode();
+  if (!placeholder.isConnected) return;
+  const mark = document.createElement('img');
+  mark.src = logo;
+  mark.alt = 'Powered by GIPHY';
+  const link = document.createElement('a');
+  link.textContent = result.credit;
+  link.href = result.source;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  placeholder.replaceWith(image);
+  creditBox.replaceChildren(mark, link);
+}
+
 export async function loadGiphyArt(skin) {
   let cast = {};
-  try {
-    const url = new URL('https://api.giphy.com/v1/gifs/search');
-    url.search = new URLSearchParams({api_key:giphyKey,q:'@tmnt',rating:'g',limit:'30',lang:'en'});
-    const response = await fetch(url, {cache:'no-store', credentials:'omit', signal:AbortSignal.timeout(6000)});
-    if (response.ok) cast = profiles((await response.json()).data);
-  } catch { /* Maths remains available without an Internet connection. */ }
+  try {cast = await search('@tmnt',30);}
+  catch { /* Maths remains available without an Internet connection. */ }
   const online = Object.keys(cast).length > 0;
   if (!online) {
     const id = 'offline';
