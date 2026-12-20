@@ -101,7 +101,7 @@ export function characterHero(art,onChange){
     if(profile.licenseURL) content.push(creditLink('Licence terms',profile.licenseURL));
     showDetails(credit,'Image Credit',content);
   },'profile-action');
-  if(!cover && art.online===undefined) actions.append(about);
+  if(!cover && profile.about) actions.append(about);
   if(art.online!==false) actions.append(credit);
   caption.append(title);
   if(!cover && profile.description) caption.append(description);

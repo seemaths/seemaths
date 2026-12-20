@@ -4,7 +4,7 @@ export function studentAssignmentURL(assignment, origin = location.origin) {
   const base = new URL(origin);
   if (/^[0-9]{4}$/.test(String(assignment.reference))) {
     if (base.hostname === 'seemaths.org' || base.hostname.endsWith('.seemaths.org')) {
-      base.hostname = 'seemaths.org';
+      base.hostname = recipe?.player === 'arcade' ? 'arcade.seemaths.org' : 'seemaths.org';
     }
     const url = new URL('/' + assignment.reference, base);
     return url.href;

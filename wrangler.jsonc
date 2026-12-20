@@ -12,6 +12,7 @@
       "/favicon.ico",
       "/api/assignments*",
       "/api/config",
+      "/assignment-arcade/chat-skins.json",
       "/manage/*",
       "/a/*",
       "/exercises",

@@ -2,7 +2,9 @@ import {giphyKey} from './key.js';
 import {createCastArt} from '../cast-art.js';
 import {castPicker} from '../cast-picker.js';
 
-const title = 'Teenage Mutant Ninja Turtles';
+import {onlineTheme} from './config.js';
+import {turtleProfiles} from './profiles.js';
+const {title,query,previewQuery} = onlineTheme;
 const fallback = '/arcade-player/icon.svg';
 const logo = new URL('./powered-by.png', import.meta.url).href;
 
@@ -28,7 +30,7 @@ function profiles(results) {
     const name = characterName(gif.title);
     const source = mediaURL(gif.url);
     const credit = gif.user?.display_name || gif.username || gif.source_tld || 'GIPHY';
-    return [[id, {id, name, description: '', credit, source,
+    return [[id, {id, name, ...turtleProfiles[name], credit, source,
       assets:{[id]:{name, title:gif.title || title, kind:'sprite', character:id, localURL:animated, poster, credit, page:source}},
       poses:[id], correct:[id], streak:id, nextLevel:id, cleared:id}]];
   }));
@@ -42,7 +44,7 @@ async function search(query, limit) {
 }
 
 export async function loadGiphyIcon(placeholder, creditBox) {
-  const result = Object.values(await search('@tmnt leonardo',1))[0];
+  const result = Object.values(await search(previewQuery,1))[0];
   if (!result) return;
   const image = document.createElement('img');
   image.src = result.assets[result.id].poster;
@@ -63,12 +65,12 @@ export async function loadGiphyIcon(placeholder, creditBox) {
 
 export async function loadGiphyArt(skin) {
   let cast = {};
-  try {cast = await search('@tmnt',30);}
+  try {cast = await search(query,30);}
   catch { /* Maths remains available without an Internet connection. */ }
   const online = Object.keys(cast).length > 0;
   if (!online) {
     const id = 'offline';
-    cast[id] = {id, name:title, description:'Connect to the internet for live artwork.',
+    cast[id] = {id, name:title, ...turtleProfiles.Turtles, description:'Connect to the internet for live artwork.',
       assets:{[id]:{name:title, kind:'sprite', character:id, localURL:fallback, poster:fallback}},
       poses:[id], correct:[id], streak:id, nextLevel:id, cleared:id};
   }
