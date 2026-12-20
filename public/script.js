@@ -222,7 +222,7 @@
     return !!topic && !!mode && countInput().valueAsNumber > 0;
   }
   function activityUrl(seed = blueprint) {
-    const params = new URLSearchParams({topic, mode, count:String(bounded(countInput(),isDocument(mode) ? 25 : 10)), levelMin:'1', levelMax:'5', blueprint:seed});
+    const params = new URLSearchParams({topic, mode, count:String(bounded(countInput(),isDocument(mode) ? 25 : 10)), levelMin:'1', levelMax:'5', blueprint:'draw2_'+seed});
     if (mode === 'practice') params.set('questionOrder', form.elements.questionOrder.value);
     params.set('player', mode === 'practice' ? form.elements.player.value : 'standard');
     if (params.get('player') === 'arcade') params.set('arcadeSkin', form.elements.arcadeSkin.value);
@@ -306,7 +306,7 @@
       selectedTopics.add(chosen);
     }
     document.body.classList.add('builder-started');
-    topic = selectedTopics.has('random') || selectedTopics.size === subjectOrder.length ? 'random' : subjectOrder.filter(t => selectedTopics.has(t)).join(',') || null;
+    topic = selectedTopics.has('random') ? 'random' : subjectOrder.filter(t => selectedTopics.has(t)).join(',') || null;
     document.querySelectorAll('[data-topic]').forEach(item => item.setAttribute('aria-pressed', String(selectedTopics.has(item.dataset.topic))));
     document.querySelectorAll('[data-topic]').forEach(item => {
       item.disabled = selectedTopics.has('random') && item.dataset.topic !== 'random';

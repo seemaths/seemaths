@@ -1,0 +1,100 @@
+--- a/runtime/activity-generation.mjs
++++ b/runtime/activity-generation.mjs
+@@ -70,6 +70,8 @@
+     throw Error("Unknown activity topic");
+   }
+ 
++  // Unversioned assignments must retain the original slot order on resume.
++  const fairDraw = blueprint.startsWith("draw2_");
+   const pools = new Map(TOPICS.map((topic) => [topic, []]));
+   const known = new Set();
+   for (const meta of [...catalog].sort(
+@@ -85,7 +87,7 @@
+           : null;
+     if (
+       !subject ||
+-      !meta.options.some((option) => option.flags.includes("--difficulty"))
++      (!fairDraw && !meta.options.some((option) => option.flags.includes("--difficulty")))
+     )
+       continue;
+     if (known.has(meta.id)) throw Error(`Duplicate catalog ID: ${meta.id}`);
+@@ -99,28 +101,16 @@
+   );
+   if (!subjects.length || subjects.some((topic) => !pools.get(topic).length)) {
+     throw Error(
+-      "No difficulty-capable generators are available for this topic",
++      "No generators are available for this topic",
+     );
+   }
+ 
+   const rng = random(blueprint);
+-  const refill = () =>
+-    new Map(
+-      subjects.map((topic) => [topic, rng.shuffle([...pools.get(topic)])]),
+-    );
+-  let bags = refill();
+-  let subjectBag = [];
++  const draw = fairDraw
++    ? questionDraw(pools, subjects, topicInput === "random", rng)
++    : legacyDraw(pools, subjects, rng);
+   const slots = Array.from({ length: count }, (_, index) => {
+-    let available = subjects.filter((topic) => bags.get(topic).length);
+-    if (!available.length) {
+-      bags = refill();
+-      available = subjects;
+-      subjectBag = [];
+-    }
+-    subjectBag = subjectBag.filter((topic) => available.includes(topic));
+-    if (!subjectBag.length) subjectBag = rng.shuffle([...available]);
+-    const topic = subjectBag.pop();
+-    const meta = bags.get(topic).pop();
++    const {topic, meta} = draw();
+     const level = levelMin + (rng.next() % (levelMax - levelMin + 1));
+     return {
+       index,
+@@ -138,9 +128,45 @@
+     schemaVersion: 1,
+     recipe: { topic, mode, count, minutes, levelMin, levelMax, blueprint },
+     slots,
++  };
++}
++
++// Mixed has one shuffled deck. Explicit subjects take turns in random
++// order, each refilling only after all of its question types have appeared.
++function questionDraw(pools, subjects, mixed, rng) {
++  const decks = subjects.map(topic => pools.get(topic).map(meta => ({topic, meta})));
++  const sources = mixed ? [decks.flat()] : decks;
++  const bags = sources.map(() => []);
++  let round = [];
++  return () => {
++    if (!round.length) round = rng.shuffle([...sources.keys()]);
++    const index = round.pop();
++    if (!bags[index].length) bags[index] = rng.shuffle([...sources[index]]);
++    return bags[index].pop();
+   };
+ }
+ 
++function legacyDraw(pools, subjects, rng) {
++  const refill = () =>
++    new Map(
++      subjects.map((topic) => [topic, rng.shuffle([...pools.get(topic)])]),
++    );
++  let bags = refill();
++  let subjectBag = [];
++  return () => {
++    let available = subjects.filter((topic) => bags.get(topic).length);
++    if (!available.length) {
++      bags = refill();
++      available = subjects;
++      subjectBag = [];
++    }
++    subjectBag = subjectBag.filter((topic) => available.includes(topic));
++    if (!subjectBag.length) subjectBag = rng.shuffle([...available]);
++    const topic = subjectBag.pop();
++    return {topic, meta: bags.get(topic).pop()};
++  };
++}
++
+ async function generateGroup(groups, window, questions, warnings) {
+   const { quode, difficulty } = groups[0];
+   const { blueprint, attemptId, offset, limit } = window;

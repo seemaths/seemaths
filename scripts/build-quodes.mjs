@@ -63,6 +63,7 @@ export async function buildQuodes(output) {
       .replace('</head>','<link rel="stylesheet" href="/student-session.css?v=14"><link rel="stylesheet" href="/seemaths-brand.css?v=1"></head>');
     await write('play/index.html',shell);
     execFileSync('patch',['--batch','-p1','-d',output],{input:await readFile(new URL('./assignment-order.patch',import.meta.url))});
+    execFileSync('patch',['--batch','-p1','-d',output],{input:await readFile(new URL('./question-draw.patch',import.meta.url))});
     const questionnaire = await readFile(path.join(output,'runtime/questionnaire.js'),'utf8');
     const card = "card.dataset.quode = question.portableQuestion?.quode || '';";
     if (!questionnaire.includes(card)) throw Error('Question level integration changed');
