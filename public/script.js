@@ -245,6 +245,7 @@
     $('count-value').style.left = `${fraction * 100}%`;
   }
   const skinCaption = $('skin-name');
+  let onlineSkinIconRequested = false;
   function centerSkinCaption() {
     const circle = skinCaption.parentElement.getBoundingClientRect();
     if (!circle.width) return;
@@ -279,7 +280,16 @@
       selectedSkin.parentElement.append(caption);
     }
     skins.inert = mode !== 'practice' || form.elements.player.value !== 'arcade';
-    if (!skins.inert) centerSkinCaption();
+    $('tmnt-icon-credit').hidden = skins.inert;
+    if (!skins.inert) {
+      centerSkinCaption();
+      if (!onlineSkinIconRequested) {
+        onlineSkinIconRequested = true;
+        import('./assignment-arcade/skins/giphy/art.js').then(({loadGiphyIcon}) =>
+          loadGiphyIcon(skins.querySelector('.online-skin-icon'), $('tmnt-icon-credit'))
+        ).catch(() => {onlineSkinIconRequested = false;});
+      }
+    }
     $('player-setting').hidden = mode !== 'practice';
     const count = bounded(countInput(),printable ? 25 : 10);
     updateStepper();

@@ -13,7 +13,7 @@ export function castPicker(art,title,onChange,hero,{online=false}={}){
   preview.append(portrait(pool[Math.floor(Math.random()*pool.length)]));
   function open(){
     const artwork=[...hero.childNodes],background=hero.style.backgroundImage;
-    const panel=document.createElement('section');panel.className='character-stickers';panel.setAttribute('aria-label',title + ' characters');
+    const panel=document.createElement('section');panel.className=online?'character-stickers giphy-character-picker':'character-stickers';panel.setAttribute('aria-label',title + ' characters');
     const grid=document.createElement('div');grid.className='character-sticker-grid';panel.append(grid);
     function cleanup(){document.removeEventListener('keydown',escape);document.removeEventListener('pointerdown',outside);}
     function close(focus=false){cleanup();hero.classList.remove('choosing-character');hero.replaceChildren(...artwork);hero.style.backgroundImage=background;trigger.setAttribute('aria-expanded','false');if(focus)trigger.focus({preventScroll:true});}

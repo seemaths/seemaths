@@ -84,7 +84,7 @@ export function characterHero(art,onChange){
   about.setAttribute('aria-label','About '+profile.name);
   const credit=btn('Image Credit',()=>{
     const content=[];
-    if(asset?.name) content.push(el('h4','',asset.name));
+    if(asset?.title || asset?.name) content.push(el('h4','',asset.title || asset.name));
     if(art.skin==='street-fighter'){
       content.push(el('p','',`This animation of ${profile.name} comes from The Fighters Generation’s artwork archive. Street Fighter and its characters are part of Capcom’s game series. The archive is credited here as the image source. Individual animation artists are not identified in our record.`));
       content.push(el('p','','The player keeps a local copy for playback and a still frame for previews. The gallery link below identifies the source of the scene currently on screen. Commercial reuse permission for this artwork has not been verified.'));
@@ -104,7 +104,7 @@ export function characterHero(art,onChange){
   if(!cover && art.online===undefined) actions.append(about);
   if(art.online!==false) actions.append(credit);
   caption.append(title);
-  if(!cover) caption.append(description);
+  if(!cover && profile.description) caption.append(description);
   caption.append(actions);
   figure.append(box,caption);
   return figure;
