@@ -11,6 +11,10 @@
   .profile-caption p{grid-column:2}
   .profile-actions{grid-column:3}
 }
+@container (max-width:440px){
+  .profile-caption{grid-template-columns:minmax(0,1fr)}
+  .profile-actions{grid-area:auto;gap:16px}
+}
 .profile-action,.profile-panel a{color:#b9e6ee}
 .profile-action{padding:4px 0;background:transparent;text-decoration:underline;font:inherit;font-size:.88rem}
 .profile-panel{position:absolute;inset:0;z-index:3;box-sizing:border-box;overflow:hidden;padding:0;background:#15182a;color:#fff;text-align:left;line-height:1.55;overscroll-behavior:contain}
@@ -27,7 +31,7 @@
 .profile-reading h4{margin:1em 0 .35em}
 .profile-reading p{max-width:76ch}
 .profile-references{clear:both}
-.profile-references a{display:list-item;margin-left:1.25em}
+.profile-references :is(a,span){display:list-item;margin-left:1.25em}
 .profile-feature[data-skin="street-fighter"] .home-fight-banner.arena{height:auto;aspect-ratio:16/9}
 
 .catalogue-cover .profile-image{object-fit:cover}
@@ -42,10 +46,6 @@
   .catalogue-profile .character-thumbnail img{height:54px}
 }
 
-#game:has(.image-sources){position:relative;padding-bottom:64px}
-.image-sources{position:absolute;bottom:14px;inset-inline:68px;text-align:center;color:#c5c7d9;font:600 12px/1.5 system-ui,sans-serif}
-.source-row{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:4px 14px}
-.source-row img{width:102px;height:auto;border-radius:0}
-.source-details{display:inline-block;background:transparent;color:inherit;font:inherit;padding:4px;cursor:pointer}
-.source-details:hover{text-decoration:underline}
-@media(max-width:600px){#game:has(.image-sources){padding-bottom:116px}.image-sources{inset-inline:12px 66px}}
+#game:has(> .image-sources){display:flex;flex-direction:column;padding-bottom:0}
+#game:has(> .image-sources)>:is(.topbar,.main){width:100%;margin-block:0}
+#game .image-sources{margin-top:auto;background:#191b33;color:#d8daed;padding-right:76px}

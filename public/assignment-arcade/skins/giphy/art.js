@@ -51,6 +51,7 @@ export async function loadGiphyIcon(placeholder) {
   await image.decode();
   if (!placeholder.isConnected) return;
   placeholder.replaceWith(image);
+  return {source:result.source, credit:result.credit};
 }
 
 export async function loadGiphyArt(skin) {

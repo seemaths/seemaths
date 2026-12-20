@@ -75,24 +75,142 @@ export function imageSources(skin) {
   return providers[skin] ?? (validSkin(skin) ? ['Wikimedia Commons'] : []);
 }
 
-export function sourceFooter(skin) {
+const sourceLinks = {
+  GIPHY:'https://giphy.com/',
+  'The Fighters Generation':'https://www.fightersgeneration.com/characters.html',
+  Fandom:'https://www.fandom.com/',
+  'Mattel Creations':'https://creations.mattel.com/',
+  'ComicBook.com':'https://comicbook.com/',
+  'Budge Studios':'https://budgestudios.com/en/apps/detail/barbie-dreamhouse-adventures/',
+  YouTube:'https://www.youtube.com/watch?v=N50X7CrlMGU',
+  'Netflix Tudum':'https://www.netflix.com/tudum/',
+  'Scott Watanabe':'https://www.scottwatanabeart.com/kpop-demon-hunters',
+  'Jurnal Desain':'https://newjournal.lppmunindra.ac.id/index.php/jurnal_desain/article/view/1281',
+  Amblin:'https://amblin.com/',
+  'Industrial Light & Magic':'https://www.ilm.com/',
+  'Wikimedia Commons':'https://commons.wikimedia.org/',
+};
+
+// Local copies keep outbound credit links usable without third-party image requests.
+const providerIcons = {
+  'The Fighters Generation': new URL('./source-icons/fighters.ico', import.meta.url).href,
+  'Fandom': new URL('./source-icons/fandom.png', import.meta.url).href,
+  'Mattel Creations': new URL('./source-icons/mattel.png', import.meta.url).href,
+  'ComicBook.com': new URL('./source-icons/comicbook.webp', import.meta.url).href,
+  'Budge Studios': new URL('./source-icons/budge.png', import.meta.url).href,
+  'YouTube': new URL('./source-icons/youtube.png', import.meta.url).href,
+  'Netflix Tudum': new URL('./source-icons/netflix.ico', import.meta.url).href,
+  'Scott Watanabe': new URL('./source-icons/scott.ico', import.meta.url).href,
+  'Jurnal Desain': new URL('./source-icons/desain.png', import.meta.url).href,
+  'Amblin': new URL('./source-icons/amblin.webp', import.meta.url).href,
+  'Industrial Light & Magic': new URL('./source-icons/ilm.png', import.meta.url).href,
+  'Wikimedia Commons': new URL('./source-icons/commons.png', import.meta.url).href,
+};
+
+function loadCreditStyles() {
+  if (!document.querySelector('link[data-source-strip]')) {
+    const css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.dataset.sourceStrip = '';
+    css.href = new URL('./source-strip.css', import.meta.url).href;
+    document.head.append(css);
+  }
+}
+
+// The installed player can render before the host bridge is available.
+export function isStudyPlayer() {
+  return document.documentElement.dataset.exercisePlayer === 'arcade' ||
+    Boolean(document.querySelector('link[href^="/assignment-runtime/"]')) ||
+    !document.dispatchEvent(new Event('quode-managed-host-check', {cancelable:true}));
+}
+
+export function creditElement(url) {
+  if (isStudyPlayer()) return document.createElement('span');
+  const link = document.createElement('a');
+  link.href = url;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  return link;
+}
+
+function providerLink(name, dark, liveSource) {
+  const link = creditElement(liveSource?.source || sourceLinks[name]);
+  link.className = 'credit-provider';
+  if (name === 'GIPHY') {
+    const mark = document.createElement('img');
+    // Unmodified horizontal wordmarks from the official GIPHY attribution kit.
+    mark.src = dark
+      ? new URL('./skins/giphy/powered-by.png?v=wordmark', import.meta.url).href
+      : new URL('./skins/giphy/powered-by-light.png', import.meta.url).href;
+    mark.className = 'provider-mark';
+    mark.width = 110;
+    if (liveSource?.source) {
+      link.title = liveSource.credit;
+    }
+    mark.alt = 'Powered by GIPHY';
+    mark.draggable = false;
+    link.append(mark);
+  } else {
+    const icon = document.createElement('img');
+    icon.src = providerIcons[name];
+    icon.width = icon.height = 16;
+    icon.alt = '';
+    icon.onerror = () => icon.remove();
+    icon.draggable = false;
+    link.append(icon, name);
+  }
+  return link;
+}
+
+export function providerList(skin, dark = false) {
+  loadCreditStyles();
+  const list = document.createElement('ul');
+  list.className = 'credit-providers';
+  for (const name of imageSources(skin)) {
+    const item = document.createElement('li');
+    item.append(providerLink(name, dark));
+    list.append(item);
+  }
+  return list;
+}
+
+export function sourceFooter(skin, {dark = false, liveSource} = {}) {
+  loadCreditStyles();
   const footer = document.createElement('footer');
   footer.className = 'image-sources';
-  footer.setAttribute('aria-label', 'Image sources');
-  const row = document.createElement('span');
-  row.className = 'source-row';
-  for (const name of imageSources(skin)) {
-    if (name === 'GIPHY') {
-      const mark = document.createElement('img');
-      mark.src = new URL('./skins/giphy/powered-by.png', import.meta.url).href;
-      mark.alt = 'Powered by GIPHY';
-      row.append(mark);
-    } else {
-      const label = document.createElement('span');
-      label.textContent = name;
-      row.append(label);
-    }
+  footer.setAttribute('aria-label', 'Image credits');
+  if (!skin) {
+    const copyright = document.createElement('span');
+    copyright.textContent = '© See Maths';
+    footer.append(copyright);
   }
-  footer.append(row);
+  if (!dark) {
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.className = 'open-credits';
+    open.setAttribute('aria-haspopup', 'dialog');
+    open.textContent = 'Image Credits';
+    const dialog = document.createElement('dialog');
+    dialog.className = 'credits-dialog';
+    const heading = document.createElement('h2');
+    heading.id = 'image-credits-heading';
+    heading.textContent = 'Image Credits';
+    dialog.setAttribute('aria-labelledby', heading.id);
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.setAttribute('aria-label', 'Close image credits');
+    close.textContent = '×';
+    close.onclick = () => dialog.close();
+    dialog.append(heading, close, providerList(skin));
+    dialog.onclick = event => {
+      if (event.target !== dialog) return;
+      const box = dialog.getBoundingClientRect();
+      if (event.clientX < box.left || event.clientX > box.right ||
+          event.clientY < box.top || event.clientY > box.bottom) dialog.close();
+    };
+    open.onclick = () => dialog.showModal();
+    footer.append(open, dialog);
+  }
+  if (!skin || liveSource) footer.append(providerLink('GIPHY', dark, liveSource));
   return footer;
 }

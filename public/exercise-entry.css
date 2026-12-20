@@ -15,8 +15,6 @@ body:has(.exercise-entry){margin:0;background:#f4f8f7;color:#123d46;font-family:
 .exercise-home-logo:focus-visible{outline:3px solid #168a82;outline-offset:8px;border-radius:6px}
 
 .exercise-entry #exercise-entry-error{font-size:inherit;font-weight:700}
-.exercise-entry:has(.image-sources){position:relative;padding-bottom:76px}
-.exercise-entry .image-sources{position:absolute;bottom:16px;inset-inline:12px;font-size:12px;color:#52626b}
-.exercise-entry .image-sources a{color:inherit}
-.exercise-entry .source-row{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 12px}
-.exercise-entry .source-row img{width:104px;padding:4px;background:#14152b;border-radius:5px}
+.exercise-entry:has(.image-sources){padding-bottom:0}
+.exercise-entry:has(.image-sources) h1{margin-top:auto}
+.exercise-entry .image-sources{width:calc(100% + 40px);margin-top:auto;color:#415b64;background:#eef4f3}

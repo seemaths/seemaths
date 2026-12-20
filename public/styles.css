@@ -314,6 +314,4 @@ body.builder-started .builder-stepper li:not([aria-current],.is-complete),
 
 
 body:has(> .image-sources){display:flex;flex-direction:column}
-body > .image-sources{position:relative;margin:auto auto 0;padding:18px 20px 24px;width:min(100%,930px);color:#626c80;font-size:12px;font-weight:600;line-height:1.5}
-.image-sources .source-row{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:6px 18px}
-.image-sources .source-row img{width:104px;height:auto;padding:4px 6px;background:#14152b;border-radius:5px}
+body > .image-sources{position:relative;margin-top:auto;color:#526178;background:#f1f4f8}

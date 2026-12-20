@@ -48,7 +48,7 @@ try {
       await cover.locator('.profile-image').evaluate(image=>image.decode());
       assert.equal(await cover.locator('h2').textContent(),title);
       assert.equal(await cover.locator('.profile-image').getAttribute('src'),new URL('/assignment-arcade/skins/'+skin+'/icon.webp',origin).href);
-      await student.getByRole('button',{name:'Image Credit',exact:true}).click();
+      await cover.getByRole('button',{name:'Image Credit',exact:true}).click();
       assert.match(await cover.getByRole('link',{name:'Image source'}).getAttribute('href'),/^https:\/\//);
       await student.keyboard.press('Escape');
 
@@ -73,7 +73,7 @@ try {
         await profile.getByRole('button',{name:'About '+name,exact:true}).click();
         assert(await profile.getByRole('navigation',{name:'References'}).getByRole('link').count());
         await profile.getByRole('button',{name:'Close '+name,exact:true}).click();
-        await student.getByRole('button',{name:'Image Credit',exact:true}).click();
+        await profile.getByRole('button',{name:'Image Credit',exact:true}).click();
         assert.match(await profile.getByRole('link',{name:'Image source'}).getAttribute('href'),/^https:\/\//);
         await student.keyboard.press('Escape');
         await rosterButton.click();

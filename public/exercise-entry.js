@@ -1,5 +1,5 @@
 import {createLoadingProgress} from '/runtime/loading-progress.js';
-import {lastArcadeSkin,sourceFooter} from './assignment-arcade/skins.js';
+import {isStudyPlayer,lastArcadeSkin,sourceFooter} from './assignment-arcade/skins.js';
 const root = document.querySelector('#app');
 const exerciseBase = document.documentElement.dataset.exerciseBase || '/';
 const desktopArcade = document.documentElement.dataset.exercisePlayer === 'arcade';
@@ -21,8 +21,10 @@ function entry(message = '') {
   root.className = 'exercise-entry';
   root.replaceChildren();
   const heading = document.createElement('h1');
-  const home = document.createElement('a'); home.className = 'exercise-home-logo seemaths-brand';
-  home.href = 'https://seemaths.org/'; home.setAttribute('aria-label','See Maths home');
+  const managed = isStudyPlayer();
+  const home = document.createElement(managed ? 'span' : 'a'); home.className = 'exercise-home-logo seemaths-brand';
+  if (!managed) home.href = 'https://seemaths.org/';
+  home.setAttribute('aria-label', managed ? 'See Maths' : 'See Maths home');
   const mark = document.createElement('img'); mark.src = '/seemaths-logo.svg'; mark.alt = '';
   const wordmark = document.createElement('span'); wordmark.textContent = 'See Maths';
   home.append(mark, wordmark); heading.append(home); root.append(heading);
@@ -43,15 +45,11 @@ function entry(message = '') {
       art.append(image);
       heading.after(art);
       if (online === false) return;
-      const footer = sourceFooter(skin);
+      const footer = sourceFooter(skin, {liveSource:online ? profile : null});
       if (cover?.source) {
-        const link = document.createElement('a');
-        link.href = cover.source;
-        link.target = '_blank';
-        link.rel = 'noopener noreferrer';
+        const link = footer.querySelector('.credit-provider');
+        if (link.matches('a')) link.href = cover.source;
         link.title = [cover.credit, cover.license, cover.changes].filter(Boolean).join(' ');
-        link.append(...footer.childNodes);
-        footer.append(link);
       }
       root.append(footer);
     }).catch(() => {});

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {giphySkin, illustratedSkins, imageSources} from '../../public/assignment-arcade/skins.js';
+import {creditElement, giphySkin, illustratedSkins, imageSources} from '../../public/assignment-arcade/skins.js';
 import {campaignFromRecipe, progressAttempt} from '../../public/assignment-arcade/campaign.js';
 import {freshState, stageIndex, selectStage, chooseType, present, answer, help, validateState} from '../../public/assignment-arcade/engine.js';
 
@@ -218,4 +218,27 @@ test('creator credits each provider once and player credits only its own skin',(
   assert.deepEqual(imageSources('street-fighter'), ['The Fighters Generation']);
   assert.ok(imageSources('barbie').includes('Mattel Creations'));
   assert.ok(!imageSources('kpop').includes('GIPHY'));
+});
+
+test('credits link out only in a public browser', t => {
+  const previous = globalThis.document;
+  t.after(() => {
+    if (previous === undefined) delete globalThis.document;
+    else globalThis.document = previous;
+  });
+  const doc = globalThis.document = Object.assign(new EventTarget(), {
+    documentElement: {dataset:{}},
+    querySelector: () => null,
+    createElement: tag => ({tag}),
+  });
+  const url = 'https://example.org/';
+  assert.deepEqual(creditElement(url), {tag:'a', href:url, target:'_blank', rel:'noopener noreferrer'});
+  doc.documentElement.dataset.exercisePlayer = 'arcade';
+  assert.deepEqual(creditElement(url), {tag:'span'});
+  delete doc.documentElement.dataset.exercisePlayer;
+  doc.querySelector = selector => selector.includes('/assignment-runtime/') ? {} : null;
+  assert.deepEqual(creditElement(url), {tag:'span'});
+  doc.querySelector = () => null;
+  doc.addEventListener('quode-managed-host-check', event => event.preventDefault());
+  assert.deepEqual(creditElement(url), {tag:'span'});
 });

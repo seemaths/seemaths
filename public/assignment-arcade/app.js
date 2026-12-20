@@ -116,7 +116,9 @@ function shell(){
   root.append(header);
   const main=el('main','main');root.append(main);
   const speaker=btn('',()=>{audio.toggle();if(audio.muted)celebration.silence();updateSpeaker(speaker);if(!audio.muted)audio.click();},'speaker icon-button');updateSpeaker(speaker);root.append(speaker);
-  if (!creator && art.online !== false) root.append(sourceFooter(art.skin));
+  if (!creator && art.online) root.append(sourceFooter(art.skin, {
+    dark:true, liveSource:art.animations.characters[art.animations.selectedCharacter],
+  }));
   return main;
 }
 function updateSpeaker(button){button.setAttribute('aria-label',audio.muted?'Turn sound on':'Turn sound off');button.setAttribute('aria-pressed',String(!audio.muted));button.innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/>${audio.muted?'<path d="m16 9 6 6m0-6-6 6"/>':'<path d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>'}</svg>`;}
@@ -142,7 +144,7 @@ function rewardBadge(module){
 }
 function glove(){const image=art.animations.frozenPose(art.animations.slots.cleared);image.className='level-glove';return image;}
 function showMap(){runGeneration++;busy=false;screen='map';audio.setCharacter(musicKey(art));audio.setScene('arena');root.dataset.music=audio.scene;const main=shell();
-  main.append(el('h1','sr-only',campaign.title),characterHero(art,showMap,root.querySelector('.image-sources')));
+  main.append(el('h1','sr-only',campaign.title),characterHero(art,showMap));
   const current=stageIndex(state),journey=el('section','journey');journey.setAttribute('aria-label','Exercise journey');
   campaign.exercises.forEach((x,i)=>{const e=state.exercises[i],complete=e.cleared===campaign.levels.length,card=el('article',complete?'stage complete':'stage');card.style.setProperty('--accent',x.color);
     const rune=art.animations.animationImage(pose(i),'stage-fighter');rune.setAttribute('aria-hidden','true');card.title=x.skill;

@@ -1,16 +1,15 @@
+import {creditElement, isStudyPlayer, providerList} from './skins.js';
 import {streetProfiles} from './skins/street-profiles.js';
 
 export const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
 export const btn=(text,action,cls='button')=>{const n=el('button',cls,text);n.type='button';n.onclick=action;return n;};
 
 function creditLink(text, url) {
-  const link=el('a','',text);
-  link.href=url;
-  link.target='_blank';
-  link.rel='noopener noreferrer';
+  const link = creditElement(url);
+  link.textContent = text;
   return link;
 }
-export function characterHero(art,onChange,footer){
+export function characterHero(art,onChange){
   const animations=art.animations, id=animations.selectedCharacter;
   const fighter=animations.characters[id];
   const cover=art.cover && !art.profileSelected ? art.cover : null;
@@ -87,7 +86,7 @@ export function characterHero(art,onChange,footer){
     if(asset?.title || asset?.name) content.push(el('h4','',asset.title || asset.name));
     if(art.skin==='street-fighter'){
       content.push(el('p','',`This animation of ${profile.name} comes from The Fighters Generation’s artwork archive. Street Fighter and its characters are part of Capcom’s game series. The archive is credited here as the image source. Individual animation artists are not identified in our record.`));
-      content.push(el('p','','The player keeps a local copy for playback and a still frame for previews. The gallery link below identifies the source of the scene currently on screen. Commercial reuse permission for this artwork has not been verified.'));
+      content.push(el('p','','The player keeps a local copy for playback and a still frame for previews. Commercial reuse permission for this artwork has not been verified.'));
     } else {
       content.push(el('p','',asset?.creditDetails || asset?.credit || profile.creditDetails || profile.credit));
       if(!profile.creditDetails){
@@ -97,17 +96,15 @@ export function characterHero(art,onChange,footer){
       }
     }
     const source=asset?.page || profile.source;
-    if(source) content.push(creditLink('Image source',source));
-    if(profile.licenseURL) content.push(creditLink('Licence terms',profile.licenseURL));
+    if (!isStudyPlayer()) {
+      if(source) content.push(creditLink('Image source',source));
+      if(profile.licenseURL) content.push(creditLink('Licence terms',profile.licenseURL));
+    }
+    if (!art.online) content.push(el('h4','','Image providers'), providerList(art.skin,true));
     showDetails(credit,'Image Credit',content);
   },'profile-action');
   if(!cover && profile.about) actions.append(about);
-  if (footer) {
-    credit.className='source-details';
-    credit.setAttribute('aria-label','Image Credit');
-    credit.replaceChildren(...footer.childNodes);
-    footer.append(credit);
-  }
+  if(art.online!==false) actions.append(credit);
   caption.append(title);
   if(!cover && profile.description) caption.append(description);
   caption.append(actions);

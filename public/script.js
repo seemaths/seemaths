@@ -1,6 +1,19 @@
 (() => {
   'use strict';
-  import('./assignment-arcade/skins.js').then(({sourceFooter}) => document.body.append(sourceFooter()));
+  let iconSource, footer, renderCredits;
+  import('./assignment-arcade/skins.js').then(({sourceFooter}) => {
+    let previous;
+    renderCredits = () => {
+      const liveSource = mode === 'practice' && form.elements.player.value === 'arcade' ? iconSource : null;
+      if (footer && previous === liveSource) return;
+      previous = liveSource;
+      const next = sourceFooter(undefined, {liveSource});
+      if (footer) footer.replaceWith(next);
+      else document.body.append(next);
+      footer = next;
+    };
+    renderCredits();
+  });
   if (['localhost', '127.0.0.1', '::1', '[::1]'].includes(location.hostname)) {
     document.querySelectorAll('[data-local-player]').forEach(link => {
       link.href = link.dataset.localPlayer;
@@ -124,6 +137,7 @@
     suggestedTitle = '';
     topic = null;
     mode = null;
+    renderCredits?.();
     selectedTopics.clear();
     generating = false;
     generatedDesign = '';
@@ -281,13 +295,17 @@
       selectedSkin.parentElement.append(caption);
     }
     skins.inert = mode !== 'practice' || form.elements.player.value !== 'arcade';
+    renderCredits?.();
     if (!skins.inert) {
       centerSkinCaption();
       if (!onlineSkinIconRequested) {
         onlineSkinIconRequested = true;
         import('./assignment-arcade/skins/giphy/art.js').then(({loadGiphyIcon}) =>
           loadGiphyIcon(skins.querySelector('.online-skin-icon'))
-        ).catch(() => {onlineSkinIconRequested = false;});
+        ).then(source => {
+          iconSource = source;
+          renderCredits?.();
+        }).catch(() => {onlineSkinIconRequested = false;});
       }
     }
     $('player-setting').hidden = mode !== 'practice';
