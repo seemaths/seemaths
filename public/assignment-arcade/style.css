@@ -51,6 +51,8 @@ body.assignment-arcade img,
 .assignment-arcade .arcade-question .paper-question{border-radius:18px;background:#fffcf6;color:#20384b;box-shadow:0 16px 60px #0003}
 /* MathLive answer fields sit on light paper inside the dark Arcade shell. */
 .assignment-arcade .arcade-question math-field{color-scheme:light;color:#20384b;background:#fff;--caret-color:#20384b;--selection-color:#20384b;--selection-background-color:#cde5f4;--smart-fence-color:#20384b}
+.assignment-arcade .arcade-question :is(.finish-answer-clock,.finish-clock,.finish-answer-text){color-scheme:light;color:#20384b;caret-color:#20384b}
+.assignment-arcade .arcade-question :is(.finish-answer-clock,.finish-clock,.finish-answer-text)::placeholder{color:#526578;opacity:1}
 .assignment-arcade .arcade-question .paper-question-body{padding:30px 32px;min-height:0}
 .assignment-arcade .arcade-question .paper-prompt{padding:0;margin:0 0 22px;background:transparent;border:0;font-size:20px;line-height:1.65;color:#20384b}
 .assignment-arcade .question-topbar .seemaths-student-id{right:clamp(14px,3vw,40px)}
