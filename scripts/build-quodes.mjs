@@ -87,8 +87,13 @@ export async function buildQuodes(output) {
     if (!marks.test(player)) throw Error('Exam result integration changed');
     player = player.replace(marks, '    const answers=renderer.scoreExam();')
       .replace("import { answersEquivalent } from './questionnaire-answer.js';\n", '')
-      .replace('const button=submitButton.cloneNode(true);', "const button=submitButton.cloneNode(true);button.dataset.toolbarTooltip='Submit all answers and view your score.';")
-      .replace('questionOrder:attempt.recipe.questionOrder,initialState:', "questionOrder:attempt.recipe.mode === 'practice' ? attempt.recipe.questionOrder : undefined,initialState:");
+      .replace('const button=submitButton.cloneNode(true);', "const button=submitButton.cloneNode(true);button.dataset.toolbarTooltip='Submit all answers and view your score.';");
+    const stateHandler = 'initialState:attempt.state,tryAnother,onStateChange:state=>{';
+    if (player.split(stateHandler).length !== 2) throw Error('Assignment order integration changed');
+    // Recent Quode players already track practice completion in this handler.
+    const completion = player.includes("root.toggleAttribute('data-practice-complete',") ? '' :
+      "\n        root.toggleAttribute('data-practice-complete', attempt.recipe.mode === 'practice' && state.answers.length === attempt.recipe.count && state.answers.every(answer => answer.correct));\n        ";
+    player = player.replace(stateHandler, "questionOrder:attempt.recipe.mode === 'practice' ? attempt.recipe.questionOrder : undefined," + stateHandler + completion);
     const playerRecipe = 'const recipe=readRecipe();await openAttempts();';
     const playerAttempt = "const params=new URLSearchParams(globalThis.seemathsExerciseSearch || location.search), id=params.get('attempt');";
     if (!player.includes(playerRecipe + '\n    ' + playerAttempt)) throw Error('Document generation integration changed');
@@ -141,7 +146,7 @@ export async function buildQuodes(output) {
       const play = 'function renderPlay(){';
       const shell = 'function shell(){';
       if (!app.includes(play) || !app.includes(shell)) throw Error('Arcade calculator integration changed');
-      const withCalculator = "import {createLevelCalculator} from '/runtime/level-calculator.js';\n" + app
+      const withCalculator = app.includes("const updateCalculator = createLevelCalculator();") ? app : "import {createLevelCalculator} from '/runtime/level-calculator.js';\n" + app
         .replace(shell, "const updateCalculator = createLevelCalculator();\n" + shell + "\n  if (screen !== 'play') updateCalculator(0);")
         .replace(play, play + "\n  updateCalculator(state.active.bonus ? 0 : state.active.level + 1, state.active.type, root.querySelector('.speaker'));");
       await write(target,withCalculator.replace(imports,(line,names)=>names.split(',').map(n=>n.trim()).includes('COIN_SLIDER')?line:line.replace('} from',',COIN_SLIDER} from')));
@@ -153,6 +158,10 @@ export async function buildQuodes(output) {
       await write(target,(await readFile(path.join(output,target),'utf8'))+'\n'+nameStrip);
     }
     await applyPlayerLoadingUI(output);
+    // A successful patch can still duplicate declarations provided by newer players.
+    for (const target of ['runtime/seemaths-player.js','runtime/questionnaire.js','runtime/arcade/app.js','arcade-player/app.js']) {
+      execFileSync(process.execPath, ['--input-type=module','--check'], {input:await readFile(path.join(output,target))});
+    }
 
     // Cache names identify the complete deployment. A waiting service worker
     // activates after old tabs close, keeping their module versions together.
